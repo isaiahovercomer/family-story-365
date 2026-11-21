@@ -390,7 +390,10 @@ test('第二篇依真-11原書製作四版本21頁與正式影片', () => {
   assert.ok(!catalog.some(entry => entry.slug === 'block-bridge'));
   assert.ok(!existsSync(new URL('./stories/block-bridge/', import.meta.url)));
   const d = json('./stories/george-and-father/story.json');
-  assert.notEqual(d.videoStatus, 'pending');
+  assert.equal(d.videoStatus, 'ready');
+  assert.equal(catalog.find(e => e.slug === 'george-and-father').cover, 'video-poster.png');
+  assert.equal(d.scenes.length, 6);
+  for (const scene of d.scenes) assert.doesNotMatch(scene, /文字佔位|正式插畫待製作/);
   assert.equal(d.media.video, 'narrated-preview.mp4');
   assert.equal(d.media.subtitles, 'narrated.zh-TW.vtt');
   assert.ok(existsSync(new URL(`./stories/george-and-father/${d.media.video}`, import.meta.url)));

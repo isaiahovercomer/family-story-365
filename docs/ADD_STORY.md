@@ -2,6 +2,8 @@
 
 網站沒有建置步驟。新增 `stories/<slug>/` 資料夾及 `stories/index.json` 一筆資料即可，共用 HTML、JS、CSS 不需修改。請透過 HTTP 預覽，直接用 `file://` 開啟會無法 fetch JSON。
 
+原書故事來源資料夾（Google Drive）：`https://drive.google.com/drive/folders/17f1ojAU1QL40BrA2-Tg7Rvjt7CGcwuB2`
+
 ## 1. 複製範本
 
 ```bash
@@ -55,12 +57,19 @@ slug 使用小寫英文字母、數字與連字號，例如 `my-new-story`；必
 
 ## 5. 測試與預覽
 
+執行一鍵自動化驗證（含單元測試與本機 HTTP 驗證）：
+
 ```bash
-npm test
+npm run verify
+```
+
+如需於瀏覽器手動預覽，可啟動本機伺服器：
+
+```bash
 python3 -m http.server 8765
 ```
 
-另一個終端執行：
+或另開終端針對指定網址執行：
 
 ```bash
 node tests/http-smoke.mjs http://127.0.0.1:8765/

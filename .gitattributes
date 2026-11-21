@@ -1,0 +1,21 @@
+# Enforce LF line endings across platforms to keep asset SHA-256 hashes and VTT files consistent
+* text=auto eol=lf
+
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+*.vtt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sha256 text eol=lf
+
+*.mp3 binary
+*.mp4 binary
+*.png binary
+*.zip binary

@@ -26,10 +26,17 @@ docs/ADD_STORY.md             新增故事指南
 ## 驗證
 
 ```bash
-npm test
+npm run verify
+```
+
+`npm run verify` 會依序執行單元測試（`npm test`）與自動啟動本機靜態伺服器的 HTTP 驗證（`npm run test:http`），確認目錄、共用檔案、各故事資料與媒體全部回傳 200。GitHub Actions（`.github/workflows/ci.yml`）也會於每次 push 到 `main` 與 PR 時在 Ubuntu 與 Windows 環境自動執行此驗證。
+
+如需在瀏覽器手動預覽畫面、聽音與字幕（不可直接用 `file://` 開啟），可啟動本機伺服器：
+
+```bash
 python3 -m http.server 8765
 ```
 
-另開終端執行 `node tests/http-smoke.mjs http://127.0.0.1:8765/`，確認目錄、共用檔案、各故事資料與媒體全部回傳 200。以瀏覽器開啟該網址檢查畫面、聽音與字幕；不可直接用 `file://` 預覽。
+或另開終端針對指定網址執行 `node tests/http-smoke.mjs http://127.0.0.1:8765/`。
 
 第一篇由既有網站搬移，原故事與四版本資料以搬移前 SHA-256 保護，所有媒體與資產也比對原始雜湊，確保內容未變更。請勿加入金鑰、私人字型、私人音檔或未授權歌詞。

@@ -273,7 +273,7 @@ test('每種分齡每一頁都引用該篇音檔，劇場引用該篇影片字�
 
 async function loadStory(search, response = {ok: true, json: async () => data}) {
   const requests = [], started = [], main = {innerHTML: ''};
-  const source = readFileSync(new URL('./assets/story-loader.js', import.meta.url), 'utf8').replace(/^import .*;\n/, '');
+  const source = readFileSync(new URL('./assets/story-loader.js', import.meta.url), 'utf8').replace(/^import .*;\r?\n/, '');
   await vm.runInNewContext(`(async () => {${source}})()`, {
     location: {search}, URLSearchParams,
     document: {querySelector: () => main},
@@ -433,7 +433,7 @@ test('第二篇字幕依實際逐句時間對齊本文與音檔', () => {
       end = cue.end;
     }
     const vtt = readFileSync(new URL(`./stories/george-and-father/${page.id}.zh-TW.vtt`, import.meta.url), 'utf8');
-    assert.ok(vtt.startsWith('WEBVTT\n'));
+    assert.ok(/^WEBVTT\r?\n/.test(vtt));
     for (const cue of page.cues) assert.ok(vtt.includes(cue.text));
   }
 });

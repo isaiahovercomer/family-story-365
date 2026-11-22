@@ -1,0 +1,372 @@
+{
+  "slug": "sweeping-for-the-lord",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "0185ee5a27333f9504314a25da132c11d42c31769be6cc5e6e1e133a1b558245",
+      "seconds": 5.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.741,
+          "text": "岳堪納是個可愛的非洲孩子，從小愛主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "b13261ebecb450d6f2bc454ed4d46c49703a0d7d810f907d94817ebcdd46738b",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.14,
+          "text": "有一天，老師請他幫忙把教室打掃乾淨。"
+        },
+        {
+          "start": 5.14,
+          "end": 10.094,
+          "text": "他拿著掃把，一路掃到了大書櫥前面。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "98657b0777a9df7b6de7a644ccf3b431062d855358b8b28539252070d44c1bce",
+      "seconds": 6.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.025,
+          "text": "他心裏想：「書櫥後面沒有人看見，不必掃吧？」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "c68a6538e5f85ffd3f960ba8571023a92976d6183df100e2054c31751efcde0e",
+      "seconds": 10.606,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.612,
+          "text": "可是這時，心裏又出現一個溫暖的想法。"
+        },
+        {
+          "start": 4.612,
+          "end": 10.606,
+          "text": "「整個教室裏，這裏正是我可以為主打掃的地方！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "97a4365384bf0ce9282f1e81277a1e030a9d9a2ecdbe44039814a9193449f33d",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.1,
+          "text": "於是他彎下腰，把書櫥後面掃得乾乾淨淨。"
+        },
+        {
+          "start": 5.1,
+          "end": 11.643,
+          "text": "他一邊掃，一邊輕輕禱告：「主阿，我是為你掃的。」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "6b6f05156b1d26e28c7c297a9b132b00f8c5c036b3e24bb2b9b21ecb9fb576d8",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.463,
+          "text": "作事虛假，別人或許不知道，但是主都知道。"
+        },
+        {
+          "start": 5.463,
+          "end": 11.572,
+          "text": "我們無論作甚麼，都要從心裏作，像是給主作的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "dfd0bb8029a2aaa089aa43de670f50164e047260e44fd81fa11a7c95dca63972",
+      "seconds": 10.691,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.574,
+          "text": "岳堪納是個可愛的非洲孩子，從小愛主耶穌。"
+        },
+        {
+          "start": 5.574,
+          "end": 10.691,
+          "text": "有一天，老師請他幫忙把教室打掃乾淨。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "849b6ca2fdeae2b40a4aa735fef8c7b54145a09e9622afdbbe5bcfa8b0c23032",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.604,
+          "text": "他拿著掃把，一路掃到了大書櫥前面。"
+        },
+        {
+          "start": 4.604,
+          "end": 10.663,
+          "text": "他心裏想：「書櫥後面沒有人看見，不必掃吧？」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "d18f84d777412fc04e492c9871298b1932d06e3d7dc05ebe803c907caa279e1c",
+      "seconds": 15.449,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.456,
+          "text": "可是這時，心裏又出現一個溫暖的想法。"
+        },
+        {
+          "start": 4.456,
+          "end": 10.15,
+          "text": "「整個教室裏，這裏正是我可以為主打掃的地方！」"
+        },
+        {
+          "start": 10.15,
+          "end": 15.449,
+          "text": "「因為沒有別人會知道，這是我專心給主的！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "d8a42a580496b4902433ede344f9e9421e765ba790e9000ca3a67100677cc9ee",
+      "seconds": 5.627,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.627,
+          "text": "於是他彎下腰，把書櫥後面掃得乾乾淨淨。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "cffda3741d4d27d0e19f8798d589ebce22e02d27b6cf584fad2864e6620c1d15",
+      "seconds": 6.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.522,
+          "text": "他一邊掃，一邊輕輕禱告：「主阿，我是為你掃的。」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "fe188f36749e55f8cf8ff5bd49460986f687128431bc34e0b46e8717a42b75ff",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.463,
+          "text": "作事虛假，別人或許不知道，但是主都知道。"
+        },
+        {
+          "start": 5.463,
+          "end": 11.572,
+          "text": "我們無論作甚麼，都要從心裏作，像是給主作的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "0155851f48eec27df7dd73723bf476af7f7699c92d7ee043822536d135479e75",
+      "seconds": 10.691,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.574,
+          "text": "岳堪納是個可愛的非洲孩子，從小愛主耶穌。"
+        },
+        {
+          "start": 5.574,
+          "end": 10.691,
+          "text": "有一天，老師請他幫忙把教室打掃乾淨。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "4960cd544f9cf2c58feaccf9fe2a781c46a93823f12638975a3515076e469a4a",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.604,
+          "text": "他拿著掃把，一路掃到了大書櫥前面。"
+        },
+        {
+          "start": 4.604,
+          "end": 10.663,
+          "text": "他心裏想：「書櫥後面沒有人看見，不必掃吧？」"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "140048f6f79825f205f66bf921b1fe1b2158ae400b37f595ab7dd6285e376ad4",
+      "seconds": 15.449,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.456,
+          "text": "可是這時，心裏又出現一個溫暖的想法。"
+        },
+        {
+          "start": 4.456,
+          "end": 10.15,
+          "text": "「整個教室裏，這裏正是我可以為主打掃的地方！」"
+        },
+        {
+          "start": 10.15,
+          "end": 15.449,
+          "text": "「因為沒有別人會知道，這是我專心給主的！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "c4df68f81fa1b0647a7ac5346a8e55455e6121dcedbfa09eba610ca4a7eda194",
+      "seconds": 5.627,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.627,
+          "text": "於是他彎下腰，把書櫥後面掃得乾乾淨淨。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "8d05f48b31c28a8c29ae037eecbc26ac9cf71f2730c32d730ad2d0a4b839ea01",
+      "seconds": 6.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.522,
+          "text": "他一邊掃，一邊輕輕禱告：「主阿，我是為你掃的。」"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "353b17b4a0173920e7e2f48d99596bfa271fc759a313da71d6f5f5cc4fe25c68",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.463,
+          "text": "作事虛假，別人或許不知道，但是主都知道。"
+        },
+        {
+          "start": 5.463,
+          "end": 11.572,
+          "text": "我們無論作甚麼，都要從心裏作，像是給主作的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "65246144e0c8d744f822cc812cd25af207f6bbadf8be1bfe27ee6ae8fab709a9",
+      "seconds": 12.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.282,
+          "text": "非洲孩子岳堪納從小信主。一天老師請他打掃教室，他掃到大書櫥時，原想後面沒人看見不必白掃。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "3d567cbff9587a72e06ae819c2274a642cfdb8f59c07d6394d7793984a29d4b3",
+      "seconds": 15.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.563,
+          "text": "但另一個想法提醒他：這正是沒人知道、可以單單為主打掃的地方！於是他一邊細心清掃書櫥後面，一邊禱告說：「主阿，我是為你掃的。」"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "8ae1fd8fcf9607a5ed99e5aa448e8aef3111a563e79f14dc7db65e018b3993f1",
+      "seconds": 11.394,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.394,
+          "text": "說話作事是否真實，別人或許不知道，但主知道；我們要從心裏作，像是給主作的，不是給人作的。"
+        }
+      ]
+    }
+  ]
+}

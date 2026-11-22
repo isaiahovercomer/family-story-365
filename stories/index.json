@@ -6,7 +6,168 @@
     "ages": "0–12 歲",
     "cover": "video-poster.png",
     "published": "2026-11-02",
-    "order": 1
+    "order": 10,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 10,
+      "dayLabel": "真單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "wolf-and-goat",
+    "title": "狼和山羊的對話",
+    "description": "山羊站在高岩石上吃草，看穿野狼假裝好意的謊言，學會分辨真實、遠離試誘。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 1,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 1,
+      "dayLabel": "真單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "faithful-ticket-inspector",
+    "title": "認真的查票員",
+    "description": "寒冷冬夜裡，查票員面對旅客的抱怨仍認真驗票，只求天橋上站長的喜悅。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 2,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 2,
+      "dayLabel": "真單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "honest-firewood-merchant",
+    "title": "賣柴商人的轉變",
+    "description": "曾經偷工減料的賣柴商人信主後，每根木柴都足足量到規定長度，讓鄰居看見真實的改變。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 3,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 3,
+      "dayLabel": "真單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "sweeping-for-the-lord",
+    "title": "我是為主掃的",
+    "description": "非洲孩子岳堪納打掃教室時，連沒人看見的書櫥後面也細心掃乾淨，因為他是為主而掃。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 4,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 4,
+      "dayLabel": "真單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "faithful-assistant",
+    "title": "忠於託付的助手",
+    "description": "商人出國後，助手拒絕顧客的賄賂，因為他知道自己的主人乃是時刻同在的主耶穌。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 5,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 5,
+      "dayLabel": "真單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "honest-abe",
+    "title": "誠實的亞伯",
+    "description": "小亞伯借來的書被大雨淋濕，他誠懇道歉並工作三天賠償，贏得了「誠實的亞伯」美名。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 6,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 6,
+      "dayLabel": "真單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "watchman-nee-confession",
+    "title": "誠實認錯的倪柝聲",
+    "description": "信主後的倪柝聲順從聖靈的光照，鼓起勇氣向校長承認過去考試作弊，得著寬恕與平安。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 7,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 7,
+      "dayLabel": "真單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "cold-seawater-and-conscience",
+    "title": "說謊失去良心的感覺",
+    "description": "佑佑下海游泳慢慢習慣冰冷海水，爸爸藉此提醒他：若一再說謊，也會慢慢失去良心的感覺。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 8,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 8,
+      "dayLabel": "真單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "value-of-sincerity",
+    "title": "真誠的重要",
+    "description": "真誠被困在小島上，只有時間老人前來搭救，證明沒有了真誠，一切都不會長久。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 9,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 9,
+      "dayLabel": "真單元第9天",
+      "slide": 10
+    }
   },
   {
     "slug": "george-and-father",
@@ -15,7 +176,7 @@
     "ages": "0–12 歲",
     "cover": "video-poster.png",
     "published": "2026-11-02",
-    "order": 2,
+    "order": 11,
     "source": {
       "publisher": "台中市召會",
       "book": "家庭時光365",
@@ -34,7 +195,7 @@
     "ages": "0–12 歲",
     "cover": "cover.svg",
     "published": "2026-11-22",
-    "order": 3,
+    "order": 12,
     "source": {
       "publisher": "台中市召會",
       "book": "家庭時光365",

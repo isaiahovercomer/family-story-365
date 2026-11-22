@@ -1,0 +1,372 @@
+{
+  "slug": "cold-seawater-and-conscience",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "1f43a41c4dade0aa36e8fca5a4cec9d9d6fcdfc2cb2a0379e9a4151cef3a06a3",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "假日，佑佑一家人開心地去海邊游泳。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "04b18cdff857841f1614e7336e2fa2885581afd98623d82ccdbbf48c9f9cff9b",
+      "seconds": 11.87,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.362,
+          "text": "佑佑跑進水裏，腳一碰到海水就嚇得往後退。"
+        },
+        {
+          "start": 6.362,
+          "end": 11.87,
+          "text": "他大喊：「哎喲！爸！海水好冷喔！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "67c4abcf4d79af8a611ca36e36f66c7355df0b8ca01f8c276ba60dc2aa886be9",
+      "seconds": 11.216,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.558,
+          "text": "爸爸微笑鼓勵他：「等你習慣了水溫就不冷了。」"
+        },
+        {
+          "start": 5.558,
+          "end": 11.216,
+          "text": "佑佑慢慢走進海裏，身體浸濕後真的不再覺得冷。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "ca9e1ef9bd8b804b50e1b7e758b59f54b3aea308b2a127be7842e74243d43db0",
+      "seconds": 6.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.799,
+          "text": "他開心呼喚媽媽：「趕快來喔！海水好舒服喔！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "8ab137e7c39f1b32924b5fed9f9c5635002de27164736d5226d0093de555c0cb",
+      "seconds": 11.074,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.359,
+          "text": "回到家後，佑佑分享自己慢慢習慣海水的感覺。"
+        },
+        {
+          "start": 5.359,
+          "end": 11.074,
+          "text": "爸爸點頭問：「你知道還有甚麼事也像這樣嗎？」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "7f591fc02c0f7ec7580591fa47bf08a0969ecd4fb5aef39d7d46b79561beffce",
+      "seconds": 12.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.712,
+          "text": "爸爸說：「第一次說謊時，良心會非常不安。」"
+        },
+        {
+          "start": 5.712,
+          "end": 12.069,
+          "text": "我們要好好顧到良心的感覺，操練說實話、不說謊。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "f028196396169c04b10af35611d0e5d5290436b0a2febe6989382f37b0da6eb6",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "假日，佑佑一家人開心地去海邊游泳。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "45e26f5901993323356a27929eb5da048d4a0b6b0c94cc4fa4012b968c874813",
+      "seconds": 11.87,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.362,
+          "text": "佑佑跑進水裏，腳一碰到海水就嚇得往後退。"
+        },
+        {
+          "start": 6.362,
+          "end": 11.87,
+          "text": "他大喊：「哎喲！爸！海水好冷喔！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "70ee7114a9789c321912370e0d572c734d746f39242cff63a2c62f8dd026bd26",
+      "seconds": 17.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.836,
+          "text": "爸爸微笑鼓勵他：「等你習慣了水溫就不冷了。」"
+        },
+        {
+          "start": 5.836,
+          "end": 11.672,
+          "text": "佑佑慢慢走進海裏，身體浸濕後真的不再覺得冷。"
+        },
+        {
+          "start": 11.672,
+          "end": 17.609,
+          "text": "他開心呼喚媽媽：「趕快來喔！海水好舒服喔！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "32caac8c92e4c1b086b292c49ca30724e6e7e222243b05abc272853ab852859f",
+      "seconds": 11.074,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.359,
+          "text": "回到家後，佑佑分享自己慢慢習慣海水的感覺。"
+        },
+        {
+          "start": 5.359,
+          "end": 11.074,
+          "text": "爸爸點頭問：「你知道還有甚麼事也像這樣嗎？」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "0ecd995c89088bd578bf22b8271d56f2e6093862d92e73391eb6706409c7ec5c",
+      "seconds": 12.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.464,
+          "text": "爸爸說：「第一次說謊時，良心會非常不安。」"
+        },
+        {
+          "start": 5.464,
+          "end": 12.069,
+          "text": "「但如果繼續說謊，就會慢慢習慣，失去不安的感覺。」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "6370b5ca0839df2288013203a8323037fac9165cb0b9746c7507ab2cdaa6504f",
+      "seconds": 6.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.579,
+          "text": "我們要好好顧到良心的感覺，操練說實話、不說謊。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "13139e576df45a86435fccd9a8a238ba29c13c2ef5b604b334ed91470b79b2cd",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "假日，佑佑一家人開心地去海邊游泳。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "f0b5df3f3798d3b635c346a6245a991f32844e0ccd9bef5b965226499145d915",
+      "seconds": 11.87,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.362,
+          "text": "佑佑跑進水裏，腳一碰到海水就嚇得往後退。"
+        },
+        {
+          "start": 6.362,
+          "end": 11.87,
+          "text": "他大喊：「哎喲！爸！海水好冷喔！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "f2c031f940a0f5a7d75d51822eaaf08bfeb043d0b5da9a35bd2ec7a6ff4cbe20",
+      "seconds": 17.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.836,
+          "text": "爸爸微笑鼓勵他：「等你習慣了水溫就不冷了。」"
+        },
+        {
+          "start": 5.836,
+          "end": 11.672,
+          "text": "佑佑慢慢走進海裏，身體浸濕後真的不再覺得冷。"
+        },
+        {
+          "start": 11.672,
+          "end": 17.609,
+          "text": "他開心呼喚媽媽：「趕快來喔！海水好舒服喔！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "a643b952d2176d1acec06d5512a38db6310075cacf4c623cbb285e427c7d3ac0",
+      "seconds": 11.074,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.359,
+          "text": "回到家後，佑佑分享自己慢慢習慣海水的感覺。"
+        },
+        {
+          "start": 5.359,
+          "end": 11.074,
+          "text": "爸爸點頭問：「你知道還有甚麼事也像這樣嗎？」"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "48a04666d145a4db4191432dbc3a53dc363eb405065577b573c86ab9219f45c9",
+      "seconds": 12.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.464,
+          "text": "爸爸說：「第一次說謊時，良心會非常不安。」"
+        },
+        {
+          "start": 5.464,
+          "end": 12.069,
+          "text": "「但如果繼續說謊，就會慢慢習慣，失去不安的感覺。」"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "eca52ad93c97d2ae56eb6bc11e34ba4d5c061622411a2084c0823e4e0daef9c8",
+      "seconds": 6.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.579,
+          "text": "我們要好好顧到良心的感覺，操練說實話、不說謊。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "5f32978e5ddf083c655979e262e85b2d10d3e09d9278faa38f6dfa23d71c5eda",
+      "seconds": 11.891,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.891,
+          "text": "佑佑一家去海邊游泳，起初他覺得海水好冷，但照爸爸的話慢慢適應後，整個人浸在海裏反而覺得非常舒服。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "c77c1e8f7b32ebf92f59533ad2daf12630ba459ff5b0a2c37506436de167f50e",
+      "seconds": 12.261,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.261,
+          "text": "回家後爸爸提醒佑佑：說謊也像適應冰水一樣，第一次會覺得良心非常不安，若繼續說謊就會失去不安的感覺。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "6d98030a9d42df1e967573c3541cab7c5e17b850abbf9a832bd5def0ba7636ab",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "所以我們要珍惜並顧到良心的感覺，在基督裏操練說真話、不說謊。"
+        }
+      ]
+    }
+  ]
+}

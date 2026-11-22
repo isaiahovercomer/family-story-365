@@ -1,0 +1,377 @@
+{
+  "slug": "honest-firewood-merchant",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "2886250620de12c6e8605946e5e69b7c1da7eb483775fb31891a0e068ad73f30",
+      "seconds": 10.18,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.896,
+          "text": "從前有個賣柴的商人，常常欺騙別人。"
+        },
+        {
+          "start": 4.896,
+          "end": 10.18,
+          "text": "他賣的木柴，總是比規定的長度短幾寸。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "a321bf1f7113bae53ca288837c76450df6de4f71c597db27a4a331e7627930c5",
+      "seconds": 5.528,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.528,
+          "text": "有一天，大家聽說這位商人悔改信耶穌了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "963ab0b030314299686198a13377c05f63860a8ff5bf6dde739d3129066138ba",
+      "seconds": 5.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.244,
+          "text": "鄰居們都不敢相信，聚在一起熱烈討論。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "2fb525de178c5c01e14e83d97aa1fdc4ae473411ee2303fe443000ad004043f6",
+      "seconds": 9.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.571,
+          "text": "這時有個人跑來說：「他真的悔改了！」"
+        },
+        {
+          "start": 4.571,
+          "end": 9.242,
+          "text": "那人說：「他賣的木柴我已經量過了！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "8413f0787577737771340a345dd95244401be65162273e822c10e66cdc2d6996",
+      "seconds": 9.753,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.827,
+          "text": "「足足是規定的長度，一寸都沒有少！」"
+        },
+        {
+          "start": 4.827,
+          "end": 9.753,
+          "text": "全部的鄰居聽了，全都佩服得無話可說。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "6c256f28aa8d155d8a0ba8a4547bf8e4292c24f6555baab6125455f90aef9268",
+      "seconds": 10.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.29,
+          "text": "耶穌這位真實的主進到他裏面，改變了他。"
+        },
+        {
+          "start": 5.29,
+          "end": 10.123,
+          "text": "使他能實實在在、不減一分地作買賣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "2b606bb1edbe61c5df7df70b3c2df103d4b397b50a0f976eaaf5a2fafc386011",
+      "seconds": 14.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.763,
+          "text": "從前有個賣柴的商人，常常欺騙別人。"
+        },
+        {
+          "start": 4.763,
+          "end": 9.806,
+          "text": "他賣的木柴，總是比規定的長度短幾寸。"
+        },
+        {
+          "start": 9.806,
+          "end": 14.668,
+          "text": "鄰居因為認識他，也就沒有跟他計較。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "7580e38df07e77417617801c5b283124c87df6e60e178da958a9b3584b43a007",
+      "seconds": 10.265,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.22,
+          "text": "有一天，大家聽說這位商人悔改信耶穌了。"
+        },
+        {
+          "start": 5.22,
+          "end": 10.265,
+          "text": "鄰居們都不敢相信，聚在一起熱烈討論。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "dc745cf9139f0ba986a0876f51554871f6727efa7df8bcff99ff7cbf8621ac72",
+      "seconds": 10.009,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.955,
+          "text": "這時有個人跑來說：「他真的悔改了！」"
+        },
+        {
+          "start": 4.955,
+          "end": 10.009,
+          "text": "大家連忙問：「真的？你怎麼知道呢？」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "fccd19ab0b3c8d77881a0804c446336afdc78e2e55dbc3003e99cdd8c37f5922",
+      "seconds": 9.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.571,
+          "text": "那人說：「他賣的木柴我已經量過了！」"
+        },
+        {
+          "start": 4.571,
+          "end": 9.242,
+          "text": "「足足是規定的長度，一寸都沒有少！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "b917c29d8e6c85cfff5585c2a64f27cf38e04f2f9131f992f16f6b20fa7099c3",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "全部的鄰居聽了，全都佩服得無話可說。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "a71732a89e2e89f1947f5fa11b55b96e88ed7e3c1561c8d047ef15a8b00b3b51",
+      "seconds": 10.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.29,
+          "text": "耶穌這位真實的主進到他裏面，改變了他。"
+        },
+        {
+          "start": 5.29,
+          "end": 10.123,
+          "text": "使他能實實在在、不減一分地作買賣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "5e2b21f92c59c774bae56b9b414fb6d0b8020e959b2b589c6b232cbb2f6b0ed6",
+      "seconds": 10.18,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.896,
+          "text": "從前有個賣柴的商人，常常欺騙別人。"
+        },
+        {
+          "start": 4.896,
+          "end": 10.18,
+          "text": "他賣的木柴，總是比規定的長度短幾寸。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "8c2ecdad171c27e58e7ceabdab387be47a740d94d8a3f0986e63bbc6b376f873",
+      "seconds": 10.265,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.22,
+          "text": "有一天，大家聽說這位商人悔改信耶穌了。"
+        },
+        {
+          "start": 5.22,
+          "end": 10.265,
+          "text": "鄰居們都不敢相信，聚在一起熱烈討論。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "50197552bbb78dcab54763e79cc7ae3ecd1d3c6f839b4dc1399a50e564009366",
+      "seconds": 10.009,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.955,
+          "text": "這時有個人跑來說：「他真的悔改了！」"
+        },
+        {
+          "start": 4.955,
+          "end": 10.009,
+          "text": "大家連忙問：「真的？你怎麼知道呢？」"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "81eb9e334942baf64aa662870af43f4f341a100d33d4ea02b05e72ac01b44b90",
+      "seconds": 9.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.571,
+          "text": "那人說：「他賣的木柴我已經量過了！」"
+        },
+        {
+          "start": 4.571,
+          "end": 9.242,
+          "text": "「足足是規定的長度，一寸都沒有少！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "aa7dedece5788523b2cf8d83e57c2de304290144867ec8c43268b556e405a622",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "全部的鄰居聽了，全都佩服得無話可說。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "324dc0aa99e313b2d075dd7f7a8419403e4badb580b50a847d551f56e3f47d3b",
+      "seconds": 10.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.29,
+          "text": "耶穌這位真實的主進到他裏面，改變了他。"
+        },
+        {
+          "start": 5.29,
+          "end": 10.123,
+          "text": "使他能實實在在、不減一分地作買賣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "502a150af7abfe5cdda94c43ea343cc038f9e22c64f828f5786691f407a6052f",
+      "seconds": 12.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.474,
+          "text": "從前有位以欺詐著名的賣柴商人，他的木柴總比規定短幾寸；後來傳說他悔改信了耶穌，鄰居們起初都不相信。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "642b89fdd23f0d3f86d13134277f2859b10c6c4baf5d8ad4a834e3c8690333bb",
+      "seconds": 12.019,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.019,
+          "text": "直到有個人跑來說，他已經親自量過商人賣的木柴，足足是規定的長度，沒減短任何一寸，大家才全都信服。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "3e2f68d60125c869189f8ff5088e09c0ebd5f3e27071a29f69d9c373752e04a8",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "是耶穌這位真實者進到他裏面，使他從欺詐變得實實在在、不減一分地作買賣。"
+        }
+      ]
+    }
+  ]
+}

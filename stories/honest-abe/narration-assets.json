@@ -1,0 +1,377 @@
+{
+  "slug": "honest-abe",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "539e4fa3dec6e54c389a85c217f583ad7a5498621e3f20e39001ce24db9b60e2",
+      "seconds": 10.989,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.172,
+          "text": "亞伯拉罕林肯從小是個非常愛看書的孩子。"
+        },
+        {
+          "start": 5.172,
+          "end": 10.989,
+          "text": "他把家裏的聖經翻得快破了，便向鄰居借書看。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "a39d7decd82788c2c31f2649da10f237dd29f3dcda8eb9dda83fad79a18548b0",
+      "seconds": 11.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.452,
+          "text": "一個暴風雨的夜晚，大雨把借來的書淋濕了。"
+        },
+        {
+          "start": 5.452,
+          "end": 11.003,
+          "text": "隔天早晨，亞伯看見濕透的書，心裏很難過。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "616a4d4f5edaf269b1d5429f4179026c92e9e9b94466573ba408c81e34dd0523",
+      "seconds": 5.641,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.641,
+          "text": "他立刻走到鄰居先生家，誠懇地向他道歉。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "2cd98b0c82eab3764f6f297bef1035e0e295203bdf0f2f14a8569a2995c58fdd",
+      "seconds": 10.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.809,
+          "text": "為了賠償損失，他在先生家勤快工作了三天。"
+        },
+        {
+          "start": 5.809,
+          "end": 10.847,
+          "text": "他幫忙摘玉蜀黍、割草，也努力劈柴。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "22f607e90c394363767a53d7828e9b48988615a4cc91225f3868f5124f452a39",
+      "seconds": 11.259,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.022,
+          "text": "第三天晚上，先生稱讚他工作得非常好。"
+        },
+        {
+          "start": 5.022,
+          "end": 11.259,
+          "text": "先生說：「這本華盛頓傳，就送給你當獎品吧！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "7492bbac5fa991bb3ef9f006ec1c0d34199637cc5243acfbebc8c8541503ddcb",
+      "seconds": 10.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.934,
+          "text": "亞伯的誠實，為他贏得了「誠實的亞伯」的美名。"
+        },
+        {
+          "start": 5.934,
+          "end": 10.62,
+          "text": "他的一生，都向神真誠，也向人真誠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "7dabd461bc037f7cc808424244e85769ecf0dc40f26f885a4b7c3ee8f9282946",
+      "seconds": 10.989,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.172,
+          "text": "亞伯拉罕林肯從小是個非常愛看書的孩子。"
+        },
+        {
+          "start": 5.172,
+          "end": 10.989,
+          "text": "他把家裏的聖經翻得快破了，便向鄰居借書看。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "66d1e71454a8799b29e73f776950553ad00a80cf50e0edb64fb17c76fb098543",
+      "seconds": 11.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.452,
+          "text": "一個暴風雨的夜晚，大雨把借來的書淋濕了。"
+        },
+        {
+          "start": 5.452,
+          "end": 11.003,
+          "text": "隔天早晨，亞伯看見濕透的書，心裏很難過。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "153e8a153c3a8268a7a093e038581b082c74c2c7aed8c44031f9365889f3f06a",
+      "seconds": 5.641,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.641,
+          "text": "他立刻走到鄰居先生家，誠懇地向他道歉。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "2a541b5c03e04ccfe9ae38fcde5c5a64ed24f7ce74043986eb909ed43e848dfd",
+      "seconds": 10.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.809,
+          "text": "為了賠償損失，他在先生家勤快工作了三天。"
+        },
+        {
+          "start": 5.809,
+          "end": 10.847,
+          "text": "他幫忙摘玉蜀黍、割草，也努力劈柴。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "52639a0226d9f55ad209f2fbc5fdca26c42d48a78fc2a988e62ced8b4a45f8ad",
+      "seconds": 11.259,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.022,
+          "text": "第三天晚上，先生稱讚他工作得非常好。"
+        },
+        {
+          "start": 5.022,
+          "end": 11.259,
+          "text": "先生說：「這本華盛頓傳，就送給你當獎品吧！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "fa24968b14e8ba055437d6d3108eaffe71eccd75df063547640337b43d85c80c",
+      "seconds": 10.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.934,
+          "text": "亞伯的誠實，為他贏得了「誠實的亞伯」的美名。"
+        },
+        {
+          "start": 5.934,
+          "end": 10.62,
+          "text": "他的一生，都向神真誠，也向人真誠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "5a49a064fe35dfe4934779735fdf2c8286963ede89564f13031882ec8a1d4e97",
+      "seconds": 10.989,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.172,
+          "text": "亞伯拉罕林肯從小是個非常愛看書的孩子。"
+        },
+        {
+          "start": 5.172,
+          "end": 10.989,
+          "text": "他把家裏的聖經翻得快破了，便向鄰居借書看。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "f420710d3f09d6840770a2c561983d957bb93f53641e191505e0643d78d0df12",
+      "seconds": 11.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.452,
+          "text": "一個暴風雨的夜晚，大雨把借來的書淋濕了。"
+        },
+        {
+          "start": 5.452,
+          "end": 11.003,
+          "text": "隔天早晨，亞伯看見濕透的書，心裏很難過。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "00ac493737de0c1f71ac9161bfafab18fd95af6393847e1b105ebbc96891cf35",
+      "seconds": 5.641,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.641,
+          "text": "他立刻走到鄰居先生家，誠懇地向他道歉。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "0e78622bf928c231561c934d8ba93582c34fcd362ae98c99e6850bdd5895e6bb",
+      "seconds": 10.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.809,
+          "text": "為了賠償損失，他在先生家勤快工作了三天。"
+        },
+        {
+          "start": 5.809,
+          "end": 10.847,
+          "text": "他幫忙摘玉蜀黍、割草，也努力劈柴。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "daaffb62914954f7c3433ac142d2fb76e002fdae58b78ce052cf60d34b15c03f",
+      "seconds": 11.259,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.022,
+          "text": "第三天晚上，先生稱讚他工作得非常好。"
+        },
+        {
+          "start": 5.022,
+          "end": 11.259,
+          "text": "先生說：「這本華盛頓傳，就送給你當獎品吧！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "32582685b5c186764fde469f0861e08e9be177000b639082abf522b41a58a6c9",
+      "seconds": 10.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.934,
+          "text": "亞伯的誠實，為他贏得了「誠實的亞伯」的美名。"
+        },
+        {
+          "start": 5.934,
+          "end": 10.62,
+          "text": "他的一生，都向神真誠，也向人真誠。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "ceed039938865926fa2f61d8f0396babd9f3fa9d40af9c5ba9d13b0da20f4eef",
+      "seconds": 14.427,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.427,
+          "text": "愛看書的小亞伯向鄰居借了《華盛頓傳》，卻在暴風雨夜被大雨打濕。隔天一早，他誠懇道歉，並在鄰居家工作三天賠償。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "27bb1531c40c3e8e935f9c70d78f13a816a94b94cda1cd2546b97fdcf36ce8ce",
+      "seconds": 12.105,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.105,
+          "text": "亞伯認真摘玉蜀黍、割草、劈柴，鄰居深受感動，便把那本書送給他當獎品，鼓勵他成為偉大的人物。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "c1083494c78b588b2cd0a400215946829153af7564477e4b19e6f1cd93c2bf4f",
+      "seconds": 9.69,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.69,
+          "text": "這份勇於認錯的態度，為他贏得了「誠實的亞伯」外號，他一生都向神、向人存著真誠。"
+        }
+      ]
+    }
+  ]
+}

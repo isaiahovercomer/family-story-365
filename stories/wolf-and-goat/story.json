@@ -1,0 +1,340 @@
+{
+  "story": {
+    "id": "true-01",
+    "title": "狼和山羊的對話",
+    "category": "真・誠實",
+    "sourceId": "真-01",
+    "description": "山羊站在高岩石上吃草，看穿野狼假裝好意的謊言，學會分辨真實、遠離試誘。",
+    "sourceURL": "https://drive.google.com/file/d/1AgdllHfBx6vIKaFUgUmcIgfowgufh-3D/view",
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 1,
+      "dayLabel": "真單元第1天",
+      "slide": 2
+    },
+    "verse": "不叫我們陷入試誘，救我們脫離那惡者。",
+    "verseRef": "太六13",
+    "prayer": "主耶穌！讚美你是真實的，求你保守我和我的家人，不叫我們陷入試誘！",
+    "original": "有一隻狼看見山羊在一座很高的岩石上吃草，就裝作很友愛的樣子對山羊說，『嗨，好朋友，你不怕跌傷麼？』山羊仍在吃草，不去理牠。狼又說道：『你爬得這麼高，又沒有一點遮蔽，不是很可怕麼？』可是山羊仍在吃草，好像沒聽見一樣。狼就大聲叫道：『下來吧！我帶你去遠一點的地方，尋找豐富又好吃的青草吧！』山羊終於停了下來，答道：『狼先生，你的這番好意，到底是為了我的食物，還是為了你自己的食物呢？』神總是真實的，但撒但卻是說謊的，他是說謊者的父。不要接受魔鬼的意見，你一接受，就會替他開了入侵的門。"
+  },
+  "passages": {
+    "a": {
+      "text": "有一隻山羊，在高高的岩石上吃草。",
+      "zhuyin": "ㄧㄡˇ ㄧ ㄓ ㄕㄢ ㄧㄤˊ ㄗㄞˋ ㄍㄠ ㄍㄠ ˙ㄉㄜ ㄧㄢˊ ㄕˊ ㄕㄤˋ ㄔ ㄘㄠˇ"
+    },
+    "b": {
+      "text": "野狼看見了，裝作很友愛的樣子。",
+      "zhuyin": "ㄧㄝˇ ㄌㄤˊ ㄎㄢˋ ㄐㄧㄢˋ ˙ㄌㄜ ㄓㄨㄤ ㄗㄨㄛˋ ㄏㄣˇ ㄧㄡˇ ㄞˋ ˙ㄉㄜ ㄧㄤˋ ˙ㄗ"
+    },
+    "c": {
+      "text": "狼說：「嗨，好朋友，你不怕跌傷麼？」",
+      "zhuyin": "ㄌㄤˊ ㄕㄨㄛ ㄏㄞ ㄏㄠˇ ㄆㄥˊ ㄧㄡˇ ㄋㄧˇ ㄅㄨˋ ㄆㄚˋ ㄉㄧㄝˊ ㄕㄤ ˙ㄇㄜ"
+    },
+    "d": {
+      "text": "山羊繼續吃草，完全不去理牠。",
+      "zhuyin": "ㄕㄢ ㄧㄤˊ ㄐㄧˋ ㄒㄩˋ ㄔ ㄘㄠˇ ㄨㄢˊ ㄑㄩㄢˊ ㄅㄨˋ ㄑㄩˋ ㄌㄧˇ ㄊㄚ"
+    },
+    "e": {
+      "text": "狼又說：「你爬得這麼高，沒有遮蔽，不是很可怕麼？」",
+      "zhuyin": "ㄌㄤˊ ㄧㄡˋ ㄕㄨㄛ ㄋㄧˇ ㄆㄚˊ ㄉㄜˊ ㄓㄜˋ ˙ㄇㄜ ㄍㄠ ㄇㄟˊ ㄧㄡˇ ㄓㄜ ㄅㄧˋ ㄅㄨˊ ㄕˋ ㄏㄣˇ ㄎㄜˇ ㄆㄚˋ ˙ㄇㄜ"
+    },
+    "f": {
+      "text": "山羊還是安安靜靜地吃草，好像沒聽見。",
+      "zhuyin": "ㄕㄢ ㄧㄤˊ ㄏㄞˊ ㄕˋ ㄢ ㄢ ㄐㄧㄥˋ ㄐㄧㄥˋ ㄉㄧˋ ㄔ ㄘㄠˇ ㄏㄠˇ ㄒㄧㄤˋ ㄇㄟˊ ㄊㄧㄥ ㄐㄧㄢˋ"
+    },
+    "g": {
+      "text": "狼大聲喊著：「下來吧！我帶你去找更好吃的青草！」",
+      "zhuyin": "ㄌㄤˊ ㄉㄚˋ ㄕㄥ ㄏㄢˇ ˙ㄓㄜ ㄒㄧㄚˋ ㄌㄞˊ ˙ㄅㄚ ㄨㄛˇ ㄉㄞˋ ㄋㄧˇ ㄑㄩˋ ㄓㄠˇ ㄍㄥˋ ㄏㄠˇ ㄔ ˙ㄉㄜ ㄑㄧㄥ ㄘㄠˇ"
+    },
+    "h": {
+      "text": "山羊停下來問：「狼先生，你這番好意是為了誰呢？」",
+      "zhuyin": "ㄕㄢ ㄧㄤˊ ㄊㄧㄥˊ ㄒㄧㄚˋ ㄌㄞˊ ㄨㄣˋ ㄌㄤˊ ㄒㄧㄢ ㄕㄥ ㄋㄧˇ ㄓㄜˋ ㄈㄢ ㄏㄠˇ ㄧˋ ㄕˋ ㄨㄟˋ ˙ㄌㄜ ㄕㄨㄟˊ ˙ㄋㄜ"
+    },
+    "i": {
+      "text": "「到底是為了我的食物，還是為了你自己的食物呢？」",
+      "zhuyin": "ㄉㄠˋ ㄉㄧˇ ㄕˋ ㄨㄟˋ ˙ㄌㄜ ㄨㄛˇ ˙ㄉㄜ ㄕˊ ㄨˋ ㄏㄞˊ ㄕˋ ㄨㄟˋ ˙ㄌㄜ ㄋㄧˇ ㄗˋ ㄐㄧˇ ˙ㄉㄜ ㄕˊ ㄨˋ ˙ㄋㄜ"
+    },
+    "j": {
+      "text": "山羊看穿了野狼的謊言，沒有走下岩石。",
+      "zhuyin": "ㄕㄢ ㄧㄤˊ ㄎㄢˋ ㄔㄨㄢ ˙ㄌㄜ ㄧㄝˇ ㄌㄤˊ ˙ㄉㄜ ㄏㄨㄤˇ ㄧㄢˊ ㄇㄟˊ ㄧㄡˇ ㄗㄡˇ ㄒㄧㄚˋ ㄧㄢˊ ㄕˊ"
+    },
+    "k": {
+      "text": "神總是真實的，但撒但卻是說謊的。",
+      "zhuyin": "ㄕㄣˊ ㄗㄨㄥˇ ㄕˋ ㄓㄣ ㄕˊ ˙ㄉㄜ ㄉㄢˋ ㄙㄚ ㄉㄢˋ ㄑㄩㄝˋ ㄕˋ ㄕㄨㄛ ㄏㄨㄤˇ ˙ㄉㄜ"
+    },
+    "l": {
+      "text": "不要接受魔鬼的意見，要牢牢記住神真實的話。",
+      "zhuyin": "ㄅㄨˊ ㄧㄠˋ ㄐㄧㄝ ㄕㄡˋ ㄇㄛˊ ㄍㄨㄟˇ ˙ㄉㄜ ㄧˋ ㄐㄧㄢˋ ㄧㄠˋ ㄌㄠˊ ㄌㄠˊ ㄐㄧˋ ㄓㄨˋ ㄕㄣˊ ㄓㄣ ㄕˊ ˙ㄉㄜ ㄏㄨㄚˋ"
+    },
+    "m": {
+      "text": "有一隻狼看見山羊在很高的岩石上吃草，就裝作很友愛的樣子，問山羊怕不怕跌傷；山羊仍在吃草，不去理牠。",
+      "zhuyin": "ㄧㄡˇ ㄧ ㄓ ㄌㄤˊ ㄎㄢˋ ㄐㄧㄢˋ ㄕㄢ ㄧㄤˊ ㄗㄞˋ ㄏㄣˇ ㄍㄠ ˙ㄉㄜ ㄧㄢˊ ㄕˊ ㄕㄤˋ ㄔ ㄘㄠˇ ㄐㄧㄡˋ ㄓㄨㄤ ㄗㄨㄛˋ ㄏㄣˇ ㄧㄡˇ ㄞˋ ˙ㄉㄜ ㄧㄤˋ ˙ㄗ ㄨㄣˋ ㄕㄢ ㄧㄤˊ ㄆㄚˋ ㄅㄨˋ ㄆㄚˋ ㄉㄧㄝˊ ㄕㄤ ㄕㄢ ㄧㄤˊ ㄖㄥˊ ㄗㄞˋ ㄔ ㄘㄠˇ ㄅㄨˋ ㄑㄩˋ ㄌㄧˇ ㄊㄚ"
+    },
+    "n": {
+      "text": "狼接著說高處沒有遮蔽很可怕，又大聲邀山羊下來找豐富好吃的青草；山羊終於停下來，反問狼的好意究竟是為了誰的食物。",
+      "zhuyin": "ㄌㄤˊ ㄐㄧㄝ ˙ㄓㄜ ㄕㄨㄛ ㄍㄠ ㄔㄨˋ ㄇㄟˊ ㄧㄡˇ ㄓㄜ ㄅㄧˋ ㄏㄣˇ ㄎㄜˇ ㄆㄚˋ ㄧㄡˋ ㄉㄚˋ ㄕㄥ ㄧㄠ ㄕㄢ ㄧㄤˊ ㄒㄧㄚˋ ㄌㄞˊ ㄓㄠˇ ㄈㄥ ㄈㄨˋ ㄏㄠˇ ㄔ ˙ㄉㄜ ㄑㄧㄥ ㄘㄠˇ ㄕㄢ ㄧㄤˊ ㄓㄨㄥ ㄩˊ ㄊㄧㄥˊ ㄒㄧㄚˋ ㄌㄞˊ ㄈㄢˇ ㄨㄣˋ ㄌㄤˊ ˙ㄉㄜ ㄏㄠˇ ㄧˋ ㄐㄧㄡ ㄐㄧㄥˋ ㄕˋ ㄨㄟˋ ˙ㄌㄜ ㄕㄨㄟˊ ˙ㄉㄜ ㄕˊ ㄨˋ"
+    },
+    "o": {
+      "text": "神總是真實的，但撒但卻是說謊的。不要接受魔鬼的意見，我們一接受，就會替他開了入侵的門。",
+      "zhuyin": "ㄕㄣˊ ㄗㄨㄥˇ ㄕˋ ㄓㄣ ㄕˊ ˙ㄉㄜ ㄉㄢˋ ㄙㄚ ㄉㄢˋ ㄑㄩㄝˋ ㄕˋ ㄕㄨㄛ ㄏㄨㄤˇ ˙ㄉㄜ ㄅㄨˊ ㄧㄠˋ ㄐㄧㄝ ㄕㄡˋ ㄇㄛˊ ㄍㄨㄟˇ ˙ㄉㄜ ㄧˋ ㄐㄧㄢˋ ㄨㄛˇ ˙ㄇㄣ ㄧ ㄐㄧㄝ ㄕㄡˋ ㄐㄧㄡˋ ㄏㄨㄟˋ ㄊㄧˋ ㄊㄚ ㄎㄞ ˙ㄌㄜ ㄖㄨˋ ㄑㄧㄣ ˙ㄉㄜ ㄇㄣˊ"
+    }
+  },
+  "versions": {
+    "toddler": {
+      "age": "0–3 歲",
+      "label": "繪本共讀",
+      "subtitle": "短短一句，陪寶寶看圖聽故事",
+      "icon": "book",
+      "intro": "給 0–3 歲寶寶的極短句繪本，一頁一畫面，輕鬆陪讀。",
+      "pages": [
+        {
+          "scene": 0,
+          "title": "高岩石上的山羊",
+          "passages": [
+            "a"
+          ]
+        },
+        {
+          "scene": 1,
+          "title": "野狼裝好朋友",
+          "passages": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "山羊不理牠",
+          "passages": [
+            "d",
+            "f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "狼大聲叫下來",
+          "passages": [
+            "g"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "山羊聰明回答",
+          "passages": [
+            "h",
+            "i"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "神總是真實的",
+          "passages": [
+            "k",
+            "l"
+          ]
+        }
+      ]
+    },
+    "theatre": {
+      "age": "4–6 歲",
+      "label": "故事劇場",
+      "subtitle": "配音字幕與畫面，一起看完整故事",
+      "icon": "play",
+      "intro": "給 4–6 歲幼兒的劇場故事，跟著聲音與六幅插畫慢慢看。",
+      "pages": [
+        {
+          "scene": 0,
+          "title": "高岩石上的山羊",
+          "passages": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "scene": 1,
+          "title": "假裝關心的問候",
+          "passages": [
+            "c",
+            "d"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "再一次的誘惑",
+          "passages": [
+            "e",
+            "f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "假裝找青草",
+          "passages": [
+            "g"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "看穿野狼的心意",
+          "passages": [
+            "h",
+            "i",
+            "j"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "遠離試誘靠真實的神",
+          "passages": [
+            "k",
+            "l"
+          ]
+        }
+      ]
+    },
+    "comic": {
+      "age": "7–9 歲",
+      "label": "彩色漫畫",
+      "subtitle": "分格對話配注音，自己讀更有趣",
+      "icon": "comic",
+      "intro": "給 7–9 歲低年級孩子的注音漫畫，邊看圖邊讀出真實的品格。",
+      "pages": [
+        {
+          "scene": 0,
+          "title": "岩石上的青草",
+          "passages": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "scene": 1,
+          "title": "好朋友的問候？",
+          "passages": [
+            "c",
+            "d"
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "這麼高不怕麼？",
+          "passages": [
+            "e",
+            "f"
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "下來找青草吧",
+          "passages": [
+            "g"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "是為了誰的食物？",
+          "passages": [
+            "h",
+            "i"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "不給說謊者留地步",
+          "passages": [
+            "j",
+            "k",
+            "l"
+          ]
+        }
+      ]
+    },
+    "reader": {
+      "age": "10–12 歲",
+      "label": "自主閱讀",
+      "subtitle": "貼近原書的完整短文，含注音與思考",
+      "icon": "text",
+      "intro": "給 10–12 歲孩子的完整短文閱讀，一起思想並實行真實的品格。",
+      "pages": [
+        {
+          "scene": 0,
+          "title": "岩石上的對話",
+          "passages": [
+            "m"
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "看穿假好意",
+          "passages": [
+            "n"
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "持守神真實的話",
+          "passages": [
+            "o"
+          ]
+        }
+      ]
+    }
+  },
+  "scenes": [
+    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"山羊在高高的岩石上安心吃草，山腳下有隻野狼盯著看\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#dcebdd\"/><circle class=\"sun\" cx=\"532\" cy=\"76\" r=\"36\" fill=\"#f6d88a\"/><g transform=\"translate(68 56) scale(0.78)\" fill=\"#fffdf4\" opacity=\".9\"><path d=\"M0 22C-10 4 12-9 25 2C35-20 70-12 72 9C97 3 110 22 95 32H6Z\"/></g><path d=\"M0 282Q150 225 320 274T640 250V400H0Z\" fill=\"#b7cfb3\"/><path d=\"M0 338Q240 296 640 332V400H0Z\" fill=\"#e8dcc0\"/><path d=\"M350 380L410 155Q495 135 585 165L630 380Z\" fill=\"#9a8d7a\"/><path d=\"M405 160Q495 142 575 166\" stroke=\"#6ea168\" stroke-width=\"10\" fill=\"none\"/><g transform=\"translate(488 114) scale(0.95)\"><ellipse cx=\"0\" cy=\"12\" rx=\"34\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M-20 28v24M-6 30v22M12 30v22M24 28v24\" stroke=\"#7d7466\" stroke-width=\"6\"/><circle cx=\"32\" cy=\"-6\" r=\"15\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M24-18Q16-34 8-28M34-18Q42-34 48-26\" fill=\"none\" stroke=\"#8a7962\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"-8\" r=\"2.5\" fill=\"#2d1e1b\"/><path d=\"M40 2l-4 10\" stroke=\"#d5ccb8\" stroke-width=\"4\"/></g><g transform=\"translate(160 292) scale(0.95)\"><ellipse cx=\"0\" cy=\"12\" rx=\"40\" ry=\"22\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><path d=\"M-36 10Q-62 0-56-16Q-42-12-32 4Z\" fill=\"#6f787d\"/><path d=\"M-24 28v26M-8 30v24M14 30v24M28 28v26\" stroke=\"#485054\" stroke-width=\"7\"/><polygon points=\"26,-20 34,-38 42,-16\" fill=\"#5d656a\"/><ellipse cx=\"38\" cy=\"-6\" rx=\"18\" ry=\"14\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><polygon points=\"50,-8 68,-2 50,6\" fill=\"#5d656a\"/><circle cx=\"42\" cy=\"-9\" r=\"2.6\" fill=\"#f6d88a\"/></g></svg>",
+    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"野狼裝作友愛抬頭對山羊說話，山羊繼續吃草\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#dcebdd\"/><circle class=\"sun\" cx=\"532\" cy=\"76\" r=\"36\" fill=\"#f6d88a\"/><g transform=\"translate(68 56) scale(0.78)\" fill=\"#fffdf4\" opacity=\".9\"><path d=\"M0 22C-10 4 12-9 25 2C35-20 70-12 72 9C97 3 110 22 95 32H6Z\"/></g><path d=\"M0 282Q150 225 320 274T640 250V400H0Z\" fill=\"#b7cfb3\"/><path d=\"M0 338Q240 296 640 332V400H0Z\" fill=\"#e8dcc0\"/><path d=\"M360 380L418 165Q495 148 585 172L630 380Z\" fill=\"#9a8d7a\"/><g transform=\"translate(492 122) scale(0.95)\"><ellipse cx=\"0\" cy=\"12\" rx=\"34\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M-20 28v24M-6 30v22M12 30v22M24 28v24\" stroke=\"#7d7466\" stroke-width=\"6\"/><circle cx=\"32\" cy=\"-6\" r=\"15\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M24-18Q16-34 8-28M34-18Q42-34 48-26\" fill=\"none\" stroke=\"#8a7962\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"-8\" r=\"2.5\" fill=\"#2d1e1b\"/><path d=\"M40 2l-4 10\" stroke=\"#d5ccb8\" stroke-width=\"4\"/></g><g transform=\"translate(210 286) scale(1.0)\"><ellipse cx=\"0\" cy=\"12\" rx=\"40\" ry=\"22\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><path d=\"M-36 10Q-62 0-56-16Q-42-12-32 4Z\" fill=\"#6f787d\"/><path d=\"M-24 28v26M-8 30v24M14 30v24M28 28v26\" stroke=\"#485054\" stroke-width=\"7\"/><polygon points=\"26,-20 34,-38 42,-16\" fill=\"#5d656a\"/><ellipse cx=\"38\" cy=\"-6\" rx=\"18\" ry=\"14\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><polygon points=\"50,-8 68,-2 50,6\" fill=\"#5d656a\"/><circle cx=\"42\" cy=\"-9\" r=\"2.6\" fill=\"#f6d88a\"/></g><ellipse cx=\"290\" cy=\"212\" rx=\"48\" ry=\"26\" fill=\"#fffdf7\" stroke=\"#7d8f7e\" stroke-width=\"2.5\"/><text x=\"290\" y=\"217\" text-anchor=\"middle\" font-size=\"14\" fill=\"#3a4c3e\">好朋友！</text></svg>",
+    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"野狼說高處可怕，山羊仍然平靜吃草不為所動\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#e8e9d5\"/><circle class=\"sun\" cx=\"532\" cy=\"76\" r=\"36\" fill=\"#f6d88a\"/><g transform=\"translate(68 56) scale(0.78)\" fill=\"#fffdf4\" opacity=\".9\"><path d=\"M0 22C-10 4 12-9 25 2C35-20 70-12 72 9C97 3 110 22 95 32H6Z\"/></g><path d=\"M0 282Q150 225 320 274T640 250V400H0Z\" fill=\"#b7cfb3\"/><path d=\"M0 338Q240 296 640 332V400H0Z\" fill=\"#e8dcc0\"/><path d=\"M350 380L412 160Q495 140 585 168L630 380Z\" fill=\"#9a8d7a\"/><g transform=\"translate(492 118) scale(0.95)\"><ellipse cx=\"0\" cy=\"12\" rx=\"34\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M-20 28v24M-6 30v22M12 30v22M24 28v24\" stroke=\"#7d7466\" stroke-width=\"6\"/><circle cx=\"32\" cy=\"-6\" r=\"15\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M24-18Q16-34 8-28M34-18Q42-34 48-26\" fill=\"none\" stroke=\"#8a7962\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"-8\" r=\"2.5\" fill=\"#2d1e1b\"/><path d=\"M40 2l-4 10\" stroke=\"#d5ccb8\" stroke-width=\"4\"/></g><g transform=\"translate(220 290) scale(1.0)\"><ellipse cx=\"0\" cy=\"12\" rx=\"40\" ry=\"22\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><path d=\"M-36 10Q-62 0-56-16Q-42-12-32 4Z\" fill=\"#6f787d\"/><path d=\"M-24 28v26M-8 30v24M14 30v24M28 28v26\" stroke=\"#485054\" stroke-width=\"7\"/><polygon points=\"26,-20 34,-38 42,-16\" fill=\"#5d656a\"/><ellipse cx=\"38\" cy=\"-6\" rx=\"18\" ry=\"14\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><polygon points=\"50,-8 68,-2 50,6\" fill=\"#5d656a\"/><circle cx=\"42\" cy=\"-9\" r=\"2.6\" fill=\"#f6d88a\"/></g><path d=\"M446 168h18M522 170h16\" stroke=\"#5b9158\" stroke-width=\"5\"/></svg>",
+    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"野狼大聲呼喊山羊下來找青草\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#f2dfc2\"/><circle class=\"sun\" cx=\"532\" cy=\"76\" r=\"36\" fill=\"#f2be72\"/><g transform=\"translate(68 56) scale(0.78)\" fill=\"#fffdf4\" opacity=\".9\"><path d=\"M0 22C-10 4 12-9 25 2C35-20 70-12 72 9C97 3 110 22 95 32H6Z\"/></g><path d=\"M0 282Q150 225 320 274T640 250V400H0Z\" fill=\"#b7cfb3\"/><path d=\"M0 338Q240 296 640 332V400H0Z\" fill=\"#e8dcc0\"/><path d=\"M365 380L424 162Q500 144 585 168L630 380Z\" fill=\"#9a8d7a\"/><g transform=\"translate(496 120) scale(0.92)\"><ellipse cx=\"0\" cy=\"12\" rx=\"34\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M-20 28v24M-6 30v22M12 30v22M24 28v24\" stroke=\"#7d7466\" stroke-width=\"6\"/><circle cx=\"32\" cy=\"-6\" r=\"15\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M24-18Q16-34 8-28M34-18Q42-34 48-26\" fill=\"none\" stroke=\"#8a7962\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"-8\" r=\"2.5\" fill=\"#2d1e1b\"/><path d=\"M40 2l-4 10\" stroke=\"#d5ccb8\" stroke-width=\"4\"/></g><g transform=\"translate(215 286) scale(1.05)\"><ellipse cx=\"0\" cy=\"12\" rx=\"40\" ry=\"22\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><path d=\"M-36 10Q-62 0-56-16Q-42-12-32 4Z\" fill=\"#6f787d\"/><path d=\"M-24 28v26M-8 30v24M14 30v24M28 28v26\" stroke=\"#485054\" stroke-width=\"7\"/><polygon points=\"26,-20 34,-38 42,-16\" fill=\"#5d656a\"/><ellipse cx=\"38\" cy=\"-6\" rx=\"18\" ry=\"14\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><polygon points=\"50,-8 68,-2 50,6\" fill=\"#5d656a\"/><circle cx=\"42\" cy=\"-9\" r=\"2.6\" fill=\"#f6d88a\"/></g><path d=\"M286 254l26-18M292 268l30-8M290 282l26 6\" stroke=\"#c9795b\" stroke-width=\"3.5\"/></svg>",
+    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"山羊停下來低頭機智地反問野狼\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#dcebdd\"/><circle class=\"sun\" cx=\"532\" cy=\"76\" r=\"36\" fill=\"#f6d88a\"/><g transform=\"translate(68 56) scale(0.78)\" fill=\"#fffdf4\" opacity=\".9\"><path d=\"M0 22C-10 4 12-9 25 2C35-20 70-12 72 9C97 3 110 22 95 32H6Z\"/></g><path d=\"M0 282Q150 225 320 274T640 250V400H0Z\" fill=\"#b7cfb3\"/><path d=\"M0 338Q240 296 640 332V400H0Z\" fill=\"#e8dcc0\"/><path d=\"M350 380L410 155Q495 135 585 165L630 380Z\" fill=\"#9a8d7a\"/><g transform=\"translate(472 114) scale(1.02)\"><ellipse cx=\"0\" cy=\"12\" rx=\"34\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M-20 28v24M-6 30v22M12 30v22M24 28v24\" stroke=\"#7d7466\" stroke-width=\"6\"/><circle cx=\"32\" cy=\"-6\" r=\"15\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M24-18Q16-34 8-28M34-18Q42-34 48-26\" fill=\"none\" stroke=\"#8a7962\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"-8\" r=\"2.5\" fill=\"#2d1e1b\"/><path d=\"M40 2l-4 10\" stroke=\"#d5ccb8\" stroke-width=\"4\"/></g><g transform=\"translate(166 296) scale(0.9)\"><ellipse cx=\"0\" cy=\"12\" rx=\"40\" ry=\"22\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><path d=\"M-36 10Q-62 0-56-16Q-42-12-32 4Z\" fill=\"#6f787d\"/><path d=\"M-24 28v26M-8 30v24M14 30v24M28 28v26\" stroke=\"#485054\" stroke-width=\"7\"/><polygon points=\"26,-20 34,-38 42,-16\" fill=\"#5d656a\"/><ellipse cx=\"38\" cy=\"-6\" rx=\"18\" ry=\"14\" fill=\"#6f787d\" stroke=\"#485054\" stroke-width=\"2.5\"/><polygon points=\"50,-8 68,-2 50,6\" fill=\"#5d656a\"/><circle cx=\"42\" cy=\"-9\" r=\"2.6\" fill=\"#f6d88a\"/></g><ellipse cx=\"348\" cy=\"128\" rx=\"68\" ry=\"28\" fill=\"#fffdf7\" stroke=\"#5b8072\" stroke-width=\"2.5\"/><text x=\"348\" y=\"133\" text-anchor=\"middle\" font-size=\"14\" fill=\"#355c4f\">是為了誰呢？</text></svg>",
+    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"陽光灑在高岩石上，山羊平安站立，遠離試誘\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#d4ecd9\"/><circle class=\"sun\" cx=\"532\" cy=\"76\" r=\"36\" fill=\"#f6d88a\"/><g transform=\"translate(68 56) scale(0.78)\" fill=\"#fffdf4\" opacity=\".9\"><path d=\"M0 22C-10 4 12-9 25 2C35-20 70-12 72 9C97 3 110 22 95 32H6Z\"/></g><path d=\"M0 282Q150 225 320 274T640 250V400H0Z\" fill=\"#b7cfb3\"/><path d=\"M0 338Q240 296 640 332V400H0Z\" fill=\"#e8dcc0\"/><polygon points=\"490,0 350,400 630,400\" fill=\"#fff9e3\" opacity=\".32\"/><path d=\"M350 380L410 155Q495 135 585 165L630 380Z\" fill=\"#9a8d7a\"/><g transform=\"translate(488 114) scale(1.0)\"><ellipse cx=\"0\" cy=\"12\" rx=\"34\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M-20 28v24M-6 30v22M12 30v22M24 28v24\" stroke=\"#7d7466\" stroke-width=\"6\"/><circle cx=\"32\" cy=\"-6\" r=\"15\" fill=\"#fffaf0\" stroke=\"#9e9584\" stroke-width=\"2.5\"/><path d=\"M24-18Q16-34 8-28M34-18Q42-34 48-26\" fill=\"none\" stroke=\"#8a7962\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"-8\" r=\"2.5\" fill=\"#2d1e1b\"/><path d=\"M40 2l-4 10\" stroke=\"#d5ccb8\" stroke-width=\"4\"/></g><path class=\"heart\" d=\"M220 154C194 134 186 164 220 184C254 164 246 134 220 154Z\" fill=\"#d99580\"/></svg>"
+  ],
+  "audio": {
+    "toddler": [
+      "toddler-01.mp3",
+      "toddler-02.mp3",
+      "toddler-03.mp3",
+      "toddler-04.mp3",
+      "toddler-05.mp3",
+      "toddler-06.mp3"
+    ],
+    "theatre": [
+      "theatre-01.mp3",
+      "theatre-02.mp3",
+      "theatre-03.mp3",
+      "theatre-04.mp3",
+      "theatre-05.mp3",
+      "theatre-06.mp3"
+    ],
+    "comic": [
+      "comic-01.mp3",
+      "comic-02.mp3",
+      "comic-03.mp3",
+      "comic-04.mp3",
+      "comic-05.mp3",
+      "comic-06.mp3"
+    ],
+    "reader": [
+      "reader-01.mp3",
+      "reader-02.mp3",
+      "reader-03.mp3"
+    ]
+  },
+  "videoStatus": "pending",
+  "media": {
+    "subtitles": "narrated.zh-TW.vtt",
+    "poster": "cover.svg",
+    "productionKit": "story-production-kit.zip",
+    "narrationKit": "local-narration-kit.zip",
+    "manifest": "narration-assets.json"
+  },
+  "discussion": {
+    "title": "分辨真實與謊言",
+    "question": "野狼裝作好朋友邀請山羊下來，山羊為什麼不聽牠的話呢？",
+    "activity": "和家人一起玩「真話還是陷阱」小問答，練習遇到奇怪的邀請時先停下來想一想、向主禱告。"
+  },
+  "productionNote": "依台中市召會《家庭時光365》真-01分齡改寫；已完成六幅原創插畫、21 頁台灣中文 AI 朗讀與字幕，正式動畫影片待製作。",
+  "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀，發音與注音仍建議人工複核。",
+  "kitNote": "製作包含本篇 21 頁稿件、朗讀音檔、字幕與影片交接規格。"
+}

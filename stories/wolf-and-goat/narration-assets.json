@@ -1,0 +1,382 @@
+{
+  "slug": "wolf-and-goat",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "dddeb99c0f6ad1d12b30af6eeb1e2a804a4191d373064c673d0ab6e3a78ba266",
+      "seconds": 4.988,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.988,
+          "text": "有一隻山羊，在高高的岩石上吃草。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "b78e1b7cdaba4e69625e1f05c9f906540237e25eb593ea2284dff903881e169f",
+      "seconds": 9.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.414,
+          "text": "野狼看見了，裝作很友愛的樣子。"
+        },
+        {
+          "start": 4.414,
+          "end": 9.81,
+          "text": "狼說：「嗨，好朋友，你不怕跌傷麼？」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "b472b01ac4e903f41fce7822584d66345ef7f445cdf4c389ef74f8fdddb5ce37",
+      "seconds": 9.697,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.199,
+          "text": "山羊繼續吃草，完全不去理牠。"
+        },
+        {
+          "start": 4.199,
+          "end": 9.697,
+          "text": "山羊還是安安靜靜地吃草，好像沒聽見。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "f7174b0dcc5a6cce85b593d87adfedca9a903b1a066aa0f33c3f05fe48717941",
+      "seconds": 7.182,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.182,
+          "text": "狼大聲喊著：「下來吧！我帶你去找更好吃的青草！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "287889980ea46358001450047a65711612a9740aaf8127d7a8ec0ce6dff30a85",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.772,
+          "text": "山羊停下來問：「狼先生，你這番好意是為了誰呢？」"
+        },
+        {
+          "start": 5.772,
+          "end": 11.643,
+          "text": "「到底是為了我的食物，還是為了你自己的食物呢？」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "93b10777610a38ab6e57ababda059e658f7aeeed266bec835b86ba2c27964ebd",
+      "seconds": 10.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.457,
+          "text": "神總是真實的，但撒但卻是說謊的。"
+        },
+        {
+          "start": 4.457,
+          "end": 10.407,
+          "text": "不要接受魔鬼的意見，要牢牢記住神真實的話。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "339389e999ac8bda66bf75e36055894e029c47cb7d3423c081e63fcad11af25f",
+      "seconds": 9.228,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.711,
+          "text": "有一隻山羊，在高高的岩石上吃草。"
+        },
+        {
+          "start": 4.711,
+          "end": 9.228,
+          "text": "野狼看見了，裝作很友愛的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "2fb58b9c79d1a326320e2f08e19b2dd3c5c3e9a8d9ac29bdb98b54f555f21bcb",
+      "seconds": 9.753,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.43,
+          "text": "狼說：「嗨，好朋友，你不怕跌傷麼？」"
+        },
+        {
+          "start": 5.43,
+          "end": 9.753,
+          "text": "山羊繼續吃草，完全不去理牠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "b49bfe2fd4ad7c38517bd539acd8f9395e3702977284f700ff8da385b43f51ea",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.719,
+          "text": "狼又說：「你爬得這麼高，沒有遮蔽，不是很可怕麼？」"
+        },
+        {
+          "start": 6.719,
+          "end": 11.657,
+          "text": "山羊還是安安靜靜地吃草，好像沒聽見。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "698ae72be3cd7f473cff461502251e28afc398fd0eeea5c7de22080d8828f9ea",
+      "seconds": 7.182,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.182,
+          "text": "狼大聲喊著：「下來吧！我帶你去找更好吃的青草！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "6e86393a18f19170945ac07af07375958a79300daee536bcc1141cc0188ab64d",
+      "seconds": 16.742,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.052,
+          "text": "山羊停下來問：「狼先生，你這番好意是為了誰呢？」"
+        },
+        {
+          "start": 6.052,
+          "end": 12.104,
+          "text": "「到底是為了我的食物，還是為了你自己的食物呢？」"
+        },
+        {
+          "start": 12.104,
+          "end": 16.742,
+          "text": "山羊看穿了野狼的謊言，沒有走下岩石。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "364bda2c9f8f0ba51cd0dd91d8e72cadad135f99f4398a8b37a03b13acd4d4fa",
+      "seconds": 10.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.457,
+          "text": "神總是真實的，但撒但卻是說謊的。"
+        },
+        {
+          "start": 4.457,
+          "end": 10.407,
+          "text": "不要接受魔鬼的意見，要牢牢記住神真實的話。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "fbbd077dab7953e35ace92fb877dfdb3543b37b7a3c6b636bc058f99c28746e3",
+      "seconds": 9.228,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.711,
+          "text": "有一隻山羊，在高高的岩石上吃草。"
+        },
+        {
+          "start": 4.711,
+          "end": 9.228,
+          "text": "野狼看見了，裝作很友愛的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "f5311260866dcd164f4fbc46daf4a660adbc2c8ff247f72b3177078b52fd9d79",
+      "seconds": 9.753,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.43,
+          "text": "狼說：「嗨，好朋友，你不怕跌傷麼？」"
+        },
+        {
+          "start": 5.43,
+          "end": 9.753,
+          "text": "山羊繼續吃草，完全不去理牠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "73eccd13889f73e1e853f83276e68792397e6538ed81fe4deca8778f076f3e92",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.719,
+          "text": "狼又說：「你爬得這麼高，沒有遮蔽，不是很可怕麼？」"
+        },
+        {
+          "start": 6.719,
+          "end": 11.657,
+          "text": "山羊還是安安靜靜地吃草，好像沒聽見。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "8f2f3bc39444f1f31815d70679d88a5f14e0b45568f6bf4852ab85a99112ad76",
+      "seconds": 7.182,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.182,
+          "text": "狼大聲喊著：「下來吧！我帶你去找更好吃的青草！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "2a5ff93b360911176313e64e8282d7c3da91a18481abeb0cfb0da6c016e2e329",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.772,
+          "text": "山羊停下來問：「狼先生，你這番好意是為了誰呢？」"
+        },
+        {
+          "start": 5.772,
+          "end": 11.643,
+          "text": "「到底是為了我的食物，還是為了你自己的食物呢？」"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "fd97936fa8966f2ee620873d0b91d6aa728686bd61dbe1f94e98f350722ade4d",
+      "seconds": 15.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.042,
+          "text": "山羊看穿了野狼的謊言，沒有走下岩石。"
+        },
+        {
+          "start": 5.042,
+          "end": 9.524,
+          "text": "神總是真實的，但撒但卻是說謊的。"
+        },
+        {
+          "start": 9.524,
+          "end": 15.506,
+          "text": "不要接受魔鬼的意見，要牢牢記住神真實的話。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "2c095362a480b1989d7e4709ae70401794e42ed0b789c8e42640e6409b338de7",
+      "seconds": 12.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.744,
+          "text": "有一隻狼看見山羊在很高的岩石上吃草，就裝作很友愛的樣子，問山羊怕不怕跌傷；山羊仍在吃草，不去理牠。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "b99109f8d6c649bf7098eae1b2e10c6c3653d97649f5e64024cdaf4a4da952df",
+      "seconds": 13.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.596,
+          "text": "狼接著說高處沒有遮蔽很可怕，又大聲邀山羊下來找豐富好吃的青草；山羊終於停下來，反問狼的好意究竟是為了誰的食物。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "5900245f34bc279c40af189c1af9559f33ce95d4b9acb79b099037f81c83dddf",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.657,
+          "text": "神總是真實的，但撒但卻是說謊的。不要接受魔鬼的意見，我們一接受，就會替他開了入侵的門。"
+        }
+      ]
+    }
+  ]
+}

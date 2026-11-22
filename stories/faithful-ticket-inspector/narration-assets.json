@@ -1,0 +1,367 @@
+{
+  "slug": "faithful-ticket-inspector",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "95a1bd4e34821bd483449f0825f27d67193dab9ce01291c8c35c3df1a9f1e8de",
+      "seconds": 5.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.471,
+          "text": "一個寒冷的冬天晚上，火車站外吹著冷風。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "610ad95d8c4856e2e334218b24afe12ecca72af73576d6b7a25737b7ba88b3d5",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "一位查票員站在門口，認真檢查每張車票。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "a76ca0cf27720be63fe96034de2d814776eac9d1a29936d5b3f234cca0efa40c",
+      "seconds": 11.359,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "旅客穿著厚大衣、戴著手套，拿車票很不方便。"
+        },
+        {
+          "start": 5.911,
+          "end": 11.359,
+          "text": "等待的時間變長了，有人開始小小聲抱怨。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "2ccc034007b804e0deff3164ab7104f244460c3bac9f2554ee99482233f5d7f9",
+      "seconds": 6.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.437,
+          "text": "一位旅客說：「天氣這麼冷，你何必這麼認真查票呢？」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "ac35b3c974e8f12958d6c091e538a0b7ce85526d66683780d1dbf3cb15e7348b",
+      "seconds": 10.932,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.999,
+          "text": "他只是抬起頭，看了一眼天橋上的站長。"
+        },
+        {
+          "start": 4.999,
+          "end": 10.932,
+          "text": "站長看見他認真查票，臉上露出了滿意的微笑。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "9003fd8c181326096680d319d37e44a87ba7b4341469fda66616d037178a8a23",
+      "seconds": 10.421,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.644,
+          "text": "我們事奉主，有時也會聽到別人的批評。"
+        },
+        {
+          "start": 4.644,
+          "end": 10.421,
+          "text": "但是我們不求人的稱讚，只要討主的喜悅就夠了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "39842d79722bac18c3e2dee7860424340e741ff2ccb48bbd532cfd55081aa381",
+      "seconds": 10.79,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.345,
+          "text": "一個寒冷的冬天晚上，火車站外吹著冷風。"
+        },
+        {
+          "start": 5.345,
+          "end": 10.79,
+          "text": "一位查票員站在門口，認真檢查每張車票。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "265640578e64ebd0b403569f31af1256cebd6ba5656c360f085b8dd3b1e643aa",
+      "seconds": 11.359,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "旅客穿著厚大衣、戴著手套，拿車票很不方便。"
+        },
+        {
+          "start": 5.911,
+          "end": 11.359,
+          "text": "等待的時間變長了，有人開始小小聲抱怨。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "9b52faf7d4c935d8857206f9c05baf76926056018212c937f241ee01ad1774e9",
+      "seconds": 11.074,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.235,
+          "text": "一位旅客說：「天氣這麼冷，你何必這麼認真查票呢？」"
+        },
+        {
+          "start": 6.235,
+          "end": 11.074,
+          "text": "「今晚你這樣做，實在太不受人歡迎了！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "7008726f7449ee3e38f41421dde111d501c5bd1ffff135bcf5916d12ad97ef95",
+      "seconds": 5.428,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.428,
+          "text": "查票員一點也不為所動，依然盡責工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "9118817dc8c3969c3788a849dedfa9996c27c1b99b4f6e32c379fac957a77ccd",
+      "seconds": 10.932,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.999,
+          "text": "他只是抬起頭，看了一眼天橋上的站長。"
+        },
+        {
+          "start": 4.999,
+          "end": 10.932,
+          "text": "站長看見他認真查票，臉上露出了滿意的微笑。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "6a541672f29a20a9e27f5ffab487707eaaeb65c0d37b60043e625ffa6a426939",
+      "seconds": 10.421,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.644,
+          "text": "我們事奉主，有時也會聽到別人的批評。"
+        },
+        {
+          "start": 4.644,
+          "end": 10.421,
+          "text": "但是我們不求人的稱讚，只要討主的喜悅就夠了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "84c967c008d74986bcfd69634deefe30c21fe579de63e268a4f2bc0b95d9960f",
+      "seconds": 10.79,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.345,
+          "text": "一個寒冷的冬天晚上，火車站外吹著冷風。"
+        },
+        {
+          "start": 5.345,
+          "end": 10.79,
+          "text": "一位查票員站在門口，認真檢查每張車票。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "f2e6e4d411c06e13d5c371c72c198e65f1937b1e5648cda09c9e27e88007d908",
+      "seconds": 11.359,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "旅客穿著厚大衣、戴著手套，拿車票很不方便。"
+        },
+        {
+          "start": 5.911,
+          "end": 11.359,
+          "text": "等待的時間變長了，有人開始小小聲抱怨。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "897920cb9c95deed67a1b0f9b39fe360b9a6cada4c202202c2903af54ef4ee23",
+      "seconds": 11.074,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.235,
+          "text": "一位旅客說：「天氣這麼冷，你何必這麼認真查票呢？」"
+        },
+        {
+          "start": 6.235,
+          "end": 11.074,
+          "text": "「今晚你這樣做，實在太不受人歡迎了！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "2112219392f116fdee50703a237f711ce592cec206b4c7367ebae8561fcecbd9",
+      "seconds": 5.428,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.428,
+          "text": "查票員一點也不為所動，依然盡責工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "96fa4f3f98344cd72cba87fa218ec213b2dff9f0d8b1e804fe39d3c461557ea4",
+      "seconds": 10.932,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.999,
+          "text": "他只是抬起頭，看了一眼天橋上的站長。"
+        },
+        {
+          "start": 4.999,
+          "end": 10.932,
+          "text": "站長看見他認真查票，臉上露出了滿意的微笑。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "2819352426b5b26dc03b28a7a6dfe525c8d5aa6738513eb9d67ef053717c8f3c",
+      "seconds": 10.421,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.644,
+          "text": "我們事奉主，有時也會聽到別人的批評。"
+        },
+        {
+          "start": 4.644,
+          "end": 10.421,
+          "text": "但是我們不求人的稱讚，只要討主的喜悅就夠了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "378a1651a5110669f1f94dd19e41c9da24eb334ddb42479058e98ff4e773189d",
+      "seconds": 13.511,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.511,
+          "text": "寒冷冬夜裡，火車站的查票員要求每位旅客拿出車票檢查；穿著大衣手套的旅客覺得不便，有人抱怨他太過認真、不受歡迎。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "e6185ffefda3d3af280cd6fda30399f008fc10d05f22d393874c5fec9af11c37",
+      "seconds": 10.727,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.727,
+          "text": "查票員並不為所動，只抬頭看了一眼天橋上的站長；站長看見他忠心做好工作，十分滿意。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "9bf76582a573fe71d50ccf257ac9489cb00e0d620d849c4f6383fb9a4a5c35de",
+      "seconds": 7.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.971,
+          "text": "我們事奉主時，也會遇到別人的批評，但只要忠心討主的喜悅就夠了。"
+        }
+      ]
+    }
+  ]
+}

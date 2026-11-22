@@ -1,0 +1,377 @@
+{
+  "slug": "watchman-nee-confession",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "f2d7889b593d4dd6acebe6d88768eb07425dc671c23fa3a9a895504d763a1527",
+      "seconds": 10.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.09,
+          "text": "倪柝聲從小很聰明，念書常常考第一名。"
+        },
+        {
+          "start": 5.09,
+          "end": 10.563,
+          "text": "可是他以前不愛讀聖經這一科，又很好勝。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "6b64cef7ccec9895f20fffd8cf51f3eaf209ef96534632da06227e4539a7fb35",
+      "seconds": 11.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.459,
+          "text": "考試時，他偷偷把經節抄在手掌上，用長袖子遮住。"
+        },
+        {
+          "start": 6.459,
+          "end": 11.614,
+          "text": "這樣試了好幾次，竟然都沒有被人發現。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "afd08cacde9118481cdaabbd34cb86831994dd150f44cb0a717cff3945133112",
+      "seconds": 10.918,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.409,
+          "text": "後來他信主了，聖靈在他心裏不斷提醒他。"
+        },
+        {
+          "start": 5.409,
+          "end": 10.918,
+          "text": "要他去向老師和校長，誠實承認作弊的錯。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "0237ae67676c60c4989850c49e9b845c8c45b02791803754087cf2b396616be2",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "他心裏非常掙扎，好怕被開除，也怕被同學嘲笑。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "2bab77927f15791f0b0dc7794b476964be1a1081a90f575554dac787a378117e",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.913,
+          "text": "最後神的愛感動了他，他下定決心去向校長自首。"
+        },
+        {
+          "start": 5.913,
+          "end": 11.657,
+          "text": "他站在校長面前，誠誠實實地承認自己的錯誤。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "fbdff54d7020de67b4b46118cff0243d2e6dc0922d9d56551bef715cbed7859d",
+      "seconds": 12.509,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.205,
+          "text": "校長看見他如此誠實認錯，深受感動，原諒了他。"
+        },
+        {
+          "start": 6.205,
+          "end": 12.509,
+          "text": "當我們勇敢向神向人認錯，主必赦免並賜下平安。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "a8d3696326cdc453a9f24148dbc79c7cdc3ff52f2c87d3f4ba27b1e00ca300e9",
+      "seconds": 10.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.09,
+          "text": "倪柝聲從小很聰明，念書常常考第一名。"
+        },
+        {
+          "start": 5.09,
+          "end": 10.563,
+          "text": "可是他以前不愛讀聖經這一科，又很好勝。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "0b655c7c565b9ce86f94ca57663136fdc98ed648bcee3acdc68e086c21bc383a",
+      "seconds": 11.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.459,
+          "text": "考試時，他偷偷把經節抄在手掌上，用長袖子遮住。"
+        },
+        {
+          "start": 6.459,
+          "end": 11.614,
+          "text": "這樣試了好幾次，竟然都沒有被人發現。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "289649c0aebcdef9d9db73ff0d7e14dac4dfc5066edce54295e94a0426579edb",
+      "seconds": 10.918,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.409,
+          "text": "後來他信主了，聖靈在他心裏不斷提醒他。"
+        },
+        {
+          "start": 5.409,
+          "end": 10.918,
+          "text": "要他去向老師和校長，誠實承認作弊的錯。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "979fa3a13f0b6d8ca7aa8f2c614da02df5ba77f0c7f5884c977e07d0e9fdb488",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "他心裏非常掙扎，好怕被開除，也怕被同學嘲笑。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "9159d5c66c1a90c54b0b535028109c7ea48c25eab45f3050919f984abe501c80",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.913,
+          "text": "最後神的愛感動了他，他下定決心去向校長自首。"
+        },
+        {
+          "start": 5.913,
+          "end": 11.657,
+          "text": "他站在校長面前，誠誠實實地承認自己的錯誤。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "bfb3b481ff69c168b4654449b742a3f5ced0d0373f8b654b8242b620d824e49a",
+      "seconds": 12.509,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.205,
+          "text": "校長看見他如此誠實認錯，深受感動，原諒了他。"
+        },
+        {
+          "start": 6.205,
+          "end": 12.509,
+          "text": "當我們勇敢向神向人認錯，主必赦免並賜下平安。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "52f4428807b71abef7af8f9e8203c858b7a06d821ea4c5d02165ff906f52ca0a",
+      "seconds": 10.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.09,
+          "text": "倪柝聲從小很聰明，念書常常考第一名。"
+        },
+        {
+          "start": 5.09,
+          "end": 10.563,
+          "text": "可是他以前不愛讀聖經這一科，又很好勝。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "e14032bd1687030f2d2373e92030a1380c6bff137ccb5279a17c83b221bfa789",
+      "seconds": 11.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.459,
+          "text": "考試時，他偷偷把經節抄在手掌上，用長袖子遮住。"
+        },
+        {
+          "start": 6.459,
+          "end": 11.614,
+          "text": "這樣試了好幾次，竟然都沒有被人發現。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "ad0696b2235eb4bd995bd6123d774af132db61a7d1e6dd2df40d769a66bf530f",
+      "seconds": 10.918,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.409,
+          "text": "後來他信主了，聖靈在他心裏不斷提醒他。"
+        },
+        {
+          "start": 5.409,
+          "end": 10.918,
+          "text": "要他去向老師和校長，誠實承認作弊的錯。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "84838b301b4a764f58cc739c89c2ac3eafc9e2b135146400eaa68f446ffc2337",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "他心裏非常掙扎，好怕被開除，也怕被同學嘲笑。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "475b47c815cb0cf875acb35bd5d1f8c45f482b071587d5ab40de159766ffed82",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.913,
+          "text": "最後神的愛感動了他，他下定決心去向校長自首。"
+        },
+        {
+          "start": 5.913,
+          "end": 11.657,
+          "text": "他站在校長面前，誠誠實實地承認自己的錯誤。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "7feca64de9c509395c865c0388d84c80116513aa58d4f74a579a23b95999d9a9",
+      "seconds": 12.509,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.205,
+          "text": "校長看見他如此誠實認錯，深受感動，原諒了他。"
+        },
+        {
+          "start": 6.205,
+          "end": 12.509,
+          "text": "當我們勇敢向神向人認錯，主必赦免並賜下平安。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "8a04f4ec3c8ee5ba230e3d52d6b3afb0a530a863f5f9cf0cec8d94953ca0e2fe",
+      "seconds": 11.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.153,
+          "text": "聰明好勝的倪柝聲，小時候考聖經科時曾把經節抄在手掌上、用長袖遮住作弊，一直沒被發現。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "63a8385e725aef524af766cabc43d645e1c96f7eb884be964a77f4d993098ed3",
+      "seconds": 13.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.986,
+          "text": "信主後，聖靈在他裏面不斷說話要他認錯。雖然害怕被開除與嘲笑，但神的愛感動了他，使他鼓起勇氣向校長自首。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "fa98d4d1881b82aa9f78c2fa03f5b2edc7adbfe471bb2c0fbc26227e663bb07b",
+      "seconds": 11.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.302,
+          "text": "校長見他如此誠實認錯，深受感動並原諒了他。我們若認自己的罪，神必要赦免並洗淨我們。"
+        }
+      ]
+    }
+  ]
+}

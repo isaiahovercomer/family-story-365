@@ -1,0 +1,377 @@
+{
+  "slug": "value-of-sincerity",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "f8a450bc4e9a712cd9e31df4d6e729077246c513fb768feaca189319c72d59bf",
+      "seconds": 10.208,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.773,
+          "text": "從前有兩個好朋友，叫做聰明和真誠。"
+        },
+        {
+          "start": 4.773,
+          "end": 10.208,
+          "text": "他們一起搭船出遊，卻在海上遇到大風暴。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "4f405c5d7e90bd3a8e0e58c95b6c6674d4a1510bb8542d19d67b92a4c8d65295",
+      "seconds": 11.685,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.934,
+          "text": "船沉沒時，聰明把真誠推進海裏，自己逃走了。"
+        },
+        {
+          "start": 5.934,
+          "end": 11.685,
+          "text": "真誠被海浪推到一座小島上，孤單等待救援。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "ea87b39bc14bf13120e5b779c0e72f82e53fa53415dfa704cebffcb926d55a0f",
+      "seconds": 5.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.954,
+          "text": "快樂、地位和競爭的船經過，卻都不願載他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "9839a1d6915fb29383d81b47c60dd8bb6231fb2157b188380cc150134a5324be",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.031,
+          "text": "正當真誠難過時，有個溫暖的聲音說：「孩子，上船吧。」"
+        },
+        {
+          "start": 7.031,
+          "end": 11.728,
+          "text": "原來是慈祥的時間老人開著船來救他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "3790e527e0b22f0193d0de264d17cf77562ca7998dc0a3bfe014ee54af2c8d00",
+      "seconds": 10.719,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.144,
+          "text": "真誠問：「你為甚麼願意救我呢？」"
+        },
+        {
+          "start": 4.144,
+          "end": 10.719,
+          "text": "時間老人微笑說：「只有時間，能證明真誠多麼重要！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "39f959ca63a63560f1f45d8f744948c32b04a714a6ab07eda019574fa8c5de02",
+      "seconds": 12.14,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.567,
+          "text": "「沒有真誠，聰明、快樂、地位與競爭都不會長久。」"
+        },
+        {
+          "start": 6.567,
+          "end": 12.14,
+          "text": "神喜愛我們內裏真實，向神向人都存著真誠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "694e8c98bc484f92718ad8d8f3d9febdcde310fa0b2631216ced9cccfdc10bd4",
+      "seconds": 10.208,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.773,
+          "text": "從前有兩個好朋友，叫做聰明和真誠。"
+        },
+        {
+          "start": 4.773,
+          "end": 10.208,
+          "text": "他們一起搭船出遊，卻在海上遇到大風暴。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "99487130d065476987794d49e318c748c4a0e4df7f4d866f6525ad9a0c982ac0",
+      "seconds": 11.685,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.934,
+          "text": "船沉沒時，聰明把真誠推進海裏，自己逃走了。"
+        },
+        {
+          "start": 5.934,
+          "end": 11.685,
+          "text": "真誠被海浪推到一座小島上，孤單等待救援。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "e4f8510c9a55ac25df915b44e160a651ce8996e8a9ace7a14bb9e497120aa801",
+      "seconds": 5.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.954,
+          "text": "快樂、地位和競爭的船經過，卻都不願載他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "cc4841d027b8de0b927aec3c44f415ab130930c411b29b0aba0b21ab477c9c56",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.031,
+          "text": "正當真誠難過時，有個溫暖的聲音說：「孩子，上船吧。」"
+        },
+        {
+          "start": 7.031,
+          "end": 11.728,
+          "text": "原來是慈祥的時間老人開著船來救他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "2e4bd35f6105d78301b492d2d19e298827a87c33a47e7db743ac8089f84446cf",
+      "seconds": 16.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.135,
+          "text": "真誠問：「你為甚麼願意救我呢？」"
+        },
+        {
+          "start": 4.135,
+          "end": 10.596,
+          "text": "時間老人微笑說：「只有時間，能證明真誠多麼重要！」"
+        },
+        {
+          "start": 10.596,
+          "end": 16.898,
+          "text": "「沒有真誠，聰明、快樂、地位與競爭都不會長久。」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "f72f1a1055f40caceb16bbedfef71edd85bd24719665591b146b020cbbb4915e",
+      "seconds": 6.011,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.011,
+          "text": "神喜愛我們內裏真實，向神向人都存著真誠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "1681373ef1060e0e6bff83948aa0420c0e9c65b7a393dcf27d2709262090ff98",
+      "seconds": 10.208,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.773,
+          "text": "從前有兩個好朋友，叫做聰明和真誠。"
+        },
+        {
+          "start": 4.773,
+          "end": 10.208,
+          "text": "他們一起搭船出遊，卻在海上遇到大風暴。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "7864fbc02b1dd24b2c2a0fa473e73cdc9003fb63111d0a930939a4f84f8c16ef",
+      "seconds": 11.685,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.934,
+          "text": "船沉沒時，聰明把真誠推進海裏，自己逃走了。"
+        },
+        {
+          "start": 5.934,
+          "end": 11.685,
+          "text": "真誠被海浪推到一座小島上，孤單等待救援。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "b6f965dde9d6e303c596a20de2b1f77d1934a414be0ba3c1de2c334725f42f2a",
+      "seconds": 5.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.954,
+          "text": "快樂、地位和競爭的船經過，卻都不願載他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "1072fee611aac8165883317548322663444a2e12cd78ef9efd0dbb8be9ae207f",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.031,
+          "text": "正當真誠難過時，有個溫暖的聲音說：「孩子，上船吧。」"
+        },
+        {
+          "start": 7.031,
+          "end": 11.728,
+          "text": "原來是慈祥的時間老人開著船來救他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "e28aa2fe57f8ad151ef94eb5e1a5c3fd3d721c4f137c163052c3aa0f3824250d",
+      "seconds": 16.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.135,
+          "text": "真誠問：「你為甚麼願意救我呢？」"
+        },
+        {
+          "start": 4.135,
+          "end": 10.596,
+          "text": "時間老人微笑說：「只有時間，能證明真誠多麼重要！」"
+        },
+        {
+          "start": 10.596,
+          "end": 16.898,
+          "text": "「沒有真誠，聰明、快樂、地位與競爭都不會長久。」"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "06bce02b8ee158ff1ef51e2023c408e2285a3c41adbee53513153ddb0831d562",
+      "seconds": 6.011,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.011,
+          "text": "神喜愛我們內裏真實，向神向人都存著真誠。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "ac3abb628d00a45c37baa25f7d9b00635c5af01271ee25fc2b94f7ae8649d4da",
+      "seconds": 14.37,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.37,
+          "text": "聰明和真誠結伴搭船遇上大風暴，船沉時聰明推開真誠獨自逃生。真誠漂到小島上，快樂、地位和競爭的船都拒絕救他。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "0a67c41350d878a6114c0fc5720948ea7127868fe03bf1be5e6093776cbcb7c7",
+      "seconds": 13.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.596,
+          "text": "正當絕望時，時間老人出現救了真誠，並微笑說：只有時間能證明真誠有多重要，沒有真誠，一切都是虛假而不長久的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "78afc6c4f94583a11c31e4712231653bc5e28eadec68a2fd3b7716555a68681d",
+      "seconds": 8.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.241,
+          "text": "神所喜愛的是我們的內裏真實，願我們靠著主向神、向人都存著真誠。"
+        }
+      ]
+    }
+  ]
+}

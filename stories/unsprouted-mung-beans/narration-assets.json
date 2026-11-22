@@ -1,0 +1,437 @@
+{
+  "slug": "unsprouted-mung-beans",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "5b3eec6f387f980772ab031f1930b98355c1ea72b865ae559de29b1b3a5095c8",
+      "seconds": 4.32,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "公司發給每個人一袋綠豆種子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "a24bac69fcbe2e7c6bd6061798c6b5e7c6702b491fdb7f5a57226b01ba20e670",
+      "seconds": 8.489,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.895,
+          "text": "有位男子用心照顧他的種子。"
+        },
+        {
+          "start": 3.895,
+          "end": 8.489,
+          "text": "他天天澆水，種子卻都沒有發芽。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "0d9c15315ed88701dc280ebf532bcc87a63c12c98eaa813fed7d98fbb98df0b3",
+      "seconds": 7.566,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.594,
+          "text": "每個人都捧著一大盆茂盛的綠豆芽。"
+        },
+        {
+          "start": 4.594,
+          "end": 7.566,
+          "text": "只有那位男子沒有去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "1e54e0ca6f9817e4be75d503802c8df4e890588607d25298729f3df69c1d9784",
+      "seconds": 4.988,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.988,
+          "text": "他很抱歉地說，種子依然毫無動靜。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "bdec1898e96e7c129404dc35ac1e998790f2c93a5e8e7939eda2d868500f6a2b",
+      "seconds": 4.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.264,
+          "text": "經理卻告訴他：「你被錄用了！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "c53c7fcbfa5c0b8664c71427d8072162453e3c8912b88183a00c81afd0d508f2",
+      "seconds": 7.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.786,
+          "text": "種不出綠豆芽，正證明了他的誠實。"
+        },
+        {
+          "start": 4.786,
+          "end": 7.878,
+          "text": "他是一個不作假的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "fed1184a79de5eafa0efa760f2e48305af29413afcbb8c8f27f0e847dd8c480f",
+      "seconds": 12.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.254,
+          "text": "義大利有家電信公司要招考員工。"
+        },
+        {
+          "start": 4.254,
+          "end": 8.225,
+          "text": "公司發給每個人一袋綠豆種子。"
+        },
+        {
+          "start": 8.225,
+          "end": 12.296,
+          "text": "大家要把種好的綠豆芽帶回來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "61a889c2d808ea830f37e6a6df5124923418ec502f011d2cabedaa387ccafac7",
+      "seconds": 8.489,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.895,
+          "text": "有位男子用心照顧他的種子。"
+        },
+        {
+          "start": 3.895,
+          "end": 8.489,
+          "text": "他天天澆水，種子卻都沒有發芽。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "43c17bc03532cacf239c0af159fc115c3ebc4ce26189f6bc83805471323a700b",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.254,
+          "text": "到了約定的那天，大家都回來了。"
+        },
+        {
+          "start": 4.254,
+          "end": 8.792,
+          "text": "每個人都捧著一大盆茂盛的綠豆芽。"
+        },
+        {
+          "start": 8.792,
+          "end": 11.728,
+          "text": "只有那位男子沒有去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "944f7008eaa5725ae2a0a7e1c0252727f133fa08005d84055c486fe9fb370718",
+      "seconds": 9.398,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.649,
+          "text": "總經理親自打電話問他為甚麼沒來。"
+        },
+        {
+          "start": 4.649,
+          "end": 9.398,
+          "text": "他很抱歉地說，種子依然毫無動靜。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "e25a2e7b8131dd80b5400a225f6865118714bb0809ad341c6190ce942b6816a8",
+      "seconds": 8.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.949,
+          "text": "經理卻告訴他：「你被錄用了！」"
+        },
+        {
+          "start": 3.949,
+          "end": 8.262,
+          "text": "「你，才是惟一被我們錄用的人！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "80347efa16a1fed064f7aa97c8e0438b66a738c0a4b11fe29e522a5eef9f7ec5",
+      "seconds": 15.052,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.398,
+          "text": "原來，那些種子都是被處理過的。"
+        },
+        {
+          "start": 4.398,
+          "end": 7.33,
+          "text": "它們根本不可能發芽。"
+        },
+        {
+          "start": 7.33,
+          "end": 12.021,
+          "text": "種不出綠豆芽，正證明了他的誠實。"
+        },
+        {
+          "start": 12.021,
+          "end": 15.052,
+          "text": "他是一個不作假的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "f3484aff2aa20cea93c245edd4ef35afb020a77eb7661ac443724e7325a954c6",
+      "seconds": 12.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.254,
+          "text": "義大利有家電信公司要招考員工。"
+        },
+        {
+          "start": 4.254,
+          "end": 8.225,
+          "text": "公司發給每個人一袋綠豆種子。"
+        },
+        {
+          "start": 8.225,
+          "end": 12.296,
+          "text": "大家要把種好的綠豆芽帶回來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "a579a6e8147a8dbc06f20f714360ae5759c258caa4ad2bdf0157b321652863ec",
+      "seconds": 8.489,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.895,
+          "text": "有位男子用心照顧他的種子。"
+        },
+        {
+          "start": 3.895,
+          "end": 8.489,
+          "text": "他天天澆水，種子卻都沒有發芽。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "a7f331e47961853c8a5b4b8c85de5fcd31cc2790693443e6e920a0cd78bfa5cf",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.254,
+          "text": "到了約定的那天，大家都回來了。"
+        },
+        {
+          "start": 4.254,
+          "end": 8.792,
+          "text": "每個人都捧著一大盆茂盛的綠豆芽。"
+        },
+        {
+          "start": 8.792,
+          "end": 11.728,
+          "text": "只有那位男子沒有去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "a0140239ca8b166e26ef97f90b3ae158a30e464743775c3586539974ee54d23b",
+      "seconds": 9.398,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.649,
+          "text": "總經理親自打電話問他為甚麼沒來。"
+        },
+        {
+          "start": 4.649,
+          "end": 9.398,
+          "text": "他很抱歉地說，種子依然毫無動靜。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "8fc0207060899d2aece5447f4ed4fc0cdacd1a27aacb1155fc95bac1fb96a75a",
+      "seconds": 8.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.949,
+          "text": "經理卻告訴他：「你被錄用了！」"
+        },
+        {
+          "start": 3.949,
+          "end": 8.262,
+          "text": "「你，才是惟一被我們錄用的人！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "b969abc3379b406bec70e1eb3bf84d24ffe7dd47fae55de57dcde1aecaa612d4",
+      "seconds": 15.052,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.398,
+          "text": "原來，那些種子都是被處理過的。"
+        },
+        {
+          "start": 4.398,
+          "end": 7.33,
+          "text": "它們根本不可能發芽。"
+        },
+        {
+          "start": 7.33,
+          "end": 12.021,
+          "text": "種不出綠豆芽，正證明了他的誠實。"
+        },
+        {
+          "start": 12.021,
+          "end": 15.052,
+          "text": "他是一個不作假的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "3c700d310edad8e7aeab579a48a8d80fea818dbd632676f39544db8395c62fd2",
+      "seconds": 20.023,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.932,
+          "text": "義大利有家電信公司要招考員工。"
+        },
+        {
+          "start": 3.932,
+          "end": 12.321,
+          "text": "公司要求大家在指定時間帶回發芽的綠豆，誰種得最好，就能獲得工作。"
+        },
+        {
+          "start": 12.321,
+          "end": 20.023,
+          "text": "雖然這位男子費盡心血照顧，花盆裏的綠豆種子卻始終沒有發芽。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "3cf47990833af759825558839ad68b61f147fba2834c6985ba86fffee8b6c354",
+      "seconds": 20.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.145,
+          "text": "到了指定時間，每個人都帶著一大盆生意盎然、欣欣向榮的綠豆芽回來，只有他缺席。"
+        },
+        {
+          "start": 10.145,
+          "end": 20.123,
+          "text": "總經理親自打電話問他為甚麼沒來。男子懊惱地說，他很抱歉，種子依然毫無動靜。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "b746c8ca4e5267024948162eaa7922479282e004e27eaac2b122eb6e98c2943f",
+      "seconds": 20.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.62,
+          "text": "說完，這惟一的缺席者正準備掛上電話，經理卻說：「你，才是惟一被我們錄用的人！」"
+        },
+        {
+          "start": 9.62,
+          "end": 20.819,
+          "text": "原來，那些綠豆種子都是被處理過的，不可能發芽；種不出綠豆芽，正證明了男子是一個不作假的人。"
+        }
+      ]
+    }
+  ]
+}

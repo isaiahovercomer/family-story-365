@@ -26,5 +26,22 @@
       "pdf": "1-15.pdf",
       "pdfPage": 21
     }
+  },
+  {
+    "slug": "unsprouted-mung-beans",
+    "title": "無法發芽的綠豆",
+    "description": "一袋怎麼照顧都不會發芽的綠豆種子，讓大家看見：不作假的心，才是最珍貴的誠實。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 3,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "真",
+      "day": 12,
+      "dayLabel": "真單元第12天",
+      "slide": 13
+    }
   }
 ]

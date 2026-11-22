@@ -465,3 +465,62 @@ test('第二篇四版本每頁正確渲染朗讀路徑並保留經文禱告', ()
   const chars = [...p.text].filter(c => /\p{Script=Han}/u.test(c));
   assert.equal(p.zhuyin.split(/\s+/)[chars.indexOf('強')], 'ㄑㄧㄤˇ');
 });
+
+test('首頁書架支援卡片閱讀進度標記與單元搜尋篩選', async () => {
+  const storage = new Map([['family-story-365-progress-v1:george-and-father', JSON.stringify({mode: 'comic', page: 2})]]);
+  const makeEl = () => {
+    const listeners = {};
+    let text = '';
+    const el = {
+      children: [], value: '', hidden: true,
+      get textContent() {return text;},
+      set textContent(v) {text = String(v); el.children = [];},
+      append(...children) {el.children.push(...children);},
+      addEventListener(type, fn) {listeners[type] = fn;},
+      trigger(type, event = {}) {listeners[type]?.(event);},
+      setAttribute() {}
+    };
+    return el;
+  };
+  const nodes = {catalog: makeEl(), 'catalog-controls': makeEl(), 'catalog-units': makeEl(), 'catalog-search': makeEl()};
+  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8');
+  await vm.runInNewContext(`(async () => {${source}})()`, {
+    location: {hash: '', replace() {}},
+    window: {addEventListener() {}}, encodeURIComponent,
+    localStorage: {getItem: k => storage.get(k) ?? null},
+    document: {querySelector: () => nodes.catalog, getElementById: id => nodes[id], createElement: makeEl},
+    fetch: async () => ({ok: true, json: async () => catalog})
+  });
+  assert.equal(nodes['catalog-controls'].hidden, false);
+  assert.equal(nodes.catalog.children.length, catalog.length);
+  const georgeCard = nodes.catalog.children.find(c => c.href.includes('george-and-father'));
+  assert.ok(georgeCard.children[1].children.some(el => /上次讀到：彩色漫畫 第 3 頁/.test(el.textContent)));
+  nodes['catalog-search'].trigger('input', {target: {value: '綠豆'}});
+  assert.equal(nodes.catalog.children.length, 1);
+  assert.equal(nodes.catalog.children[0].href, './story.html?s=unsprouted-mung-beans');
+});
+
+test('第三篇〈無法發芽的綠豆〉依真-12原書製作四版本21頁、六幅插畫與字幕', () => {
+  assert.ok(catalog.some(entry => entry.slug === 'unsprouted-mung-beans'));
+  const d = json('./stories/unsprouted-mung-beans/story.json');
+  const manifest = json('./stories/unsprouted-mung-beans/narration-assets.json');
+  assert.equal(d.story.title, '無法發芽的綠豆');
+  assert.equal(d.story.sourceId, '真-12');
+  assert.equal(d.videoStatus, 'pending');
+  assert.equal(d.media.video, undefined);
+  assert.equal(d.scenes.length, 6);
+  for (const scene of d.scenes) assert.doesNotMatch(scene, /文字佔位|正式插畫待製作/);
+  for (const [mode, count] of [['toddler',6],['theatre',6],['comic',6],['reader',3]]) {
+    assert.equal(d.versions[mode].pages.length, count);
+    assert.equal(d.audio[mode].length, count);
+  }
+  const html = launch('#story/theatre/0', 'unsprouted-mung-beans', d).element('#main').innerHTML;
+  assert.match(html, /影片製作中/);
+  assert.doesNotMatch(html, /<video\b|undefined/);
+  assert.match(html, /一起讀經、禱告/);
+  assert.equal(manifest.pages.length, 21);
+  for (const page of manifest.pages) {
+    const vtt = readFileSync(new URL(`./stories/unsprouted-mung-beans/${page.id}.zh-TW.vtt`, import.meta.url), 'utf8');
+    assert.ok(/^WEBVTT\r?\n/.test(vtt));
+  }
+});

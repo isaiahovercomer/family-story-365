@@ -2,7 +2,7 @@
 
 給台灣 0–12 歲兒童家庭的分齡故事網站。純靜態 HTML、CSS、JavaScript，沒有建置步驟；GitHub Pages 使用 main 分支根目錄部署。
 
-首頁讀取故事目錄，每篇使用 `story.html?s=<slug>` 閱讀，保留四種分齡版本、注音、逐頁 AI 朗讀、影片字幕與離線製作包。目前收錄〈霜淇淋的錢〉與〈喬治與父親〉（台中市召會《家庭時光365》真-11，第18頁）。兩篇皆提供四分齡版本、六幅原創場景插畫、21 個 MP3、正式旁白影片、字幕與封面圖。發音、注音及改寫仍待人工校對。
+首頁讀取故事目錄（支援單元篩選、關鍵字搜尋與各篇閱讀進度標記），每篇使用 `story.html?s=<slug>` 閱讀，保留四種分齡版本、注音、逐頁 AI 朗讀、影片字幕與離線製作包。目前收錄三篇故事：〈霜淇淋的錢〉（真-10）、〈喬治與父親〉（真-11，第18頁）與〈無法發芽的綠豆〉（真-12）。三篇皆提供四分齡版本、六幅原創場景插畫、21 個 MP3 與字幕（第三篇正式動畫影片待製作，詳見 [影片交接規格](stories/unsprouted-mung-beans/VIDEO_SPEC.md)）。發音、注音及改寫仍待人工校對。
 
 ## 檔案結構
 
@@ -13,6 +13,7 @@ assets/                      共用樣式、目錄、載入器與閱讀器
 stories/index.json           故事清單
 stories/ice-cream-money/     第一篇 JSON、21 個 MP3、MP4、VTT、封面與 ZIP
 stories/george-and-father/   第二篇 JSON（含六幅原創插畫）、21 個 MP3、MP4、VTT、封面與製作包
+stories/unsprouted-mung-beans/ 第三篇 JSON（含六幅原創插畫）、21 個 MP3、VTT、封面與製作包
 stories/_template/           新故事資料範本
 reader.test.mjs              閱讀器與資料完整性測試
 tests/                       搬移前內容雜湊與 HTTP 驗證工具

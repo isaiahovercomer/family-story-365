@@ -1,0 +1,302 @@
+{
+  "slug": "karl-leadership-obedience",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "9e416fcdf849eeb36ef4ed98f6a35077990856d75b127d0935b8dafcfb319bd1",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "博士路過巷子，看見男孩卡爾正帶領同伴玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "11625346d9296eef0fdfca0b52e869366d347d7d89cebbe3e7d56490e418e9c7",
+      "seconds": 6.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.238,
+          "text": "大家玩得正高興時，媽媽從窗戶喊卡爾回家幫忙。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "e50fc2177594dd72e39374f4af84d63040bf630d67b0a1d6e5f78a8097c9807e",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "博士原以為他會捨不得走，沒想到卡爾立刻停下來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "d546f7c54e4fef48eeba6f16e1f6396e0be65bbcae53197c8be877d090115a7d",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "沒過幾分鐘，卡爾提著菜籃子開心地出門幫爸爸買東西。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "476b3d4ad03dc418b22c9044c8e4d075053f4608e030122df792c9637bd5c076",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "博士讚嘆：會領導別人的人，先學會聽父母的話並照作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "032ef3347b1018b10c28d3dbb2032f134386ea9488511ac2bc40ccc74e982b56",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "我們也要順從主的引導並確實實行，成為合主使用的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "9e416fcdf849eeb36ef4ed98f6a35077990856d75b127d0935b8dafcfb319bd1",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "博士路過巷子，看見男孩卡爾正帶領同伴玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "11625346d9296eef0fdfca0b52e869366d347d7d89cebbe3e7d56490e418e9c7",
+      "seconds": 6.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.238,
+          "text": "大家玩得正高興時，媽媽從窗戶喊卡爾回家幫忙。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "e50fc2177594dd72e39374f4af84d63040bf630d67b0a1d6e5f78a8097c9807e",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "博士原以為他會捨不得走，沒想到卡爾立刻停下來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "d546f7c54e4fef48eeba6f16e1f6396e0be65bbcae53197c8be877d090115a7d",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "沒過幾分鐘，卡爾提著菜籃子開心地出門幫爸爸買東西。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "476b3d4ad03dc418b22c9044c8e4d075053f4608e030122df792c9637bd5c076",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "博士讚嘆：會領導別人的人，先學會聽父母的話並照作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "032ef3347b1018b10c28d3dbb2032f134386ea9488511ac2bc40ccc74e982b56",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "我們也要順從主的引導並確實實行，成為合主使用的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "9e416fcdf849eeb36ef4ed98f6a35077990856d75b127d0935b8dafcfb319bd1",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "博士路過巷子，看見男孩卡爾正帶領同伴玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "11625346d9296eef0fdfca0b52e869366d347d7d89cebbe3e7d56490e418e9c7",
+      "seconds": 6.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.238,
+          "text": "大家玩得正高興時，媽媽從窗戶喊卡爾回家幫忙。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "e50fc2177594dd72e39374f4af84d63040bf630d67b0a1d6e5f78a8097c9807e",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "博士原以為他會捨不得走，沒想到卡爾立刻停下來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "d546f7c54e4fef48eeba6f16e1f6396e0be65bbcae53197c8be877d090115a7d",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "沒過幾分鐘，卡爾提著菜籃子開心地出門幫爸爸買東西。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "476b3d4ad03dc418b22c9044c8e4d075053f4608e030122df792c9637bd5c076",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "博士讚嘆：會領導別人的人，先學會聽父母的話並照作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "032ef3347b1018b10c28d3dbb2032f134386ea9488511ac2bc40ccc74e982b56",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "我們也要順從主的引導並確實實行，成為合主使用的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "e1fab901db005af488f73f98553a61a26b6dc8764280359143b4a36d52f2deb8",
+      "seconds": 11.984,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.984,
+          "text": "博士路過巷子，看見男孩卡爾正帶領同伴玩遊戲。大家玩得正高興時，媽媽從窗戶喊卡爾回家幫忙。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "8126361ee8ef920f8ce37b8bc60e12588c22789cf4c0516e43aca42191a50708",
+      "seconds": 12.637,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.637,
+          "text": "博士原以為他會捨不得走，沒想到卡爾立刻停下來。沒過幾分鐘，卡爾提著菜籃子開心地出門幫爸爸買東西。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "d83260eb528eaf25b56c5c55831ec88879311ad3287133b4e312424bf04133e5",
+      "seconds": 13.361,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.361,
+          "text": "博士讚嘆：會領導別人的人，先學會聽父母的話並照作。我們也要順從主的引導並確實實行，成為合主使用的人。"
+        }
+      ]
+    }
+  ]
+}

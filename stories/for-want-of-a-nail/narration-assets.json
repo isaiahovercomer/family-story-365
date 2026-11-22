@@ -1,0 +1,302 @@
+{
+  "slug": "for-want-of-a-nail",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "ba38f5bf8a1f7b8d45724f8175f78e457808083401abd9321da80e753148ea17",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "開戰當天，鐵匠正忙著替國王的戰馬釘蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "4102835663894c6f97e49afbe801c1bbb5e29a7016d1442e1b29227a69973c2f",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "釘好三個蹄鐵後，發現還少了一根鐵釘。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "8e52d0c634a3b551fea70cef3ac8472febdf75482893bfd8dd20a1a47ba17f99",
+      "seconds": 6.096,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.096,
+          "text": "馬伕聽見號角吹響，急著催鐵匠隨便應付一下。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "c870d8f8d8055e1b1df2bb1f3cc68a6280b32361b3ce4faf91a110fe456ba0dc",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "鐵匠勉強裝上蹄鐵，戰馬就匆忙上了戰場。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "093c665a95235060928391a9d21dacc1918fc8fb601d7a70fbbad7a45f4fbc4d",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "交戰時蹄鐵突然脫落，戰馬跌倒把國王摔落地上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "945a5cf1e9634dcd1bbd102bf5b25311c08d636844b0c4d66b0ca3046fd7bb23",
+      "seconds": 6.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.451,
+          "text": "這提醒我們在最小的事上也要忠信準確，絕不馬虎。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "ba38f5bf8a1f7b8d45724f8175f78e457808083401abd9321da80e753148ea17",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "開戰當天，鐵匠正忙著替國王的戰馬釘蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "4102835663894c6f97e49afbe801c1bbb5e29a7016d1442e1b29227a69973c2f",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "釘好三個蹄鐵後，發現還少了一根鐵釘。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "8e52d0c634a3b551fea70cef3ac8472febdf75482893bfd8dd20a1a47ba17f99",
+      "seconds": 6.096,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.096,
+          "text": "馬伕聽見號角吹響，急著催鐵匠隨便應付一下。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "c870d8f8d8055e1b1df2bb1f3cc68a6280b32361b3ce4faf91a110fe456ba0dc",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "鐵匠勉強裝上蹄鐵，戰馬就匆忙上了戰場。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "093c665a95235060928391a9d21dacc1918fc8fb601d7a70fbbad7a45f4fbc4d",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "交戰時蹄鐵突然脫落，戰馬跌倒把國王摔落地上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "945a5cf1e9634dcd1bbd102bf5b25311c08d636844b0c4d66b0ca3046fd7bb23",
+      "seconds": 6.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.451,
+          "text": "這提醒我們在最小的事上也要忠信準確，絕不馬虎。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "ba38f5bf8a1f7b8d45724f8175f78e457808083401abd9321da80e753148ea17",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "開戰當天，鐵匠正忙著替國王的戰馬釘蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "4102835663894c6f97e49afbe801c1bbb5e29a7016d1442e1b29227a69973c2f",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "釘好三個蹄鐵後，發現還少了一根鐵釘。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "8e52d0c634a3b551fea70cef3ac8472febdf75482893bfd8dd20a1a47ba17f99",
+      "seconds": 6.096,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.096,
+          "text": "馬伕聽見號角吹響，急著催鐵匠隨便應付一下。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "c870d8f8d8055e1b1df2bb1f3cc68a6280b32361b3ce4faf91a110fe456ba0dc",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "鐵匠勉強裝上蹄鐵，戰馬就匆忙上了戰場。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "093c665a95235060928391a9d21dacc1918fc8fb601d7a70fbbad7a45f4fbc4d",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "交戰時蹄鐵突然脫落，戰馬跌倒把國王摔落地上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "945a5cf1e9634dcd1bbd102bf5b25311c08d636844b0c4d66b0ca3046fd7bb23",
+      "seconds": 6.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.451,
+          "text": "這提醒我們在最小的事上也要忠信準確，絕不馬虎。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "be9c5b87f81d135cea8dda1e3d949c452db66a1a01f28a8bcb8535d476609d40",
+      "seconds": 10.478,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.478,
+          "text": "開戰當天，鐵匠正忙著替國王的戰馬釘蹄鐵。釘好三個蹄鐵後，發現還少了一根鐵釘。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "4a0357f791e9548b419b3700373a9c873a2ea2c61c9a9eb193970c640e920c5f",
+      "seconds": 11.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.302,
+          "text": "馬伕聽見號角吹響，急著催鐵匠隨便應付一下。鐵匠勉強裝上蹄鐵，戰馬就匆忙上了戰場。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "9e4bc9e49f75469f0b17a1db128e0a51a6b5dc175977ce0c4795fa15483f790f",
+      "seconds": 12.097,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.097,
+          "text": "交戰時蹄鐵突然脫落，戰馬跌倒把國王摔落地上。這提醒我們在最小的事上也要忠信準確，絕不馬虎。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "xiaowan-mop",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "4758ed6a2ec4006c30b418518aac9b1587e112d77614fc8fd2754f931e4304b6",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "阿力回家看見門口堆了一箱拖把，請小婉趕快收好。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "d520fd8e2c01739bb3c6a98e3e6864ed28b140f0c697046afc42eb57b112d793",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "小婉看著電視說等一下再收，要先去收陽台的襪子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "ff21392640cbb7f3b5b578ae11b9a0a55164911433b78ebd06b178bc7873f00f",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "結果到了隔天清晨，那箱拖把依然還堆在門口。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "10725614345776fd2ad0df987f8df6793bb7bce1f61f9dd9d362e1705600a56b",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "阿力摸黑起床拿鞋子，不小心踢到箱子踢傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "150ba2dc243303bce2baeebb2361142453a1a77931e71369b94c0c8bcba6e927",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "小婉連忙提醒他別踩到地上的襪子，原來襪子也沒收好。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "cdd19d7b6fd9add9327dabc2af5492bc6f246115f3008d87a93f816cb5de882d",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "我們要操練把物品收拾定位，不拖延也不亂丟東西。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "4758ed6a2ec4006c30b418518aac9b1587e112d77614fc8fd2754f931e4304b6",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "阿力回家看見門口堆了一箱拖把，請小婉趕快收好。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "d520fd8e2c01739bb3c6a98e3e6864ed28b140f0c697046afc42eb57b112d793",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "小婉看著電視說等一下再收，要先去收陽台的襪子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "ff21392640cbb7f3b5b578ae11b9a0a55164911433b78ebd06b178bc7873f00f",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "結果到了隔天清晨，那箱拖把依然還堆在門口。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "10725614345776fd2ad0df987f8df6793bb7bce1f61f9dd9d362e1705600a56b",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "阿力摸黑起床拿鞋子，不小心踢到箱子踢傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "150ba2dc243303bce2baeebb2361142453a1a77931e71369b94c0c8bcba6e927",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "小婉連忙提醒他別踩到地上的襪子，原來襪子也沒收好。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "cdd19d7b6fd9add9327dabc2af5492bc6f246115f3008d87a93f816cb5de882d",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "我們要操練把物品收拾定位，不拖延也不亂丟東西。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "4758ed6a2ec4006c30b418518aac9b1587e112d77614fc8fd2754f931e4304b6",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "阿力回家看見門口堆了一箱拖把，請小婉趕快收好。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "d520fd8e2c01739bb3c6a98e3e6864ed28b140f0c697046afc42eb57b112d793",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "小婉看著電視說等一下再收，要先去收陽台的襪子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "ff21392640cbb7f3b5b578ae11b9a0a55164911433b78ebd06b178bc7873f00f",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "結果到了隔天清晨，那箱拖把依然還堆在門口。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "10725614345776fd2ad0df987f8df6793bb7bce1f61f9dd9d362e1705600a56b",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "阿力摸黑起床拿鞋子，不小心踢到箱子踢傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "150ba2dc243303bce2baeebb2361142453a1a77931e71369b94c0c8bcba6e927",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "小婉連忙提醒他別踩到地上的襪子，原來襪子也沒收好。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "cdd19d7b6fd9add9327dabc2af5492bc6f246115f3008d87a93f816cb5de882d",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "我們要操練把物品收拾定位，不拖延也不亂丟東西。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "2390d9742d7f60534fa00cb2469bd256554f6de808d8755957ccef77e99e82aa",
+      "seconds": 12.339,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.339,
+          "text": "阿力回家看見門口堆了一箱拖把，請小婉趕快收好。小婉看著電視說等一下再收，要先去收陽台的襪子。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "ee5143f6d57c721d7821187a24ced777b9252c2ec9c351d0d4ce3ee3e005e3c2",
+      "seconds": 11.756,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.756,
+          "text": "結果到了隔天清晨，那箱拖把依然還堆在門口。阿力摸黑起床拿鞋子，不小心踢到箱子踢傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "6a7d6e0537706f750c74fa3ddc995a7deb9284873f84d95c8a600ec15d0f8cf3",
+      "seconds": 12.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.779,
+          "text": "小婉連忙提醒他別踩到地上的襪子，原來襪子也沒收好。我們要操練把物品收拾定位，不拖延也不亂丟東西。"
+        }
+      ]
+    }
+  ]
+}

@@ -204,5 +204,221 @@
       "dayLabel": "真單元第12天",
       "slide": 13
     }
+  },
+  {
+    "slug": "exact-moses",
+    "title": "準確的摩西",
+    "description": "摩西在曠野牧羊四十年學得準確負責的功課，後來精確照神吩咐建造會幕，成為神僕人的榜樣。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 13,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 1,
+      "dayLabel": "準單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "newton-solar-model",
+    "title": "是誰造的模型",
+    "description": "科學家牛頓用精巧的太陽系模型啟發朋友：連模型都需要設計者，宇宙萬物更是出於準確創造的神。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 14,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 2,
+      "dayLabel": "準單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "hole-in-the-ceiling",
+    "title": "天花板上的洞",
+    "description": "姊妹緊張報告天花板破了大洞，每被追問一次手勢卻越比越小，提醒我們平時說話要準確不誇張。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 15,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 3,
+      "dayLabel": "準單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "feeding-the-spirit",
+    "title": "餓死裡面的靈",
+    "description": "弟兄用定時餵寶寶喝奶作比喻，提醒年輕媽媽每天按時讀聖經、享受主，讓裏面的靈火熱剛強。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 16,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 4,
+      "dayLabel": "準單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "ryan-race-car",
+    "title": "打造賽車的雷恩",
+    "description": "十歲的雷恩準確照著父親的指導調整車輪與車身結構，細心不馬虎，連續奪得三屆全城賽車冠軍。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 17,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 5,
+      "dayLabel": "準單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "for-want-of-a-nail",
+    "title": "少了一個釘子",
+    "description": "開戰前鐵匠因馬伕催促少釘了一根馬蹄鐵釘，戰馬在戰場失蹄，讓國王輸掉了整場戰役。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 18,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 6,
+      "dayLabel": "準單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "xiaowan-mop",
+    "title": "小婉的拖把",
+    "description": "小婉把拖把箱子和襪子隨手亂放沒歸位，結果讓早起的阿力踢傷腳，提醒我們物品要收拾定位。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 19,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 7,
+      "dayLabel": "準單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "edison-time-management",
+    "title": "準確運用時間的愛迪生",
+    "description": "愛迪生十二歲起就善用火車停靠空檔讀書、做實驗並讀聖經，因準確規劃時間成為偉大發明家。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 20,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 8,
+      "dayLabel": "準單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "karl-leadership-obedience",
+    "title": "領導別人的能力",
+    "description": "正在帶頭玩遊戲的男孩卡爾，一聽見媽媽呼喚就立刻回家幫忙買東西，展現了順從聽話的品格。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 21,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 9,
+      "dayLabel": "準單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "digging-a-well-rumor",
+    "title": "挖出了一個人",
+    "description": "丁公公說挖井省了一個人力，話傳來傳去卻變成了「挖出一個人」，提醒我們言語要清楚準確。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 22,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 10,
+      "dayLabel": "準單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "woken-up-on-time",
+    "title": "神準時喚醒我",
+    "description": "弟兄試著靠自己緊盯時鐘早起卻睡不好，後來交託禱告仰望神，神便天天在五點準時喚醒他。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 23,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 11,
+      "dayLabel": "準單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "no-accidents-for-christians",
+    "title": "基督徒沒有意外",
+    "description": "神的僕人賓漢遭遇嚴重車禍醒來後，平安宣告基督徒沒有意外，一切都在神預先量給與保守的手中。",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 24,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "準",
+      "english": "Exact",
+      "day": 12,
+      "dayLabel": "準單元第12天",
+      "slide": 13
+    }
   }
 ]

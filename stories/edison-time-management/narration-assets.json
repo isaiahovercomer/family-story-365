@@ -1,0 +1,302 @@
+{
+  "slug": "edison-time-management",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "164f3936d51dcb5ec51cbcfacfcc714c51746d981ed694505c5b8f0edc85a279",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "愛迪生從小喜歡做實驗，十二歲就在火車上賣報紙。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "bc58d6239ec3aad6305e0ab0c917390a5bfef091aff659387cdc26e75e5a3ee1",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "他善用火車停站的六小時空檔，跑去圖書館讀書。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "9e50788fba83f99f3b60ca44b3902fe6dfe03ca52284f3a3c014fdb0a7034bc3",
+      "seconds": 6.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.693,
+          "text": "回到實驗室後，他把不懂的問題記下，隔天再查答案。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "6e0db9667cf3c4df3d4fb5954bf85ffbd0ecb97426ae0ac1bef9d99ebf9ad6ca",
+      "seconds": 6.323,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.323,
+          "text": "他也是信靠神的人，實驗室裡隨時放著聖經閱讀。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "2a69904cc908e9c9c456d28ca4f0dc19508bc29cd5f9d1268c50c1ff5421964b",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "他一生發明了電燈泡等兩千多樣東西，幫助了全世界。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "655fab9a0ef2f71ec03c557232a5c1b34cad1183f1d712d4e1a79f918fcf921d",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "準確規劃並善用每一刻時間，就能做出美好的成果。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "164f3936d51dcb5ec51cbcfacfcc714c51746d981ed694505c5b8f0edc85a279",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "愛迪生從小喜歡做實驗，十二歲就在火車上賣報紙。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "bc58d6239ec3aad6305e0ab0c917390a5bfef091aff659387cdc26e75e5a3ee1",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "他善用火車停站的六小時空檔，跑去圖書館讀書。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "9e50788fba83f99f3b60ca44b3902fe6dfe03ca52284f3a3c014fdb0a7034bc3",
+      "seconds": 6.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.693,
+          "text": "回到實驗室後，他把不懂的問題記下，隔天再查答案。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "6e0db9667cf3c4df3d4fb5954bf85ffbd0ecb97426ae0ac1bef9d99ebf9ad6ca",
+      "seconds": 6.323,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.323,
+          "text": "他也是信靠神的人，實驗室裡隨時放著聖經閱讀。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "2a69904cc908e9c9c456d28ca4f0dc19508bc29cd5f9d1268c50c1ff5421964b",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "他一生發明了電燈泡等兩千多樣東西，幫助了全世界。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "655fab9a0ef2f71ec03c557232a5c1b34cad1183f1d712d4e1a79f918fcf921d",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "準確規劃並善用每一刻時間，就能做出美好的成果。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "164f3936d51dcb5ec51cbcfacfcc714c51746d981ed694505c5b8f0edc85a279",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "愛迪生從小喜歡做實驗，十二歲就在火車上賣報紙。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "bc58d6239ec3aad6305e0ab0c917390a5bfef091aff659387cdc26e75e5a3ee1",
+      "seconds": 6.338,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.338,
+          "text": "他善用火車停站的六小時空檔，跑去圖書館讀書。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "9e50788fba83f99f3b60ca44b3902fe6dfe03ca52284f3a3c014fdb0a7034bc3",
+      "seconds": 6.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.693,
+          "text": "回到實驗室後，他把不懂的問題記下，隔天再查答案。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "6e0db9667cf3c4df3d4fb5954bf85ffbd0ecb97426ae0ac1bef9d99ebf9ad6ca",
+      "seconds": 6.323,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.323,
+          "text": "他也是信靠神的人，實驗室裡隨時放著聖經閱讀。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "2a69904cc908e9c9c456d28ca4f0dc19508bc29cd5f9d1268c50c1ff5421964b",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "他一生發明了電燈泡等兩千多樣東西，幫助了全世界。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "655fab9a0ef2f71ec03c557232a5c1b34cad1183f1d712d4e1a79f918fcf921d",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "準確規劃並善用每一刻時間，就能做出美好的成果。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "e3bed9047da9c79cf8879183d41dbc70cee4fc658e5708dc3baf6eaabddeeeda",
+      "seconds": 12.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.538,
+          "text": "愛迪生從小喜歡做實驗，十二歲就在火車上賣報紙。他善用火車停站的六小時空檔，跑去圖書館讀書。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "0ba7d92c5aba56f30af3bf39564fc2b5758f4a29a8b88ae5025f392ad08ca471",
+      "seconds": 12.509,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.509,
+          "text": "回到實驗室後，他把不懂的問題記下，隔天再查答案。他也是信靠神的人，實驗室裡隨時放著聖經閱讀。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "45943f3792ee94933944f38dba352ca501484ceb090ee719f7fe0618a4664a2a",
+      "seconds": 12.708,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.708,
+          "text": "他一生發明了電燈泡等兩千多樣東西，幫助了全世界。準確規劃並善用每一刻時間，就能做出美好的成果。"
+        }
+      ]
+    }
+  ]
+}

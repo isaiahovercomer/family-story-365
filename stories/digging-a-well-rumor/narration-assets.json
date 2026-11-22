@@ -1,0 +1,302 @@
+{
+  "slug": "digging-a-well-rumor",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "ace764c5080bb22be69717d4d30795b79dbf1a6d5150d3a3d30c6a06aae56d71",
+      "seconds": 6.039,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.039,
+          "text": "丁家原本沒有水井，每天都得派人到城外挑水。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "952fac7a1d9aedbd0dc840d8b5f90b6468859549133d70b0cb886eb94eec99ac",
+      "seconds": 6.295,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.295,
+          "text": "全家同心協力，終於在自家院子裡挖出一口深井。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "6777c765ba9aa457d5a1c4793f602247a60c47a8bd6824e7b0f063217452a2f7",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "丁公公開心地對人說：「我家挖井，像得到一個人！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "c0862e2a6a4c9ad58be49df9177f53f6448aca980f6f0061e1538d06e3729f8b",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "沒想到消息越傳越歪，竟變成「丁家挖出了一個人」。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "f28782d7aa897da100c45b9278bde26fe0b79875bd889c262522da808cf79557",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "國王派人來調查，丁公公才趕忙解釋是省了一個人力。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "0a98d78f861c13e1d3ca87aa0d5c8d035f5761e7ae8fcb2c909a470f7b643786",
+      "seconds": 6.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.48,
+          "text": "我們聽話和傳話都要準確清楚，才不會造成誤會。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "ace764c5080bb22be69717d4d30795b79dbf1a6d5150d3a3d30c6a06aae56d71",
+      "seconds": 6.039,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.039,
+          "text": "丁家原本沒有水井，每天都得派人到城外挑水。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "952fac7a1d9aedbd0dc840d8b5f90b6468859549133d70b0cb886eb94eec99ac",
+      "seconds": 6.295,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.295,
+          "text": "全家同心協力，終於在自家院子裡挖出一口深井。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "6777c765ba9aa457d5a1c4793f602247a60c47a8bd6824e7b0f063217452a2f7",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "丁公公開心地對人說：「我家挖井，像得到一個人！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "c0862e2a6a4c9ad58be49df9177f53f6448aca980f6f0061e1538d06e3729f8b",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "沒想到消息越傳越歪，竟變成「丁家挖出了一個人」。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "f28782d7aa897da100c45b9278bde26fe0b79875bd889c262522da808cf79557",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "國王派人來調查，丁公公才趕忙解釋是省了一個人力。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "0a98d78f861c13e1d3ca87aa0d5c8d035f5761e7ae8fcb2c909a470f7b643786",
+      "seconds": 6.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.48,
+          "text": "我們聽話和傳話都要準確清楚，才不會造成誤會。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "ace764c5080bb22be69717d4d30795b79dbf1a6d5150d3a3d30c6a06aae56d71",
+      "seconds": 6.039,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.039,
+          "text": "丁家原本沒有水井，每天都得派人到城外挑水。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "952fac7a1d9aedbd0dc840d8b5f90b6468859549133d70b0cb886eb94eec99ac",
+      "seconds": 6.295,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.295,
+          "text": "全家同心協力，終於在自家院子裡挖出一口深井。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "6777c765ba9aa457d5a1c4793f602247a60c47a8bd6824e7b0f063217452a2f7",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "丁公公開心地對人說：「我家挖井，像得到一個人！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "c0862e2a6a4c9ad58be49df9177f53f6448aca980f6f0061e1538d06e3729f8b",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "沒想到消息越傳越歪，竟變成「丁家挖出了一個人」。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "f28782d7aa897da100c45b9278bde26fe0b79875bd889c262522da808cf79557",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "國王派人來調查，丁公公才趕忙解釋是省了一個人力。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "0a98d78f861c13e1d3ca87aa0d5c8d035f5761e7ae8fcb2c909a470f7b643786",
+      "seconds": 6.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.48,
+          "text": "我們聽話和傳話都要準確清楚，才不會造成誤會。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "e917777f279b536c2329606bbcd9a9aab9cf9d2c720a77ca0613bdf4e18700d5",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "丁家原本沒有水井，每天都得派人到城外挑水。全家同心協力，終於在自家院子裡挖出一口深井。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "85f6d61657fb98ab267b124522e6163f4c68bd09abcb7fe040ca702cfcd71b60",
+      "seconds": 11.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.678,
+          "text": "丁公公開心地對人說：「我家挖井，像得到一個人！」沒想到消息越傳越歪，竟變成「丁家挖出了一個人」。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "73736461e4cee5f56116e35820cb87250989e1e054694a8c65baaf80da57935c",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "國王派人來調查，丁公公才趕忙解釋是省了一個人力。我們聽話和傳話都要準確清楚，才不會造成誤會。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "hole-in-the-ceiling",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "230d395da818dc171733c2acb3a2363044ff0737376ac7e1ab74d668c9a74581",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "一天，幾位弟兄坐在一起討論事情。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "4ac4193937646ac801ff7fc4a6dc6beabb8502e5e45fe86a2d165cf426128eb4",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "有位姊妹很緊張地跑來說：「天花板破了個大洞！」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "a0c1298eb5926bbe1b71e6bf83edcfaa21ca9636fa053a27dca924b6e4cab50e",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "弟兄問她到底有多大，她比的手勢比剛才小了一些。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "9c107b152ffcd6680c4469051c9612f135c35defadcb0b4ff62587c857d209fd",
+      "seconds": 5.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.769,
+          "text": "弟兄再問了兩次，她手比的洞一次比一次更小。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "fe3a5b03410d33dd07476160f4cad7379448df2095dbee68c3b6341f7610a589",
+      "seconds": 6.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.082,
+          "text": "大家上樓一看，發現天花板上的洞其實非常小。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "065611fb424549d886d432717d212364841ef320d679500106c73bda78372a58",
+      "seconds": 6.096,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.096,
+          "text": "這提醒我們平常說話要準確，不隨意誇張形容。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "230d395da818dc171733c2acb3a2363044ff0737376ac7e1ab74d668c9a74581",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "一天，幾位弟兄坐在一起討論事情。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "4ac4193937646ac801ff7fc4a6dc6beabb8502e5e45fe86a2d165cf426128eb4",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "有位姊妹很緊張地跑來說：「天花板破了個大洞！」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "a0c1298eb5926bbe1b71e6bf83edcfaa21ca9636fa053a27dca924b6e4cab50e",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "弟兄問她到底有多大，她比的手勢比剛才小了一些。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "9c107b152ffcd6680c4469051c9612f135c35defadcb0b4ff62587c857d209fd",
+      "seconds": 5.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.769,
+          "text": "弟兄再問了兩次，她手比的洞一次比一次更小。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "fe3a5b03410d33dd07476160f4cad7379448df2095dbee68c3b6341f7610a589",
+      "seconds": 6.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.082,
+          "text": "大家上樓一看，發現天花板上的洞其實非常小。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "065611fb424549d886d432717d212364841ef320d679500106c73bda78372a58",
+      "seconds": 6.096,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.096,
+          "text": "這提醒我們平常說話要準確，不隨意誇張形容。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "230d395da818dc171733c2acb3a2363044ff0737376ac7e1ab74d668c9a74581",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "一天，幾位弟兄坐在一起討論事情。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "4ac4193937646ac801ff7fc4a6dc6beabb8502e5e45fe86a2d165cf426128eb4",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "有位姊妹很緊張地跑來說：「天花板破了個大洞！」"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "a0c1298eb5926bbe1b71e6bf83edcfaa21ca9636fa053a27dca924b6e4cab50e",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "弟兄問她到底有多大，她比的手勢比剛才小了一些。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "9c107b152ffcd6680c4469051c9612f135c35defadcb0b4ff62587c857d209fd",
+      "seconds": 5.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.769,
+          "text": "弟兄再問了兩次，她手比的洞一次比一次更小。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "fe3a5b03410d33dd07476160f4cad7379448df2095dbee68c3b6341f7610a589",
+      "seconds": 6.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.082,
+          "text": "大家上樓一看，發現天花板上的洞其實非常小。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "065611fb424549d886d432717d212364841ef320d679500106c73bda78372a58",
+      "seconds": 6.096,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.096,
+          "text": "這提醒我們平常說話要準確，不隨意誇張形容。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "4ca1f29b529b362db2f3550d48109cf56d4e94d185d4328195b6fa76856d7e24",
+      "seconds": 10.52,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.52,
+          "text": "一天，幾位弟兄坐在一起討論事情。有位姊妹很緊張地跑來說：「天花板破了個大洞！」"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "28a280766821faed815742ec74da50185b2c1daa58fcd9d64d862fea613ffd7a",
+      "seconds": 11.33,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.33,
+          "text": "弟兄問她到底有多大，她比的手勢比剛才小了一些。弟兄再問了兩次，她手比的洞一次比一次更小。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "c62b9b8bab87920cfa60eeebc042df442309f2b6772a23709812b74dd570e8ee",
+      "seconds": 11.671,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.671,
+          "text": "大家上樓一看，發現天花板上的洞其實非常小。這提醒我們平常說話要準確，不隨意誇張形容。"
+        }
+      ]
+    }
+  ]
+}

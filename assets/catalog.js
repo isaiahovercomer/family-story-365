@@ -5,6 +5,32 @@ const searchInput = document.getElementById?.('catalog-search');
 const legacyHash = /^#(?:story(?:\/|$)|home$|library$)/;
 const modeLabels = {toddler: '繪本共讀', theatre: '故事劇場', comic: '彩色漫畫', reader: '自主閱讀'};
 
+// 30 品格單元對應英文單詞與「每三個一組」色系編號（1–10）
+const unitMeta = {
+  真: {en: 'Genuine', group: 1, index: 1}, 準: {en: 'Exact', group: 1, index: 2}, 緊: {en: 'Strict', group: 1, index: 3},
+  勤: {en: 'Diligent', group: 2, index: 4}, 大: {en: 'Broad', group: 2, index: 5}, 細: {en: 'Fine', group: 2, index: 6},
+  穩: {en: 'Stable', group: 3, index: 7}, 忍: {en: 'Patient', group: 3, index: 8}, 深: {en: 'Deep', group: 3, index: 9},
+  純: {en: 'Pure', group: 4, index: 10}, 正: {en: 'Right', group: 4, index: 11}, 靜: {en: 'Quiet', group: 4, index: 12},
+  專: {en: 'Focused', group: 5, index: 13}, 公: {en: 'Fair', group: 5, index: 14}, 敞: {en: 'Open', group: 5, index: 15},
+  親: {en: 'Affectionate', group: 6, index: 16}, 熱: {en: 'Warm', group: 6, index: 17}, 就: {en: 'Approachable', group: 6, index: 18},
+  剛: {en: 'Strong', group: 7, index: 19}, 柔: {en: 'Gentle', group: 7, index: 20}, 順: {en: 'Submissive', group: 7, index: 21},
+  苦: {en: 'Enduring', group: 8, index: 22}, 低: {en: 'Lowly', group: 8, index: 23}, 貧: {en: 'Poor', group: 8, index: 24},
+  恆: {en: 'Constant', group: 9, index: 25}, 難: {en: 'Difficult', group: 9, index: 26}, 壓: {en: 'Pressured', group: 9, index: 27},
+  明: {en: 'Clear', group: 10, index: 28}, 厚: {en: 'Generous', group: 10, index: 29}, 重: {en: 'Weighty', group: 10, index: 30}
+};
+
+function getUnitInfo(story) {
+  const unit = story.source?.unit || '真';
+  const info = unitMeta[unit] || {en: story.source?.english || 'Genuine', group: 1, index: 99};
+  return {unit, en: story.source?.english || info.en, group: info.group, index: info.index};
+}
+
+function setThemeGroup(group) {
+  if (typeof document !== 'undefined' && document.documentElement?.dataset) {
+    document.documentElement.dataset.themeGroup = String(group || 1);
+  }
+}
+
 function redirectLegacy() {
   if (!legacyHash.test(location.hash)) return false;
   location.replace(`./story.html?s=ice-cream-money${location.hash}`);
@@ -35,16 +61,19 @@ if (!redirectLegacy()) {
     const renderStories = () => {
       const normalized = query.trim().toLowerCase();
       const filtered = allStories.filter(story => {
-        if (activeUnit !== 'all' && story.source?.unit !== activeUnit) return false;
+        const info = getUnitInfo(story);
+        if (activeUnit !== 'all' && info.unit !== activeUnit) return false;
         if (!normalized) return true;
-        const haystack = [story.title, story.description, story.source?.unit, story.source?.dayLabel, story.slug]
+        const haystack = [story.title, story.description, info.unit, info.en, story.source?.dayLabel, story.slug]
           .filter(Boolean).join(' ').toLowerCase();
         return haystack.includes(normalized);
       });
       catalog.textContent = '';
       for (const story of filtered) {
+        const info = getUnitInfo(story);
         const card = document.createElement('a');
         card.className = 'story-card';
+        card.setAttribute?.('data-theme-group', String(info.group));
         card.href = `./story.html?s=${encodeURIComponent(story.slug)}`;
         const cover = document.createElement('img');
         cover.className = 'catalog-cover';
@@ -52,7 +81,22 @@ if (!redirectLegacy()) {
         cover.alt = ''; cover.loading = 'lazy';
         const copy = document.createElement('div');
         copy.className = 'story-card-copy';
-        const meta = [story.source?.dayLabel, `適合 ${story.ages}`, story.published].filter(Boolean).join(' · ');
+
+        const unitTag = document.createElement('div');
+        unitTag.className = 'card-unit-tag';
+        const seal = document.createElement('span');
+        seal.className = 'unit-seal-sm';
+        seal.textContent = info.unit;
+        const enWord = document.createElement('span');
+        enWord.className = 'unit-en-sm';
+        enWord.textContent = info.en;
+        const dayText = document.createElement('span');
+        dayText.className = 'unit-day-sm';
+        dayText.textContent = story.source?.dayLabel || '';
+        unitTag.append(seal, enWord, dayText);
+        copy.append(unitTag);
+
+        const meta = [`適合 ${story.ages}`, story.published].filter(Boolean).join(' · ');
         for (const [tag, text] of [['h2', story.title], ['p', story.description], ['small', meta]]) {
           const child = document.createElement(tag);
           child.textContent = text;
@@ -74,16 +118,28 @@ if (!redirectLegacy()) {
 
     if (controls && unitBar && allStories.length) {
       controls.hidden = false;
-      const units = [...new Set(allStories.map(s => s.source?.unit).filter(Boolean))];
+      const units = [...new Set(allStories.map(s => getUnitInfo(s).unit))]
+        .sort((a, b) => (unitMeta[a]?.index || 99) - (unitMeta[b]?.index || 99));
       const renderChips = () => {
         unitBar.textContent = '';
-        for (const [value, label] of [['all', `全部故事（${allStories.length}）`], ...units.map(u => [u, `${u}單元`])]) {
+        const items = [['all', `全部故事（${allStories.length}）`, 1], ...units.map(u => {
+          const count = allStories.filter(s => getUnitInfo(s).unit === u).length;
+          const info = unitMeta[u] || {en: '', group: 1};
+          return [u, `${u} ${info.en}（${count}）`, info.group];
+        })];
+        for (const [value, label, group] of items) {
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = value === activeUnit ? 'chip' : 'chip chip-quiet';
+          btn.setAttribute?.('data-theme-group', String(group));
           btn.textContent = label;
           btn.setAttribute?.('aria-pressed', String(value === activeUnit));
-          btn.addEventListener?.('click', () => { activeUnit = value; renderChips(); renderStories(); });
+          btn.addEventListener?.('click', () => {
+            activeUnit = value;
+            setThemeGroup(group);
+            renderChips();
+            renderStories();
+          });
           unitBar.append(btn);
         }
       };

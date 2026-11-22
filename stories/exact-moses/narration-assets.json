@@ -1,0 +1,302 @@
+{
+  "slug": "exact-moses",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "26eeadf41f82da8920828d6079b69e0baabbed03ea1702baf70638df0a0e2e0d",
+      "seconds": 6.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.238,
+          "text": "摩西小時候在埃及王宮長大，學習了許多知識。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "8650f1a3ebb8dca44468d3161851677b7c3c3a0a62afcc9bf0c26ac3481b6899",
+      "seconds": 5.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.741,
+          "text": "後來神帶他到曠野牧羊，一牧就是四十年。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "196a289f46851ed8669e07bf9446a7f33032ed80e787328e519851c584d37dc3",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "他每天按時帶羊群喝水吃草，非常有責任心。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "a4645beff5b6d6fd1f64d9a236a691de8382b71a4612a8d36f64a5500d42c6eb",
+      "seconds": 5.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.769,
+          "text": "這四十年的訓練，幫助他日後帶領以色列人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "6761a5e38bfd0d1b843e04eac2718cabe3168be99a79d9d0f33190f8e8af7991",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "建造會幕時，每個尺寸他都精確照神的吩咐作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "0bb5f7c196a5b7ffb8bb95e1bc8c81533f0330784c3464667bd1bc28c63627e4",
+      "seconds": 6.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.281,
+          "text": "摩西準確聽神的話並照著行，成為神僕人的榜樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "26eeadf41f82da8920828d6079b69e0baabbed03ea1702baf70638df0a0e2e0d",
+      "seconds": 6.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.238,
+          "text": "摩西小時候在埃及王宮長大，學習了許多知識。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "8650f1a3ebb8dca44468d3161851677b7c3c3a0a62afcc9bf0c26ac3481b6899",
+      "seconds": 5.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.741,
+          "text": "後來神帶他到曠野牧羊，一牧就是四十年。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "196a289f46851ed8669e07bf9446a7f33032ed80e787328e519851c584d37dc3",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "他每天按時帶羊群喝水吃草，非常有責任心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "a4645beff5b6d6fd1f64d9a236a691de8382b71a4612a8d36f64a5500d42c6eb",
+      "seconds": 5.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.769,
+          "text": "這四十年的訓練，幫助他日後帶領以色列人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "6761a5e38bfd0d1b843e04eac2718cabe3168be99a79d9d0f33190f8e8af7991",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "建造會幕時，每個尺寸他都精確照神的吩咐作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "0bb5f7c196a5b7ffb8bb95e1bc8c81533f0330784c3464667bd1bc28c63627e4",
+      "seconds": 6.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.281,
+          "text": "摩西準確聽神的話並照著行，成為神僕人的榜樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "26eeadf41f82da8920828d6079b69e0baabbed03ea1702baf70638df0a0e2e0d",
+      "seconds": 6.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.238,
+          "text": "摩西小時候在埃及王宮長大，學習了許多知識。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "8650f1a3ebb8dca44468d3161851677b7c3c3a0a62afcc9bf0c26ac3481b6899",
+      "seconds": 5.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.741,
+          "text": "後來神帶他到曠野牧羊，一牧就是四十年。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "196a289f46851ed8669e07bf9446a7f33032ed80e787328e519851c584d37dc3",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "他每天按時帶羊群喝水吃草，非常有責任心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "a4645beff5b6d6fd1f64d9a236a691de8382b71a4612a8d36f64a5500d42c6eb",
+      "seconds": 5.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.769,
+          "text": "這四十年的訓練，幫助他日後帶領以色列人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "6761a5e38bfd0d1b843e04eac2718cabe3168be99a79d9d0f33190f8e8af7991",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "建造會幕時，每個尺寸他都精確照神的吩咐作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "0bb5f7c196a5b7ffb8bb95e1bc8c81533f0330784c3464667bd1bc28c63627e4",
+      "seconds": 6.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.281,
+          "text": "摩西準確聽神的話並照著行，成為神僕人的榜樣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "15c6eabc5728d86f6156724ea2557342a6ff5fcf1f609ab38f23d592ea01408b",
+      "seconds": 11.472,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.472,
+          "text": "摩西小時候在埃及王宮長大，學習了許多知識。後來神帶他到曠野牧羊，一牧就是四十年。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "6e8f35be56c6f364f183aa10e66e306480430b914d2a211f71ae7d43ba6a30af",
+      "seconds": 11.259,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.259,
+          "text": "他每天按時帶羊群喝水吃草，非常有責任心。這四十年的訓練，幫助他日後帶領以色列人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "21e8c24b02fdda796060bf9720a04211256908dcbe6325626060aaccb4630bc2",
+      "seconds": 11.841,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.841,
+          "text": "建造會幕時，每個尺寸他都精確照神的吩咐作。摩西準確聽神的話並照著行，成為神僕人的榜樣。"
+        }
+      ]
+    }
+  ]
+}

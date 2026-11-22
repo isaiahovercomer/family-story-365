@@ -1,0 +1,302 @@
+{
+  "slug": "no-accidents-for-christians",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "c2f09d028caab0453287a71c80f9c9e85f07511334d8bd23eaa5c905d37ab2e4",
+      "seconds": 6.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.65,
+          "text": "主的僕人賓漢六十歲時遭遇車禍，被緊急送進醫院。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "fa36190bdbe0f377de2a6dc919524f1d270bbb612da521121d181e96bd693028",
+      "seconds": 5.798,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.798,
+          "text": "隔天他醒來，看護告訴他遭遇了可怕的意外。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "9a02d3ef361c80d5e09b8c0a0626e08c55ea6dc767335f4a7cf7da4330c6df89",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "賓漢卻平靜地說：「基督徒沒有意外，但有事件。」"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "67d47f18947a85fcd102c679e244b95dbcbc378af152bf66eb81a38276987cd4",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "因為聖經告訴我們，一切事都經過神準確的手。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "c67a6f4ac95b0f0b25a654a4a2fa9f2ca7ff7e0e055843d6620262ee10e22705",
+      "seconds": 5.883,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.883,
+          "text": "每件事都是神預先知道，並照著恩典所量給的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "0033ae9cec61768a1c54fb80740efe856ffe4d06726e73120ac01891ef4d701a",
+      "seconds": 5.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.954,
+          "text": "所以無論遇到甚麼事，我們都能安心倚靠不害怕。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "c2f09d028caab0453287a71c80f9c9e85f07511334d8bd23eaa5c905d37ab2e4",
+      "seconds": 6.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.65,
+          "text": "主的僕人賓漢六十歲時遭遇車禍，被緊急送進醫院。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "fa36190bdbe0f377de2a6dc919524f1d270bbb612da521121d181e96bd693028",
+      "seconds": 5.798,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.798,
+          "text": "隔天他醒來，看護告訴他遭遇了可怕的意外。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "9a02d3ef361c80d5e09b8c0a0626e08c55ea6dc767335f4a7cf7da4330c6df89",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "賓漢卻平靜地說：「基督徒沒有意外，但有事件。」"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "67d47f18947a85fcd102c679e244b95dbcbc378af152bf66eb81a38276987cd4",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "因為聖經告訴我們，一切事都經過神準確的手。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "c67a6f4ac95b0f0b25a654a4a2fa9f2ca7ff7e0e055843d6620262ee10e22705",
+      "seconds": 5.883,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.883,
+          "text": "每件事都是神預先知道，並照著恩典所量給的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "0033ae9cec61768a1c54fb80740efe856ffe4d06726e73120ac01891ef4d701a",
+      "seconds": 5.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.954,
+          "text": "所以無論遇到甚麼事，我們都能安心倚靠不害怕。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "c2f09d028caab0453287a71c80f9c9e85f07511334d8bd23eaa5c905d37ab2e4",
+      "seconds": 6.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.65,
+          "text": "主的僕人賓漢六十歲時遭遇車禍，被緊急送進醫院。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "fa36190bdbe0f377de2a6dc919524f1d270bbb612da521121d181e96bd693028",
+      "seconds": 5.798,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.798,
+          "text": "隔天他醒來，看護告訴他遭遇了可怕的意外。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "9a02d3ef361c80d5e09b8c0a0626e08c55ea6dc767335f4a7cf7da4330c6df89",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "賓漢卻平靜地說：「基督徒沒有意外，但有事件。」"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "67d47f18947a85fcd102c679e244b95dbcbc378af152bf66eb81a38276987cd4",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "因為聖經告訴我們，一切事都經過神準確的手。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "c67a6f4ac95b0f0b25a654a4a2fa9f2ca7ff7e0e055843d6620262ee10e22705",
+      "seconds": 5.883,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.883,
+          "text": "每件事都是神預先知道，並照著恩典所量給的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "0033ae9cec61768a1c54fb80740efe856ffe4d06726e73120ac01891ef4d701a",
+      "seconds": 5.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.954,
+          "text": "所以無論遇到甚麼事，我們都能安心倚靠不害怕。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "5ed05e204c70a80fc86ed7cc5a05cf92543e58a261a5be8302f45d0dabd1e11b",
+      "seconds": 11.941,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.941,
+          "text": "主的僕人賓漢六十歲時遭遇車禍，被緊急送進醫院。隔天他醒來，看護告訴他遭遇了可怕的意外。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "446ca9ca48083a69441333b5826d6f90bb9c2826f854896f023e7dff72053667",
+      "seconds": 10.784,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.784,
+          "text": "賓漢卻平靜地說：「基督徒沒有意外，但有事件。」因為聖經告訴我們，一切事都經過神準確的手。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "fd9cc73fe5292b6983b3594232ff0aa4bb0d084369e5921ea1e49fada38923a2",
+      "seconds": 11.33,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.33,
+          "text": "每件事都是神預先知道，並照著恩典所量給的。所以無論遇到甚麼事，我們都能安心倚靠不害怕。"
+        }
+      ]
+    }
+  ]
+}

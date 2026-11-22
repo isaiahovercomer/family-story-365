@@ -1,0 +1,302 @@
+{
+  "slug": "ryan-race-car",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "toddler-01.mp3",
+      "sha256": "68d83812fddd175e431b5b0ea943903417537fa4f633e5e4112d5058c9cffc94",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "美國有個城鎮每年舉辦激烈的賽車比賽，勝負只在瞬間。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "toddler-02.mp3",
+      "sha256": "8d153c1b9b544684a1db9617aa0ac3e497619f4d1a8830813be982b777cf3346",
+      "seconds": 6.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.139,
+          "text": "十歲的男孩雷恩和爸爸一起在車庫研究賽車結構。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "toddler-03.mp3",
+      "sha256": "32dd54a3661d642addc50f30d062e4f8536104e91cea2e9d62444e66aa5d434f",
+      "seconds": 6.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.522,
+          "text": "他們仔細磨光車輪、調整輪軸定位，一點也不馬虎。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "toddler-04.mp3",
+      "sha256": "d755630f5186df890e3d2a0ae56afe06f40ce379ecb96788b1b2a4e97a855792",
+      "seconds": 5.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.869,
+          "text": "雷恩準確聽從父親的指導，一步一步照著實行。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "toddler-05.mp3",
+      "sha256": "ba47da28090f119760a0c756874b2689c1503efc3122cef7668eeb3b75f0419b",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "他小小年紀就成了賽車專家，連奪三屆全城冠軍。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "toddler-06.mp3",
+      "sha256": "936502cc5f24eaee46d685ec386e17ab35145c76c8436ce534eb88e71537896d",
+      "seconds": 6.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.437,
+          "text": "我們聽見主的話並準確遵行，就是真正愛主的表現。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "theatre-01.mp3",
+      "sha256": "68d83812fddd175e431b5b0ea943903417537fa4f633e5e4112d5058c9cffc94",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "美國有個城鎮每年舉辦激烈的賽車比賽，勝負只在瞬間。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "theatre-02.mp3",
+      "sha256": "8d153c1b9b544684a1db9617aa0ac3e497619f4d1a8830813be982b777cf3346",
+      "seconds": 6.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.139,
+          "text": "十歲的男孩雷恩和爸爸一起在車庫研究賽車結構。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "theatre-03.mp3",
+      "sha256": "32dd54a3661d642addc50f30d062e4f8536104e91cea2e9d62444e66aa5d434f",
+      "seconds": 6.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.522,
+          "text": "他們仔細磨光車輪、調整輪軸定位，一點也不馬虎。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "theatre-04.mp3",
+      "sha256": "d755630f5186df890e3d2a0ae56afe06f40ce379ecb96788b1b2a4e97a855792",
+      "seconds": 5.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.869,
+          "text": "雷恩準確聽從父親的指導，一步一步照著實行。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "theatre-05.mp3",
+      "sha256": "ba47da28090f119760a0c756874b2689c1503efc3122cef7668eeb3b75f0419b",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "他小小年紀就成了賽車專家，連奪三屆全城冠軍。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "theatre-06.mp3",
+      "sha256": "936502cc5f24eaee46d685ec386e17ab35145c76c8436ce534eb88e71537896d",
+      "seconds": 6.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.437,
+          "text": "我們聽見主的話並準確遵行，就是真正愛主的表現。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "comic-01.mp3",
+      "sha256": "68d83812fddd175e431b5b0ea943903417537fa4f633e5e4112d5058c9cffc94",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "美國有個城鎮每年舉辦激烈的賽車比賽，勝負只在瞬間。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "comic-02.mp3",
+      "sha256": "8d153c1b9b544684a1db9617aa0ac3e497619f4d1a8830813be982b777cf3346",
+      "seconds": 6.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.139,
+          "text": "十歲的男孩雷恩和爸爸一起在車庫研究賽車結構。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "comic-03.mp3",
+      "sha256": "32dd54a3661d642addc50f30d062e4f8536104e91cea2e9d62444e66aa5d434f",
+      "seconds": 6.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.522,
+          "text": "他們仔細磨光車輪、調整輪軸定位，一點也不馬虎。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "comic-04.mp3",
+      "sha256": "d755630f5186df890e3d2a0ae56afe06f40ce379ecb96788b1b2a4e97a855792",
+      "seconds": 5.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.869,
+          "text": "雷恩準確聽從父親的指導，一步一步照著實行。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "comic-05.mp3",
+      "sha256": "ba47da28090f119760a0c756874b2689c1503efc3122cef7668eeb3b75f0419b",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "他小小年紀就成了賽車專家，連奪三屆全城冠軍。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "comic-06.mp3",
+      "sha256": "936502cc5f24eaee46d685ec386e17ab35145c76c8436ce534eb88e71537896d",
+      "seconds": 6.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.437,
+          "text": "我們聽見主的話並準確遵行，就是真正愛主的表現。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "reader-01.mp3",
+      "sha256": "b2c6974805e25751fe7f555d7741e89ca879d68f5c96a3a3d152aa1bc6914976",
+      "seconds": 12.509,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.509,
+          "text": "美國有個城鎮每年舉辦激烈的賽車比賽，勝負只在瞬間。十歲的男孩雷恩和爸爸一起在車庫研究賽車結構。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "reader-02.mp3",
+      "sha256": "34e5f5274c7b4512435fd43a823e6e8bb88650d7b527237df0e281a3f65a0a60",
+      "seconds": 11.884,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.884,
+          "text": "他們仔細磨光車輪、調整輪軸定位，一點也不馬虎。雷恩準確聽從父親的指導，一步一步照著實行。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "reader-03.mp3",
+      "sha256": "aaa06bafe6282e59c0a218230050c2405a76d197b0fd4af17b18194f4b26ef08",
+      "seconds": 12.395,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.395,
+          "text": "他小小年紀就成了賽車專家，連奪三屆全城冠軍。我們聽見主的話並準確遵行，就是真正愛主的表現。"
+        }
+      ]
+    }
+  ]
+}

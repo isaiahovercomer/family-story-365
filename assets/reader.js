@@ -36,6 +36,23 @@ function escapeHTML(value) {
 }
 
 const {story, passages, versions} = data;
+const unitMap = {
+  真: {en: 'Genuine', group: 1}, 準: {en: 'Exact', group: 1}, 緊: {en: 'Strict', group: 1},
+  勤: {en: 'Diligent', group: 2}, 大: {en: 'Broad', group: 2}, 細: {en: 'Fine', group: 2},
+  穩: {en: 'Stable', group: 3}, 忍: {en: 'Patient', group: 3}, 深: {en: 'Deep', group: 3},
+  純: {en: 'Pure', group: 4}, 正: {en: 'Right', group: 4}, 靜: {en: 'Quiet', group: 4},
+  專: {en: 'Focused', group: 5}, 公: {en: 'Fair', group: 5}, 敞: {en: 'Open', group: 5},
+  親: {en: 'Affectionate', group: 6}, 熱: {en: 'Warm', group: 6}, 就: {en: 'Approachable', group: 6},
+  剛: {en: 'Strong', group: 7}, 柔: {en: 'Gentle', group: 7}, 順: {en: 'Submissive', group: 7},
+  苦: {en: 'Enduring', group: 8}, 低: {en: 'Lowly', group: 8}, 貧: {en: 'Poor', group: 8},
+  恆: {en: 'Constant', group: 9}, 難: {en: 'Difficult', group: 9}, 壓: {en: 'Pressured', group: 9},
+  明: {en: 'Clear', group: 10}, 厚: {en: 'Generous', group: 10}, 重: {en: 'Weighty', group: 10}
+};
+const unitChar = story.source?.unit || String(story.sourceId || '真').slice(0, 1);
+const unitTheme = unitMap[unitChar] || {en: story.source?.english || 'Genuine', group: 1};
+if (document.documentElement?.dataset) document.documentElement.dataset.themeGroup = String(unitTheme.group);
+const unitMedallionMarkup = () => `<div class="unit-medallion" aria-label="品格單元：${esc(unitChar)} ${esc(unitTheme.en)}">
+  <span class="unit-char">${esc(unitChar)}</span><span class="unit-en">${esc(unitTheme.en)}</span></div>`;
 const asset = file => basePath + file;
 function sceneMarkup(scene, {decorative = false} = {}) {
   const svg = data.scenes[scene] || '';
@@ -162,8 +179,8 @@ function saveProgress() {
 
 function homeMarkup() {
   const saved = savedProgress();
-  return `<section class="library-header"><p class="eyebrow">${esc(story.category)}</p><h1>${esc(story.title)}</h1>
-    <p>${esc(story.description)}</p></section>
+  return `<section class="library-header story-hero-banner">${unitMedallionMarkup()}<div><p class="eyebrow">${esc(story.category)} · ${esc(story.sourceId)}</p><h1>${esc(story.title)}</h1>
+    <p>${esc(story.description)}</p></div></section>
   <section aria-labelledby="versions-title"><div class="section-head">
     <div><h2 id="versions-title">一個故事，四種陪伴</h2><p>選一種適合孩子的方式，從這裡開始。</p></div>
     <span class="section-number">陪伴 0–12 歲的每一步</span></div>
@@ -211,8 +228,8 @@ function storyMarkup() {
   const isEnd = route.page === version.pages.length - 1;
   return `<nav class="breadcrumbs" aria-label="麵包屑"><a href="#home">首頁</a><span>／</span>
     <a href="./index.html">故事書架</a><span>／</span><span>${esc(story.category)}</span></nav>
-    <div class="story-top"><div><h1>${esc(story.title)}</h1><p>${esc(version.intro)}</p></div>
-      <span class="story-badge">${esc(story.sourceId)} · 分齡故事</span></div>
+    <div class="story-top"><div class="story-top-title">${unitMedallionMarkup()}<div><h1>${esc(story.title)}</h1><p>${esc(version.intro)}</p></div></div>
+      <span class="story-badge">${esc(story.sourceId)} · ${esc(unitTheme.en)}</span></div>
     <nav class="version-tabs" aria-label="選擇故事版本">${Object.entries(versions).map(([mode, v]) => `
       <a href="${path(mode)}" class="${mode === route.mode ? 'active' : ''}"
         ${mode === route.mode ? 'aria-current="page"' : ''}>${icon(v.icon)}

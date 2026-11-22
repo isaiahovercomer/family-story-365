@@ -524,3 +524,13 @@ test('第三篇〈無法發芽的綠豆〉依真-12原書製作四版本21頁、
     assert.ok(/^WEBVTT\r?\n/.test(vtt));
   }
 });
+
+test('閱讀器依單元設定每三個一組色系並顯示藝術中文與英文單詞', () => {
+  const moses = json('./stories/exact-moses/story.json');
+  const html = launch('#story/toddler/0', 'exact-moses', moses).element('#main').innerHTML;
+  assert.match(html, /unit-medallion/);
+  assert.match(html, /Exact/);
+  assert.match(html, /準-01/);
+  assert.equal(catalog.filter(e => e.source?.unit === '真').length, 12);
+  assert.equal(catalog.filter(e => e.source?.unit === '準').length, 12);
+});

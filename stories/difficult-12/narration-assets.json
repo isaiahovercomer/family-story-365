@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "82cd8f4b4a1c7e111ad2804f36180040d1d0fca401dfc2beca4a7fa89882451b",
+      "seconds": 13.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.724,
+          "text": "威廉凱瑟從劍橋大學畢業不久，就成了副牧師，在貧苦的人民中工作，但是神讓他看見他的工場不在英國，而是遙遠的中國。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ee5b0fc8de26c95189d8d87e4801fc9c377b99d39f998efecde7d51d091683b3",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "但他要前往的決心，卻受到了考驗。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "113847e61e8e0ba94c5aa64a427499efb176867c0ae2a31ffa994e45737f0684",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "他母親有七個兒子，凱瑟是她惟一留在英國的兒子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "9372dc5bdb376b1618eb2b9cee7051c7fb89bea7be9aa545709e0427175afc52",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "於是他母親親自去拜訪戴德生，請求他不要接受凱瑟到中國作宣教士。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e763b3c5b71b6321687b4eb73f60de7fe159a8609585104c395e533084bd1d61",
+      "seconds": 11.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.778,
+          "text": "最後，凱瑟的母親寫信告訴戴德生：『這條路已經夠艱難了，如果我再阻止，我不就成了神好兒子的壞母親？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "27d4cf8502e29b02e79803f21cd53a036d606c6ba23dee1f4b034f05f2d39ab9",
+      "seconds": 22.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.282,
+          "text": "…神既然帶領他走上這條路，雖然我不願意，我仍然必須支持，願神祝福他，也祝福祂在中國的工作。』於是凱瑟前往中國，先在上海，然後往中國內地傳福音，直至一九二五年逝世，都很少離開那裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "82cd8f4b4a1c7e111ad2804f36180040d1d0fca401dfc2beca4a7fa89882451b",
+      "seconds": 13.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.724,
+          "text": "威廉凱瑟從劍橋大學畢業不久，就成了副牧師，在貧苦的人民中工作，但是神讓他看見他的工場不在英國，而是遙遠的中國。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ee5b0fc8de26c95189d8d87e4801fc9c377b99d39f998efecde7d51d091683b3",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "但他要前往的決心，卻受到了考驗。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "113847e61e8e0ba94c5aa64a427499efb176867c0ae2a31ffa994e45737f0684",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "他母親有七個兒子，凱瑟是她惟一留在英國的兒子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "9372dc5bdb376b1618eb2b9cee7051c7fb89bea7be9aa545709e0427175afc52",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "於是他母親親自去拜訪戴德生，請求他不要接受凱瑟到中國作宣教士。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e763b3c5b71b6321687b4eb73f60de7fe159a8609585104c395e533084bd1d61",
+      "seconds": 11.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.778,
+          "text": "最後，凱瑟的母親寫信告訴戴德生：『這條路已經夠艱難了，如果我再阻止，我不就成了神好兒子的壞母親？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "27d4cf8502e29b02e79803f21cd53a036d606c6ba23dee1f4b034f05f2d39ab9",
+      "seconds": 22.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.282,
+          "text": "…神既然帶領他走上這條路，雖然我不願意，我仍然必須支持，願神祝福他，也祝福祂在中國的工作。』於是凱瑟前往中國，先在上海，然後往中國內地傳福音，直至一九二五年逝世，都很少離開那裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "82cd8f4b4a1c7e111ad2804f36180040d1d0fca401dfc2beca4a7fa89882451b",
+      "seconds": 13.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.724,
+          "text": "威廉凱瑟從劍橋大學畢業不久，就成了副牧師，在貧苦的人民中工作，但是神讓他看見他的工場不在英國，而是遙遠的中國。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ee5b0fc8de26c95189d8d87e4801fc9c377b99d39f998efecde7d51d091683b3",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "但他要前往的決心，卻受到了考驗。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "113847e61e8e0ba94c5aa64a427499efb176867c0ae2a31ffa994e45737f0684",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "他母親有七個兒子，凱瑟是她惟一留在英國的兒子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "9372dc5bdb376b1618eb2b9cee7051c7fb89bea7be9aa545709e0427175afc52",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "於是他母親親自去拜訪戴德生，請求他不要接受凱瑟到中國作宣教士。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e763b3c5b71b6321687b4eb73f60de7fe159a8609585104c395e533084bd1d61",
+      "seconds": 11.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.778,
+          "text": "最後，凱瑟的母親寫信告訴戴德生：『這條路已經夠艱難了，如果我再阻止，我不就成了神好兒子的壞母親？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "27d4cf8502e29b02e79803f21cd53a036d606c6ba23dee1f4b034f05f2d39ab9",
+      "seconds": 22.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.282,
+          "text": "…神既然帶領他走上這條路，雖然我不願意，我仍然必須支持，願神祝福他，也祝福祂在中國的工作。』於是凱瑟前往中國，先在上海，然後往中國內地傳福音，直至一九二五年逝世，都很少離開那裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "10d01037296a621b92f6ca35b12dfc9af46743360c7ab5e6528c05f299328014",
+      "seconds": 18.134,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.134,
+          "text": "威廉凱瑟從劍橋大學畢業不久，就成了副牧師，在貧苦的人民中工作，但是神讓他看見他的工場不在英國，而是遙遠的中國。但他要前往的決心，卻受到了考驗。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c38b886fe0aedda8a37f9207f2b2c9e9a29bfc5ca351a03d0bdcb9ab5776d7ed",
+      "seconds": 14.057,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.057,
+          "text": "他母親有七個兒子，凱瑟是她惟一留在英國的兒子。於是他母親親自去拜訪戴德生，請求他不要接受凱瑟到中國作宣教士。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "adeed161df9d8c2b1aed4b6eff51649e02b9225e5942c1410a29524cff560993",
+      "seconds": 32.807,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 32.807,
+          "text": "最後，凱瑟的母親寫信告訴戴德生：『這條路已經夠艱難了，如果我再阻止，我不就成了神好兒子的壞母親？…神既然帶領他走上這條路，雖然我不願意，我仍然必須支持，願神祝福他，也祝福祂在中國的工作。』於是凱瑟前往中國，先在上海，然後往中國內地傳福音，直至一九二五年逝世，都很少離開那裡。"
+        }
+      ]
+    }
+  ]
+}

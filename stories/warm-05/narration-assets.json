@@ -1,0 +1,302 @@
+{
+  "slug": "warm-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9b966cd07aa4cb2e6ff7d79800a4915428d1628fd41618ca389c682a0156b0ca",
+      "seconds": 7.133,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.133,
+          "text": "一次，慕迪搭船從英國返回美國，船上載了七十五個人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "0cf5cdc160fe056d66d5119923749b1425217b580b28dd8c1a48b2178ac4a4cc",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "到了第三天，船上的蒸氣機突然炸裂，船開始往下沉。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "5d46c36632ce14c3190b49ff7ca4f9cd0d8c59b046d48e833fbfc4d130eaaeb1",
+      "seconds": 11.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.195,
+          "text": "就在危船漂浮在茫茫大海中時，慕迪在船上餐廳帶領主日聚會，那一天，全船乘客幾乎都參加了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "dc9481a31e3e8b733a55c90b23850fcb1eab0ea34ed1098d2154e10695d9f6bf",
+      "seconds": 12.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.914,
+          "text": "慕迪以堅定、帶著生命能力的語調，讀出詩篇九十一篇十一節：『因他要為你吩咐祂的使者，在你所行的一切路上保護你。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "09e87675b5daa07d1d5a8f01e81cb6e6377a29a8c20a304799a1febb1c618b3c",
+      "seconds": 10.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.031,
+          "text": "』不久，一艘加拿大輪船從遠處看見求救訊號，便趕忙前來，全船的乘客都因此得救了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "97f9f1f7e1d7f9a003b94c1687152202093ef2fc8cc3a40f8bc715b6fd59d603",
+      "seconds": 17.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.225,
+          "text": "慕迪原是個皮鞋匠，因著有愛罪人靈魂的心，就撇棄一切來傳主的福音。他對人的靈魂非常有負擔。他這一生在大西洋兩岸，領了約有一百萬人歸主。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9b966cd07aa4cb2e6ff7d79800a4915428d1628fd41618ca389c682a0156b0ca",
+      "seconds": 7.133,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.133,
+          "text": "一次，慕迪搭船從英國返回美國，船上載了七十五個人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "0cf5cdc160fe056d66d5119923749b1425217b580b28dd8c1a48b2178ac4a4cc",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "到了第三天，船上的蒸氣機突然炸裂，船開始往下沉。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "5d46c36632ce14c3190b49ff7ca4f9cd0d8c59b046d48e833fbfc4d130eaaeb1",
+      "seconds": 11.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.195,
+          "text": "就在危船漂浮在茫茫大海中時，慕迪在船上餐廳帶領主日聚會，那一天，全船乘客幾乎都參加了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "dc9481a31e3e8b733a55c90b23850fcb1eab0ea34ed1098d2154e10695d9f6bf",
+      "seconds": 12.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.914,
+          "text": "慕迪以堅定、帶著生命能力的語調，讀出詩篇九十一篇十一節：『因他要為你吩咐祂的使者，在你所行的一切路上保護你。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "09e87675b5daa07d1d5a8f01e81cb6e6377a29a8c20a304799a1febb1c618b3c",
+      "seconds": 10.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.031,
+          "text": "』不久，一艘加拿大輪船從遠處看見求救訊號，便趕忙前來，全船的乘客都因此得救了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "97f9f1f7e1d7f9a003b94c1687152202093ef2fc8cc3a40f8bc715b6fd59d603",
+      "seconds": 17.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.225,
+          "text": "慕迪原是個皮鞋匠，因著有愛罪人靈魂的心，就撇棄一切來傳主的福音。他對人的靈魂非常有負擔。他這一生在大西洋兩岸，領了約有一百萬人歸主。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9b966cd07aa4cb2e6ff7d79800a4915428d1628fd41618ca389c682a0156b0ca",
+      "seconds": 7.133,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.133,
+          "text": "一次，慕迪搭船從英國返回美國，船上載了七十五個人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "0cf5cdc160fe056d66d5119923749b1425217b580b28dd8c1a48b2178ac4a4cc",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "到了第三天，船上的蒸氣機突然炸裂，船開始往下沉。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "5d46c36632ce14c3190b49ff7ca4f9cd0d8c59b046d48e833fbfc4d130eaaeb1",
+      "seconds": 11.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.195,
+          "text": "就在危船漂浮在茫茫大海中時，慕迪在船上餐廳帶領主日聚會，那一天，全船乘客幾乎都參加了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "dc9481a31e3e8b733a55c90b23850fcb1eab0ea34ed1098d2154e10695d9f6bf",
+      "seconds": 12.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.914,
+          "text": "慕迪以堅定、帶著生命能力的語調，讀出詩篇九十一篇十一節：『因他要為你吩咐祂的使者，在你所行的一切路上保護你。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "09e87675b5daa07d1d5a8f01e81cb6e6377a29a8c20a304799a1febb1c618b3c",
+      "seconds": 10.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.031,
+          "text": "』不久，一艘加拿大輪船從遠處看見求救訊號，便趕忙前來，全船的乘客都因此得救了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "97f9f1f7e1d7f9a003b94c1687152202093ef2fc8cc3a40f8bc715b6fd59d603",
+      "seconds": 17.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.225,
+          "text": "慕迪原是個皮鞋匠，因著有愛罪人靈魂的心，就撇棄一切來傳主的福音。他對人的靈魂非常有負擔。他這一生在大西洋兩岸，領了約有一百萬人歸主。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "bdf179cffcf9974d92ad79ef9ec1a689ec79d1d9ed0fee78f4bea30c17cb7c81",
+      "seconds": 13.702,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.702,
+          "text": "一次，慕迪搭船從英國返回美國，船上載了七十五個人。到了第三天，船上的蒸氣機突然炸裂，船開始往下沉。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "84a52acc1cb31dfa2026a96218d0621f86c2414877b65f5c67a367912a666b83",
+      "seconds": 23.603,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.603,
+          "text": "就在危船漂浮在茫茫大海中時，慕迪在船上餐廳帶領主日聚會，那一天，全船乘客幾乎都參加了。慕迪以堅定、帶著生命能力的語調，讀出詩篇九十一篇十一節：『因他要為你吩咐祂的使者，在你所行的一切路上保護你。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "7fe2ea7ac7d2e35ad321bbd415cfa7e630fc76b22f3371bb600246b88c9bf6e9",
+      "seconds": 26.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.799,
+          "text": "』不久，一艘加拿大輪船從遠處看見求救訊號，便趕忙前來，全船的乘客都因此得救了。慕迪原是個皮鞋匠，因著有愛罪人靈魂的心，就撇棄一切來傳主的福音。他對人的靈魂非常有負擔。他這一生在大西洋兩岸，領了約有一百萬人歸主。"
+        }
+      ]
+    }
+  ]
+}

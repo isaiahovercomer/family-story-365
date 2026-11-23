@@ -1,0 +1,302 @@
+{
+  "slug": "approachable-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "2c2ba9fa8c2eda6cdf7450499916a7df544e9683ede7fc6b3cdd7b35f186ce3c",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "阿拉伯人在曠野旅行，如果水用完了，就會有渴死的危險。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ce27bea9a051bfe03257fc9a68f34da1b902dfabb2607f596f783f86df796e20",
+      "seconds": 7.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.176,
+          "text": "他們尋求水泉的方法是先放一隻駱駝出去，任牠自由行走；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d833ff0fc827a73a7bc45c96f58796dc569fcd35c84a942de6498163701ebc35",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "駱駝有本能知道水源，等牠走遠了，人就騎上駱駝，跟在牠的後面。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d7d96315bc0e65cee5416e2787fd5970d81df9ed3c3736b0254b9f545dbad546",
+      "seconds": 9.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.839,
+          "text": "第一個人走遠了，第二個人又遠遠的跟在後面。這樣一個跟一個，直到找到水泉。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "237f3226fd77a00cf04e5962731e3cb25f24019a729efad26524a3195a7abeac",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "然後，一個傳一個，直到大家都知道這個好消息，都到水泉旁喝水、歇息。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "3efd681ca575b612e39cdc3274451ce02acc7b9ec4570ad90f5c0e959137fec9",
+      "seconds": 21.927,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.927,
+          "text": "假若有一個人找到水泉，卻不去招呼他後面的人，任他哀號，乾渴而死。這樣的人是何等的可惡，良心何在呢？有一天神要問他說：『你的兄弟在哪裡？』所以我們都要學習，如何顧到人的需要。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "2c2ba9fa8c2eda6cdf7450499916a7df544e9683ede7fc6b3cdd7b35f186ce3c",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "阿拉伯人在曠野旅行，如果水用完了，就會有渴死的危險。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ce27bea9a051bfe03257fc9a68f34da1b902dfabb2607f596f783f86df796e20",
+      "seconds": 7.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.176,
+          "text": "他們尋求水泉的方法是先放一隻駱駝出去，任牠自由行走；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d833ff0fc827a73a7bc45c96f58796dc569fcd35c84a942de6498163701ebc35",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "駱駝有本能知道水源，等牠走遠了，人就騎上駱駝，跟在牠的後面。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d7d96315bc0e65cee5416e2787fd5970d81df9ed3c3736b0254b9f545dbad546",
+      "seconds": 9.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.839,
+          "text": "第一個人走遠了，第二個人又遠遠的跟在後面。這樣一個跟一個，直到找到水泉。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "237f3226fd77a00cf04e5962731e3cb25f24019a729efad26524a3195a7abeac",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "然後，一個傳一個，直到大家都知道這個好消息，都到水泉旁喝水、歇息。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "3efd681ca575b612e39cdc3274451ce02acc7b9ec4570ad90f5c0e959137fec9",
+      "seconds": 21.927,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.927,
+          "text": "假若有一個人找到水泉，卻不去招呼他後面的人，任他哀號，乾渴而死。這樣的人是何等的可惡，良心何在呢？有一天神要問他說：『你的兄弟在哪裡？』所以我們都要學習，如何顧到人的需要。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "2c2ba9fa8c2eda6cdf7450499916a7df544e9683ede7fc6b3cdd7b35f186ce3c",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "阿拉伯人在曠野旅行，如果水用完了，就會有渴死的危險。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ce27bea9a051bfe03257fc9a68f34da1b902dfabb2607f596f783f86df796e20",
+      "seconds": 7.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.176,
+          "text": "他們尋求水泉的方法是先放一隻駱駝出去，任牠自由行走；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d833ff0fc827a73a7bc45c96f58796dc569fcd35c84a942de6498163701ebc35",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "駱駝有本能知道水源，等牠走遠了，人就騎上駱駝，跟在牠的後面。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d7d96315bc0e65cee5416e2787fd5970d81df9ed3c3736b0254b9f545dbad546",
+      "seconds": 9.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.839,
+          "text": "第一個人走遠了，第二個人又遠遠的跟在後面。這樣一個跟一個，直到找到水泉。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "237f3226fd77a00cf04e5962731e3cb25f24019a729efad26524a3195a7abeac",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "然後，一個傳一個，直到大家都知道這個好消息，都到水泉旁喝水、歇息。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "3efd681ca575b612e39cdc3274451ce02acc7b9ec4570ad90f5c0e959137fec9",
+      "seconds": 21.927,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.927,
+          "text": "假若有一個人找到水泉，卻不去招呼他後面的人，任他哀號，乾渴而死。這樣的人是何等的可惡，良心何在呢？有一天神要問他說：『你的兄弟在哪裡？』所以我們都要學習，如何顧到人的需要。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3d16a86d74015bb3966f211e004d8e8c72684d6406ae9341b62c27bf5525af28",
+      "seconds": 13.745,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.745,
+          "text": "阿拉伯人在曠野旅行，如果水用完了，就會有渴死的危險。他們尋求水泉的方法是先放一隻駱駝出去，任牠自由行走；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "dce85942e14da25625f0be72f3724825379ebb049628432a90a4e5a2d72ffa8e",
+      "seconds": 17.708,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.708,
+          "text": "駱駝有本能知道水源，等牠走遠了，人就騎上駱駝，跟在牠的後面。第一個人走遠了，第二個人又遠遠的跟在後面。這樣一個跟一個，直到找到水泉。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "0d6a2403ab8775e6118a7a85744d6de7b03231f4ff2e7c495e751ba0e1261dc2",
+      "seconds": 30.435,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.435,
+          "text": "然後，一個傳一個，直到大家都知道這個好消息，都到水泉旁喝水、歇息。假若有一個人找到水泉，卻不去招呼他後面的人，任他哀號，乾渴而死。這樣的人是何等的可惡，良心何在呢？有一天神要問他說：『你的兄弟在哪裡？』所以我們都要學習，如何顧到人的需要。"
+        }
+      ]
+    }
+  ]
+}

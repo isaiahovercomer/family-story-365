@@ -1,0 +1,302 @@
+{
+  "slug": "patient-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "189dc30526a12b070e70aebb220cef9260c0cdd81cafccb8dd9f53b4a1f4eb70",
+      "seconds": 10.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.926,
+          "text": "有天，人們帶著一個婦人來，叫她站在當中，對耶穌說，『夫子，這婦人是正在行淫時被捉拿的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "02b2a97ec2f8dba74e8109e7f3d0adbd05943fd0e7e3f95d3bd0ed03d38a0b5c",
+      "seconds": 12.907,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.907,
+          "text": "摩西在律法上吩咐我們，把這樣的婦人用石頭打死，你怎麼說？』他們說這話，是要試誘耶穌，好得到把柄告祂。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a215778a663777957a54e0cec0cd2c585e9722005656b6c7fc9a91609b2ecedb",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "耶穌卻彎下腰來，用指頭在地上寫字。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6be62b46a731846ffea2e9c77b29ccba722d3f907029131a33cab9a54afe9bea",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "他們還是不住的問祂，耶穌就直起腰來，對他們說，『你們中間誰是沒有罪的，誰就先拿石頭打她。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "68596c2b807f3f855829645bdc713ac74a0769b42adfc94d240202bf7400b688",
+      "seconds": 9.881,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.881,
+          "text": "』於是又彎下腰來，在地上寫字。他們聽見了，就從老的開始，一個一個的出去了；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "55e86ac5e5b58acb3d76e6854495c951dd1035646eec597a7cbee4083cca960d",
+      "seconds": 22.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.552,
+          "text": "只剩下耶穌一人，還有那婦人仍然站在當中。耶穌就直起腰來，對她說，『婦人，那些人在哪裡？沒有人定你的罪嗎？』她說，『主阿，沒有。』耶穌說，『我也不定你的罪；去吧，從今以後不要再犯罪了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "189dc30526a12b070e70aebb220cef9260c0cdd81cafccb8dd9f53b4a1f4eb70",
+      "seconds": 10.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.926,
+          "text": "有天，人們帶著一個婦人來，叫她站在當中，對耶穌說，『夫子，這婦人是正在行淫時被捉拿的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "02b2a97ec2f8dba74e8109e7f3d0adbd05943fd0e7e3f95d3bd0ed03d38a0b5c",
+      "seconds": 12.907,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.907,
+          "text": "摩西在律法上吩咐我們，把這樣的婦人用石頭打死，你怎麼說？』他們說這話，是要試誘耶穌，好得到把柄告祂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a215778a663777957a54e0cec0cd2c585e9722005656b6c7fc9a91609b2ecedb",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "耶穌卻彎下腰來，用指頭在地上寫字。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6be62b46a731846ffea2e9c77b29ccba722d3f907029131a33cab9a54afe9bea",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "他們還是不住的問祂，耶穌就直起腰來，對他們說，『你們中間誰是沒有罪的，誰就先拿石頭打她。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "68596c2b807f3f855829645bdc713ac74a0769b42adfc94d240202bf7400b688",
+      "seconds": 9.881,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.881,
+          "text": "』於是又彎下腰來，在地上寫字。他們聽見了，就從老的開始，一個一個的出去了；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "55e86ac5e5b58acb3d76e6854495c951dd1035646eec597a7cbee4083cca960d",
+      "seconds": 22.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.552,
+          "text": "只剩下耶穌一人，還有那婦人仍然站在當中。耶穌就直起腰來，對她說，『婦人，那些人在哪裡？沒有人定你的罪嗎？』她說，『主阿，沒有。』耶穌說，『我也不定你的罪；去吧，從今以後不要再犯罪了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "189dc30526a12b070e70aebb220cef9260c0cdd81cafccb8dd9f53b4a1f4eb70",
+      "seconds": 10.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.926,
+          "text": "有天，人們帶著一個婦人來，叫她站在當中，對耶穌說，『夫子，這婦人是正在行淫時被捉拿的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "02b2a97ec2f8dba74e8109e7f3d0adbd05943fd0e7e3f95d3bd0ed03d38a0b5c",
+      "seconds": 12.907,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.907,
+          "text": "摩西在律法上吩咐我們，把這樣的婦人用石頭打死，你怎麼說？』他們說這話，是要試誘耶穌，好得到把柄告祂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a215778a663777957a54e0cec0cd2c585e9722005656b6c7fc9a91609b2ecedb",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "耶穌卻彎下腰來，用指頭在地上寫字。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6be62b46a731846ffea2e9c77b29ccba722d3f907029131a33cab9a54afe9bea",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "他們還是不住的問祂，耶穌就直起腰來，對他們說，『你們中間誰是沒有罪的，誰就先拿石頭打她。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "68596c2b807f3f855829645bdc713ac74a0769b42adfc94d240202bf7400b688",
+      "seconds": 9.881,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.881,
+          "text": "』於是又彎下腰來，在地上寫字。他們聽見了，就從老的開始，一個一個的出去了；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "55e86ac5e5b58acb3d76e6854495c951dd1035646eec597a7cbee4083cca960d",
+      "seconds": 22.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.552,
+          "text": "只剩下耶穌一人，還有那婦人仍然站在當中。耶穌就直起腰來，對她說，『婦人，那些人在哪裡？沒有人定你的罪嗎？』她說，『主阿，沒有。』耶穌說，『我也不定你的罪；去吧，從今以後不要再犯罪了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "b526c0dca6e291cbf0a47dd2acce511f1a184f204449dd6e0f67b2da9cd5859e",
+      "seconds": 22.751,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.751,
+          "text": "有天，人們帶著一個婦人來，叫她站在當中，對耶穌說，『夫子，這婦人是正在行淫時被捉拿的。摩西在律法上吩咐我們，把這樣的婦人用石頭打死，你怎麼說？』他們說這話，是要試誘耶穌，好得到把柄告祂。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "ca9bb667f8863a808e569f60227fc83d35733a0a87ef36cfbe04a5b8fc036eaf",
+      "seconds": 15.535,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.535,
+          "text": "耶穌卻彎下腰來，用指頭在地上寫字。他們還是不住的問祂，耶穌就直起腰來，對他們說，『你們中間誰是沒有罪的，誰就先拿石頭打她。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "eeb274c63bde44b37dee1019129d668278cd22b4c6633e78d166672fa09155e2",
+      "seconds": 31.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.302,
+          "text": "』於是又彎下腰來，在地上寫字。他們聽見了，就從老的開始，一個一個的出去了；只剩下耶穌一人，還有那婦人仍然站在當中。耶穌就直起腰來，對她說，『婦人，那些人在哪裡？沒有人定你的罪嗎？』她說，『主阿，沒有。』耶穌說，『我也不定你的罪；去吧，從今以後不要再犯罪了。』"
+        }
+      ]
+    }
+  ]
+}

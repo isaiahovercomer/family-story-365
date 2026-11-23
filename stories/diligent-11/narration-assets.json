@@ -1,0 +1,302 @@
+{
+  "slug": "diligent-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a34998ede82369990f874272a7879fb5e7c8dfc06b82bcde2fd2bb969cdb1611",
+      "seconds": 5.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.471,
+          "text": "道雷聽見慕迪講道說：『信心能作任何事。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ee1f59357447832d647e7342376d01d69311dd9852372471bd2ec6f796a89203",
+      "seconds": 5.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.215,
+          "text": "』他就嘗試要得著信心，但仍然缺少信心。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c54ab4d603ca7f2e3abdf75eb550604a2908be3ed109c2f5a83de8faa67e641f",
+      "seconds": 9.42,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.42,
+          "text": "有一天，他讀到聖經羅馬書十章十七節：『可見信是由於聽，聽是藉著基督的話。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "fa30b217c41925d668953bde6ae4bd100e1f816225b2955e67de2bc8f6305d14",
+      "seconds": 8.298,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.298,
+          "text": "』他突然領悟到，要有信心，就必須勤讀聖經，從神的話語得著餧養。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e15b8438f55d2dde552b9650d103a02d74a3b284c22c07390d7e203e4114947d",
+      "seconds": 13.951,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.951,
+          "text": "從此，他每天都花許多時間讀聖經，用希臘文讀新約聖經，又用希伯來文讀舊約聖經，還用英文、德文、法文來讀聖經。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "045e5931787dd47bf30ed99e68ccdd5fa7587e1d5a02c659fb8acf2b2278ee6e",
+      "seconds": 6.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.977,
+          "text": "因著道雷勤奮不懈的讀聖經，神的話語成為他信心的泉源。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a34998ede82369990f874272a7879fb5e7c8dfc06b82bcde2fd2bb969cdb1611",
+      "seconds": 5.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.471,
+          "text": "道雷聽見慕迪講道說：『信心能作任何事。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ee1f59357447832d647e7342376d01d69311dd9852372471bd2ec6f796a89203",
+      "seconds": 5.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.215,
+          "text": "』他就嘗試要得著信心，但仍然缺少信心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c54ab4d603ca7f2e3abdf75eb550604a2908be3ed109c2f5a83de8faa67e641f",
+      "seconds": 9.42,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.42,
+          "text": "有一天，他讀到聖經羅馬書十章十七節：『可見信是由於聽，聽是藉著基督的話。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "fa30b217c41925d668953bde6ae4bd100e1f816225b2955e67de2bc8f6305d14",
+      "seconds": 8.298,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.298,
+          "text": "』他突然領悟到，要有信心，就必須勤讀聖經，從神的話語得著餧養。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e15b8438f55d2dde552b9650d103a02d74a3b284c22c07390d7e203e4114947d",
+      "seconds": 13.951,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.951,
+          "text": "從此，他每天都花許多時間讀聖經，用希臘文讀新約聖經，又用希伯來文讀舊約聖經，還用英文、德文、法文來讀聖經。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "045e5931787dd47bf30ed99e68ccdd5fa7587e1d5a02c659fb8acf2b2278ee6e",
+      "seconds": 6.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.977,
+          "text": "因著道雷勤奮不懈的讀聖經，神的話語成為他信心的泉源。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a34998ede82369990f874272a7879fb5e7c8dfc06b82bcde2fd2bb969cdb1611",
+      "seconds": 5.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.471,
+          "text": "道雷聽見慕迪講道說：『信心能作任何事。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ee1f59357447832d647e7342376d01d69311dd9852372471bd2ec6f796a89203",
+      "seconds": 5.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.215,
+          "text": "』他就嘗試要得著信心，但仍然缺少信心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c54ab4d603ca7f2e3abdf75eb550604a2908be3ed109c2f5a83de8faa67e641f",
+      "seconds": 9.42,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.42,
+          "text": "有一天，他讀到聖經羅馬書十章十七節：『可見信是由於聽，聽是藉著基督的話。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "fa30b217c41925d668953bde6ae4bd100e1f816225b2955e67de2bc8f6305d14",
+      "seconds": 8.298,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.298,
+          "text": "』他突然領悟到，要有信心，就必須勤讀聖經，從神的話語得著餧養。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e15b8438f55d2dde552b9650d103a02d74a3b284c22c07390d7e203e4114947d",
+      "seconds": 13.951,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.951,
+          "text": "從此，他每天都花許多時間讀聖經，用希臘文讀新約聖經，又用希伯來文讀舊約聖經，還用英文、德文、法文來讀聖經。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "045e5931787dd47bf30ed99e68ccdd5fa7587e1d5a02c659fb8acf2b2278ee6e",
+      "seconds": 6.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.977,
+          "text": "因著道雷勤奮不懈的讀聖經，神的話語成為他信心的泉源。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "4bc7b0a952cefd7651e85f8505395978af3a3b089459f0f79f5dfe82969cbf24",
+      "seconds": 9.477,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.477,
+          "text": "道雷聽見慕迪講道說：『信心能作任何事。』他就嘗試要得著信心，但仍然缺少信心。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "279b99783d14f09eb0e42c544a7a6c1c8212e0e80e6c41d59b425a4269e97d83",
+      "seconds": 16.38,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.38,
+          "text": "有一天，他讀到聖經羅馬書十章十七節：『可見信是由於聽，聽是藉著基督的話。』他突然領悟到，要有信心，就必須勤讀聖經，從神的話語得著餧養。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "fe4145bc397b1551a7dc5b82289c2a794bdc79a2b1b7dd2d3638d1fb3e324552",
+      "seconds": 20.421,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.421,
+          "text": "從此，他每天都花許多時間讀聖經，用希臘文讀新約聖經，又用希伯來文讀舊約聖經，還用英文、德文、法文來讀聖經。因著道雷勤奮不懈的讀聖經，神的話語成為他信心的泉源。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "bd8cc592b3daecd9e94d6ec5e2480fab2673cdcd28e88653fbdeafbf3970c6cb",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "美國波士頓有一個基督徒，他是一個商人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "79be1c91395f78669f9acf18b8b4bf3b6f21e20e7f8afb5e993093dc313cf1a6",
+      "seconds": 4.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.818,
+          "text": "他沒有好的口才，又不會傳講福音；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c51393345a225d9ff64c701911218a1e9e0ac0385e6ce4e9aad33ef21aa30ec2",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "但他的心裡火熱，想要服事神，帶身邊不信的人認識主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "e304ceaf9f693dcdda20c85a924d982e4493681504ff32c4ec46e461e66a4caf",
+      "seconds": 9.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.789,
+          "text": "他想：『雖然我不會講信息，為主作見證，但我可以盡我的本分，帶領人歸向主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e3acecf14cce34d8782c3636a201fa2bfb557776ef545501afa32a64a22e57d6",
+      "seconds": 10.443,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.443,
+          "text": "』因此，他決定在家中的餐桌多擺出兩個座位，每逢主日，便邀請兩個青年人來一起吃午餐。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "86a5ea2b3348acfee7cc43aa17faa211553cfcd0555ffcde8bd98ee1ad3b1d45",
+      "seconds": 24.924,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.924,
+          "text": "他這樣不間斷的作了三十多年，結識了許多青年人，那些人來到他的家中，也因著他的熱忱，而悔改相信主。他離世的時候，許多人來參加他的葬禮，其中有一百五十多人，是從前主日曾在他家中吃過飯，受他感動而悔改相信主的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "bd8cc592b3daecd9e94d6ec5e2480fab2673cdcd28e88653fbdeafbf3970c6cb",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "美國波士頓有一個基督徒，他是一個商人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "79be1c91395f78669f9acf18b8b4bf3b6f21e20e7f8afb5e993093dc313cf1a6",
+      "seconds": 4.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.818,
+          "text": "他沒有好的口才，又不會傳講福音；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c51393345a225d9ff64c701911218a1e9e0ac0385e6ce4e9aad33ef21aa30ec2",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "但他的心裡火熱，想要服事神，帶身邊不信的人認識主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "e304ceaf9f693dcdda20c85a924d982e4493681504ff32c4ec46e461e66a4caf",
+      "seconds": 9.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.789,
+          "text": "他想：『雖然我不會講信息，為主作見證，但我可以盡我的本分，帶領人歸向主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e3acecf14cce34d8782c3636a201fa2bfb557776ef545501afa32a64a22e57d6",
+      "seconds": 10.443,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.443,
+          "text": "』因此，他決定在家中的餐桌多擺出兩個座位，每逢主日，便邀請兩個青年人來一起吃午餐。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "86a5ea2b3348acfee7cc43aa17faa211553cfcd0555ffcde8bd98ee1ad3b1d45",
+      "seconds": 24.924,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.924,
+          "text": "他這樣不間斷的作了三十多年，結識了許多青年人，那些人來到他的家中，也因著他的熱忱，而悔改相信主。他離世的時候，許多人來參加他的葬禮，其中有一百五十多人，是從前主日曾在他家中吃過飯，受他感動而悔改相信主的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "bd8cc592b3daecd9e94d6ec5e2480fab2673cdcd28e88653fbdeafbf3970c6cb",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "美國波士頓有一個基督徒，他是一個商人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "79be1c91395f78669f9acf18b8b4bf3b6f21e20e7f8afb5e993093dc313cf1a6",
+      "seconds": 4.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.818,
+          "text": "他沒有好的口才，又不會傳講福音；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c51393345a225d9ff64c701911218a1e9e0ac0385e6ce4e9aad33ef21aa30ec2",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "但他的心裡火熱，想要服事神，帶身邊不信的人認識主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "e304ceaf9f693dcdda20c85a924d982e4493681504ff32c4ec46e461e66a4caf",
+      "seconds": 9.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.789,
+          "text": "他想：『雖然我不會講信息，為主作見證，但我可以盡我的本分，帶領人歸向主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e3acecf14cce34d8782c3636a201fa2bfb557776ef545501afa32a64a22e57d6",
+      "seconds": 10.443,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.443,
+          "text": "』因此，他決定在家中的餐桌多擺出兩個座位，每逢主日，便邀請兩個青年人來一起吃午餐。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "86a5ea2b3348acfee7cc43aa17faa211553cfcd0555ffcde8bd98ee1ad3b1d45",
+      "seconds": 24.924,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.924,
+          "text": "他這樣不間斷的作了三十多年，結識了許多青年人，那些人來到他的家中，也因著他的熱忱，而悔改相信主。他離世的時候，許多人來參加他的葬禮，其中有一百五十多人，是從前主日曾在他家中吃過飯，受他感動而悔改相信主的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "9a15c8d7902a35ff19e7345656c7ab2abad132d2254fdd004a285d6a8f5e7cb5",
+      "seconds": 9.64,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.64,
+          "text": "美國波士頓有一個基督徒，他是一個商人。他沒有好的口才，又不會傳講福音；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "33f976adb19b2ca17d2de1eac99dc00773df91d11e4f974878d91e647000bc3a",
+      "seconds": 16.813,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.813,
+          "text": "但他的心裡火熱，想要服事神，帶身邊不信的人認識主耶穌。他想：『雖然我不會講信息，為主作見證，但我可以盡我的本分，帶領人歸向主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "61b3c4eef6f7b4e3d22007f3d5ed413a3a8ac9a46640366f38099e8ba46e4f29",
+      "seconds": 34.91,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 34.91,
+          "text": "』因此，他決定在家中的餐桌多擺出兩個座位，每逢主日，便邀請兩個青年人來一起吃午餐。他這樣不間斷的作了三十多年，結識了許多青年人，那些人來到他的家中，也因著他的熱忱，而悔改相信主。他離世的時候，許多人來參加他的葬禮，其中有一百五十多人，是從前主日曾在他家中吃過飯，受他感動而悔改相信主的。"
+        }
+      ]
+    }
+  ]
+}

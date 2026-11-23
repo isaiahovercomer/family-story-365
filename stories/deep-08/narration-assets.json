@@ -1,0 +1,302 @@
+{
+  "slug": "deep-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "090eb70cd9d83ac07a6a4d1d27166fe9a7447fe3a6a9aa1526316adedea6b068",
+      "seconds": 13.319,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.319,
+          "text": "有一個鄉下人租了一間房子，屋裡沒有自來水。他看見鄰居的牆上裝了一個水龍頭，一扭開，水就嘩啦啦流出來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c57e6d1c60d436cf7f60dc52f549f306e24441eca2a202087fbc778bdac5d4e4",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "於是他也上街買了一個回來；在牆上挖一個洞，把水龍頭裝上後，拿大水盆來接水。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7b5d137fe4cdc776249dedfacd2cc09fd8a7c28c09ebd2c6ba2857dd378cfa2b",
+      "seconds": 10.18,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.18,
+          "text": "可是等了好久，不見一滴水流出來。他跑去問老闆，『為什麼賣給我的水龍頭是壞的？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f8e266637138e824e4f5caf7c03c9cd391a5e2d95e61a2ec4900e9372a391776",
+      "seconds": 13.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.049,
+          "text": "』老闆問他：『你裝在什麼地方？』『我照鄰居的樣子裝在牆上。』『牆上有自來水管嗎？』『我沒有看見水管。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d347c40304763efb0611e26588c9d4e00e5db445f2ee72f3a0f6d226e039c51b",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "』老闆哈哈大笑說，『沒有水管，即使有水龍頭，也滴不出水來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "1b118fc4fe5e1c2ccb3d779222e4cf4e411cb5087be913a06e507e11d97a8d3f",
+      "seconds": 16.131,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.131,
+          "text": "』這時他才明白，水龍頭必須裝在自來水管上，才能有水流出來。我們若不聯於神這生命活水的源頭，人生就會變得枯乾，也無法使人得到供應。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "090eb70cd9d83ac07a6a4d1d27166fe9a7447fe3a6a9aa1526316adedea6b068",
+      "seconds": 13.319,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.319,
+          "text": "有一個鄉下人租了一間房子，屋裡沒有自來水。他看見鄰居的牆上裝了一個水龍頭，一扭開，水就嘩啦啦流出來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c57e6d1c60d436cf7f60dc52f549f306e24441eca2a202087fbc778bdac5d4e4",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "於是他也上街買了一個回來；在牆上挖一個洞，把水龍頭裝上後，拿大水盆來接水。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7b5d137fe4cdc776249dedfacd2cc09fd8a7c28c09ebd2c6ba2857dd378cfa2b",
+      "seconds": 10.18,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.18,
+          "text": "可是等了好久，不見一滴水流出來。他跑去問老闆，『為什麼賣給我的水龍頭是壞的？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f8e266637138e824e4f5caf7c03c9cd391a5e2d95e61a2ec4900e9372a391776",
+      "seconds": 13.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.049,
+          "text": "』老闆問他：『你裝在什麼地方？』『我照鄰居的樣子裝在牆上。』『牆上有自來水管嗎？』『我沒有看見水管。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d347c40304763efb0611e26588c9d4e00e5db445f2ee72f3a0f6d226e039c51b",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "』老闆哈哈大笑說，『沒有水管，即使有水龍頭，也滴不出水來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "1b118fc4fe5e1c2ccb3d779222e4cf4e411cb5087be913a06e507e11d97a8d3f",
+      "seconds": 16.131,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.131,
+          "text": "』這時他才明白，水龍頭必須裝在自來水管上，才能有水流出來。我們若不聯於神這生命活水的源頭，人生就會變得枯乾，也無法使人得到供應。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "090eb70cd9d83ac07a6a4d1d27166fe9a7447fe3a6a9aa1526316adedea6b068",
+      "seconds": 13.319,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.319,
+          "text": "有一個鄉下人租了一間房子，屋裡沒有自來水。他看見鄰居的牆上裝了一個水龍頭，一扭開，水就嘩啦啦流出來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c57e6d1c60d436cf7f60dc52f549f306e24441eca2a202087fbc778bdac5d4e4",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "於是他也上街買了一個回來；在牆上挖一個洞，把水龍頭裝上後，拿大水盆來接水。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7b5d137fe4cdc776249dedfacd2cc09fd8a7c28c09ebd2c6ba2857dd378cfa2b",
+      "seconds": 10.18,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.18,
+          "text": "可是等了好久，不見一滴水流出來。他跑去問老闆，『為什麼賣給我的水龍頭是壞的？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f8e266637138e824e4f5caf7c03c9cd391a5e2d95e61a2ec4900e9372a391776",
+      "seconds": 13.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.049,
+          "text": "』老闆問他：『你裝在什麼地方？』『我照鄰居的樣子裝在牆上。』『牆上有自來水管嗎？』『我沒有看見水管。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d347c40304763efb0611e26588c9d4e00e5db445f2ee72f3a0f6d226e039c51b",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "』老闆哈哈大笑說，『沒有水管，即使有水龍頭，也滴不出水來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "1b118fc4fe5e1c2ccb3d779222e4cf4e411cb5087be913a06e507e11d97a8d3f",
+      "seconds": 16.131,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.131,
+          "text": "』這時他才明白，水龍頭必須裝在自來水管上，才能有水流出來。我們若不聯於神這生命活水的源頭，人生就會變得枯乾，也無法使人得到供應。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "6e583cf19b9678fb97a28e023a5d59c6e22f237b658423c246e4625cacc370f6",
+      "seconds": 22.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.523,
+          "text": "有一個鄉下人租了一間房子，屋裡沒有自來水。他看見鄰居的牆上裝了一個水龍頭，一扭開，水就嘩啦啦流出來。於是他也上街買了一個回來；在牆上挖一個洞，把水龍頭裝上後，拿大水盆來接水。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "fb858e6b3483ef366f892f4c2efd968a304e1cfd22830c51d1743f4b4e4ffd3f",
+      "seconds": 22.097,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.097,
+          "text": "可是等了好久，不見一滴水流出來。他跑去問老闆，『為什麼賣給我的水龍頭是壞的？』老闆問他：『你裝在什麼地方？』『我照鄰居的樣子裝在牆上。』『牆上有自來水管嗎？』『我沒有看見水管。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "8f50e9cf7b6251ae6a90a8d99859e7c68593cd5b19000ff486c0f56c79aeed6d",
+      "seconds": 22.708,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.708,
+          "text": "』老闆哈哈大笑說，『沒有水管，即使有水龍頭，也滴不出水來。』這時他才明白，水龍頭必須裝在自來水管上，才能有水流出來。我們若不聯於神這生命活水的源頭，人生就會變得枯乾，也無法使人得到供應。"
+        }
+      ]
+    }
+  ]
+}

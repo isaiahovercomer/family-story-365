@@ -1,0 +1,302 @@
+{
+  "slug": "right-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "143a6ea9b4af88432eded4a46d21c638493ccccce1fc60e245417f110484ae0a",
+      "seconds": 11.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.65,
+          "text": "有一天，主耶穌在殿裡教訓百姓，傳福音的時候，耶穌抬頭觀看，見財主把他們豐富的禮物投在庫裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4eb54fcb6546513491f58f8cfb89fff9191e5bf77d5db0c80890bf667fa24cb1",
+      "seconds": 11.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.238,
+          "text": "又見一個赤貧的寡婦，只投了兩個小錢，就說，我實在告訴你們，這窮寡婦所投的，比眾人更多；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "9b33b274630acce88d969d6e20a80b29e4bf2a0f226eef3e178e225f17884642",
+      "seconds": 11.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.65,
+          "text": "因為他們都是從自己的富餘中，把一些投在禮物中，但這寡婦是從自己的缺乏中，把她一切養生的都投上了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "cfe82be5881aa00d389045954aecf6dce3a7ed1ae477daf67e53e009f2a3976c",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "雖然窮寡婦擺上的，相較財主豐富的禮物來說，相差太遠，好像沒什麼價值。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "538809b8f9e3d7c05d0534549cf05fd842ef04c91b8d60fab2706c6d6f22e2a1",
+      "seconds": 4.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.107,
+          "text": "但主耶穌看重的是人的內心。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c2bc5d83a4930cc4438c5439e53f9b3fb935fb2d19c54068aeea519ae30216f6",
+      "seconds": 7.545,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.545,
+          "text": "當窮寡婦將養生的都投上的時候，她的全心已經被主耶穌得著了！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "143a6ea9b4af88432eded4a46d21c638493ccccce1fc60e245417f110484ae0a",
+      "seconds": 11.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.65,
+          "text": "有一天，主耶穌在殿裡教訓百姓，傳福音的時候，耶穌抬頭觀看，見財主把他們豐富的禮物投在庫裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4eb54fcb6546513491f58f8cfb89fff9191e5bf77d5db0c80890bf667fa24cb1",
+      "seconds": 11.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.238,
+          "text": "又見一個赤貧的寡婦，只投了兩個小錢，就說，我實在告訴你們，這窮寡婦所投的，比眾人更多；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "9b33b274630acce88d969d6e20a80b29e4bf2a0f226eef3e178e225f17884642",
+      "seconds": 11.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.65,
+          "text": "因為他們都是從自己的富餘中，把一些投在禮物中，但這寡婦是從自己的缺乏中，把她一切養生的都投上了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "cfe82be5881aa00d389045954aecf6dce3a7ed1ae477daf67e53e009f2a3976c",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "雖然窮寡婦擺上的，相較財主豐富的禮物來說，相差太遠，好像沒什麼價值。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "538809b8f9e3d7c05d0534549cf05fd842ef04c91b8d60fab2706c6d6f22e2a1",
+      "seconds": 4.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.107,
+          "text": "但主耶穌看重的是人的內心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c2bc5d83a4930cc4438c5439e53f9b3fb935fb2d19c54068aeea519ae30216f6",
+      "seconds": 7.545,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.545,
+          "text": "當窮寡婦將養生的都投上的時候，她的全心已經被主耶穌得著了！"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "143a6ea9b4af88432eded4a46d21c638493ccccce1fc60e245417f110484ae0a",
+      "seconds": 11.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.65,
+          "text": "有一天，主耶穌在殿裡教訓百姓，傳福音的時候，耶穌抬頭觀看，見財主把他們豐富的禮物投在庫裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4eb54fcb6546513491f58f8cfb89fff9191e5bf77d5db0c80890bf667fa24cb1",
+      "seconds": 11.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.238,
+          "text": "又見一個赤貧的寡婦，只投了兩個小錢，就說，我實在告訴你們，這窮寡婦所投的，比眾人更多；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "9b33b274630acce88d969d6e20a80b29e4bf2a0f226eef3e178e225f17884642",
+      "seconds": 11.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.65,
+          "text": "因為他們都是從自己的富餘中，把一些投在禮物中，但這寡婦是從自己的缺乏中，把她一切養生的都投上了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "cfe82be5881aa00d389045954aecf6dce3a7ed1ae477daf67e53e009f2a3976c",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "雖然窮寡婦擺上的，相較財主豐富的禮物來說，相差太遠，好像沒什麼價值。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "538809b8f9e3d7c05d0534549cf05fd842ef04c91b8d60fab2706c6d6f22e2a1",
+      "seconds": 4.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.107,
+          "text": "但主耶穌看重的是人的內心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c2bc5d83a4930cc4438c5439e53f9b3fb935fb2d19c54068aeea519ae30216f6",
+      "seconds": 7.545,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.545,
+          "text": "當窮寡婦將養生的都投上的時候，她的全心已經被主耶穌得著了！"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5dafdb5709283e64ba81794f5a9d54e90a2422048d32178e06e1dc17602e6e88",
+      "seconds": 22.381,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.381,
+          "text": "有一天，主耶穌在殿裡教訓百姓，傳福音的時候，耶穌抬頭觀看，見財主把他們豐富的禮物投在庫裡。又見一個赤貧的寡婦，只投了兩個小錢，就說，我實在告訴你們，這窮寡婦所投的，比眾人更多；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "7197a0f435da91037e42e417f2283146fe837c59459a9e0af196ecd31ff94055",
+      "seconds": 20.435,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.435,
+          "text": "因為他們都是從自己的富餘中，把一些投在禮物中，但這寡婦是從自己的缺乏中，把她一切養生的都投上了。雖然窮寡婦擺上的，相較財主豐富的禮物來說，相差太遠，好像沒什麼價值。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ea3b2d23aeef30a2755292fa654a7f4cef8b2d210e8de6e90b266380a314ba63",
+      "seconds": 11.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.145,
+          "text": "但主耶穌看重的是人的內心。當窮寡婦將養生的都投上的時候，她的全心已經被主耶穌得著了！"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "affectionate-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "313ea7a68f6ed894772bfcc327884667c885e965714b4027052ba87af7f62138",
+      "seconds": 5.059,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.059,
+          "text": "美國總統林肯童年時期接受愛的教育。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "6043d1e1c70a9f436871103956c81deaa0cf6a7e3edb33d0e938d9a72c01e056",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "他的母親臨終的時候，將手按在他頭上，囑咐林肯要一生愛人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "9786bcddb67fb554f2d85a17c02370eb248092637edb4d0e97f23ad6efe90bfa",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "林肯聽從母親的吩咐，不計算人的惡，寬待他的仇人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a599a578a623e7118079d169e290d3aa8e0916052f2f86487cf8411269b3aa29",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "當他的隨從問他為什麼不把仇敵消滅時，他答說，『我善待仇人，化敵為友，不是就沒有仇敵了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e3fe587f7c992109afe704cc2a7b82246b90150a2e4b3fa90dda36eb955f312c",
+      "seconds": 7.374,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.374,
+          "text": "』林肯常說，『我絕不作傷天害理的事，絕不用卑劣奸惡的手段。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ddb342cdae7dd0c32b33c1b4c01bf2ab2b720723ee7c90be6c0d2dce8183fff6",
+      "seconds": 23.674,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.674,
+          "text": "凡立志成大事的人，絕對不可以有意氣之爭，絕對不可以稍存私憤，絕對不可以與人爭鬥，釀成仇恨的惡果。』林肯所以能這樣處世，成為廢除奴隸制度歷史上重要里程碑的偉大人物，是因為他所信的神是公義的神，又是愛的神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "313ea7a68f6ed894772bfcc327884667c885e965714b4027052ba87af7f62138",
+      "seconds": 5.059,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.059,
+          "text": "美國總統林肯童年時期接受愛的教育。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "6043d1e1c70a9f436871103956c81deaa0cf6a7e3edb33d0e938d9a72c01e056",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "他的母親臨終的時候，將手按在他頭上，囑咐林肯要一生愛人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "9786bcddb67fb554f2d85a17c02370eb248092637edb4d0e97f23ad6efe90bfa",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "林肯聽從母親的吩咐，不計算人的惡，寬待他的仇人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a599a578a623e7118079d169e290d3aa8e0916052f2f86487cf8411269b3aa29",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "當他的隨從問他為什麼不把仇敵消滅時，他答說，『我善待仇人，化敵為友，不是就沒有仇敵了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e3fe587f7c992109afe704cc2a7b82246b90150a2e4b3fa90dda36eb955f312c",
+      "seconds": 7.374,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.374,
+          "text": "』林肯常說，『我絕不作傷天害理的事，絕不用卑劣奸惡的手段。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ddb342cdae7dd0c32b33c1b4c01bf2ab2b720723ee7c90be6c0d2dce8183fff6",
+      "seconds": 23.674,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.674,
+          "text": "凡立志成大事的人，絕對不可以有意氣之爭，絕對不可以稍存私憤，絕對不可以與人爭鬥，釀成仇恨的惡果。』林肯所以能這樣處世，成為廢除奴隸制度歷史上重要里程碑的偉大人物，是因為他所信的神是公義的神，又是愛的神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "313ea7a68f6ed894772bfcc327884667c885e965714b4027052ba87af7f62138",
+      "seconds": 5.059,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.059,
+          "text": "美國總統林肯童年時期接受愛的教育。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "6043d1e1c70a9f436871103956c81deaa0cf6a7e3edb33d0e938d9a72c01e056",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "他的母親臨終的時候，將手按在他頭上，囑咐林肯要一生愛人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "9786bcddb67fb554f2d85a17c02370eb248092637edb4d0e97f23ad6efe90bfa",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "林肯聽從母親的吩咐，不計算人的惡，寬待他的仇人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a599a578a623e7118079d169e290d3aa8e0916052f2f86487cf8411269b3aa29",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "當他的隨從問他為什麼不把仇敵消滅時，他答說，『我善待仇人，化敵為友，不是就沒有仇敵了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e3fe587f7c992109afe704cc2a7b82246b90150a2e4b3fa90dda36eb955f312c",
+      "seconds": 7.374,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.374,
+          "text": "』林肯常說，『我絕不作傷天害理的事，絕不用卑劣奸惡的手段。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ddb342cdae7dd0c32b33c1b4c01bf2ab2b720723ee7c90be6c0d2dce8183fff6",
+      "seconds": 23.674,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.674,
+          "text": "凡立志成大事的人，絕對不可以有意氣之爭，絕對不可以稍存私憤，絕對不可以與人爭鬥，釀成仇恨的惡果。』林肯所以能這樣處世，成為廢除奴隸制度歷史上重要里程碑的偉大人物，是因為他所信的神是公義的神，又是愛的神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ee75021075f08d1c25430c8c1bf9a91979dffa09c111b7b08db3de95c2c6ddc5",
+      "seconds": 12.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.282,
+          "text": "美國總統林肯童年時期接受愛的教育。他的母親臨終的時候，將手按在他頭上，囑咐林肯要一生愛人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "7db6517d682ccaa4f988c92ed97ca5ac4cedb0c9d6d321a103544aa0543e97ce",
+      "seconds": 17.324,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.324,
+          "text": "林肯聽從母親的吩咐，不計算人的惡，寬待他的仇人。當他的隨從問他為什麼不把仇敵消滅時，他答說，『我善待仇人，化敵為友，不是就沒有仇敵了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4e7255a9c99b26f29104dd743fe077addef314491a00f889be18e5c4a477c666",
+      "seconds": 29.782,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.782,
+          "text": "』林肯常說，『我絕不作傷天害理的事，絕不用卑劣奸惡的手段。凡立志成大事的人，絕對不可以有意氣之爭，絕對不可以稍存私憤，絕對不可以與人爭鬥，釀成仇恨的惡果。』林肯所以能這樣處世，成為廢除奴隸制度歷史上重要里程碑的偉大人物，是因為他所信的神是公義的神，又是愛的神。"
+        }
+      ]
+    }
+  ]
+}

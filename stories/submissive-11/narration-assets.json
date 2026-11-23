@@ -1,0 +1,302 @@
+{
+  "slug": "submissive-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "f363e5bd8a869489806c51e985cd8a3a895a633032bcf5a1907a2cbc07400275",
+      "seconds": 3.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.198,
+          "text": "有一位姊妹去買布。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c887594949c28872105a5ea162c734bbcc1c7828d10c48ee70aa3d0dc4c082e6",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "布店裡有一塊毛布，她想要買下來，但是主在她裡面卻說不要買，並且要她把錢送到一個地方，幫助主的工作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b32c79e35edbff41c9489cfb7df656083905589ed5222b41da338cd3cd430b9b",
+      "seconds": 10.876,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.876,
+          "text": "她自己算來算去，還是買了那塊布。但回去後，她心裡一直不平安，足足有三天之久。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "94d937d9bd1167a8c1a24915d0cbcba7138bafdd466deb8950320040130f6ff5",
+      "seconds": 7.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.63,
+          "text": "她把這件事告訴一位弟兄，說，『我買了一塊布，結果買了一個罪。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "c63853342781f9e7d17f8c06d5c75bc69d5f8638a5664e45932bbc42affeac61",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "』那位弟兄剛好要這布，就請她轉售給他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "020d528588521fd87d6cdbdc89176e991b60224e54758776225a113a848ab84c",
+      "seconds": 18.915,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.915,
+          "text": "這位姊妹就順從裡面的感覺，把賣了布的錢，送出去為著主的工作。當她把布送出去後，好像把罪送走了一樣，她的心間充滿了平安與喜樂；這是她順從神所帶來的結果。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "f363e5bd8a869489806c51e985cd8a3a895a633032bcf5a1907a2cbc07400275",
+      "seconds": 3.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.198,
+          "text": "有一位姊妹去買布。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c887594949c28872105a5ea162c734bbcc1c7828d10c48ee70aa3d0dc4c082e6",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "布店裡有一塊毛布，她想要買下來，但是主在她裡面卻說不要買，並且要她把錢送到一個地方，幫助主的工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b32c79e35edbff41c9489cfb7df656083905589ed5222b41da338cd3cd430b9b",
+      "seconds": 10.876,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.876,
+          "text": "她自己算來算去，還是買了那塊布。但回去後，她心裡一直不平安，足足有三天之久。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "94d937d9bd1167a8c1a24915d0cbcba7138bafdd466deb8950320040130f6ff5",
+      "seconds": 7.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.63,
+          "text": "她把這件事告訴一位弟兄，說，『我買了一塊布，結果買了一個罪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "c63853342781f9e7d17f8c06d5c75bc69d5f8638a5664e45932bbc42affeac61",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "』那位弟兄剛好要這布，就請她轉售給他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "020d528588521fd87d6cdbdc89176e991b60224e54758776225a113a848ab84c",
+      "seconds": 18.915,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.915,
+          "text": "這位姊妹就順從裡面的感覺，把賣了布的錢，送出去為著主的工作。當她把布送出去後，好像把罪送走了一樣，她的心間充滿了平安與喜樂；這是她順從神所帶來的結果。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "f363e5bd8a869489806c51e985cd8a3a895a633032bcf5a1907a2cbc07400275",
+      "seconds": 3.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.198,
+          "text": "有一位姊妹去買布。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c887594949c28872105a5ea162c734bbcc1c7828d10c48ee70aa3d0dc4c082e6",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "布店裡有一塊毛布，她想要買下來，但是主在她裡面卻說不要買，並且要她把錢送到一個地方，幫助主的工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b32c79e35edbff41c9489cfb7df656083905589ed5222b41da338cd3cd430b9b",
+      "seconds": 10.876,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.876,
+          "text": "她自己算來算去，還是買了那塊布。但回去後，她心裡一直不平安，足足有三天之久。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "94d937d9bd1167a8c1a24915d0cbcba7138bafdd466deb8950320040130f6ff5",
+      "seconds": 7.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.63,
+          "text": "她把這件事告訴一位弟兄，說，『我買了一塊布，結果買了一個罪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "c63853342781f9e7d17f8c06d5c75bc69d5f8638a5664e45932bbc42affeac61",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "』那位弟兄剛好要這布，就請她轉售給他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "020d528588521fd87d6cdbdc89176e991b60224e54758776225a113a848ab84c",
+      "seconds": 18.915,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.915,
+          "text": "這位姊妹就順從裡面的感覺，把賣了布的錢，送出去為著主的工作。當她把布送出去後，好像把罪送走了一樣，她的心間充滿了平安與喜樂；這是她順從神所帶來的結果。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "cd6d8ffcdadbe8e2d8da9245261394b9a013c0f15cedfa4f45d1a0e131c474e9",
+      "seconds": 14.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.668,
+          "text": "有一位姊妹去買布。布店裡有一塊毛布，她想要買下來，但是主在她裡面卻說不要買，並且要她把錢送到一個地方，幫助主的工作。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "aff576469a3aa0ad9d284df1157812409cb6a29f6aa172f7052422e4707d2650",
+      "seconds": 18.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.049,
+          "text": "她自己算來算去，還是買了那塊布。但回去後，她心裡一直不平安，足足有三天之久。她把這件事告訴一位弟兄，說，『我買了一塊布，結果買了一個罪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2c85255439f70f5e1711b53e854f4ff28f05596da7ba9d0b51415bf9953798b9",
+      "seconds": 23.745,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.745,
+          "text": "』那位弟兄剛好要這布，就請她轉售給他。這位姊妹就順從裡面的感覺，把賣了布的錢，送出去為著主的工作。當她把布送出去後，好像把罪送走了一樣，她的心間充滿了平安與喜樂；這是她順從神所帶來的結果。"
+        }
+      ]
+    }
+  ]
+}

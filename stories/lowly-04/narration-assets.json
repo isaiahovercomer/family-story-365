@@ -1,0 +1,302 @@
+{
+  "slug": "lowly-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "373456f895c69da139bd7b340e8b79c23fb79a5b1ac2f090e0bc0002d37d1245",
+      "seconds": 6.991,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.991,
+          "text": "在保羅年幼的時候，總是喜歡跟隨祖父進入森林採草莓。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "bdd0afeebe0e5b1981c87a21da5ab51b7e2cf55c5d8ed3fe348e6cf64d77f808",
+      "seconds": 11.515,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.515,
+          "text": "有一次，他們到了有草莓的地方，各自分頭去摘。半小時後，他們會合在一起，看看誰摘得多。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a294da2f2826e87a553f88ee114747b08d1dac171c3ec1412b798f4c8e2c315a",
+      "seconds": 6.409,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.409,
+          "text": "結果，保羅的草莓又小又少，而且都還沒有成熟。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "da1d4fcd6b1e2a0aaa9c3e35d17772e1914c1e56c915d15cafdd5d293a5a369e",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "但是，祖父所採的草莓卻滿滿一桶，又大又熟，顏色深紅，讓人迫不及待想吃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3cd2dbc99bc685663c5ea9ce889ff144e60bf2c06b73f27f34322a8fe76426e4",
+      "seconds": 6.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.48,
+          "text": "保羅驚奇的問：『祖父，你在哪裡摘到這麼好的草莓呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "a36d0b06a249b453ae4a13754d7447e39277918186bf430ed03e9aa6d00f021c",
+      "seconds": 21.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.117,
+          "text": "』祖父答道：『孩子，不是在哪裡找的問題，而是怎麼找的問題。要找到最好的草莓，你必須彎腰，下到更低的地方，往上看！』我們如果想要得到屬天的祝福，也必須謙卑自己，仰望寶座上的神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "373456f895c69da139bd7b340e8b79c23fb79a5b1ac2f090e0bc0002d37d1245",
+      "seconds": 6.991,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.991,
+          "text": "在保羅年幼的時候，總是喜歡跟隨祖父進入森林採草莓。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "bdd0afeebe0e5b1981c87a21da5ab51b7e2cf55c5d8ed3fe348e6cf64d77f808",
+      "seconds": 11.515,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.515,
+          "text": "有一次，他們到了有草莓的地方，各自分頭去摘。半小時後，他們會合在一起，看看誰摘得多。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a294da2f2826e87a553f88ee114747b08d1dac171c3ec1412b798f4c8e2c315a",
+      "seconds": 6.409,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.409,
+          "text": "結果，保羅的草莓又小又少，而且都還沒有成熟。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "da1d4fcd6b1e2a0aaa9c3e35d17772e1914c1e56c915d15cafdd5d293a5a369e",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "但是，祖父所採的草莓卻滿滿一桶，又大又熟，顏色深紅，讓人迫不及待想吃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3cd2dbc99bc685663c5ea9ce889ff144e60bf2c06b73f27f34322a8fe76426e4",
+      "seconds": 6.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.48,
+          "text": "保羅驚奇的問：『祖父，你在哪裡摘到這麼好的草莓呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "a36d0b06a249b453ae4a13754d7447e39277918186bf430ed03e9aa6d00f021c",
+      "seconds": 21.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.117,
+          "text": "』祖父答道：『孩子，不是在哪裡找的問題，而是怎麼找的問題。要找到最好的草莓，你必須彎腰，下到更低的地方，往上看！』我們如果想要得到屬天的祝福，也必須謙卑自己，仰望寶座上的神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "373456f895c69da139bd7b340e8b79c23fb79a5b1ac2f090e0bc0002d37d1245",
+      "seconds": 6.991,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.991,
+          "text": "在保羅年幼的時候，總是喜歡跟隨祖父進入森林採草莓。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "bdd0afeebe0e5b1981c87a21da5ab51b7e2cf55c5d8ed3fe348e6cf64d77f808",
+      "seconds": 11.515,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.515,
+          "text": "有一次，他們到了有草莓的地方，各自分頭去摘。半小時後，他們會合在一起，看看誰摘得多。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a294da2f2826e87a553f88ee114747b08d1dac171c3ec1412b798f4c8e2c315a",
+      "seconds": 6.409,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.409,
+          "text": "結果，保羅的草莓又小又少，而且都還沒有成熟。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "da1d4fcd6b1e2a0aaa9c3e35d17772e1914c1e56c915d15cafdd5d293a5a369e",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "但是，祖父所採的草莓卻滿滿一桶，又大又熟，顏色深紅，讓人迫不及待想吃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3cd2dbc99bc685663c5ea9ce889ff144e60bf2c06b73f27f34322a8fe76426e4",
+      "seconds": 6.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.48,
+          "text": "保羅驚奇的問：『祖父，你在哪裡摘到這麼好的草莓呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "a36d0b06a249b453ae4a13754d7447e39277918186bf430ed03e9aa6d00f021c",
+      "seconds": 21.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.117,
+          "text": "』祖父答道：『孩子，不是在哪裡找的問題，而是怎麼找的問題。要找到最好的草莓，你必須彎腰，下到更低的地方，往上看！』我們如果想要得到屬天的祝福，也必須謙卑自己，仰望寶座上的神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "b3a73e13a694ac0bb399d3f85aef39a77133b3a9b25bd2494841cb2f3f846b9c",
+      "seconds": 18.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.049,
+          "text": "在保羅年幼的時候，總是喜歡跟隨祖父進入森林採草莓。有一次，他們到了有草莓的地方，各自分頭去摘。半小時後，他們會合在一起，看看誰摘得多。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "8d2a1a27bd528ef51bcba6c67a0e0ec52d27d3ccfc3869291c57992c08110b3a",
+      "seconds": 15.719,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.719,
+          "text": "結果，保羅的草莓又小又少，而且都還沒有成熟。但是，祖父所採的草莓卻滿滿一桶，又大又熟，顏色深紅，讓人迫不及待想吃。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "333e16848fc6c79442fc29c857e84ce669f51a61a8dc3e2b7b921b10523f803d",
+      "seconds": 26.316,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.316,
+          "text": "保羅驚奇的問：『祖父，你在哪裡摘到這麼好的草莓呢？』祖父答道：『孩子，不是在哪裡找的問題，而是怎麼找的問題。要找到最好的草莓，你必須彎腰，下到更低的地方，往上看！』我們如果想要得到屬天的祝福，也必須謙卑自己，仰望寶座上的神。"
+        }
+      ]
+    }
+  ]
+}

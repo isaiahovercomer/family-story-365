@@ -1,0 +1,302 @@
+{
+  "slug": "right-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "8aa42b722571d46f4dc44ab50847d87588134ad9454eca6455ced8200437cd36",
+      "seconds": 9.846,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.846,
+          "text": "一位弟兄感冒了，一位年長的姊妹寫信問他說，『弟兄，你這次感冒，學到什麼功課？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a8aa4df6ae87b2b75b5b2a868d61c15d4e9ab41c68e8c89ff668462528ab716b",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "』他想，若是患了傷寒，問我從神學到什麼功課，還有可說的；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "910c838e923750999676c6754e63c3004b5219df029b35f565ac2d8c5f1ddca9",
+      "seconds": 5.897,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.897,
+          "text": "難道小小的感冒，也要問我有沒有從神學到功課？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "743ba6d387269d622eeb23242e543197e528cf67a8167f48b8b87a2aef234f12",
+      "seconds": 14.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.789,
+          "text": "話雖然這麼說，但他後來果然得了幫助，回信給那年長的姊妹說，『我本來不在意感冒這件事，因為你這一問，我倒想起我在神面前的虧欠。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6b61eb5cc6227902fd3dc069a6eccc020123ac18170fd038abf892ea01b9c2b0",
+      "seconds": 4.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.548,
+          "text": "那件事我已經在神面前對付過了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "53407639922f67d489347933ad37efd33cb3848bb014db40c176fad6ef190807",
+      "seconds": 13.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.113,
+          "text": "』神的管教和鞭打，都是經過神的調度而量給我們的，我們總得服在神的手下，也要為自己的腳把路徑修直，結出平安的義果。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "8aa42b722571d46f4dc44ab50847d87588134ad9454eca6455ced8200437cd36",
+      "seconds": 9.846,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.846,
+          "text": "一位弟兄感冒了，一位年長的姊妹寫信問他說，『弟兄，你這次感冒，學到什麼功課？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a8aa4df6ae87b2b75b5b2a868d61c15d4e9ab41c68e8c89ff668462528ab716b",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "』他想，若是患了傷寒，問我從神學到什麼功課，還有可說的；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "910c838e923750999676c6754e63c3004b5219df029b35f565ac2d8c5f1ddca9",
+      "seconds": 5.897,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.897,
+          "text": "難道小小的感冒，也要問我有沒有從神學到功課？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "743ba6d387269d622eeb23242e543197e528cf67a8167f48b8b87a2aef234f12",
+      "seconds": 14.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.789,
+          "text": "話雖然這麼說，但他後來果然得了幫助，回信給那年長的姊妹說，『我本來不在意感冒這件事，因為你這一問，我倒想起我在神面前的虧欠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6b61eb5cc6227902fd3dc069a6eccc020123ac18170fd038abf892ea01b9c2b0",
+      "seconds": 4.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.548,
+          "text": "那件事我已經在神面前對付過了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "53407639922f67d489347933ad37efd33cb3848bb014db40c176fad6ef190807",
+      "seconds": 13.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.113,
+          "text": "』神的管教和鞭打，都是經過神的調度而量給我們的，我們總得服在神的手下，也要為自己的腳把路徑修直，結出平安的義果。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "8aa42b722571d46f4dc44ab50847d87588134ad9454eca6455ced8200437cd36",
+      "seconds": 9.846,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.846,
+          "text": "一位弟兄感冒了，一位年長的姊妹寫信問他說，『弟兄，你這次感冒，學到什麼功課？"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a8aa4df6ae87b2b75b5b2a868d61c15d4e9ab41c68e8c89ff668462528ab716b",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "』他想，若是患了傷寒，問我從神學到什麼功課，還有可說的；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "910c838e923750999676c6754e63c3004b5219df029b35f565ac2d8c5f1ddca9",
+      "seconds": 5.897,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.897,
+          "text": "難道小小的感冒，也要問我有沒有從神學到功課？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "743ba6d387269d622eeb23242e543197e528cf67a8167f48b8b87a2aef234f12",
+      "seconds": 14.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.789,
+          "text": "話雖然這麼說，但他後來果然得了幫助，回信給那年長的姊妹說，『我本來不在意感冒這件事，因為你這一問，我倒想起我在神面前的虧欠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6b61eb5cc6227902fd3dc069a6eccc020123ac18170fd038abf892ea01b9c2b0",
+      "seconds": 4.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.548,
+          "text": "那件事我已經在神面前對付過了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "53407639922f67d489347933ad37efd33cb3848bb014db40c176fad6ef190807",
+      "seconds": 13.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.113,
+          "text": "』神的管教和鞭打，都是經過神的調度而量給我們的，我們總得服在神的手下，也要為自己的腳把路徑修直，結出平安的義果。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "743f4a191264db257bc15658bee76258069c9c972f1ac94d8178d3a7a0b37e02",
+      "seconds": 16.366,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.366,
+          "text": "一位弟兄感冒了，一位年長的姊妹寫信問他說，『弟兄，你這次感冒，學到什麼功課？』他想，若是患了傷寒，問我從神學到什麼功課，還有可說的；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f1888136e3bfa40a6cd23b470cc441fb75fab9e8d14aa273ec0a9e4403d049c1",
+      "seconds": 20.18,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.18,
+          "text": "難道小小的感冒，也要問我有沒有從神學到功課？話雖然這麼說，但他後來果然得了幫助，回信給那年長的姊妹說，『我本來不在意感冒這件事，因為你這一問，我倒想起我在神面前的虧欠。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "f97ad1e33cbf1a8356a8bab1f51f487371ffd45904aa59dbfa5c5c6901ca6236",
+      "seconds": 17.154,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.154,
+          "text": "那件事我已經在神面前對付過了。』神的管教和鞭打，都是經過神的調度而量給我們的，我們總得服在神的手下，也要為自己的腳把路徑修直，結出平安的義果。"
+        }
+      ]
+    }
+  ]
+}

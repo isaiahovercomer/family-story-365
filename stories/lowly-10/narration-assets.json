@@ -1,0 +1,302 @@
+{
+  "slug": "lowly-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "65e4c700eb67bef63cb083b51c68acc4ebc96ab90794d4f19114a1474c7d054b",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "有天森林中所有的鳥類聚在一起，大家決定誰能飛得最高，誰就當選鳥王。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "daa58110971a6a89bae4cb0fe9c9b9d71b9e3e66202e6c171f4f1341bb897fcd",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "每隻鳥都很興奮，認為自己的機會到了，只有棕頭雁不聲不響，低空飛過河岸，棲息在河邊，大家都不由得看不起牠。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f3647b1de81537e21331fa7596ec587da0d900e87935f2756efccd436aac4ccb",
+      "seconds": 6.636,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.636,
+          "text": "比賽一開始，每隻鳥都飛得極快，比賽誰能最先飛高。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "1368a74834a231ecd8126346493a1051b411d43373bbb521bbfff371c3a0f64a",
+      "seconds": 9.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.747,
+          "text": "然而後來牠們發現，越往高飛，空氣越稀薄，牠們體力用盡了，只得一隻隻折返。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "c45a3d281ee4416ac53cfbd230ac1964fe9ed583fd08766562f840a555d8c6cd",
+      "seconds": 9.605,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.605,
+          "text": "這時只剩老鷹獨自在空中翱翔，牠正想宣佈自己勝利時，棕頭雁急速的超越了牠。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "5e994f8af675047597523b1804c3fb0f82387d7a116a1951ffa70dae4e8c0cd2",
+      "seconds": 16.288,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.288,
+          "text": "原來，棕頭雁不像其他鳥兒，一開始就迫不及待的高飛，而是儲備好能量後，再震動翅膀，就可以迅速升高。於是大家公認由棕頭雁作牠們的王。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "65e4c700eb67bef63cb083b51c68acc4ebc96ab90794d4f19114a1474c7d054b",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "有天森林中所有的鳥類聚在一起，大家決定誰能飛得最高，誰就當選鳥王。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "daa58110971a6a89bae4cb0fe9c9b9d71b9e3e66202e6c171f4f1341bb897fcd",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "每隻鳥都很興奮，認為自己的機會到了，只有棕頭雁不聲不響，低空飛過河岸，棲息在河邊，大家都不由得看不起牠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f3647b1de81537e21331fa7596ec587da0d900e87935f2756efccd436aac4ccb",
+      "seconds": 6.636,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.636,
+          "text": "比賽一開始，每隻鳥都飛得極快，比賽誰能最先飛高。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "1368a74834a231ecd8126346493a1051b411d43373bbb521bbfff371c3a0f64a",
+      "seconds": 9.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.747,
+          "text": "然而後來牠們發現，越往高飛，空氣越稀薄，牠們體力用盡了，只得一隻隻折返。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "c45a3d281ee4416ac53cfbd230ac1964fe9ed583fd08766562f840a555d8c6cd",
+      "seconds": 9.605,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.605,
+          "text": "這時只剩老鷹獨自在空中翱翔，牠正想宣佈自己勝利時，棕頭雁急速的超越了牠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "5e994f8af675047597523b1804c3fb0f82387d7a116a1951ffa70dae4e8c0cd2",
+      "seconds": 16.288,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.288,
+          "text": "原來，棕頭雁不像其他鳥兒，一開始就迫不及待的高飛，而是儲備好能量後，再震動翅膀，就可以迅速升高。於是大家公認由棕頭雁作牠們的王。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "65e4c700eb67bef63cb083b51c68acc4ebc96ab90794d4f19114a1474c7d054b",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "有天森林中所有的鳥類聚在一起，大家決定誰能飛得最高，誰就當選鳥王。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "daa58110971a6a89bae4cb0fe9c9b9d71b9e3e66202e6c171f4f1341bb897fcd",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "每隻鳥都很興奮，認為自己的機會到了，只有棕頭雁不聲不響，低空飛過河岸，棲息在河邊，大家都不由得看不起牠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f3647b1de81537e21331fa7596ec587da0d900e87935f2756efccd436aac4ccb",
+      "seconds": 6.636,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.636,
+          "text": "比賽一開始，每隻鳥都飛得極快，比賽誰能最先飛高。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "1368a74834a231ecd8126346493a1051b411d43373bbb521bbfff371c3a0f64a",
+      "seconds": 9.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.747,
+          "text": "然而後來牠們發現，越往高飛，空氣越稀薄，牠們體力用盡了，只得一隻隻折返。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "c45a3d281ee4416ac53cfbd230ac1964fe9ed583fd08766562f840a555d8c6cd",
+      "seconds": 9.605,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.605,
+          "text": "這時只剩老鷹獨自在空中翱翔，牠正想宣佈自己勝利時，棕頭雁急速的超越了牠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "5e994f8af675047597523b1804c3fb0f82387d7a116a1951ffa70dae4e8c0cd2",
+      "seconds": 16.288,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.288,
+          "text": "原來，棕頭雁不像其他鳥兒，一開始就迫不及待的高飛，而是儲備好能量後，再震動翅膀，就可以迅速升高。於是大家公認由棕頭雁作牠們的王。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "734515b9d28613453823414f7ca98e73a6b47a0c0ded62c1033a9d09821f9148",
+      "seconds": 20.833,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.833,
+          "text": "有天森林中所有的鳥類聚在一起，大家決定誰能飛得最高，誰就當選鳥王。每隻鳥都很興奮，認為自己的機會到了，只有棕頭雁不聲不響，低空飛過河岸，棲息在河邊，大家都不由得看不起牠。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "47ecfc9c2b89db47f31783a9ed2eb9d6bbf2b8258bbb2e669cf6dfa49ab8c411",
+      "seconds": 15.876,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.876,
+          "text": "比賽一開始，每隻鳥都飛得極快，比賽誰能最先飛高。然而後來牠們發現，越往高飛，空氣越稀薄，牠們體力用盡了，只得一隻隻折返。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b52d0d2f6d5ebbc1b42358f80229d1dddb119581502be4bce3fa677eba7cb8e6",
+      "seconds": 25.435,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.435,
+          "text": "這時只剩老鷹獨自在空中翱翔，牠正想宣佈自己勝利時，棕頭雁急速的超越了牠。原來，棕頭雁不像其他鳥兒，一開始就迫不及待的高飛，而是儲備好能量後，再震動翅膀，就可以迅速升高。於是大家公認由棕頭雁作牠們的王。"
+        }
+      ]
+    }
+  ]
+}

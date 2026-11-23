@@ -1,0 +1,302 @@
+{
+  "slug": "poor-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "261fe94f4560ecae3373cff4e450b8dc2f23567b1f665cb7652f4177ebdc3daa",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "有一位大學生要畢業了，前一天晚上，他請求母親參加他的畢業典禮。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "eb98dc89aad764a763ec57391dd2c82b211c19de0795c20e081bbd002245d531",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "母親推辭說，『我沒有好衣服可以穿去，會丟你的臉。』兒子說，『媽媽！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "fb7b6f24b5e12df23340fa7814b0619ebfca8b05b3b723020b0c8e0d2753920a",
+      "seconds": 7.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.793,
+          "text": "我有今天都是因為您，您一定要去！』母親這才勉強同意。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "79119a8732692c06b1b03f5cfa1c237924584e1883ef85507ac138dcc27ae2c8",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "當天，他扶著母親坐在禮堂頭一排的座位上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "91687c71fcdd0adc20f9040797e39eed5aafc262f743f9698c54b771493456ca",
+      "seconds": 11.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.678,
+          "text": "原來他是全校第一名，代表畢業生致辭，他感謝母親辛苦節儉，鼓勵他求學，一路扶持他直到今天。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c9d8feede12e75c53a80693e08cd342d03ee6640765e3a7e70f93ef482b11df4",
+      "seconds": 20.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.67,
+          "text": "當校長頒獎時，那位畢業生走下臺去，扶著母親上臺，把畢業證書和獎品恭敬的放在母親手中說，『這一切全是您的功勞。』全場的來賓看見這一幕，都大受感動，鼓掌歡呼，甚至流下了眼淚。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "261fe94f4560ecae3373cff4e450b8dc2f23567b1f665cb7652f4177ebdc3daa",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "有一位大學生要畢業了，前一天晚上，他請求母親參加他的畢業典禮。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "eb98dc89aad764a763ec57391dd2c82b211c19de0795c20e081bbd002245d531",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "母親推辭說，『我沒有好衣服可以穿去，會丟你的臉。』兒子說，『媽媽！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "fb7b6f24b5e12df23340fa7814b0619ebfca8b05b3b723020b0c8e0d2753920a",
+      "seconds": 7.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.793,
+          "text": "我有今天都是因為您，您一定要去！』母親這才勉強同意。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "79119a8732692c06b1b03f5cfa1c237924584e1883ef85507ac138dcc27ae2c8",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "當天，他扶著母親坐在禮堂頭一排的座位上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "91687c71fcdd0adc20f9040797e39eed5aafc262f743f9698c54b771493456ca",
+      "seconds": 11.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.678,
+          "text": "原來他是全校第一名，代表畢業生致辭，他感謝母親辛苦節儉，鼓勵他求學，一路扶持他直到今天。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c9d8feede12e75c53a80693e08cd342d03ee6640765e3a7e70f93ef482b11df4",
+      "seconds": 20.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.67,
+          "text": "當校長頒獎時，那位畢業生走下臺去，扶著母親上臺，把畢業證書和獎品恭敬的放在母親手中說，『這一切全是您的功勞。』全場的來賓看見這一幕，都大受感動，鼓掌歡呼，甚至流下了眼淚。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "261fe94f4560ecae3373cff4e450b8dc2f23567b1f665cb7652f4177ebdc3daa",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "有一位大學生要畢業了，前一天晚上，他請求母親參加他的畢業典禮。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "eb98dc89aad764a763ec57391dd2c82b211c19de0795c20e081bbd002245d531",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "母親推辭說，『我沒有好衣服可以穿去，會丟你的臉。』兒子說，『媽媽！"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "fb7b6f24b5e12df23340fa7814b0619ebfca8b05b3b723020b0c8e0d2753920a",
+      "seconds": 7.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.793,
+          "text": "我有今天都是因為您，您一定要去！』母親這才勉強同意。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "79119a8732692c06b1b03f5cfa1c237924584e1883ef85507ac138dcc27ae2c8",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "當天，他扶著母親坐在禮堂頭一排的座位上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "91687c71fcdd0adc20f9040797e39eed5aafc262f743f9698c54b771493456ca",
+      "seconds": 11.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.678,
+          "text": "原來他是全校第一名，代表畢業生致辭，他感謝母親辛苦節儉，鼓勵他求學，一路扶持他直到今天。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c9d8feede12e75c53a80693e08cd342d03ee6640765e3a7e70f93ef482b11df4",
+      "seconds": 20.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.67,
+          "text": "當校長頒獎時，那位畢業生走下臺去，扶著母親上臺，把畢業證書和獎品恭敬的放在母親手中說，『這一切全是您的功勞。』全場的來賓看見這一幕，都大受感動，鼓掌歡呼，甚至流下了眼淚。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "6eb64315dd77e5821cb16cc8f16eed8394e109ef7c81648eb4f3378b299d16f7",
+      "seconds": 15.776,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.776,
+          "text": "有一位大學生要畢業了，前一天晚上，他請求母親參加他的畢業典禮。母親推辭說，『我沒有好衣服可以穿去，會丟你的臉。』兒子說，『媽媽！"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "67939d0704b8a8e4ee08b0f7f67ddb67c23f925fa4d13e6e7e865d3a1d13bb02",
+      "seconds": 13.177,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.177,
+          "text": "我有今天都是因為您，您一定要去！』母親這才勉強同意。當天，他扶著母親坐在禮堂頭一排的座位上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2a9797be2529ed9af621e42c43df5602f709f6931a61519b6602ed85c4461008",
+      "seconds": 31.841,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.841,
+          "text": "原來他是全校第一名，代表畢業生致辭，他感謝母親辛苦節儉，鼓勵他求學，一路扶持他直到今天。當校長頒獎時，那位畢業生走下臺去，扶著母親上臺，把畢業證書和獎品恭敬的放在母親手中說，『這一切全是您的功勞。』全場的來賓看見這一幕，都大受感動，鼓掌歡呼，甚至流下了眼淚。"
+        }
+      ]
+    }
+  ]
+}

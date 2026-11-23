@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "ecf4a8251fdf59fcd5456644efdb45439ad97a14ede718cbb9ddedd2cf1bbb52",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "海倫凱勒在兩歲時，因為一場疾病失去了聽力與視力。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "0bed88818ef447a358c20ea86c05f4d5226bced39e64649e0cf33515712ba03d",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "她的父母在她七歲時，找到蘇利文老師來幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "5e9a39177d4e8912db47b6b2acb5b460fb4d4a9a91606007789a1a74d0b4f29d",
+      "seconds": 10.372,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.372,
+          "text": "蘇利文老師天生弱視，幾乎全盲，經過九次手術才重見光明，所以能體會海倫的痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "b92b5f3ad14fcff7a636fb7854d2ea27deccd7dd9cf3d69fae1408958284fcdd",
+      "seconds": 17.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.914,
+          "text": "在蘇利文老師長期耐心的教導和關愛下，海倫學會了手語、點字、以及生活禮儀，之後還藉著其他專家學會了說話，並成為人類歷史上第一個獲得文學學士學位的盲聾人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "5c3b3a8ce7c58cfc8d6afddf5536a620bfdde69c4ae5ae35825c743a67ac5fbe",
+      "seconds": 14.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.193,
+          "text": "之後，她繼續廣泛閱讀、刻苦學習，成為通曉英語、法語、德語、拉丁語、和希臘語五種語言文字的著名作家和教育家。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "a59f6dc608b953e337ad2b2ebd8a5362199608d349ac200a16f3f850d50897e2",
+      "seconds": 14.413,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.413,
+          "text": "她和老師經常到各處巡迴演講，致力於對殘疾人士的關懷與幫助。正如她所說的一句名言：『面對光明，陰影就在我們身後！』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "ecf4a8251fdf59fcd5456644efdb45439ad97a14ede718cbb9ddedd2cf1bbb52",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "海倫凱勒在兩歲時，因為一場疾病失去了聽力與視力。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "0bed88818ef447a358c20ea86c05f4d5226bced39e64649e0cf33515712ba03d",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "她的父母在她七歲時，找到蘇利文老師來幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "5e9a39177d4e8912db47b6b2acb5b460fb4d4a9a91606007789a1a74d0b4f29d",
+      "seconds": 10.372,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.372,
+          "text": "蘇利文老師天生弱視，幾乎全盲，經過九次手術才重見光明，所以能體會海倫的痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "b92b5f3ad14fcff7a636fb7854d2ea27deccd7dd9cf3d69fae1408958284fcdd",
+      "seconds": 17.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.914,
+          "text": "在蘇利文老師長期耐心的教導和關愛下，海倫學會了手語、點字、以及生活禮儀，之後還藉著其他專家學會了說話，並成為人類歷史上第一個獲得文學學士學位的盲聾人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "5c3b3a8ce7c58cfc8d6afddf5536a620bfdde69c4ae5ae35825c743a67ac5fbe",
+      "seconds": 14.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.193,
+          "text": "之後，她繼續廣泛閱讀、刻苦學習，成為通曉英語、法語、德語、拉丁語、和希臘語五種語言文字的著名作家和教育家。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "a59f6dc608b953e337ad2b2ebd8a5362199608d349ac200a16f3f850d50897e2",
+      "seconds": 14.413,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.413,
+          "text": "她和老師經常到各處巡迴演講，致力於對殘疾人士的關懷與幫助。正如她所說的一句名言：『面對光明，陰影就在我們身後！』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "ecf4a8251fdf59fcd5456644efdb45439ad97a14ede718cbb9ddedd2cf1bbb52",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "海倫凱勒在兩歲時，因為一場疾病失去了聽力與視力。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "0bed88818ef447a358c20ea86c05f4d5226bced39e64649e0cf33515712ba03d",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "她的父母在她七歲時，找到蘇利文老師來幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "5e9a39177d4e8912db47b6b2acb5b460fb4d4a9a91606007789a1a74d0b4f29d",
+      "seconds": 10.372,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.372,
+          "text": "蘇利文老師天生弱視，幾乎全盲，經過九次手術才重見光明，所以能體會海倫的痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "b92b5f3ad14fcff7a636fb7854d2ea27deccd7dd9cf3d69fae1408958284fcdd",
+      "seconds": 17.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.914,
+          "text": "在蘇利文老師長期耐心的教導和關愛下，海倫學會了手語、點字、以及生活禮儀，之後還藉著其他專家學會了說話，並成為人類歷史上第一個獲得文學學士學位的盲聾人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "5c3b3a8ce7c58cfc8d6afddf5536a620bfdde69c4ae5ae35825c743a67ac5fbe",
+      "seconds": 14.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.193,
+          "text": "之後，她繼續廣泛閱讀、刻苦學習，成為通曉英語、法語、德語、拉丁語、和希臘語五種語言文字的著名作家和教育家。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "a59f6dc608b953e337ad2b2ebd8a5362199608d349ac200a16f3f850d50897e2",
+      "seconds": 14.413,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.413,
+          "text": "她和老師經常到各處巡迴演講，致力於對殘疾人士的關懷與幫助。正如她所說的一句名言：『面對光明，陰影就在我們身後！』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "51dcee7a5947d7293b03d5944099f13f9a76486b8064575bc91080251ab7dbfa",
+      "seconds": 12.58,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.58,
+          "text": "海倫凱勒在兩歲時，因為一場疾病失去了聽力與視力。她的父母在她七歲時，找到蘇利文老師來幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "4db2f1deab94af447f6e46ce7fed824cc712dd2fcfd796175b6b62a76b480efe",
+      "seconds": 27.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.779,
+          "text": "蘇利文老師天生弱視，幾乎全盲，經過九次手術才重見光明，所以能體會海倫的痛苦。在蘇利文老師長期耐心的教導和關愛下，海倫學會了手語、點字、以及生活禮儀，之後還藉著其他專家學會了說話，並成為人類歷史上第一個獲得文學學士學位的盲聾人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "830e7fa6269b3c76241c690844f2ae8a5255c2b53aee468f49416e936697694b",
+      "seconds": 28.148,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.148,
+          "text": "之後，她繼續廣泛閱讀、刻苦學習，成為通曉英語、法語、德語、拉丁語、和希臘語五種語言文字的著名作家和教育家。她和老師經常到各處巡迴演講，致力於對殘疾人士的關懷與幫助。正如她所說的一句名言：『面對光明，陰影就在我們身後！』"
+        }
+      ]
+    }
+  ]
+}

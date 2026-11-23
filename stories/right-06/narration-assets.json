@@ -1,0 +1,302 @@
+{
+  "slug": "right-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "43ada2f26947ebcba731ee14c1897b74741605cb268af288ef7c4261c28a9867",
+      "seconds": 12.992,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.992,
+          "text": "有位弟兄買了一支剛問世的新型鋼筆。他很喜愛那支鋼筆，使用時很小心，深怕弄壞，隨時都要用手摸一摸。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "9607fd7180673f916ad2af5a55ae00944a0e95bcc34612ca74dd11a480519c0b",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "在聚會的時候，因為那支筆好寫，有人常要向他借用。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "e7ece9e95ae95c84ed47b5b8bdec998d0b4ba247e1bd85c93eac3ed303e8d1bc",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "他心裡雖然不願意，表面上卻不好意思拒絕，只好硬著頭皮借出去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6f7733a3b1a606f0f7347ec9031ae043552944a9be82d415a8e01db738bb8b03",
+      "seconds": 7.488,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.488,
+          "text": "那支鋼筆幾乎佔住了他的心，使他無心思想主，也無心聚會。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e3e532489f953aa5ef1921442324ddec785aabfdd0accf9da0d7b8c8ab28dc08",
+      "seconds": 13.994,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.994,
+          "text": "直到有一天，當他用完鋼筆，往桌上一放，筆竟然滾下桌，筆尖著地，頓時變成彎的，他趕快拿起來掰直，卻已經不好寫了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "e1ea5ee5a6e831d5b45a60e2f57c7d9dd1a712261a3d2977180e4f67dd3fd66c",
+      "seconds": 16.984,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.984,
+          "text": "弟兄蒙主光照，看見自己愛鋼筆過於愛主，這支名貴的筆經不起輕輕一摔，就失去它的價值。他想，他的心怎麼可以被一支小小的筆霸佔，而偏離了主呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "43ada2f26947ebcba731ee14c1897b74741605cb268af288ef7c4261c28a9867",
+      "seconds": 12.992,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.992,
+          "text": "有位弟兄買了一支剛問世的新型鋼筆。他很喜愛那支鋼筆，使用時很小心，深怕弄壞，隨時都要用手摸一摸。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "9607fd7180673f916ad2af5a55ae00944a0e95bcc34612ca74dd11a480519c0b",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "在聚會的時候，因為那支筆好寫，有人常要向他借用。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "e7ece9e95ae95c84ed47b5b8bdec998d0b4ba247e1bd85c93eac3ed303e8d1bc",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "他心裡雖然不願意，表面上卻不好意思拒絕，只好硬著頭皮借出去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6f7733a3b1a606f0f7347ec9031ae043552944a9be82d415a8e01db738bb8b03",
+      "seconds": 7.488,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.488,
+          "text": "那支鋼筆幾乎佔住了他的心，使他無心思想主，也無心聚會。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e3e532489f953aa5ef1921442324ddec785aabfdd0accf9da0d7b8c8ab28dc08",
+      "seconds": 13.994,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.994,
+          "text": "直到有一天，當他用完鋼筆，往桌上一放，筆竟然滾下桌，筆尖著地，頓時變成彎的，他趕快拿起來掰直，卻已經不好寫了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "e1ea5ee5a6e831d5b45a60e2f57c7d9dd1a712261a3d2977180e4f67dd3fd66c",
+      "seconds": 16.984,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.984,
+          "text": "弟兄蒙主光照，看見自己愛鋼筆過於愛主，這支名貴的筆經不起輕輕一摔，就失去它的價值。他想，他的心怎麼可以被一支小小的筆霸佔，而偏離了主呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "43ada2f26947ebcba731ee14c1897b74741605cb268af288ef7c4261c28a9867",
+      "seconds": 12.992,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.992,
+          "text": "有位弟兄買了一支剛問世的新型鋼筆。他很喜愛那支鋼筆，使用時很小心，深怕弄壞，隨時都要用手摸一摸。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "9607fd7180673f916ad2af5a55ae00944a0e95bcc34612ca74dd11a480519c0b",
+      "seconds": 6.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.707,
+          "text": "在聚會的時候，因為那支筆好寫，有人常要向他借用。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "e7ece9e95ae95c84ed47b5b8bdec998d0b4ba247e1bd85c93eac3ed303e8d1bc",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "他心裡雖然不願意，表面上卻不好意思拒絕，只好硬著頭皮借出去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6f7733a3b1a606f0f7347ec9031ae043552944a9be82d415a8e01db738bb8b03",
+      "seconds": 7.488,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.488,
+          "text": "那支鋼筆幾乎佔住了他的心，使他無心思想主，也無心聚會。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e3e532489f953aa5ef1921442324ddec785aabfdd0accf9da0d7b8c8ab28dc08",
+      "seconds": 13.994,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.994,
+          "text": "直到有一天，當他用完鋼筆，往桌上一放，筆竟然滾下桌，筆尖著地，頓時變成彎的，他趕快拿起來掰直，卻已經不好寫了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "e1ea5ee5a6e831d5b45a60e2f57c7d9dd1a712261a3d2977180e4f67dd3fd66c",
+      "seconds": 16.984,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.984,
+          "text": "弟兄蒙主光照，看見自己愛鋼筆過於愛主，這支名貴的筆經不起輕輕一摔，就失去它的價值。他想，他的心怎麼可以被一支小小的筆霸佔，而偏離了主呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "1cd39bdafc1b6bce252199fef46cb7f4082c59af9117fbfdc086a7e938206864",
+      "seconds": 19.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.242,
+          "text": "有位弟兄買了一支剛問世的新型鋼筆。他很喜愛那支鋼筆，使用時很小心，深怕弄壞，隨時都要用手摸一摸。在聚會的時候，因為那支筆好寫，有人常要向他借用。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "67b22c470ecc7c74dc3cdcd527a8b3008d1f0e995064af39f0162f57e2f87ce1",
+      "seconds": 15.208,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.208,
+          "text": "他心裡雖然不願意，表面上卻不好意思拒絕，只好硬著頭皮借出去。那支鋼筆幾乎佔住了他的心，使他無心思想主，也無心聚會。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3a1187b0b88bc2700c57a213ced0322fc446d51ab2864ab312b1b6d35fd6464e",
+      "seconds": 30.52,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.52,
+          "text": "直到有一天，當他用完鋼筆，往桌上一放，筆竟然滾下桌，筆尖著地，頓時變成彎的，他趕快拿起來掰直，卻已經不好寫了。弟兄蒙主光照，看見自己愛鋼筆過於愛主，這支名貴的筆經不起輕輕一摔，就失去它的價值。他想，他的心怎麼可以被一支小小的筆霸佔，而偏離了主呢？"
+        }
+      ]
+    }
+  ]
+}

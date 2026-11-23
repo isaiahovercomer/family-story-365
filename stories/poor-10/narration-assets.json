@@ -1,0 +1,302 @@
+{
+  "slug": "poor-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "7227dde4de458e45f57b1d5c20c80562c63f7ded68a464b64a2066784813f4f3",
+      "seconds": 5.301,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.301,
+          "text": "有一個富翁，剛開始信主的時候很喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a83a97fea02f11c93d0665e8357f2f15f12ee4bb712601b7243953ecb9ac96ff",
+      "seconds": 9.832,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.832,
+          "text": "不久，他的喜樂消失了，覺得信主沒有什麼味道，就問一個傳道人說，這是什麼緣故呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7f3440799bf4bad8154ea4c16d507d8b23aa18dcbc0c3afb990aebf6d81b6988",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "傳道人告訴他，『你如果想得到喜樂，請你去看望一家人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "b5593f1dc79c3fd971884bd2d36a6970a61e5877a3ad49803043404061a9b32d",
+      "seconds": 12.545,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.545,
+          "text": "』富翁照著地點去找，看到一家貧窮的信徒，房屋破舊，妻子病倒在床，孩子們的衣服都是補丁，米缸中沒有食物。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2534c87e88e0b946420dd1d9a9d4d562695bb34101bd8d9e57ee9e870d9d17e3",
+      "seconds": 5.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.244,
+          "text": "一家人正圍在一起禱告，求神幫助他們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "727d8ae14e65c45189ea2479aeea1c33ca2ecf489015a8f09ebb0e470b34f74b",
+      "seconds": 26.316,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.316,
+          "text": "看到這幕，富翁非常感動，連忙回家，帶著米、衣服、錢，送給這個家。富翁十分喜樂，以後又常去看望他們。有一天，富翁遇見這位傳道人，對他說，『你為什麼不早將這好辦法告訴我呢？這樣就省去我許多的愁苦了！』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "7227dde4de458e45f57b1d5c20c80562c63f7ded68a464b64a2066784813f4f3",
+      "seconds": 5.301,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.301,
+          "text": "有一個富翁，剛開始信主的時候很喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a83a97fea02f11c93d0665e8357f2f15f12ee4bb712601b7243953ecb9ac96ff",
+      "seconds": 9.832,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.832,
+          "text": "不久，他的喜樂消失了，覺得信主沒有什麼味道，就問一個傳道人說，這是什麼緣故呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7f3440799bf4bad8154ea4c16d507d8b23aa18dcbc0c3afb990aebf6d81b6988",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "傳道人告訴他，『你如果想得到喜樂，請你去看望一家人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "b5593f1dc79c3fd971884bd2d36a6970a61e5877a3ad49803043404061a9b32d",
+      "seconds": 12.545,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.545,
+          "text": "』富翁照著地點去找，看到一家貧窮的信徒，房屋破舊，妻子病倒在床，孩子們的衣服都是補丁，米缸中沒有食物。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2534c87e88e0b946420dd1d9a9d4d562695bb34101bd8d9e57ee9e870d9d17e3",
+      "seconds": 5.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.244,
+          "text": "一家人正圍在一起禱告，求神幫助他們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "727d8ae14e65c45189ea2479aeea1c33ca2ecf489015a8f09ebb0e470b34f74b",
+      "seconds": 26.316,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.316,
+          "text": "看到這幕，富翁非常感動，連忙回家，帶著米、衣服、錢，送給這個家。富翁十分喜樂，以後又常去看望他們。有一天，富翁遇見這位傳道人，對他說，『你為什麼不早將這好辦法告訴我呢？這樣就省去我許多的愁苦了！』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "7227dde4de458e45f57b1d5c20c80562c63f7ded68a464b64a2066784813f4f3",
+      "seconds": 5.301,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.301,
+          "text": "有一個富翁，剛開始信主的時候很喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a83a97fea02f11c93d0665e8357f2f15f12ee4bb712601b7243953ecb9ac96ff",
+      "seconds": 9.832,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.832,
+          "text": "不久，他的喜樂消失了，覺得信主沒有什麼味道，就問一個傳道人說，這是什麼緣故呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7f3440799bf4bad8154ea4c16d507d8b23aa18dcbc0c3afb990aebf6d81b6988",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "傳道人告訴他，『你如果想得到喜樂，請你去看望一家人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "b5593f1dc79c3fd971884bd2d36a6970a61e5877a3ad49803043404061a9b32d",
+      "seconds": 12.545,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.545,
+          "text": "』富翁照著地點去找，看到一家貧窮的信徒，房屋破舊，妻子病倒在床，孩子們的衣服都是補丁，米缸中沒有食物。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2534c87e88e0b946420dd1d9a9d4d562695bb34101bd8d9e57ee9e870d9d17e3",
+      "seconds": 5.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.244,
+          "text": "一家人正圍在一起禱告，求神幫助他們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "727d8ae14e65c45189ea2479aeea1c33ca2ecf489015a8f09ebb0e470b34f74b",
+      "seconds": 26.316,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.316,
+          "text": "看到這幕，富翁非常感動，連忙回家，帶著米、衣服、錢，送給這個家。富翁十分喜樂，以後又常去看望他們。有一天，富翁遇見這位傳道人，對他說，『你為什麼不早將這好辦法告訴我呢？這樣就省去我許多的愁苦了！』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "33c8e71ad71fd36701e15daa101c74242e4a1e6cd9209bf44d21f72c778e3be8",
+      "seconds": 14.626,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.626,
+          "text": "有一個富翁，剛開始信主的時候很喜樂。不久，他的喜樂消失了，覺得信主沒有什麼味道，就問一個傳道人說，這是什麼緣故呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "3a5b4eae649fc5a63dc1fb0447b68d25f456740df7f920c1dc87c56c7f227c5d",
+      "seconds": 18.426,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.426,
+          "text": "傳道人告訴他，『你如果想得到喜樂，請你去看望一家人。』富翁照著地點去找，看到一家貧窮的信徒，房屋破舊，妻子病倒在床，孩子們的衣服都是補丁，米缸中沒有食物。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "73275fe95bbebf3c7bff6a4d94e56953ef9134c59a1a7e20b1ff94bcac739471",
+      "seconds": 31.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.103,
+          "text": "一家人正圍在一起禱告，求神幫助他們。看到這幕，富翁非常感動，連忙回家，帶著米、衣服、錢，送給這個家。富翁十分喜樂，以後又常去看望他們。有一天，富翁遇見這位傳道人，對他說，『你為什麼不早將這好辦法告訴我呢？這樣就省去我許多的愁苦了！』"
+        }
+      ]
+    }
+  ]
+}

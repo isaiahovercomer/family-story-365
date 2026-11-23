@@ -1,0 +1,302 @@
+{
+  "slug": "right-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "dcc70302b177cf0a43278762b57fff005c38dbe3ffc8ce1558efac31de64a161",
+      "seconds": 13.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.355,
+          "text": "有幾個孩子從樹林中找到兩隻小梅雀，就把牠們帶回家，分別放在兩個鳥籠裡面，一個掛在一隻白燕的左邊，一個掛在右邊。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e6043273edf12c8aacc81ad3ad372cb2cc31e73c7155d4673bc35d8274eacf7e",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "他們對母親說，『這兩隻小梅雀與白燕整天在一起，就會像白燕一樣優美的唱歌了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f229dbbb0b0bb8ec5014efcb6568c4e9944eecc836bd90263c60d726f9dda717",
+      "seconds": 7.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.957,
+          "text": "』隔天，孩子們去看白燕，卻大聲對母親喊說，『媽媽，快來聽！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "2ece3aac2792774995fc935686d8ce1fed7a1e8e28f7f7231b9a1deea3cb48e9",
+      "seconds": 4.079,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.079,
+          "text": "白燕竟然像梅雀一樣唧唧叫！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "cf123092dcf92250613b3666711cb4411ec1df23d60651dd1907a5a3a51f3980",
+      "seconds": 4.448,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.448,
+          "text": "』他們趕緊將白燕和梅雀分開放。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "e7f581339be221bf6b525f17616313ad71314da3579e430dcc454ddd31d33c9c",
+      "seconds": 14.654,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.654,
+          "text": "過了許久，白燕才恢復牠起初優美的鳴叫聲。我們在交友上，應當有正確的分辨，遠離各樣的惡事，保守自己一生走在正直的路上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "dcc70302b177cf0a43278762b57fff005c38dbe3ffc8ce1558efac31de64a161",
+      "seconds": 13.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.355,
+          "text": "有幾個孩子從樹林中找到兩隻小梅雀，就把牠們帶回家，分別放在兩個鳥籠裡面，一個掛在一隻白燕的左邊，一個掛在右邊。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e6043273edf12c8aacc81ad3ad372cb2cc31e73c7155d4673bc35d8274eacf7e",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "他們對母親說，『這兩隻小梅雀與白燕整天在一起，就會像白燕一樣優美的唱歌了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f229dbbb0b0bb8ec5014efcb6568c4e9944eecc836bd90263c60d726f9dda717",
+      "seconds": 7.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.957,
+          "text": "』隔天，孩子們去看白燕，卻大聲對母親喊說，『媽媽，快來聽！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "2ece3aac2792774995fc935686d8ce1fed7a1e8e28f7f7231b9a1deea3cb48e9",
+      "seconds": 4.079,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.079,
+          "text": "白燕竟然像梅雀一樣唧唧叫！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "cf123092dcf92250613b3666711cb4411ec1df23d60651dd1907a5a3a51f3980",
+      "seconds": 4.448,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.448,
+          "text": "』他們趕緊將白燕和梅雀分開放。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "e7f581339be221bf6b525f17616313ad71314da3579e430dcc454ddd31d33c9c",
+      "seconds": 14.654,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.654,
+          "text": "過了許久，白燕才恢復牠起初優美的鳴叫聲。我們在交友上，應當有正確的分辨，遠離各樣的惡事，保守自己一生走在正直的路上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "dcc70302b177cf0a43278762b57fff005c38dbe3ffc8ce1558efac31de64a161",
+      "seconds": 13.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.355,
+          "text": "有幾個孩子從樹林中找到兩隻小梅雀，就把牠們帶回家，分別放在兩個鳥籠裡面，一個掛在一隻白燕的左邊，一個掛在右邊。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e6043273edf12c8aacc81ad3ad372cb2cc31e73c7155d4673bc35d8274eacf7e",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "他們對母親說，『這兩隻小梅雀與白燕整天在一起，就會像白燕一樣優美的唱歌了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f229dbbb0b0bb8ec5014efcb6568c4e9944eecc836bd90263c60d726f9dda717",
+      "seconds": 7.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.957,
+          "text": "』隔天，孩子們去看白燕，卻大聲對母親喊說，『媽媽，快來聽！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "2ece3aac2792774995fc935686d8ce1fed7a1e8e28f7f7231b9a1deea3cb48e9",
+      "seconds": 4.079,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.079,
+          "text": "白燕竟然像梅雀一樣唧唧叫！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "cf123092dcf92250613b3666711cb4411ec1df23d60651dd1907a5a3a51f3980",
+      "seconds": 4.448,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.448,
+          "text": "』他們趕緊將白燕和梅雀分開放。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "e7f581339be221bf6b525f17616313ad71314da3579e430dcc454ddd31d33c9c",
+      "seconds": 14.654,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.654,
+          "text": "過了許久，白燕才恢復牠起初優美的鳴叫聲。我們在交友上，應當有正確的分辨，遠離各樣的惡事，保守自己一生走在正直的路上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "418a8cf78c310021bf9ea88234788f7dffa8fd01cc4db5d7bcca44450fa5fc25",
+      "seconds": 21.884,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.884,
+          "text": "有幾個孩子從樹林中找到兩隻小梅雀，就把牠們帶回家，分別放在兩個鳥籠裡面，一個掛在一隻白燕的左邊，一個掛在右邊。他們對母親說，『這兩隻小梅雀與白燕整天在一起，就會像白燕一樣優美的唱歌了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f995c3fba3471d5e8ce39ad509cb773a2a1bfc627461a6228dba85a554c68d1e",
+      "seconds": 11.529,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.529,
+          "text": "』隔天，孩子們去看白燕，卻大聲對母親喊說，『媽媽，快來聽！白燕竟然像梅雀一樣唧唧叫！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "8e5181558a009b6fc2baa1e5842cc8f5ad31c6cfb6549600e921c5ac9730d442",
+      "seconds": 18.645,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.645,
+          "text": "』他們趕緊將白燕和梅雀分開放。過了許久，白燕才恢復牠起初優美的鳴叫聲。我們在交友上，應當有正確的分辨，遠離各樣的惡事，保守自己一生走在正直的路上。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "lowly-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "aeea38cfe40b951360921a449a4ac1f0ce54addaf3643d2d79ef956768c2b039",
+      "seconds": 9.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.193,
+          "text": "有一個新聞記者在印度旅行，將他在途中所看見新奇的事記下來，回去寫成報導。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "04c2f17c4e89b73866d54bebcbed2ab0ee9aee15b6a8fb542e8373ff439b2e71",
+      "seconds": 10.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.357,
+          "text": "有一天，他偶然路過，看見一位傳教士在印度設立一間痲瘋院，專門照顧患大痲瘋的病人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "01395c0b11f9680656b2083fbbea6572438aceb4cb0b2d4ef056d24e8f66d1ed",
+      "seconds": 7.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.914,
+          "text": "傳教士非常的忙碌，每天都向病人傳福音，並為他們洗痲瘋的傷口。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "94f77c964d6855fb00e9232863c1a7c901b6ec6064381e1c93686ef45bddd695",
+      "seconds": 9.221,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.221,
+          "text": "新聞記者看到這一幕，就感嘆著說，『就是給我一天一百萬元，我也不作這種工作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b95f1fb7553e6f7fc2e5a3aef1e323d869a658709381c6ce886857897e763aea",
+      "seconds": 9.008,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.008,
+          "text": "』沒想到，傳教士竟然回答他說，『若是為著一天一百萬元，我也不作這種工作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "66f849a6281ba825caf41fc0a58fc1c1a13bba1dad4565e6d2e1c6aeac76e8cd",
+      "seconds": 10.272,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.272,
+          "text": "』傳教士因著更崇高的目的以及更廣大的愛，願意低微服事痲瘋病患，像他所宣揚的神一樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "aeea38cfe40b951360921a449a4ac1f0ce54addaf3643d2d79ef956768c2b039",
+      "seconds": 9.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.193,
+          "text": "有一個新聞記者在印度旅行，將他在途中所看見新奇的事記下來，回去寫成報導。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "04c2f17c4e89b73866d54bebcbed2ab0ee9aee15b6a8fb542e8373ff439b2e71",
+      "seconds": 10.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.357,
+          "text": "有一天，他偶然路過，看見一位傳教士在印度設立一間痲瘋院，專門照顧患大痲瘋的病人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "01395c0b11f9680656b2083fbbea6572438aceb4cb0b2d4ef056d24e8f66d1ed",
+      "seconds": 7.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.914,
+          "text": "傳教士非常的忙碌，每天都向病人傳福音，並為他們洗痲瘋的傷口。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "94f77c964d6855fb00e9232863c1a7c901b6ec6064381e1c93686ef45bddd695",
+      "seconds": 9.221,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.221,
+          "text": "新聞記者看到這一幕，就感嘆著說，『就是給我一天一百萬元，我也不作這種工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b95f1fb7553e6f7fc2e5a3aef1e323d869a658709381c6ce886857897e763aea",
+      "seconds": 9.008,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.008,
+          "text": "』沒想到，傳教士竟然回答他說，『若是為著一天一百萬元，我也不作這種工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "66f849a6281ba825caf41fc0a58fc1c1a13bba1dad4565e6d2e1c6aeac76e8cd",
+      "seconds": 10.272,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.272,
+          "text": "』傳教士因著更崇高的目的以及更廣大的愛，願意低微服事痲瘋病患，像他所宣揚的神一樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "aeea38cfe40b951360921a449a4ac1f0ce54addaf3643d2d79ef956768c2b039",
+      "seconds": 9.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.193,
+          "text": "有一個新聞記者在印度旅行，將他在途中所看見新奇的事記下來，回去寫成報導。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "04c2f17c4e89b73866d54bebcbed2ab0ee9aee15b6a8fb542e8373ff439b2e71",
+      "seconds": 10.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.357,
+          "text": "有一天，他偶然路過，看見一位傳教士在印度設立一間痲瘋院，專門照顧患大痲瘋的病人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "01395c0b11f9680656b2083fbbea6572438aceb4cb0b2d4ef056d24e8f66d1ed",
+      "seconds": 7.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.914,
+          "text": "傳教士非常的忙碌，每天都向病人傳福音，並為他們洗痲瘋的傷口。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "94f77c964d6855fb00e9232863c1a7c901b6ec6064381e1c93686ef45bddd695",
+      "seconds": 9.221,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.221,
+          "text": "新聞記者看到這一幕，就感嘆著說，『就是給我一天一百萬元，我也不作這種工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b95f1fb7553e6f7fc2e5a3aef1e323d869a658709381c6ce886857897e763aea",
+      "seconds": 9.008,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.008,
+          "text": "』沒想到，傳教士竟然回答他說，『若是為著一天一百萬元，我也不作這種工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "66f849a6281ba825caf41fc0a58fc1c1a13bba1dad4565e6d2e1c6aeac76e8cd",
+      "seconds": 10.272,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.272,
+          "text": "』傳教士因著更崇高的目的以及更廣大的愛，願意低微服事痲瘋病患，像他所宣揚的神一樣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "b32ef08495f8d8759a00a7068df74b621c73acc1756f49c214f1db4f4b680641",
+      "seconds": 19.043,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.043,
+          "text": "有一個新聞記者在印度旅行，將他在途中所看見新奇的事記下來，回去寫成報導。有一天，他偶然路過，看見一位傳教士在印度設立一間痲瘋院，專門照顧患大痲瘋的病人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "2632d4f297c60a9e2d22deba688f49344c3638c65559143faf70a03855ed48b3",
+      "seconds": 16.628,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.628,
+          "text": "傳教士非常的忙碌，每天都向病人傳福音，並為他們洗痲瘋的傷口。新聞記者看到這一幕，就感嘆著說，『就是給我一天一百萬元，我也不作這種工作。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "e1622a93ee5534d02733e4ecc552c12df036e1ab891d43c38146f8e8e835727d",
+      "seconds": 17.943,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.943,
+          "text": "』沒想到，傳教士竟然回答他說，『若是為著一天一百萬元，我也不作這種工作。』傳教士因著更崇高的目的以及更廣大的愛，願意低微服事痲瘋病患，像他所宣揚的神一樣。"
+        }
+      ]
+    }
+  ]
+}

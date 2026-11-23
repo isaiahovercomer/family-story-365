@@ -1,0 +1,302 @@
+{
+  "slug": "submissive-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "63d72e924d1c7a4d3f377c7d341265ad5a8e13e6bcbf6183d73431f6c641dd79",
+      "seconds": 10.634,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.634,
+          "text": "從前有一位弟兄，看見了聖經裡面受浸的意義，就想要去受浸。可是他的父親不贊成。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "639b2f85b0e48cb372484905c4227856da9da546b6153d19e709611fb2e9237e",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "當時他裡面很掙扎，心想，他如果受浸，就傷了父親的心；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b62d2af2d5299cf437bb872bf90053a2a5360009933f907f48cad6a4d3d73072",
+      "seconds": 4.463,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.463,
+          "text": "如果不受浸，又對不起主的話。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3ae38d76dc341fda2a646f1ddb7246bf5cda04b9dd076b68bf96f1b1e838e47f",
+      "seconds": 12.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.659,
+          "text": "夜裡，他躺在床上，翻來覆去很難過，主給他一句聖經的話，出自於馬太福音：『愛父母過於愛我的，配不過我。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "9aa53596a8ef32d0d7d18cd4e7619719b102a517fa1f874de5587325a242b62c",
+      "seconds": 8.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.17,
+          "text": "』在這裡，他就遇見代價的問題：要討父母的喜歡，還是要討神的喜歡？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "64114ddcfe042128d5ba2c9cf001f69a7f8ccf65f7362dd6b5021ed0c0a71a61",
+      "seconds": 12.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.452,
+          "text": "至終，主的愛得著了他，他到底還是受了浸。如果我們要討主的喜歡，我們對主的真理就要有一個絕對順從的心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "63d72e924d1c7a4d3f377c7d341265ad5a8e13e6bcbf6183d73431f6c641dd79",
+      "seconds": 10.634,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.634,
+          "text": "從前有一位弟兄，看見了聖經裡面受浸的意義，就想要去受浸。可是他的父親不贊成。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "639b2f85b0e48cb372484905c4227856da9da546b6153d19e709611fb2e9237e",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "當時他裡面很掙扎，心想，他如果受浸，就傷了父親的心；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b62d2af2d5299cf437bb872bf90053a2a5360009933f907f48cad6a4d3d73072",
+      "seconds": 4.463,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.463,
+          "text": "如果不受浸，又對不起主的話。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3ae38d76dc341fda2a646f1ddb7246bf5cda04b9dd076b68bf96f1b1e838e47f",
+      "seconds": 12.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.659,
+          "text": "夜裡，他躺在床上，翻來覆去很難過，主給他一句聖經的話，出自於馬太福音：『愛父母過於愛我的，配不過我。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "9aa53596a8ef32d0d7d18cd4e7619719b102a517fa1f874de5587325a242b62c",
+      "seconds": 8.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.17,
+          "text": "』在這裡，他就遇見代價的問題：要討父母的喜歡，還是要討神的喜歡？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "64114ddcfe042128d5ba2c9cf001f69a7f8ccf65f7362dd6b5021ed0c0a71a61",
+      "seconds": 12.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.452,
+          "text": "至終，主的愛得著了他，他到底還是受了浸。如果我們要討主的喜歡，我們對主的真理就要有一個絕對順從的心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "63d72e924d1c7a4d3f377c7d341265ad5a8e13e6bcbf6183d73431f6c641dd79",
+      "seconds": 10.634,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.634,
+          "text": "從前有一位弟兄，看見了聖經裡面受浸的意義，就想要去受浸。可是他的父親不贊成。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "639b2f85b0e48cb372484905c4227856da9da546b6153d19e709611fb2e9237e",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "當時他裡面很掙扎，心想，他如果受浸，就傷了父親的心；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b62d2af2d5299cf437bb872bf90053a2a5360009933f907f48cad6a4d3d73072",
+      "seconds": 4.463,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.463,
+          "text": "如果不受浸，又對不起主的話。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3ae38d76dc341fda2a646f1ddb7246bf5cda04b9dd076b68bf96f1b1e838e47f",
+      "seconds": 12.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.659,
+          "text": "夜裡，他躺在床上，翻來覆去很難過，主給他一句聖經的話，出自於馬太福音：『愛父母過於愛我的，配不過我。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "9aa53596a8ef32d0d7d18cd4e7619719b102a517fa1f874de5587325a242b62c",
+      "seconds": 8.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.17,
+          "text": "』在這裡，他就遇見代價的問題：要討父母的喜歡，還是要討神的喜歡？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "64114ddcfe042128d5ba2c9cf001f69a7f8ccf65f7362dd6b5021ed0c0a71a61",
+      "seconds": 12.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.452,
+          "text": "至終，主的愛得著了他，他到底還是受了浸。如果我們要討主的喜歡，我們對主的真理就要有一個絕對順從的心。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8e8854a196ce98fb59b4acb9e9cf1727bdbb7323aa2cf8be6f5991a67070cbcc",
+      "seconds": 17.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.779,
+          "text": "從前有一位弟兄，看見了聖經裡面受浸的意義，就想要去受浸。可是他的父親不贊成。當時他裡面很掙扎，心想，他如果受浸，就傷了父親的心；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "184cd93cc574e243d126b99a33a80544779cd131d36c34f4d5c970875914740b",
+      "seconds": 16.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.614,
+          "text": "如果不受浸，又對不起主的話。夜裡，他躺在床上，翻來覆去很難過，主給他一句聖經的話，出自於馬太福音：『愛父母過於愛我的，配不過我。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "a0156b9ba46b87e1f65f92e30eb3749514850cec8e0042e3cf0fc4d053636d89",
+      "seconds": 20.165,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.165,
+          "text": "』在這裡，他就遇見代價的問題：要討父母的喜歡，還是要討神的喜歡？至終，主的愛得著了他，他到底還是受了浸。如果我們要討主的喜歡，我們對主的真理就要有一個絕對順從的心。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "4867369dedeb04261fb5e1ae918c42811937db44dbd0196312290c488318c3c5",
+      "seconds": 11.87,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.87,
+          "text": "戴德生有一次要趕往伊利諾州的一個小村，在那裡講信息。那時，約定的時間到了，車伕還未抵達。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "413fdb923d06e4cb7007c7aebc9e923c34b1cde895e0003cacab966bc1d7d8f8",
+      "seconds": 13.163,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.163,
+          "text": "白牧師緊張的看著錶，很怕會趕不上火車。戴德生卻很放心並冷靜的說：『我的父神是火車車長，我是為祂作事的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "2380cf85cbee6a4a0971241bac989cc19e38503ff5d9da145f96b5e589ddb451",
+      "seconds": 12.864,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.864,
+          "text": "』後來一到車站，火車早已開走了！那時，戴德生問一位路人說：『你知道這裡還有別的車可以到伊利諾的某村嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "555c0adbb614f1e27a9e24e7a8d9a1f26a035c713be750e2cb9d82f07803c2ea",
+      "seconds": 11.636,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.636,
+          "text": "』那人回答說：『這裡有火車快要開往伊利諾州的春田城；又有從芝加哥來的火車，要經過春田往那小村去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "a2431a0ef7ca8dc8e5bec2d1f936951ef546ffb3c57c99cc90059897177b6ac3",
+      "seconds": 11.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.302,
+          "text": "但芝加哥的火車會比伊利諾的火車早到！』戴德生聽了，卻篤定的說：『今天伊利諾的火車必先到！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "77ef8dfb47cc58b3a4de07225a9611746c70f3930ae7eefcc1034539d0a216b5",
+      "seconds": 9.001,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.001,
+          "text": "』便買了車票上車。那天，芝加哥的火車果然遲了一個小時才到目的地。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "4867369dedeb04261fb5e1ae918c42811937db44dbd0196312290c488318c3c5",
+      "seconds": 11.87,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.87,
+          "text": "戴德生有一次要趕往伊利諾州的一個小村，在那裡講信息。那時，約定的時間到了，車伕還未抵達。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "413fdb923d06e4cb7007c7aebc9e923c34b1cde895e0003cacab966bc1d7d8f8",
+      "seconds": 13.163,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.163,
+          "text": "白牧師緊張的看著錶，很怕會趕不上火車。戴德生卻很放心並冷靜的說：『我的父神是火車車長，我是為祂作事的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "2380cf85cbee6a4a0971241bac989cc19e38503ff5d9da145f96b5e589ddb451",
+      "seconds": 12.864,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.864,
+          "text": "』後來一到車站，火車早已開走了！那時，戴德生問一位路人說：『你知道這裡還有別的車可以到伊利諾的某村嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "555c0adbb614f1e27a9e24e7a8d9a1f26a035c713be750e2cb9d82f07803c2ea",
+      "seconds": 11.636,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.636,
+          "text": "』那人回答說：『這裡有火車快要開往伊利諾州的春田城；又有從芝加哥來的火車，要經過春田往那小村去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "a2431a0ef7ca8dc8e5bec2d1f936951ef546ffb3c57c99cc90059897177b6ac3",
+      "seconds": 11.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.302,
+          "text": "但芝加哥的火車會比伊利諾的火車早到！』戴德生聽了，卻篤定的說：『今天伊利諾的火車必先到！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "77ef8dfb47cc58b3a4de07225a9611746c70f3930ae7eefcc1034539d0a216b5",
+      "seconds": 9.001,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.001,
+          "text": "』便買了車票上車。那天，芝加哥的火車果然遲了一個小時才到目的地。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "4867369dedeb04261fb5e1ae918c42811937db44dbd0196312290c488318c3c5",
+      "seconds": 11.87,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.87,
+          "text": "戴德生有一次要趕往伊利諾州的一個小村，在那裡講信息。那時，約定的時間到了，車伕還未抵達。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "413fdb923d06e4cb7007c7aebc9e923c34b1cde895e0003cacab966bc1d7d8f8",
+      "seconds": 13.163,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.163,
+          "text": "白牧師緊張的看著錶，很怕會趕不上火車。戴德生卻很放心並冷靜的說：『我的父神是火車車長，我是為祂作事的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "2380cf85cbee6a4a0971241bac989cc19e38503ff5d9da145f96b5e589ddb451",
+      "seconds": 12.864,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.864,
+          "text": "』後來一到車站，火車早已開走了！那時，戴德生問一位路人說：『你知道這裡還有別的車可以到伊利諾的某村嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "555c0adbb614f1e27a9e24e7a8d9a1f26a035c713be750e2cb9d82f07803c2ea",
+      "seconds": 11.636,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.636,
+          "text": "』那人回答說：『這裡有火車快要開往伊利諾州的春田城；又有從芝加哥來的火車，要經過春田往那小村去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "a2431a0ef7ca8dc8e5bec2d1f936951ef546ffb3c57c99cc90059897177b6ac3",
+      "seconds": 11.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.302,
+          "text": "但芝加哥的火車會比伊利諾的火車早到！』戴德生聽了，卻篤定的說：『今天伊利諾的火車必先到！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "77ef8dfb47cc58b3a4de07225a9611746c70f3930ae7eefcc1034539d0a216b5",
+      "seconds": 9.001,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.001,
+          "text": "』便買了車票上車。那天，芝加哥的火車果然遲了一個小時才到目的地。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "f6d7e9abad1b5d843cc0c88ecc4b48adc3f207fe59124ba366edc1af68d1abcb",
+      "seconds": 24.626,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.626,
+          "text": "戴德生有一次要趕往伊利諾州的一個小村，在那裡講信息。那時，約定的時間到了，車伕還未抵達。白牧師緊張的看著錶，很怕會趕不上火車。戴德生卻很放心並冷靜的說：『我的父神是火車車長，我是為祂作事的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "ff0e72353b9258f09cbfbe4b9406a88453aaa44f243e6b27ab9d505c0d29459a",
+      "seconds": 23.205,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.205,
+          "text": "』後來一到車站，火車早已開走了！那時，戴德生問一位路人說：『你知道這裡還有別的車可以到伊利諾的某村嗎？』那人回答說：『這裡有火車快要開往伊利諾州的春田城；又有從芝加哥來的火車，要經過春田往那小村去。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "8212f3d5ee1261922905e2248519eb006233eda39a0f67ff462d1bbf4612f0b6",
+      "seconds": 19.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.086,
+          "text": "但芝加哥的火車會比伊利諾的火車早到！』戴德生聽了，卻篤定的說：『今天伊利諾的火車必先到！』便買了車票上車。那天，芝加哥的火車果然遲了一個小時才到目的地。"
+        }
+      ]
+    }
+  ]
+}

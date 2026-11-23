@@ -1,0 +1,302 @@
+{
+  "slug": "focused-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c76f2c10ed6d28a2424d0bdcb9fbe6f8ff4e189e7e62e52e81b06b1d3d6b89b6",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "以色列人要進入美地以前，摩西派了十二個探子去窺探那地。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "42516e0891a7949cd51e1f3e620fce52f68400a44ba2d7b2b3eeb93970cfe378",
+      "seconds": 11.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.068,
+          "text": "其中十個探子，雖然看見美地上有豐富的出產，是流奶與蜜之地，但他們並沒有因此相信神的應許。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b97181b71abba6034b22a10c9c7f7dbc457a1c7de4a19c27cd15c5651caf60b4",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "反而被那地居民的強壯、城牆的堅固寬大嚇倒了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "eda3bef4f20da1e518b92cab1954efd092b49b9b345ee63e537000b210bcf69a",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "他們回來向以色列人報告不好的消息：『我們不能上去攻擊那民，因為他們比我們強壯。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3378d4dd9da55fbd7d61a4e31decd617e02af6300aa708b61512549810b2e2a1",
+      "seconds": 9.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.974,
+          "text": "』只有迦勒和約書亞，他們相信神的應許，知道神必將他們領進那地，並將那地賜給他們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "61278ebf90828b155651d8707692d7d82986563329b5007b6eea633b30456495",
+      "seconds": 24.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.128,
+          "text": "最後，大部分的以色列人因著不信，全都倒斃在曠野。但迦勒和約書亞不受環境影響，也不受那十個探子消極話語的影響。他們另有一個靈，專一跟從主。這使他們能照著神的應許進入美地，得著美地為他們的產業。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c76f2c10ed6d28a2424d0bdcb9fbe6f8ff4e189e7e62e52e81b06b1d3d6b89b6",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "以色列人要進入美地以前，摩西派了十二個探子去窺探那地。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "42516e0891a7949cd51e1f3e620fce52f68400a44ba2d7b2b3eeb93970cfe378",
+      "seconds": 11.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.068,
+          "text": "其中十個探子，雖然看見美地上有豐富的出產，是流奶與蜜之地，但他們並沒有因此相信神的應許。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b97181b71abba6034b22a10c9c7f7dbc457a1c7de4a19c27cd15c5651caf60b4",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "反而被那地居民的強壯、城牆的堅固寬大嚇倒了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "eda3bef4f20da1e518b92cab1954efd092b49b9b345ee63e537000b210bcf69a",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "他們回來向以色列人報告不好的消息：『我們不能上去攻擊那民，因為他們比我們強壯。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3378d4dd9da55fbd7d61a4e31decd617e02af6300aa708b61512549810b2e2a1",
+      "seconds": 9.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.974,
+          "text": "』只有迦勒和約書亞，他們相信神的應許，知道神必將他們領進那地，並將那地賜給他們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "61278ebf90828b155651d8707692d7d82986563329b5007b6eea633b30456495",
+      "seconds": 24.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.128,
+          "text": "最後，大部分的以色列人因著不信，全都倒斃在曠野。但迦勒和約書亞不受環境影響，也不受那十個探子消極話語的影響。他們另有一個靈，專一跟從主。這使他們能照著神的應許進入美地，得著美地為他們的產業。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c76f2c10ed6d28a2424d0bdcb9fbe6f8ff4e189e7e62e52e81b06b1d3d6b89b6",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "以色列人要進入美地以前，摩西派了十二個探子去窺探那地。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "42516e0891a7949cd51e1f3e620fce52f68400a44ba2d7b2b3eeb93970cfe378",
+      "seconds": 11.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.068,
+          "text": "其中十個探子，雖然看見美地上有豐富的出產，是流奶與蜜之地，但他們並沒有因此相信神的應許。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b97181b71abba6034b22a10c9c7f7dbc457a1c7de4a19c27cd15c5651caf60b4",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "反而被那地居民的強壯、城牆的堅固寬大嚇倒了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "eda3bef4f20da1e518b92cab1954efd092b49b9b345ee63e537000b210bcf69a",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "他們回來向以色列人報告不好的消息：『我們不能上去攻擊那民，因為他們比我們強壯。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3378d4dd9da55fbd7d61a4e31decd617e02af6300aa708b61512549810b2e2a1",
+      "seconds": 9.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.974,
+          "text": "』只有迦勒和約書亞，他們相信神的應許，知道神必將他們領進那地，並將那地賜給他們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "61278ebf90828b155651d8707692d7d82986563329b5007b6eea633b30456495",
+      "seconds": 24.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.128,
+          "text": "最後，大部分的以色列人因著不信，全都倒斃在曠野。但迦勒和約書亞不受環境影響，也不受那十個探子消極話語的影響。他們另有一個靈，專一跟從主。這使他們能照著神的應許進入美地，得著美地為他們的產業。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d2c8a4b4601f325ac8216030d9e42cb9cbfa9832a7998e0ee5eff24bc8ae3142",
+      "seconds": 17.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.609,
+          "text": "以色列人要進入美地以前，摩西派了十二個探子去窺探那地。其中十個探子，雖然看見美地上有豐富的出產，是流奶與蜜之地，但他們並沒有因此相信神的應許。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "e42ad6bb0a5ba70256179eaa0f175fb0885bcf630d32be2f82374f6c7d1e101e",
+      "seconds": 14.796,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.796,
+          "text": "反而被那地居民的強壯、城牆的堅固寬大嚇倒了。他們回來向以色列人報告不好的消息：『我們不能上去攻擊那民，因為他們比我們強壯。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ef28b0ff43d6cbefddbba16682d0e8845eedf8dd4d8b2ba807efbc9cb4723be4",
+      "seconds": 33.645,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 33.645,
+          "text": "』只有迦勒和約書亞，他們相信神的應許，知道神必將他們領進那地，並將那地賜給他們。最後，大部分的以色列人因著不信，全都倒斃在曠野。但迦勒和約書亞不受環境影響，也不受那十個探子消極話語的影響。他們另有一個靈，專一跟從主。這使他們能照著神的應許進入美地，得著美地為他們的產業。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "submissive-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "f789e2db463768847b55833e11253b2d855806ceef0ae2fe1f3a034cd191353b",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "有一次，倪柝聲遇見一件頂為難的事，毫無出路可走，他就想起主的話：『應當一無掛慮。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "2f6f2e9c5080a19e61f718a7b2c0b88357603ea46c8a1b83d70df21caf2513cf",
+      "seconds": 8.091,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.091,
+          "text": "』於是，他到荒地上去禱告。禱告了十幾遍，仍然沒有平安。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ad29462c9d4bb4e6371af869c55385988e6147c91f666890fb6e3d1f7e423021",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "他想，難道這節聖經只可以講給人聽，自己實行是不可能的嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "60d07c50ed8e9a3170544136ce9f87837f2bb4cd74af5dd5e0c4b649e662407d",
+      "seconds": 10.201,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.201,
+          "text": "那時，神就對他說，『我說，應當一無掛慮，你就有平安；現在你說，你沒有平安…。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6ff1c3c38ed8b9b6ff5645890bdb5373672bbf79eedfefabddba070724948ab3",
+      "seconds": 9.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.299,
+          "text": "』他就跳起來說，『神阿，你說我有平安，我就有平安。我自己不說什麼了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "7bb7d2ae4f0bc9fd82f62fa945cc849792fbef3b076637bed7b33825ebb6c5cb",
+      "seconds": 15.151,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.151,
+          "text": "』他就這樣相信並順從神的話，裡面立刻就有平安，並且這平安是他一生很少經歷過的。基督徒蒙福的祕訣沒有別的，乃是『信而順從』。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "f789e2db463768847b55833e11253b2d855806ceef0ae2fe1f3a034cd191353b",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "有一次，倪柝聲遇見一件頂為難的事，毫無出路可走，他就想起主的話：『應當一無掛慮。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "2f6f2e9c5080a19e61f718a7b2c0b88357603ea46c8a1b83d70df21caf2513cf",
+      "seconds": 8.091,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.091,
+          "text": "』於是，他到荒地上去禱告。禱告了十幾遍，仍然沒有平安。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ad29462c9d4bb4e6371af869c55385988e6147c91f666890fb6e3d1f7e423021",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "他想，難道這節聖經只可以講給人聽，自己實行是不可能的嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "60d07c50ed8e9a3170544136ce9f87837f2bb4cd74af5dd5e0c4b649e662407d",
+      "seconds": 10.201,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.201,
+          "text": "那時，神就對他說，『我說，應當一無掛慮，你就有平安；現在你說，你沒有平安…。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6ff1c3c38ed8b9b6ff5645890bdb5373672bbf79eedfefabddba070724948ab3",
+      "seconds": 9.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.299,
+          "text": "』他就跳起來說，『神阿，你說我有平安，我就有平安。我自己不說什麼了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "7bb7d2ae4f0bc9fd82f62fa945cc849792fbef3b076637bed7b33825ebb6c5cb",
+      "seconds": 15.151,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.151,
+          "text": "』他就這樣相信並順從神的話，裡面立刻就有平安，並且這平安是他一生很少經歷過的。基督徒蒙福的祕訣沒有別的，乃是『信而順從』。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "f789e2db463768847b55833e11253b2d855806ceef0ae2fe1f3a034cd191353b",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "有一次，倪柝聲遇見一件頂為難的事，毫無出路可走，他就想起主的話：『應當一無掛慮。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "2f6f2e9c5080a19e61f718a7b2c0b88357603ea46c8a1b83d70df21caf2513cf",
+      "seconds": 8.091,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.091,
+          "text": "』於是，他到荒地上去禱告。禱告了十幾遍，仍然沒有平安。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ad29462c9d4bb4e6371af869c55385988e6147c91f666890fb6e3d1f7e423021",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "他想，難道這節聖經只可以講給人聽，自己實行是不可能的嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "60d07c50ed8e9a3170544136ce9f87837f2bb4cd74af5dd5e0c4b649e662407d",
+      "seconds": 10.201,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.201,
+          "text": "那時，神就對他說，『我說，應當一無掛慮，你就有平安；現在你說，你沒有平安…。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6ff1c3c38ed8b9b6ff5645890bdb5373672bbf79eedfefabddba070724948ab3",
+      "seconds": 9.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.299,
+          "text": "』他就跳起來說，『神阿，你說我有平安，我就有平安。我自己不說什麼了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "7bb7d2ae4f0bc9fd82f62fa945cc849792fbef3b076637bed7b33825ebb6c5cb",
+      "seconds": 15.151,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.151,
+          "text": "』他就這樣相信並順從神的話，裡面立刻就有平安，並且這平安是他一生很少經歷過的。基督徒蒙福的祕訣沒有別的，乃是『信而順從』。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d139dec0b4b303f6c472a953eabe6e567908b13c8ebb9ef03b7f05ac12ebfeeb",
+      "seconds": 16.941,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.941,
+          "text": "有一次，倪柝聲遇見一件頂為難的事，毫無出路可走，他就想起主的話：『應當一無掛慮。』於是，他到荒地上去禱告。禱告了十幾遍，仍然沒有平安。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "02dfbe0c647cef860ce88e3ebf6d27f64fc9824fc6acc9726a522b2b04321b8e",
+      "seconds": 17.197,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.197,
+          "text": "他想，難道這節聖經只可以講給人聽，自己實行是不可能的嗎？那時，神就對他說，『我說，應當一無掛慮，你就有平安；現在你說，你沒有平安…。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ed1705a7ae5f78dc915aa85c807cf1b11292ade8c0a6d09d6b976e507eb5b1f9",
+      "seconds": 23.035,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.035,
+          "text": "』他就跳起來說，『神阿，你說我有平安，我就有平安。我自己不說什麼了。』他就這樣相信並順從神的話，裡面立刻就有平安，並且這平安是他一生很少經歷過的。基督徒蒙福的祕訣沒有別的，乃是『信而順從』。"
+        }
+      ]
+    }
+  ]
+}

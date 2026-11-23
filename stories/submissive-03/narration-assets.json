@@ -1,0 +1,302 @@
+{
+  "slug": "submissive-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "0fbc0155c72ebdd397fc9f2865f36a55a77cf7022d7ec51548f5d775acb0adae",
+      "seconds": 11.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.586,
+          "text": "奧丁自幼頑皮，不聽母親的教誨。每天早晚，母親總會為他題名禱告，求神引導他作好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "cfa25cdfdfb42a08ad39e5b147e4a4fb12bfaa0c53b8b62e41be884b19d927ac",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "奧丁每逢聽見母親禱告，就更加故意惹母親生氣。母親要勸勉他時，他一定堵住耳朵走開。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "03558801a1753133231e09df17ba9043f9fd1061af5180b196c1ea5be1950d1f",
+      "seconds": 13.255,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.255,
+          "text": "一天晚上，母親以箴言三十章十七節的話勸導他：『藐視而不聽從母親的，他的眼睛必為穀中的烏鴉啄出來，為雛鷹所吃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "9f571f76d6c3d16976f464c0e5757a43d80f284d5ff7b95be1b6a8dce97abd4f",
+      "seconds": 10.904,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.904,
+          "text": "』次日早晨，奧丁獨自往山裡去玩。他想：『今天我一定不回家，叫她以後不敢再教訓我！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3023ad2e37b4084d1dfa5b522f864cdb937d5dba3a6df30e72e343a49ca20505",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "』到了太陽下山的時候，忽然飛來一隻烏鴉，盤旋在他頭上，嘎嘎叫了幾聲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "67a9d1403e35440463a899da412a13d50b08fcfbbf890766b99e15d6b87d0a72",
+      "seconds": 12.68,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.68,
+          "text": "奧丁想起聖經的話來，越想越害怕，立刻拔腿跑回家。從此，他痛改前非，再也不敢不聽從母親的話了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "0fbc0155c72ebdd397fc9f2865f36a55a77cf7022d7ec51548f5d775acb0adae",
+      "seconds": 11.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.586,
+          "text": "奧丁自幼頑皮，不聽母親的教誨。每天早晚，母親總會為他題名禱告，求神引導他作好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "cfa25cdfdfb42a08ad39e5b147e4a4fb12bfaa0c53b8b62e41be884b19d927ac",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "奧丁每逢聽見母親禱告，就更加故意惹母親生氣。母親要勸勉他時，他一定堵住耳朵走開。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "03558801a1753133231e09df17ba9043f9fd1061af5180b196c1ea5be1950d1f",
+      "seconds": 13.255,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.255,
+          "text": "一天晚上，母親以箴言三十章十七節的話勸導他：『藐視而不聽從母親的，他的眼睛必為穀中的烏鴉啄出來，為雛鷹所吃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "9f571f76d6c3d16976f464c0e5757a43d80f284d5ff7b95be1b6a8dce97abd4f",
+      "seconds": 10.904,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.904,
+          "text": "』次日早晨，奧丁獨自往山裡去玩。他想：『今天我一定不回家，叫她以後不敢再教訓我！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3023ad2e37b4084d1dfa5b522f864cdb937d5dba3a6df30e72e343a49ca20505",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "』到了太陽下山的時候，忽然飛來一隻烏鴉，盤旋在他頭上，嘎嘎叫了幾聲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "67a9d1403e35440463a899da412a13d50b08fcfbbf890766b99e15d6b87d0a72",
+      "seconds": 12.68,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.68,
+          "text": "奧丁想起聖經的話來，越想越害怕，立刻拔腿跑回家。從此，他痛改前非，再也不敢不聽從母親的話了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "0fbc0155c72ebdd397fc9f2865f36a55a77cf7022d7ec51548f5d775acb0adae",
+      "seconds": 11.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.586,
+          "text": "奧丁自幼頑皮，不聽母親的教誨。每天早晚，母親總會為他題名禱告，求神引導他作好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "cfa25cdfdfb42a08ad39e5b147e4a4fb12bfaa0c53b8b62e41be884b19d927ac",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "奧丁每逢聽見母親禱告，就更加故意惹母親生氣。母親要勸勉他時，他一定堵住耳朵走開。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "03558801a1753133231e09df17ba9043f9fd1061af5180b196c1ea5be1950d1f",
+      "seconds": 13.255,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.255,
+          "text": "一天晚上，母親以箴言三十章十七節的話勸導他：『藐視而不聽從母親的，他的眼睛必為穀中的烏鴉啄出來，為雛鷹所吃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "9f571f76d6c3d16976f464c0e5757a43d80f284d5ff7b95be1b6a8dce97abd4f",
+      "seconds": 10.904,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.904,
+          "text": "』次日早晨，奧丁獨自往山裡去玩。他想：『今天我一定不回家，叫她以後不敢再教訓我！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3023ad2e37b4084d1dfa5b522f864cdb937d5dba3a6df30e72e343a49ca20505",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "』到了太陽下山的時候，忽然飛來一隻烏鴉，盤旋在他頭上，嘎嘎叫了幾聲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "67a9d1403e35440463a899da412a13d50b08fcfbbf890766b99e15d6b87d0a72",
+      "seconds": 12.68,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.68,
+          "text": "奧丁想起聖經的話來，越想越害怕，立刻拔腿跑回家。從此，他痛改前非，再也不敢不聽從母親的話了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "9f9a9b662095941948ed392f64801ee27a38ecac2895a3ec6e21ac60aa1f9764",
+      "seconds": 22.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.296,
+          "text": "奧丁自幼頑皮，不聽母親的教誨。每天早晚，母親總會為他題名禱告，求神引導他作好孩子。奧丁每逢聽見母親禱告，就更加故意惹母親生氣。母親要勸勉他時，他一定堵住耳朵走開。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "34a1d4b7aac00e228175e9434cb7a2c5dd34143fedee857fcac3b56dceef7d85",
+      "seconds": 22.85,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.85,
+          "text": "一天晚上，母親以箴言三十章十七節的話勸導他：『藐視而不聽從母親的，他的眼睛必為穀中的烏鴉啄出來，為雛鷹所吃。』次日早晨，奧丁獨自往山裡去玩。他想：『今天我一定不回家，叫她以後不敢再教訓我！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "a888f9632017f58621b311e0baddc755d1583f2c38501ee2442b00da7f660004",
+      "seconds": 20.89,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.89,
+          "text": "』到了太陽下山的時候，忽然飛來一隻烏鴉，盤旋在他頭上，嘎嘎叫了幾聲。奧丁想起聖經的話來，越想越害怕，立刻拔腿跑回家。從此，他痛改前非，再也不敢不聽從母親的話了。"
+        }
+      ]
+    }
+  ]
+}

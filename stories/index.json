@@ -420,5 +420,6125 @@
       "dayLabel": "準單元第12天",
       "slide": 13
     }
+  },
+  {
+    "slug": "strict-01",
+    "title": "怎麼能空手見主",
+    "description": "從前有一個青年，墮落在罪惡裡面，後來生了肺病，快要死了。有一位神的僕人去看他，勸他悔改，接受…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 25,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 1,
+      "dayLabel": "緊單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "strict-02",
+    "title": "字典的重量",
+    "description": "十九世紀有一位主所大用的人，他花許多工夫，編著了一本希伯來文字典。寫好了，就送給他的朋友們看…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 26,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 2,
+      "dayLabel": "緊單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "strict-03",
+    "title": "玫瑰花的香氣",
+    "description": "義大利有一個風俗，每個女孩子出嫁的時候，都有一個口袋。每年正月初一，她必須去採一朵玫瑰花，放…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 27,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 3,
+      "dayLabel": "緊單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "strict-04",
+    "title": "母親的一小時",
+    "description": "有一位姊妹，丈夫去世了，留下子女十多個人需要照顧。每天姊妹雖然忙著作家事，十分忙碌，但她還是…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 28,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 4,
+      "dayLabel": "緊單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "strict-05",
+    "title": "趁著機會",
+    "description": "英國有一位出名的商人，名叫孫湯，他是一個很富足的輪船商。有天，他寫了一張十五金鎊的銀行支票給…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 29,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 5,
+      "dayLabel": "緊單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "strict-06",
+    "title": "被吃掉的年歲",
+    "description": "英國有位很出名的政治家格萊斯頓，在他年老的時候，對一個年輕的佈道家說，『你年紀還輕，我祝福你…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 30,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 6,
+      "dayLabel": "緊單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "strict-07",
+    "title": "沒有點燈的燈塔",
+    "description": "十八世紀末，有一艘大輪船『匈牙利』號從英國駛往加拿大。一天夜裡，忽然颳起了暴風，巨浪翻來覆去…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 31,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 7,
+      "dayLabel": "緊單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "strict-08",
+    "title": "戴德生讀聖經",
+    "description": "戴德生從年輕的時候，就按著次序很有系統的讀聖經。他在六十八歲時，作見證說，他四十年之久，從創…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 32,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 8,
+      "dayLabel": "緊單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "strict-09",
+    "title": "不遲延人的得救",
+    "description": "慕迪說到他一生中所犯最大的一次錯誤，是一次他在芝加哥的福音聚會，那時他已經連續五個主日晚上傳…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 33,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 9,
+      "dayLabel": "緊單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "strict-10",
+    "title": "馬利亞傾倒香膏",
+    "description": "耶穌正在患痲瘋的西門家裡坐席的時候，馬利亞拿著一玉瓶至貴的真哪噠香膏，到主跟前來，打破玉瓶…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 34,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 10,
+      "dayLabel": "緊單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "strict-11",
+    "title": "將上好獻給主",
+    "description": "一位姊妹勸另一位姊妹，要把自己奉獻給主。她不願意，說，『等我年紀老了，眼花了，不能看電影了…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 35,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 11,
+      "dayLabel": "緊單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "strict-12",
+    "title": "還有七年時間",
+    "description": "英國的馬甸亨利想要到印度傳福音，臨行前，他請求醫生幫他檢查身體。醫生說，『你的身體太弱，印度…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 36,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "緊",
+      "english": "Strict",
+      "day": 12,
+      "dayLabel": "緊單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "diligent-01",
+    "title": "磨光和銹光",
+    "description": "有一位農夫已經七十歲了，還跟年輕人一樣，整天在田裡忙碌，勤勞不息。他的朋友就勸他說：『你兒孫…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 37,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 1,
+      "dayLabel": "勤單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "diligent-02",
+    "title": "男孩和他空閒的時間",
+    "description": "一個看起來瘦弱，穿著寒酸的男孩，來到一間學校的門口，想要見校長。學校的工友看見他的裝扮像個乞…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 38,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 2,
+      "dayLabel": "勤單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "diligent-03",
+    "title": "天天準備主人回來",
+    "description": "一位遊客旅行到義大利的南部，經過一座宏偉的別墅。別墅的主人很富有，但是多年沒有住在這裡。別墅…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 39,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 3,
+      "dayLabel": "勤單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "diligent-04",
+    "title": "馬不停蹄的傳揚福音",
+    "description": "布萊納大衛於一七四三年開始在印第安人居住的地方傳福音，那裡荒涼落後，生活艱苦，但他為印第安人…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 40,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 4,
+      "dayLabel": "勤單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "diligent-05",
+    "title": "迷路的羊",
+    "description": "有一個人養了一群羊，他的兒子天天把羊領到山上牧放牠們；一到黃昏，便將羊群領回家。當他將羊趕進…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 41,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 5,
+      "dayLabel": "勤單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "diligent-06",
+    "title": "金幣仍在那裡",
+    "description": "德國太子查理每到夏天經常去鄉間旅行。一次到了一個農家，看見一本聖經，就問那位農夫說：『你讀這…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 42,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 6,
+      "dayLabel": "勤單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "diligent-07",
+    "title": "勤單元第7天",
+    "description": "主耶穌是一個在禱告上殷勤的人，聖經中多次提到主耶穌上山或到隱密處去禱告。當祂行完五餅二魚食飽…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 43,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 7,
+      "dayLabel": "勤單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "diligent-08",
+    "title": "殷勤享受神的大衛",
+    "description": "大衛是一個殷勤享受神的人。在他所寫的詩篇五篇三節說到：『耶和華阿，早晨你必聽我的聲音；早晨我…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 44,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 8,
+      "dayLabel": "勤單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "diligent-09",
+    "title": "不肯起來開門",
+    "description": "在南印度有一個窮人，負債太多，無力償還。他是一個懶惰的人，不肯殷勤作事。債主們想要把他關到監…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 45,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 9,
+      "dayLabel": "勤單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "diligent-10",
+    "title": "電學之父法拉第",
+    "description": "法拉第是十九世紀電磁學領域中最偉大的實驗物理學家，他的父親是鐵匠。由於家境貧苦，他只讀過小學…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 46,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 10,
+      "dayLabel": "勤單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "diligent-11",
+    "title": "勤讀聖經的道雷",
+    "description": "道雷聽見慕迪講道說：『信心能作任何事。』他就嘗試要得著信心，但仍然缺少信心。有一天，他讀到聖…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 47,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 11,
+      "dayLabel": "勤單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "diligent-12",
+    "title": "一天必向一人傳福音",
+    "description": "慕迪他自己規定一天最少要對一個人傳福音。有一天晚上，他上床睡覺，忽然想起那天沒有對人傳福音…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 48,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "勤",
+      "english": "Diligent",
+      "day": 12,
+      "dayLabel": "勤單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "broad-01",
+    "title": "尼加拉瀑布長流不息",
+    "description": "在美國和加拿大的交界處，有五個大湖。在伊利湖和安大略湖中間有一道河。這河從很高的斷崖直瀉而下…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 49,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 1,
+      "dayLabel": "大單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "broad-02",
+    "title": "大單元第2天",
+    "description": "當主耶穌要被釘十字架之前，祂在客西馬尼園禱告。有一群人帶著刀棒來捉拿祂。彼得看見有人來捉拿耶…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 50,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 2,
+      "dayLabel": "大單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "broad-03",
+    "title": "不讓我們的仇敵挨餓",
+    "description": "一八五五年，紐西蘭發生了一次戰役。克滿浪將軍和他的士兵紮營在衛爾撒托河旁。這時他們正缺乏糧草…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 51,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 3,
+      "dayLabel": "大單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "broad-04",
+    "title": "孩子和大書",
+    "description": "有一位父親因為家中書籍太多，正在樓上整理書房。他的孩子很愛父親，不願意自己去玩耍，也盡他所能…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 52,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 4,
+      "dayLabel": "大單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "broad-05",
+    "title": "不再是一個銀幣",
+    "description": "英國著名的作家皮爾斯先生，一次在倫敦的一個教堂中與一位貧窮的女子談話，想要使她明白基督能夠供…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 53,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 5,
+      "dayLabel": "大單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "broad-06",
+    "title": "從不赦免人",
+    "description": "有一次，衛斯理約翰與一位將軍一同旅行，看見將軍向他的僕人發怒。雖然僕人立即向將軍懇求赦免，但…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 54,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 6,
+      "dayLabel": "大單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "broad-07",
+    "title": "他的手比我的大",
+    "description": "一位母親帶著她的小孩去一間雜貨店買日常用品。雜貨店的主人對那孩子說：『請拿一些櫻桃吃吧。』小…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 55,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 7,
+      "dayLabel": "大單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "broad-08",
+    "title": "送炭不收",
+    "description": "有一年寒冬，有個樂善好施的富翁想要送煤炭給窮人，於是派馬伕拉車去分送煤炭。第一位是駝背的白髮…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 56,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 8,
+      "dayLabel": "大單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "broad-09",
+    "title": "從沒有關過門",
+    "description": "有個大學教授，他的兒子因一次與母親發生不愉快，就離家出走。他先住到一位朋友家，但那位朋友說…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 57,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 9,
+      "dayLabel": "大單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "broad-10",
+    "title": "謝謝你使我眼盲",
+    "description": "克羅斯比芬妮的自傳說：『我聽說，那位醫治我眼睛的醫生，自從用錯了藥，使我眼盲之後，一直覺得非…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 58,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 10,
+      "dayLabel": "大單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "broad-11",
+    "title": "神的量器比我的大",
+    "description": "有一位務農的基督徒，非常有愛心，常常將他所有的東西分給人，可是他卻從來沒有因此感到缺乏，反倒…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 59,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 11,
+      "dayLabel": "大單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "broad-12",
+    "title": "亞伯拉罕認識神是大的",
+    "description": "亞伯拉罕蒙神呼召，帶著姪兒羅得離開迦勒底的吾珥，往迦南地去。他與羅得的財物越變越多，那地容不…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 60,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "大",
+      "english": "Broad",
+      "day": 12,
+      "dayLabel": "大單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "fine-01",
+    "title": "細微的累積",
+    "description": "雕刻名家米開朗基羅，他的作品精巧奇妙，舉世聞名。有位參觀者在他的雕刻室瀏覽作品時，對米開朗基…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 61,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 1,
+      "dayLabel": "細單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "fine-02",
+    "title": "細單元第2天",
+    "description": "有個小女孩想得到花絨線好作球玩。有天慕勒到她家裡，她跟他說：『我聽說你很會禱告，我有事想拜託…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 62,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 2,
+      "dayLabel": "細單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "fine-03",
+    "title": "顯微鏡下的野花",
+    "description": "一位植物學家帶著一架顯微鏡，跑到山中研究植物。他在路旁採了一朵花，放在顯微鏡下，越看越驚奇花…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 63,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 3,
+      "dayLabel": "細單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "fine-04",
+    "title": "細繩子與大木頭",
+    "description": "一天，在尼加拉瀑布上游有一艘船翻船了，有兩個人被急流沖走，情況危急。岸上的人拋下一條細繩子來…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 64,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 4,
+      "dayLabel": "細單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "fine-05",
+    "title": "到處都有基督徒",
+    "description": "一個年輕人因為受不了他父母熱心愛神，就搭火車到別處避開他們。當他上火車時，看見對座有兩個老人…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 65,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 5,
+      "dayLabel": "細單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "fine-06",
+    "title": "我的心中有主",
+    "description": "從前有一個人到遠方去旅行，他走到一個涼亭，口渴得很，看見路旁有一棵梨樹，結實纍纍。路人看他口…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 66,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 6,
+      "dayLabel": "細單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "fine-07",
+    "title": "跟隨聖靈的引導",
+    "description": "很久以前，如果有人到阿拉伯的大沙漠旅遊或作生意，都必須倚靠那裏的嚮導帶路。有一個嚮導從來不會…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 67,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 7,
+      "dayLabel": "細單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "fine-08",
+    "title": "留意並聽從神的聲音",
+    "description": "一位昆蟲學家和他的商人朋友在野地散步。突然，昆蟲學家止步，走向附近樹林裡去，找到一隻類似蟋蟀…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 68,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 8,
+      "dayLabel": "細單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "fine-09",
+    "title": "摩西為人柔細周到",
+    "description": "在聖經中，摩西的性格幾乎是百分之百完全。第一，當他幼年的時候，從父母得到了對於神的認識。第二…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 69,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 9,
+      "dayLabel": "細單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "fine-10",
+    "title": "跪聽孩子哭聲",
+    "description": "在美洲大沙漠上，有一個印第安小孩失蹤了。眾人成群出去尋找，找了很久都沒有結果。最後，尋找的人…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 70,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 10,
+      "dayLabel": "細單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "fine-11",
+    "title": "神在裡面說話",
+    "description": "有一次宣信的朋友送他一本書，書名叫『真平安』。書中說神在我們裡面等著要對我們說話，只要我們安…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 71,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 11,
+      "dayLabel": "細單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "fine-12",
+    "title": "醫好壞脾氣",
+    "description": "有一位婦人到紐約去請一位名醫治病，她的病狀乃是常發脾氣。醫生開的藥方是：『每天讀一小時聖經…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 72,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "細",
+      "english": "Fine",
+      "day": 12,
+      "dayLabel": "細單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "stable-01",
+    "title": "隱密之神的看顧",
+    "description": "衛斯理查理有一次坐船返回英國，途中遇到暴風雨，風浪非常大，船裡浸滿了水，船主認為船已無法挽救…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 73,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 1,
+      "dayLabel": "穩單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "stable-02",
+    "title": "只管跳下來",
+    "description": "有一天，父親到地下室拿東西，他的兒子跑來找他，站在門口，下面一片漆黑，什麼也看不見，兒子便大…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 74,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 2,
+      "dayLabel": "穩單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "stable-03",
+    "title": "慕勒的信心",
+    "description": "慕勒在英國開辦一間孤兒院，前後養育了約一萬名的孤兒。有天，午飯時間快到了，但是廚房一點食物也…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 75,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 3,
+      "dayLabel": "穩單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "stable-04",
+    "title": "神的愛永不改變",
+    "description": "有一個基督徒名叫李曼，他的家庭很富裕，後來突然遭遇變故，失去了所有的財產。為了要維持生活，從…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 76,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 4,
+      "dayLabel": "穩單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "stable-05",
+    "title": "焚燒的船",
+    "description": "從前，有一對黑人夫婦，二人都是基督徒，很會唱詩歌。一次，他們要去長途旅行，搭乘了一艘大輪船…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 77,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 5,
+      "dayLabel": "穩單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "stable-06",
+    "title": "永不遷移的愛",
+    "description": "有一位年長的基督徒，住在海邊的山上。當他病危的時候，他的朋友來看他，問他說，『你一生喜歡述說…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 78,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 6,
+      "dayLabel": "穩單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "stable-07",
+    "title": "使徒保羅超越的生活",
+    "description": "使徒保羅為著傳福音，好幾次被人下在監牢裡。有天，他和其他囚犯要一同搭船往羅馬去，卻在海上遇見…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 79,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 7,
+      "dayLabel": "穩單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "stable-08",
+    "title": "小孩子放風箏",
+    "description": "清明節的時候，有一個小孩子在曠野放風箏。因為風很大，沒有多久，風箏就飛得很高，甚至消失在雲端…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 80,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 8,
+      "dayLabel": "穩單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "stable-09",
+    "title": "我認識我的父親",
+    "description": "有幾個遊客在高山上發現一種奇異的花朵。但是這種花開在山谷之中，如果要採摘，必須用繩子將人縋下…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 81,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 9,
+      "dayLabel": "穩單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "stable-10",
+    "title": "父神預備橘子",
+    "description": "有位姊妹乘坐一艘船，她臥病在床，船上醫生特別囑咐她，什麼東西都不可以吃，只准吃橘子。有一天…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 82,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 10,
+      "dayLabel": "穩單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "stable-11",
+    "title": "神在四圍築起牆",
+    "description": "在一個寒冬的夜晚，瑞典大軍即將逼近德國邊境，要殺害所有的基督徒。一個兒子極力的苦勸母親逃往山…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 83,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 11,
+      "dayLabel": "穩單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "stable-12",
+    "title": "躲進洞穴裡",
+    "description": "有一天，小約翰同他的姊姊徒步穿過一個長而狹窄的火車山洞。山洞裡有一些鑿好的小洞穴，當火車經過…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 84,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "穩",
+      "english": "Stable",
+      "day": 12,
+      "dayLabel": "穩單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "patient-01",
+    "title": "誰是沒有罪的",
+    "description": "有天，人們帶著一個婦人來，叫她站在當中，對耶穌說，『夫子，這婦人是正在行淫時被捉拿的。摩西在…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 85,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 1,
+      "dayLabel": "忍單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "patient-02",
+    "title": "門閂在我們這邊",
+    "description": "有一次，一個人在倫敦街上，遇見一個傳道人，就對他說，『我在巴黎的時候，聽見您所講的福音，我現…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 86,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 2,
+      "dayLabel": "忍單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "patient-03",
+    "title": "姊妹長久的信心",
+    "description": "有一位姊妹，因病躺在床上四十年，其中有三十五年耳朵發聾。一位弟兄前去看她，她說，『我以前很活…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 87,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 3,
+      "dayLabel": "忍單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "patient-04",
+    "title": "馬禮遜到中國傳福音",
+    "description": "馬禮遜是英國人，想去中國傳福音，但當時控制通往遠東航道的東印度公司，禁止馬禮遜自英國啟程。他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 88,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 4,
+      "dayLabel": "忍單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "patient-05",
+    "title": "荒地上的葡萄和橘子",
+    "description": "雅各的父母因為戰亂的關係，舉家坐船到了巴勒斯坦。他們剛抵達時，雅各還很小，什麼都不懂。當時…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 89,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 5,
+      "dayLabel": "忍單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "patient-06",
+    "title": "鋼的價值",
+    "description": "一條數十元的鋼鐵，作成一塊馬蹄鐵，或許可以賣到一、兩百元；如果作成細針，可以磨成上千根細針…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 90,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 6,
+      "dayLabel": "忍單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "patient-07",
+    "title": "水手老七十的改變",
+    "description": "有艘軍艦停在南方港口；水手們都上岸去玩樂，其中有一個人叫老七十，他在岸上看見一間房子，裡面有…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 91,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 7,
+      "dayLabel": "忍單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "patient-08",
+    "title": "愛神的貝多芬",
+    "description": "貝多芬一生熱愛音樂，也不斷創作出新的樂曲，在樂壇上嶄露頭角。但最讓他痛苦的，是他的聽覺開始發…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 92,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 8,
+      "dayLabel": "忍單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "patient-09",
+    "title": "沒有人修理的葡萄園",
+    "description": "有一個屬神的女孩，正在困惑，像她這樣愛主，神竟然使她遭受許多的試煉。有一次，她走過一個葡萄園…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 93,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 9,
+      "dayLabel": "忍單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "patient-10",
+    "title": "被神丟到廢鐵堆裡",
+    "description": "有一位作鐵匠的弟兄在鍛鍊鋼鐵的時候，會先把鋼鐵放在爐中燒紅，然後用鐵錘錘它，緊接著把它投入一…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 94,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 10,
+      "dayLabel": "忍單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "patient-11",
+    "title": "採挖油井的兩個人",
+    "description": "從前有一個人，投資採挖油井，但他花了許多時間，也花費了幾萬元，結果卻不見一滴油。他十分的失望…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 95,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 11,
+      "dayLabel": "忍單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "patient-12",
+    "title": "銜著福音單張的蚌",
+    "description": "英國有一個人名叫詹遜，以下海採海參維生。雖然他經常聽見福音，卻非常反對、排斥。有一天，他游到…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 96,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "忍",
+      "english": "Patient",
+      "day": 12,
+      "dayLabel": "忍單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "deep-01",
+    "title": "再挖深一點",
+    "description": "有位農夫掘了一口井，井水很清澈。他天天趕著牲口來到井旁喝水。然而，有一年夏天乾旱，井水漸漸減…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 97,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 1,
+      "dayLabel": "深單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "deep-02",
+    "title": "深單元第2天",
+    "description": "有一天，慕勒在禱告中，覺得神要他回德國一趟。他對神說，『我現在不能回去：因為第一，如果和妻子…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 98,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 2,
+      "dayLabel": "深單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "deep-03",
+    "title": "勞倫斯與神同在",
+    "description": "勞倫斯是一位在廚房裡工作的弟兄，他每天從早到晚要給許多人預備食物。用餐的時候，許多人向他要食…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 99,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 3,
+      "dayLabel": "深單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "deep-04",
+    "title": "美麗的心",
+    "description": "美國哈佛大學校長威廉查理，是一個有名的校長。他的臉生下來就有殘缺，十分難看。他的父母盡力尋求…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 100,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 4,
+      "dayLabel": "深單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "deep-05",
+    "title": "文學家和老牧師",
+    "description": "一位文學家和一位老牧師都被一位財主邀請去他的筵席。飯後，有人題議，要請文學家朗誦詩篇二十三篇…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 101,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 5,
+      "dayLabel": "深單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "deep-06",
+    "title": "司布真的母親",
+    "description": "司布真有一位熱心事奉主的好父親，也有一位經常為他們深切禱告的好母親。他的母親伊利莎雖然不高…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 102,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 6,
+      "dayLabel": "深單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "deep-07",
+    "title": "用心演奏的帕格尼尼",
+    "description": "帕格尼尼是一位傑出的小提琴音樂家。一次演奏會上，他忽然發現他手中的小提琴有點不對。仔細一看…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 103,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 7,
+      "dayLabel": "深單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "deep-08",
+    "title": "水龍頭流不出水",
+    "description": "有一個鄉下人租了一間房子，屋裡沒有自來水。他看見鄰居的牆上裝了一個水龍頭，一扭開，水就嘩啦啦…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 104,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 8,
+      "dayLabel": "深單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "deep-09",
+    "title": "邁格那城的埋沒",
+    "description": "考古學家在北非發現了一座廢墟，那座城市叫邁格那。當初，這座城是羅馬帝國在非洲的政治與經濟重鎮…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 105,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 9,
+      "dayLabel": "深單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "deep-10",
+    "title": "經歷神的卡亭喬治",
+    "description": "卡亭喬治是著名『救知樂』的作者，這一本書雖小，卻是全世界流通很廣的一本書。當倪柝聲弟兄去看他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 106,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 10,
+      "dayLabel": "深單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "deep-11",
+    "title": "在牢房裡的擁抱",
+    "description": "一九四三年，日本侵略中國。有一天，日軍憲兵逮捕李常受弟兄，並將他監禁了三十天。在他被監禁的第…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 107,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 11,
+      "dayLabel": "深單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "deep-12",
+    "title": "英國人的樣子",
+    "description": "北京有位弟兄，他出生在南美洲；當時的南美洲由英國人所管轄。從外表來看，那位弟兄的膚色與眼睛和…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 108,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "深",
+      "english": "Deep",
+      "day": 12,
+      "dayLabel": "深單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "pure-01",
+    "title": "純正的約瑟",
+    "description": "約瑟被哥哥們出賣後，被帶下埃及，到了法老的護衛長波提乏家裡。耶和華與他同在，他就凡事亨通。波…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 109,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 1,
+      "dayLabel": "純單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "pure-02",
+    "title": "單純愛他自己",
+    "description": "美國有一位青年人，他因為作生意，擁有許多財富。許多女子都愛慕並追求他，渴望嫁給他為妻。有這麼…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 110,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 2,
+      "dayLabel": "純單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "pure-03",
+    "title": "要主還是要面子",
+    "description": "有一位作婆婆的，信主耶穌後，想起以前壓迫媳婦的事，心裡很不安。她想向媳婦傳福音，又怕沒面子…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 111,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 3,
+      "dayLabel": "純單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "pure-04",
+    "title": "洗米的籃子",
+    "description": "一位姊妹告訴倪柝聲弟兄，她記性不好，讀完聖經之後，立刻就忘記了。她問倪弟兄，這樣一直讀聖經有…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 112,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 4,
+      "dayLabel": "純單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "pure-05",
+    "title": "使我的眼睛復盲",
+    "description": "五、六百年前，有一位白小姐被主大用，能行異能神蹟。有一次，她替一位名叫達拉的小姊妹按手，使她…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 113,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 5,
+      "dayLabel": "純單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "pure-06",
+    "title": "講道的慕迪",
+    "description": "慕迪出身於皮鞋匠學徒，沒有受過高等的教育。因此，他講的道是七拼八湊的；如果聽到有人講得好，他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 114,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 6,
+      "dayLabel": "純單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "pure-07",
+    "title": "聰明的大力士",
+    "description": "古時候，在希臘有一個國王，他吩咐一個大力士作一件極困難的事，就是把一間專門養牲畜的大房子打掃…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 115,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 7,
+      "dayLabel": "純單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "pure-08",
+    "title": "不沾灰塵的白花",
+    "description": "在一個煤礦入口的通道旁，長了一株開著純潔白花的植物。每個來參觀礦坑的人都很希奇，為何在這個每…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 116,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 8,
+      "dayLabel": "純單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "pure-09",
+    "title": "小米和洋娃娃",
+    "description": "『小米，要不要吃點心？』小克拿了一盤蛋糕，呼喚著小妹妹。兩歲大的小米走過來，一手要拿蛋糕，一…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 117,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 9,
+      "dayLabel": "純單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "pure-10",
+    "title": "簡單接受煤炭",
+    "description": "一輛馬車停在一戶人家的門口。門打開了，是一個駝背的老人。馬伕說：『我家主人不忍心看窮苦人家受…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 118,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 10,
+      "dayLabel": "純單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "pure-11",
+    "title": "明明的誘惑",
+    "description": "放學時，同學小黑叫住了明明，說:『我有好玩的電動遊戲機，你要不要玩玩看？』明明說：『可是我必…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 119,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 11,
+      "dayLabel": "純單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "pure-12",
+    "title": "拔毛換蟲",
+    "description": "有隻小天鶯很喜歡吃蟲子，一天，一個老人叫賣蟲子。『一根羽毛，換兩隻蟲！』小天鶯從翅膀上拔下一…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 120,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "純",
+      "english": "Pure",
+      "day": 12,
+      "dayLabel": "純單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "right-01",
+    "title": "正單元第1天",
+    "description": "耶穌向那些仗著自己是義人，藐視別人的，說了一個比喻。有兩個人上殿裡去禱告，一個是法利賽人，另…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 121,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 1,
+      "dayLabel": "正單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "right-02",
+    "title": "窮寡婦的兩個小錢",
+    "description": "有一天，主耶穌在殿裡教訓百姓，傳福音的時候，耶穌抬頭觀看，見財主把他們豐富的禮物投在庫裡。又…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 122,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 2,
+      "dayLabel": "正單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "right-03",
+    "title": "讓位的李將軍",
+    "description": "有一次，李將軍搭乘火車到另一個地方。那輛火車坐滿了軍官和士兵。恰巧有一個衣衫襤褸的老婦人，同…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 123,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 3,
+      "dayLabel": "正單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "right-04",
+    "title": "弄髒的西裝",
+    "description": "有一位董弟兄在民航公司作事，公司發了一套新西裝制服，質料非常好。董弟兄很喜歡穿這套制服，愛護…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 124,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 4,
+      "dayLabel": "正單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "right-05",
+    "title": "朝著亮光走去",
+    "description": "有一個南極探險隊員，在寒冬的黑夜裡，走出營隊駐紮的小屋，想去不遠的冰海，修理一件在冰海裡的科…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 125,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 5,
+      "dayLabel": "正單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "right-06",
+    "title": "愛鋼筆過於愛主",
+    "description": "有位弟兄買了一支剛問世的新型鋼筆。他很喜愛那支鋼筆，使用時很小心，深怕弄壞，隨時都要用手摸一…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 126,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 6,
+      "dayLabel": "正單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "right-07",
+    "title": "感冒學到的功課",
+    "description": "一位弟兄感冒了，一位年長的姊妹寫信問他說，『弟兄，你這次感冒，學到什麼功課？』他想，若是患了…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 127,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 7,
+      "dayLabel": "正單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "right-08",
+    "title": "在神面前哪有客氣",
+    "description": "有天，衛斯理講完道，一位婦人對他說，『先生，我知道我是一個罪人。』衛斯理正直的回答說，『不錯…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 128,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 8,
+      "dayLabel": "正單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "right-09",
+    "title": "皇帝的一幅畫",
+    "description": "相傳宋朝年間，有個年輕人進京趕考，在街上碰見有人在擺攤賣畫。年輕人很感興趣，上前觀看，可惜畫…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 129,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 9,
+      "dayLabel": "正單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "right-10",
+    "title": "鸚鵡和烏鴉",
+    "description": "有個農夫看見一大群烏鴉，在他田裡偷吃他所撒的種子，就開槍射擊。所有的烏鴉都飛走了，只剩下一隻…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 130,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 10,
+      "dayLabel": "正單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "right-11",
+    "title": "白燕和梅雀",
+    "description": "有幾個孩子從樹林中找到兩隻小梅雀，就把牠們帶回家，分別放在兩個鳥籠裡面，一個掛在一隻白燕的左…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 131,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 11,
+      "dayLabel": "正單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "right-12",
+    "title": "房屋和主人",
+    "description": "有一個原則是不變的，就是房屋的主人是什麼樣的人，房子就會作什麼用途；房子的名稱，常是跟著它的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 132,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "正",
+      "english": "Just",
+      "day": 12,
+      "dayLabel": "正單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "quiet-01",
+    "title": "小鳥唱晚歌",
+    "description": "有一次，路德馬丁非常灰心，不知如何是好。忽然間，他聽見一隻小鳥在唱歌，唱完之後，就將頭放在翼…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 133,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 1,
+      "dayLabel": "靜單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "quiet-02",
+    "title": "安息在三個枕頭上",
+    "description": "有一個貧窮的女人，不但瞎眼，而且患了很痛苦的疾病，臥病在床已經很久了。有一天，一位基督徒來探…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 134,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 2,
+      "dayLabel": "靜單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "quiet-03",
+    "title": "我的父神是火車車長",
+    "description": "戴德生有一次要趕往伊利諾州的一個小村，在那裡講信息。那時，約定的時間到了，車伕還未抵達。白牧…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 135,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 3,
+      "dayLabel": "靜單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "quiet-04",
+    "title": "打破水晶燈",
+    "description": "有位基督徒脾氣很暴躁，她的家人都很怕她。過了多年，她學會了跟主禱告，靠主勝過自己的脾氣。一天…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 136,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 4,
+      "dayLabel": "靜單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "quiet-05",
+    "title": "在環境中信靠神",
+    "description": "在一百多年前，英國陸軍少校麥格裡克帶領他的部下和他全家，自倫敦乘著一艘大船前往印度。船上船員…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 137,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 5,
+      "dayLabel": "靜單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "quiet-07",
+    "title": "兩幅圖畫",
+    "description": "有兩個畫家，相約各畫一幅圖畫，表達安息的意境。第一個畫家畫了一個大湖，風平浪靜，湖面如鏡；山…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 139,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 7,
+      "dayLabel": "靜單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "quiet-08",
+    "title": "孩子批評飯食",
+    "description": "有一位基督徒前往探望一個大家庭，家中大大小小的孩子都有。用飯的時候，有幾個孩子總是說長道短…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 140,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 8,
+      "dayLabel": "靜單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "quiet-09",
+    "title": "絕路逢生",
+    "description": "有一次，麥雅各要從馬克渡步行二十七哩路去甘馬利。走了十八哩之後，天色已晚。人只告訴他去甘馬利…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 141,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 9,
+      "dayLabel": "靜單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "quiet-10",
+    "title": "將心放在神面前",
+    "description": "勞倫斯是一個積極操練與神同在的人。在剛開始的幾年中，他劃出一段時間，來禱告親近神。這樣持續實…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 142,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 10,
+      "dayLabel": "靜單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "quiet-11",
+    "title": "作好的大門",
+    "description": "有一個基督徒，經常勸他的一位木匠鄰居信主耶穌。然而那木匠總想：耶穌雖然作成了救贖的工作，但我…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 143,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 11,
+      "dayLabel": "靜單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "quiet-12",
+    "title": "錯過火車卻得著基督",
+    "description": "有個乘客因遲到而晚到火車站，錯過了火車。在那時候，除了安靜等候搭乘下一班列車之外，別無其他辦…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 144,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 12,
+      "dayLabel": "靜單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "focused-01",
+    "title": "不要看鐘",
+    "description": "愛迪生年老時，曾說過一句話勸勉少年人：『不要看鐘。』乍聽之下，這句話似乎很奇怪，因為有些人是…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 145,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 1,
+      "dayLabel": "專單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "focused-02",
+    "title": "百足蟲",
+    "description": "一次，蛤蟆問百足蟲說：『你有這麼多隻腳，是怎麼走法？你走的時候，是先擺哪一隻腳？』百足蟲被這…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 146,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 2,
+      "dayLabel": "專單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "focused-03",
+    "title": "亞伯拉罕專一信靠神",
+    "description": "當亞伯拉罕在迦勒底的吾珥，神呼召亞伯拉罕離開吾珥時，神只告訴他要離開他的本地、親族和父家。神…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 147,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 3,
+      "dayLabel": "專單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "focused-04",
+    "title": "專一跟從並相信神",
+    "description": "以色列人要進入美地以前，摩西派了十二個探子去窺探那地。其中十個探子，雖然看見美地上有豐富的出…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 148,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 4,
+      "dayLabel": "專單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "focused-05",
+    "title": "禁不起誘惑",
+    "description": "有一個小孩，他的母親給他六粒糖果，叫他留到隔天再吃。這小孩把糖擺在面前，想吃又不敢吃，不吃又…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 149,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 5,
+      "dayLabel": "專單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "focused-06",
+    "title": "美麗的小鴿子",
+    "description": "一次，有一個圖畫展覽會，其中許多畫要遠看才好看，而有一幅要近看，才能看出它的意思。那幅畫中有…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 150,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 6,
+      "dayLabel": "專單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "focused-07",
+    "title": "井中的月亮",
+    "description": "某次夜裡，明月皎潔高掛在空中。有一家兄弟五人一起跑到庭院玩捉迷藏。最小的弟弟因為躲在井旁，無…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 151,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 7,
+      "dayLabel": "專單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "focused-08",
+    "title": "登山的少年人",
+    "description": "瑞士的風景優美，高山常年積雪。當地登過高山的人，一看登山者的配備，就知道他是不是登過高山的人…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 152,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 8,
+      "dayLabel": "專單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "focused-09",
+    "title": "我沒有把我的手帶來",
+    "description": "有一位基督徒搭乘火車旅行。他的車廂裡有三個人不是基督徒，想打紙牌消遣。因為還少一個人，他們便…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 153,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 9,
+      "dayLabel": "專單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "focused-10",
+    "title": "借光走路",
+    "description": "有一次，一位基督徒夜晚在山上的小路走著。當時他住在山頂，手裡沒有手電筒，也沒有火把。在漆黑的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 154,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 10,
+      "dayLabel": "專單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "focused-11",
+    "title": "只見為我犧牲一切的主",
+    "description": "古列王有一次打了勝仗，把一個國家的國王、王后、以及王子都擄了回來。古列王問那國王說：『假如我…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 155,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 11,
+      "dayLabel": "專單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "focused-12",
+    "title": "浮到水面呼吸空氣",
+    "description": "有一次，傳道人撒都坐在河岸上，看見一些魚張著嘴巴浮在水面，嘴巴一張一合，不知道在作什麼。起初…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 156,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "專",
+      "english": "Single",
+      "day": 12,
+      "dayLabel": "專單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "fair-01",
+    "title": "他是我的弟兄",
+    "description": "有位外國聖徒來到中國，看到一群孩子在那裡玩耍；他觀察了一陣子，注意到有些孩子身上還背著一個小…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 157,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 1,
+      "dayLabel": "公單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "fair-02",
+    "title": "肢體之間的辯論",
+    "description": "有一天，嘴巴對鼻子說：『我的功用很大，天天養活你，你卻沒有一聲謝謝，反倒爬在我上頭。』鼻子說…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 158,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 2,
+      "dayLabel": "公單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "fair-03",
+    "title": "我願意作煤炭",
+    "description": "有位基督徒問孩子們：『火車有火車頭，有軌道，有燈，有笛子。我們也像火車一樣，每個人都有功用…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 159,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 3,
+      "dayLabel": "公單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "fair-04",
+    "title": "互送禾捆的兄弟",
+    "description": "以色列人建造聖殿的根基，原來是一個禾場，住著阿珥楠和亞勞拿兩兄弟。他們兄弟雖然各自成家，感情…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 160,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 4,
+      "dayLabel": "公單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "fair-05",
+    "title": "瞎子癱子互相幫助",
+    "description": "有一群乞丐住在一間破房子裡，有患各種病痛的、貧窮的、瞎眼的和癱瘓的。一天，隔壁鄰居房子失火…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 161,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 5,
+      "dayLabel": "公單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "fair-06",
+    "title": "尼希米的為人",
+    "description": "尼希米是信靠神並與神是一的人，所以神將重建城牆的負擔放在尼希米肩頭上。並且尼希米作猶大省長…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 162,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 6,
+      "dayLabel": "公單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "fair-07",
+    "title": "小洋琴手",
+    "description": "有一次，柯斯塔爵士在倫敦指揮一個規模龐大的樂團。在練習的時候，樂隊的小洋琴手因為覺得小洋琴的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 163,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 7,
+      "dayLabel": "公單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "fair-08",
+    "title": "把溫暖的襯衫給他",
+    "description": "曾有一位主所大用的僕人，名叫希利。有一次，他去探訪一個病人。當他離開時，大家都希奇他為什麼沒…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 164,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 8,
+      "dayLabel": "公單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "fair-09",
+    "title": "救別人也救了自己",
+    "description": "從前有兩個旅行的人，經過一個地方，看見一個將要凍死的人倒在地上。第一個人說：『我穿得很暖，足…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 165,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 9,
+      "dayLabel": "公單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "fair-10",
+    "title": "接待裝扮成乞丐的皇帝",
+    "description": "相傳俄羅斯的伊凡大帝有時會喬裝打扮，親自到民間視察。一天晚上，他裝扮成一個乞丐，在莫斯科郊外…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 166,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 10,
+      "dayLabel": "公單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "fair-11",
+    "title": "主護村和美以琳",
+    "description": "一七二二年四月，新生鐸夫買下一座古老的莊園，並接納一批遭逼迫而逃難的摩爾維亞弟兄們，讓他們在…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 167,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 11,
+      "dayLabel": "公單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "fair-12",
+    "title": "公單元第12天",
+    "description": "威特加入軍隊，在戰爭中失去了右手臂，還被俘虜，這時他才醒悟需要救主。在療傷期間，他從背包中發…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 168,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "公",
+      "english": "Corporate",
+      "day": 12,
+      "dayLabel": "公單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "open-01",
+    "title": "小鹿知水源",
+    "description": "有一個駱駝隊，在沙漠中旅行。途中，飲用的水用完了，每一隊員都十分口渴，既苦惱又疲倦。於是他們…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 169,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 1,
+      "dayLabel": "敞單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "open-02",
+    "title": "轉身回頭",
+    "description": "從前，俄國有一位大文學家名叫托爾斯泰，他是敬畏神的人。在他著名的作品《悔罪錄》裡說，他好像一…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 170,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 2,
+      "dayLabel": "敞單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "open-03",
+    "title": "上面沒有雲霧",
+    "description": "有一艘大郵船在橫渡大西洋時，遇見濃霧；但是船速仍然不減，照常猛速前進。船上的乘客多少有點憂心…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 171,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 3,
+      "dayLabel": "敞單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "open-04",
+    "title": "敞單元第4天",
+    "description": "德國有一個著名的大學教授，名叫本柏格爾，學問淵博，生活和為人深受全校學生所欽佩。有幾個好奇的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 172,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 4,
+      "dayLabel": "敞單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "open-05",
+    "title": "抓緊籐枝往上看",
+    "description": "從前，一位基督徒來到非洲的比屬剛果傳福音。一天，要過一座用籐葛編成的橋。兩端籐葛交纏樹上，懸…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 173,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 5,
+      "dayLabel": "敞單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "open-06",
+    "title": "船長的臉",
+    "description": "曾有一隻船航行於南太平洋，中途遇到狂風暴雨，旅客們各個提心吊膽，以為船會沉沒。其中一位旅客鼓…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 174,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 6,
+      "dayLabel": "敞單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "open-07",
+    "title": "將陽光掃進我心間",
+    "description": "從前有兄弟兩個人，覺得房間太暗了，他們看見外面的陽光，非常的羨慕。兩人就商量說：『我們可以把…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 175,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 7,
+      "dayLabel": "敞單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "open-08",
+    "title": "一直在加油的老人",
+    "description": "從前有一位老人，無論走到什麼地方，身邊總是帶著一小罐油。如果他走過一扇門，門上發出『咿軋』的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 176,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 8,
+      "dayLabel": "敞單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "open-09",
+    "title": "仰頭望過短牆",
+    "description": "有一天，衛斯理約翰和一位品行高尚的人一同走路。那人講述他的困難，並且說他不知如何解決這些困難…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 177,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 9,
+      "dayLabel": "敞單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "open-10",
+    "title": "罪人的書",
+    "description": "一次，有一個荷蘭人看見一個黑人在念聖經，就帶著輕視的口吻對黑人說：『你也讀聖經阿？』黑人回答…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 178,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 10,
+      "dayLabel": "敞單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "open-11",
+    "title": "在沙漠路旁挖井",
+    "description": "有兄弟二人，想要留名於後世。其中一人在公路旁築了一座紀念碑，上面刻著自己的名字和事蹟，以為這…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 179,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 11,
+      "dayLabel": "敞單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "open-12",
+    "title": "一看就得救",
+    "description": "司布真是一個有名的傳福音者。有一次，他對人作見證自己是如何得救的：一天，他出外辦事；但因著下…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 180,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "敞",
+      "english": "Open",
+      "day": 12,
+      "dayLabel": "敞單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "affectionate-01",
+    "title": "鴨媽媽的偉大母愛",
+    "description": "在英格蘭，六隻綠頭鴨寶寶遭大水沖入下水道。由於事發突然，鴨媽媽來不及搶救，趕緊一路隨著寶寶微…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 181,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 1,
+      "dayLabel": "親單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "affectionate-02",
+    "title": "征服男孩的愛",
+    "description": "學校裡，有一個孩子經常破壞校規，校長決定要開除這個孩子。然而，有一位女老師竟然表示，願意盡力…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 182,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 2,
+      "dayLabel": "親單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "affectionate-03",
+    "title": "美國總統林肯的神",
+    "description": "美國總統林肯童年時期接受愛的教育。他的母親臨終的時候，將手按在他頭上，囑咐林肯要一生愛人。林…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 183,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 3,
+      "dayLabel": "親單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "affectionate-04",
+    "title": "母愛的傷痕",
+    "description": "有個女孩，她的母親面貌十分美麗，但是雙手非常難看。女孩很想知道其中的原因，有一天開口問說，『…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 184,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 4,
+      "dayLabel": "親單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "affectionate-05",
+    "title": "祈禱的手",
+    "description": "十五世紀，在德國有對兄弟法蘭西斯和亞爾伯，他們都想發展藝術上的天分。但家裡窮困，無法供他們到…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 185,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 5,
+      "dayLabel": "親單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "affectionate-06",
+    "title": "士兵哥哥替死的愛",
+    "description": "十九世紀美國南北戰爭時，有兄弟兩人，一個住北方，一個住南方，都被徵召去當兵。結果南方打了敗仗…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 186,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 6,
+      "dayLabel": "親單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "affectionate-07",
+    "title": "不一樣的選擇",
+    "description": "一九一二年四月十日晚上，世上最大的郵輪「鐵達尼號」，滿載兩千多名乘客，由英國首航前往美國的紐…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 187,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 7,
+      "dayLabel": "親單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "affectionate-08",
+    "title": "父親的心更難過",
+    "description": "慕迪很愛他的女兒艾瑪，但她常在早晨鬧起床氣。有一天，她又任性發脾氣。慕迪一句話也不說。等到她…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 188,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 8,
+      "dayLabel": "親單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "affectionate-09",
+    "title": "浪子與父親",
+    "description": "十九世紀，美國有一位著名的文學家見證說，我得救以前是個浪子，後來窮途末路只好回家。父親待我非…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 189,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 9,
+      "dayLabel": "親單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "affectionate-10",
+    "title": "小孩與小鳥",
+    "description": "有一個小孩坐在路旁，他的手中有一隻小鳥，小鳥的翅膀受傷了。一位仁慈的老奶奶經過，就問小孩，是…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 190,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 10,
+      "dayLabel": "親單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "affectionate-11",
+    "title": "為著愛神而作",
+    "description": "廚師勞倫斯有一次被差到白甘地去買酒。他非常不願意去作這件事，因為對他沒有好處，而且他的腳是跛…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 191,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 11,
+      "dayLabel": "親單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "affectionate-12",
+    "title": "愛人的郭教士",
+    "description": "十九世紀末至二十世紀初，有許多傳教士非常愛主，他們坐船離開自己的家鄉，將福音傳到世界各地。那…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 192,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "親",
+      "english": "Affectionate",
+      "day": 12,
+      "dayLabel": "親單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "warm-01",
+    "title": "彼得和瘸腿的人",
+    "description": "彼得和約翰是主耶穌的門徒。有一天他們正要去聖殿禱告，看見一個生來瘸腿的人坐在聖殿門口，懇求路…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 193,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 1,
+      "dayLabel": "熱單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "warm-02",
+    "title": "熱切等待父親回來",
+    "description": "多年前，有一位父親要離家遠行。他三歲的小孩拉著他的衣服，問他哪一天回來。他告訴孩子說，『你什…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 194,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 2,
+      "dayLabel": "熱單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "warm-03",
+    "title": "男孩最後一張福音單張",
+    "description": "一個寒冷的雨天，男孩在雨中走了兩小時，將福音單張發給他遇見的人。他的全身濕透了，手中還剩下最…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 195,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 3,
+      "dayLabel": "熱單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "warm-04",
+    "title": "我奉獻我自己",
+    "description": "十九世紀的蘇格蘭，在一個大聚會中，台上的人釋放往國外傳福音的信息。許多人聽了，深受感動，於是…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 196,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 4,
+      "dayLabel": "熱單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "warm-05",
+    "title": "散發熱力的慕迪",
+    "description": "一次，慕迪搭船從英國返回美國，船上載了七十五個人。到了第三天，船上的蒸氣機突然炸裂，船開始往…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 197,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 5,
+      "dayLabel": "熱單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "warm-06",
+    "title": "因你唱詩得救",
+    "description": "傑弗遜是個貧窮的黑人，以作曬衣夾維生，作好出去後就沿街叫賣。有一天，有一對母女向他買了幾個曬…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 198,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 6,
+      "dayLabel": "熱單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "warm-07",
+    "title": "熱愛科學與人類的法拉第",
+    "description": "七十多歲的法拉第，每年都舉辦一堂對十歲孩子的演講，他的演講就像一張飛毯，帶著孩子們飛翔到科學…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 199,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 7,
+      "dayLabel": "熱單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "warm-08",
+    "title": "幫助孩子的伊蕾娜",
+    "description": "一九四二年，納粹在波蘭華沙建立了一個猶太人集中居住區。一個波蘭女子伊蕾娜看到那裡極差的生活條…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 200,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 8,
+      "dayLabel": "熱單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "warm-09",
+    "title": "熱切接待人的古巴弟兄",
+    "description": "吉爾吉斯是天山裡的一個國家，四面環山，從一城到另一城，都需要穿山越嶺。當地生活很艱難，只能種…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 201,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 9,
+      "dayLabel": "熱單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "warm-10",
+    "title": "溫馨的拯救，熱切的感恩",
+    "description": "第二次世界大戰期間，溫頓幫助被納粹迫害的猶太兒童逃到英國。他每天為孩子們東奔西走，一一找到願…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 202,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 10,
+      "dayLabel": "熱單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "warm-11",
+    "title": "歐洲人熱切的接待難民",
+    "description": "因著戰爭，有無數烏克蘭人匆匆收拾行李，帶上孩子穿越邊境，進入鄰近的歐洲國家，他們逃亡的路上充…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 203,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 11,
+      "dayLabel": "熱單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "warm-12",
+    "title": "天天等待主人的園丁",
+    "description": "一位遊客旅行義大利的南部，經過一座宏偉的別墅。別墅的主人極其富有，但是好久沒有住在這裡。別墅…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 204,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "熱",
+      "english": "Ardent",
+      "day": 12,
+      "dayLabel": "熱單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "approachable-01",
+    "title": "沙漠中的一口井",
+    "description": "從前有兄弟兩個人，他們都想要留名後世，被人記念。於是，哥哥在公路旁築了一座紀念碑，在碑上刻了…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 205,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 1,
+      "dayLabel": "就單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "approachable-02",
+    "title": "九個孤兒的母親",
+    "description": "有位婦人白翠的丈夫去世了，留下九個孤兒。鄰居們勸她送幾個孩子給別人。但是送給誰呢?送哪一個去…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 206,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 2,
+      "dayLabel": "就單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "approachable-03",
+    "title": "父親的懷抱",
+    "description": "有一天，慕爾郝回到了家，他的手裡拿著一包禮物，想要送給他的太太。他的小女兒是瘸腿的，對父親說…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 207,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 3,
+      "dayLabel": "就單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "approachable-04",
+    "title": "救了首相的命",
+    "description": "多年前，英國內地一個小村莊裡，一位窮寡婦有五個兒女。一天夜裡，她最小的兒子，忽然患病，很是危…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 208,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 4,
+      "dayLabel": "就單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "approachable-05",
+    "title": "一個傳給一個",
+    "description": "阿拉伯人在曠野旅行，如果水用完了，就會有渴死的危險。他們尋求水泉的方法是先放一隻駱駝出去，任…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 209,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 5,
+      "dayLabel": "就單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "approachable-06",
+    "title": "低就人的法拉第",
+    "description": "法拉第是英國著名的科學家，雖然他的實驗工作很忙，但他經常在飯後，與小姪女玩玻璃珠子。路上也經…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 210,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 6,
+      "dayLabel": "就單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "approachable-07",
+    "title": "哥哥捨命的愛",
+    "description": "有一個少年人反抗父親，逃到外邊，與一群強盜合夥。他的父親很願意饒恕他，但沒有人肯冒險去送信給…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 211,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 7,
+      "dayLabel": "就單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "approachable-08",
+    "title": "不怕兇惡的慕迪",
+    "description": "慕迪在回家的路上，見一人靠在路燈旁。他上前按手在那人肩上說：『你是基督徒嗎？』那人立刻發怒…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 212,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 8,
+      "dayLabel": "就單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "approachable-09",
+    "title": "買回我的小船",
+    "description": "有個孩子在一天下午，買了一塊木頭，刻成一艘精緻的小船。他把那隻小船帶到海邊玩，不料，一陣風吹…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 213,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 9,
+      "dayLabel": "就單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "approachable-10",
+    "title": "推磨打開福音的門",
+    "description": "十九世紀初，有位傳教士郭顯德來到中國傳福音。當郭教士走在街上，人一看到他，就大喊：『洋鬼子來…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 214,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 10,
+      "dayLabel": "就單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "approachable-11",
+    "title": "陽台上的小鳥",
+    "description": "一天，有個孩子看到陽台上有些好同伴來了，原來是中午的剩飯掉在陽台上，一些小鳥飛到陽台吃剩飯…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 215,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 11,
+      "dayLabel": "就單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "approachable-12",
+    "title": "女士的禮服",
+    "description": "在市區一家工作室中，有位服裝師傅正日夜不停地在修補一件禮服，年輕的學徒很疑惑，師傅便告訴他:…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 216,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "就",
+      "english": "Accommodating",
+      "day": 12,
+      "dayLabel": "就單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "strong-01",
+    "title": "不再害怕死亡",
+    "description": "羅伯特弟兄從小就是基督徒，但對主耶穌的認識不多，他非常害怕死亡，他半夜常常睡不著，他既恐懼又…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 217,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 1,
+      "dayLabel": "剛單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "strong-02",
+    "title": "雪地裡的足跡",
+    "description": "一位旅客在雪地上發現了一條有人行走過的蹤跡。這些翻山越嶺的足跡引起他的好奇，就問同行的導遊…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 218,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 2,
+      "dayLabel": "剛單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "strong-03",
+    "title": "人生最高的價值",
+    "description": "施達德出生在一個富有的家庭，也在最好的學校受教育。他信主得救後，沒有好好的愛主、享受主，反而…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 219,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 3,
+      "dayLabel": "剛單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "strong-04",
+    "title": "害怕自己影子的馬",
+    "description": "亞歷山大年輕時，他的父親買了一匹難馴的馬，即使是很有經驗的馴馬師也無法將牠馴服。然而，年紀輕…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 220,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 4,
+      "dayLabel": "剛單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "strong-05",
+    "title": "不義的人",
+    "description": "從前有一個婦人在家裡洗衣服時，從鄰居家飛來一隻大公雞，她就直接將牠宰了並煮來吃。從此以後，每…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 221,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 5,
+      "dayLabel": "剛單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "strong-06",
+    "title": "信靠神而剛強的大衛",
+    "description": "大衛是家中孩子裡最小的一個，被父親指派去曠野放羊。那時，非利士人來與以色列人爭戰，從非利士營…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 222,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 6,
+      "dayLabel": "剛單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "strong-07",
+    "title": "拯救獄卒的救恩",
+    "description": "保羅和西拉是聖經中剛強的榜樣。他們照著神的引導來到腓立比城，拯救婦人呂底亞和她全家，後來又趕…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 223,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 7,
+      "dayLabel": "剛單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "strong-08",
+    "title": "剛單元第8天",
+    "description": "從前有一個賣聖經的人，到鄉下去傳福音賣聖經。他對大家說：『這本聖經有能力改變人的行為，不再受…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 224,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 8,
+      "dayLabel": "剛單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "strong-09",
+    "title": "有能力的生命",
+    "description": "在英國有一位傳道人，很常發脾氣，常流淚禱告神，卻還是常發脾氣。一次，他禱告認罪，以為可以不發…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 225,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 9,
+      "dayLabel": "剛單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "strong-10",
+    "title": "狡詐的狼與聰明的羊",
+    "description": "有一隻狼在溪的上游喝水，發現一隻小羊站在下游岸邊。狼就想找個理由騙牠，把牠吃掉。於是狼對小羊…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 226,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 10,
+      "dayLabel": "剛單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "strong-11",
+    "title": "剛單元第11天",
+    "description": "有一個基督徒，教會託他去福州買木材要蓋會所。不料，他搭上一艘海盜船，上船沒多久，就被搶了五千…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 227,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 11,
+      "dayLabel": "剛單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "strong-12",
+    "title": "照神的話實行的基甸",
+    "description": "以色列人做了許多耶和華神看為不好的事，耶和華就把他們交在米甸人手裡七年。以色列人因此窮乏，就…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 228,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "剛",
+      "english": "Strong",
+      "day": 12,
+      "dayLabel": "剛單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "gentle-01",
+    "title": "好心人和他的羊羔",
+    "description": "一個貧窮的以色列人牽了一匹驢駒到祭司面前說：『我的驢是頭生的，我也非常清楚神的律法是怎麼說的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 229,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 1,
+      "dayLabel": "柔單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "gentle-02",
+    "title": "仇敵變為朋友",
+    "description": "有一個女人總是反對宣信所傳的道，不喜歡她的丈夫來聽宣信講道。但有一天她和先生一起來聚會聽道。…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 230,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 2,
+      "dayLabel": "柔單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "gentle-03",
+    "title": "喜樂的吃剩菜冷飯",
+    "description": "從前，一位弟兄賺了很多錢，他的妻子也喜愛和他一同享受屬世的娛樂。但有一天，這位弟兄起來愛主…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 231,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 3,
+      "dayLabel": "柔單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "gentle-04",
+    "title": "溫柔的戴德生",
+    "description": "中國內地會的創辦人戴德生，有一次準備從石門灣回到上海。不料，他的行李卻被自己的僕人岳西偷走了…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 232,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 4,
+      "dayLabel": "柔單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "gentle-05",
+    "title": "奇妙的大改變",
+    "description": "沈弟兄在得救前，喜歡喝酒，脾氣暴躁，家裡的貓狗、桌椅、碗盤，都可以成為他出氣的對象，家人整天…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 233,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 5,
+      "dayLabel": "柔單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "gentle-06",
+    "title": "本仁約翰的改變",
+    "description": "本仁約翰的妻子歷經了懷孕與生產的痛苦，卻生下了一個盲眼的女兒。為此，約翰不禁埋怨神為何苦待他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 234,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 6,
+      "dayLabel": "柔單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "gentle-07",
+    "title": "不是環境不對",
+    "description": "有一個人多次立志要作一個溫柔的人，但是當有一點不如意的事臨到他時，他就發起脾氣來。他以為他發…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 235,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 7,
+      "dayLabel": "柔單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "gentle-08",
+    "title": "兇惡賭徒變羊羔",
+    "description": "從前有個工廠的工人，每月所賺的工資僅能維持一個小家庭的生活。不幸他染上賭博的嗜好，結果把錢都…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 236,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 8,
+      "dayLabel": "柔單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "gentle-09",
+    "title": "小小心安草",
+    "description": "有天國王獨自到花園散步，卻發現園中的花草樹木都垂頭喪氣。國王追問後才知道，橡樹埋怨自己不像松…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 237,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 9,
+      "dayLabel": "柔單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "gentle-10",
+    "title": "順從神的布雷爾",
+    "description": "路易布雷爾出生於法國巴黎郊外的小鎮。三歲時，他在父親的工鋪中試用縫紉錐時，不小心將左眼戳傷。…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 238,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 10,
+      "dayLabel": "柔單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "gentle-11",
+    "title": "還有一條腿是好的",
+    "description": "從前有一個基督徒，不管有病也好，無病也好，事情順利也好，事情不順利也好，他總是感謝神。所以…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 239,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 11,
+      "dayLabel": "柔單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "gentle-12",
+    "title": "感謝神的守衛",
+    "description": "衛斯理約翰讀大學的時候，有一天深夜，學校的守衛巡邏走到他的房間。衛斯理與他談了幾句話以後，看…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 240,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "柔",
+      "english": "Pliant",
+      "day": 12,
+      "dayLabel": "柔單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "submissive-01",
+    "title": "站在神那一邊",
+    "description": "一八六一至一八六五年間，美國爆發了南北戰爭，是美國歷史上最大規模的內戰。戰爭期間，一位虔誠的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 241,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 1,
+      "dayLabel": "順單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "submissive-02",
+    "title": "華盛頓的母親",
+    "description": "美國第一任總統喬治華盛頓，於一七三二年出生。他的母親在一天工作結束後，總會將孩子們聚在火爐邊…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 242,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 2,
+      "dayLabel": "順單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "submissive-03",
+    "title": "頑皮的奧丁",
+    "description": "奧丁自幼頑皮，不聽母親的教誨。每天早晚，母親總會為他題名禱告，求神引導他作好孩子。奧丁每逢聽…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 243,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 3,
+      "dayLabel": "順單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "submissive-04",
+    "title": "約瑟的順服",
+    "description": "耶穌的母親馬利亞已經許配了約瑟，他們還沒有同居，馬利亞就被看出懷了孕，就是她從聖靈所懷的。她…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 244,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 4,
+      "dayLabel": "順單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "submissive-05",
+    "title": "掃羅與大衛",
+    "description": "掃羅王因為嫉妒，多次想要殺人民所愛戴的大衛。一次，掃羅追殺大衛到了曠野，掃羅進洞大號，大衛和…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 245,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 5,
+      "dayLabel": "順單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "submissive-06",
+    "title": "亞伯拉罕的信心",
+    "description": "亞伯拉罕年老的時候，才得到一個獨生兒子以撒。然而有一天，神卻吩咐亞伯拉罕將他所愛的以撒，獻給…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 246,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 6,
+      "dayLabel": "順單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "submissive-07",
+    "title": "信而順從",
+    "description": "有一次，倪柝聲遇見一件頂為難的事，毫無出路可走，他就想起主的話：『應當一無掛慮。』於是，他到…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 247,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 7,
+      "dayLabel": "順單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "submissive-08",
+    "title": "凡事感謝神",
+    "description": "有位基督徒不管有病也好，無病也好，事情順利也好，事情不順利也好，他總是能夠感謝神。所以，朋友…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 248,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 8,
+      "dayLabel": "順單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "submissive-09",
+    "title": "順從主的真理",
+    "description": "從前有一位弟兄，看見了聖經裡面受浸的意義，就想要去受浸。可是他的父親不贊成。當時他裡面很掙扎…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 249,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 9,
+      "dayLabel": "順單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "submissive-10",
+    "title": "順單元第10天",
+    "description": "在主耶穌被捉拿的那個晚上，祂帶著門徒去客西馬尼園禱告，祂知道自己將要被釘十字架，就非常憂傷…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 250,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 10,
+      "dayLabel": "順單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "submissive-11",
+    "title": "買了一個罪",
+    "description": "有一位姊妹去買布。布店裡有一塊毛布，她想要買下來，但是主在她裡面卻說不要買，並且要她把錢送到…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 251,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 11,
+      "dayLabel": "順單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "submissive-12",
+    "title": "死在那種生活裡",
+    "description": "陶奇生於美國的俄亥俄州，他從小就開始作壞事，常出入賭場，與人爭吵打架。父母去世之後，他便組織…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 252,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "順",
+      "english": "Submissive",
+      "day": 12,
+      "dayLabel": "順單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "enduring-01",
+    "title": "惟恐我忘客西馬尼",
+    "description": "十九世紀中葉，胡塞女士生長於貧苦的家庭。她的姊姊患有嚴重的病，長年臥病在床。胡塞不僅要服事姊…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 253,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 1,
+      "dayLabel": "苦單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "enduring-02",
+    "title": "我還有一瓶油",
+    "description": "宣信的身體本來十分不好，很容易生病，但他讀了聖經，看見主是他生命的醫治，經歷主是他靈、魂、體…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 254,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 2,
+      "dayLabel": "苦單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "enduring-03",
+    "title": "兩個人為我死",
+    "description": "有一艘船撞在岩石上，岸上的人划著救生艇前來搶救，婦女、孩子先登上救生艇。第二次救生艇再來時…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 255,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 3,
+      "dayLabel": "苦單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "enduring-04",
+    "title": "刑場上的喜樂歌唱",
+    "description": "非洲馬達加斯加島女王拉拿瓦羅拿，極力迫害基督徒，不僅燒毀基督教書籍，也搜捕本國的基督徒施以酷…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 256,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 4,
+      "dayLabel": "苦單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "enduring-05",
+    "title": "臥病四十年卻常常喜樂",
+    "description": "慕迪在蘇格蘭曾去看望一位聖徒。這位聖徒十五歲時就跌傷了背骨，躺在病榻上有四十年之久，稍微一轉…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 257,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 5,
+      "dayLabel": "苦單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "enduring-06",
+    "title": "烤過的聖經",
+    "description": "在美國有一本聖經，是被放在麵包爐中和麵包一同烤過的。這本聖經是斯克博先生的祖母所遺留的。當他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 258,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 6,
+      "dayLabel": "苦單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "enduring-07",
+    "title": "我願意死在印度",
+    "description": "戴護在印度傳道多年，後來因為年紀和健康的關係回到英國。一天，他站在大會講台上，說到印度的需要…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 259,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 7,
+      "dayLabel": "苦單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "enduring-08",
+    "title": "生饅頭與鋼絲床",
+    "description": "李常受弟兄有一次應邀到溫州去，當地的聖徒接待他，特地找人作饅頭給李弟兄吃。當他看到饅頭表面白…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 260,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 8,
+      "dayLabel": "苦單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "enduring-09",
+    "title": "天蛾脫繭",
+    "description": "天蛾繭的結構非常特別，一端是一條細管，另一端是個球形的囊。當蛾出繭的時候，必須從球形囊爬過那…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 261,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 9,
+      "dayLabel": "苦單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "enduring-10",
+    "title": "榮耀遠不及受傷的士兵",
+    "description": "歐戰結束時，在英國倫敦有一個凱旋的遊行，歡迎那些回國的士兵。當士兵經過的時候，人們熱烈的鼓掌…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 262,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 10,
+      "dayLabel": "苦單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "enduring-11",
+    "title": "至死忠信",
+    "description": "清朝末期的時候，中國發生了可怕的庚子拳亂，那時，許多西教士和信徒都被殺害了。據說最厲害地逼迫…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 263,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 11,
+      "dayLabel": "苦單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "enduring-12",
+    "title": "困苦使她寬廣",
+    "description": "有一位姊妹，因為生病躺在床上四十年，其中有三十五年耳朵發聾，聽不見聲音。一位弟兄前去看她，她…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 264,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "苦",
+      "english": "Suffering",
+      "day": 12,
+      "dayLabel": "苦單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "lowly-01",
+    "title": "以愛回報的士兵",
+    "description": "有一個軍營的長官，脾氣非常不好。有一天，他沒來由的動手打他部下中的一位士兵。按照軍營的規矩…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 265,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 1,
+      "dayLabel": "低單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "lowly-02",
+    "title": "打掃廁所的彼得",
+    "description": "彼得是家中的獨生子，從小嬌生慣養，十分受寵愛。他得救後，看見許多弟兄姊妹都在會所服事，就對主…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 266,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 2,
+      "dayLabel": "低單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "lowly-03",
+    "title": "愛人的傳教士",
+    "description": "有一個新聞記者在印度旅行，將他在途中所看見新奇的事記下來，回去寫成報導。有一天，他偶然路過…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 267,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 3,
+      "dayLabel": "低單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "lowly-04",
+    "title": "採草莓的祕訣",
+    "description": "在保羅年幼的時候，總是喜歡跟隨祖父進入森林採草莓。有一次，他們到了有草莓的地方，各自分頭去摘…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 268,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 4,
+      "dayLabel": "低單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "lowly-05",
+    "title": "缺少一樣東西",
+    "description": "美國鋼鐵大王卡內基安德魯，出生在貧窮的家庭，無法上學，因此他全靠自修，又由於他很勤儉，長大後…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 269,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 5,
+      "dayLabel": "低單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "lowly-06",
+    "title": "劈柴挑水都是光榮",
+    "description": "馬禮遜剛到中國傳福音不久，就發電報給他的祖國，請求再多派一個人來幫忙。有一個人很願意一生當傳…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 270,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 6,
+      "dayLabel": "低單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "lowly-07",
+    "title": "穆恩與盲人認字法",
+    "description": "英國有位穆恩博士，就在他極出名的時候，忽然雙眼失明。那時他大大的埋怨神說，『現在我要把自己關…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 271,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 7,
+      "dayLabel": "低單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "lowly-08",
+    "title": "謙卑的牛頓",
+    "description": "科學家牛頓因為一顆蘋果落地，發現了萬有引力，被人尊稱為『力學之父』。在熱學上，他確定了冷卻定…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 272,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 8,
+      "dayLabel": "低單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "lowly-09",
+    "title": "驕傲的鹿",
+    "description": "有一隻鹿在池邊飲水，當牠從水中的倒影看見自己時，就自言自語的說，『啊，我原來是這樣的漂亮，尤…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 273,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 9,
+      "dayLabel": "低單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "lowly-10",
+    "title": "蓄勢待發的棕頭雁",
+    "description": "有天森林中所有的鳥類聚在一起，大家決定誰能飛得最高，誰就當選鳥王。每隻鳥都很興奮，認為自己的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 274,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 10,
+      "dayLabel": "低單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "lowly-11",
+    "title": "月光下的擦鞋匠",
+    "description": "『先生，請問您能教我畫圖嗎?』有一天，法拉第緊張地問道。站在他面前的是法國有名的宮廷畫師，他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 275,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 11,
+      "dayLabel": "低單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "lowly-12",
+    "title": "傳福音的李文斯敦",
+    "description": "李文斯敦前往非洲傳福音，在非洲與野蠻的土人同居，不僅得忍受蚊蠅的叮擾，還得忍受熱病的侵襲。那…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 276,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "低",
+      "english": "Lowly",
+      "day": 12,
+      "dayLabel": "低單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "poor-01",
+    "title": "變賣家產的貴族",
+    "description": "劍橋七傑之一的施達德查理，出生於一個貴族的家庭。他也是劍橋板球隊的隊長，然而，就在他板球運動…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 277,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 1,
+      "dayLabel": "貧單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "poor-02",
+    "title": "寧捨財富而要傳福音",
+    "description": "劍橋七傑之一的章必成，是家中的老三，父親是男爵，他從小就在基督教敬虔的氣氛中成長，但他卻不認…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 278,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 2,
+      "dayLabel": "貧單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "poor-03",
+    "title": "樂意施捨的蓋恩夫人",
+    "description": "蓋恩夫人的母親是一位最肯施捨的人；她甚至曾將最後的一分錢，也給了人。這對蓋恩夫人產生很深的影…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 279,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 3,
+      "dayLabel": "貧單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "poor-04",
+    "title": "放火燒家產的老富翁",
+    "description": "一百年前，日本的一處海岸邊，地面起了震動，海水變成黑色往岸上湧去。一個年老的富翁，從窗戶看得…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 280,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 4,
+      "dayLabel": "貧單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "poor-05",
+    "title": "第一名的母親",
+    "description": "有一位大學生要畢業了，前一天晚上，他請求母親參加他的畢業典禮。母親推辭說，『我沒有好衣服可以…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 281,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 5,
+      "dayLabel": "貧單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "poor-06",
+    "title": "馬丁的半件外套",
+    "description": "在一個冬天裡，馬丁和他同伴冒著風雪，騎馬進城。進城之後，他們看見一群人圍聚在一起，馬丁下馬去…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 282,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 6,
+      "dayLabel": "貧單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "poor-07",
+    "title": "關懷窮人的方濟",
+    "description": "方濟生在義大利中部一個富有的家庭裡。當方濟信主、悔改以後，他走進了一群窮人中，將自己的衣服與…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 283,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 7,
+      "dayLabel": "貧單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "poor-08",
+    "title": "衛斯理的心願",
+    "description": "一個寒冷的冬天，一個小女孩進到衛斯理約翰的房子裡，身上只穿一件單薄的衣服，身體發抖，幾乎就要…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 284,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 8,
+      "dayLabel": "貧單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "poor-09",
+    "title": "盲眼女孩的奉獻",
+    "description": "瑞士有一位盲眼女孩，她的雙眼都看不見，家境也不富裕，需要她從早到晚工作來維持家計。有一天，她…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 285,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 9,
+      "dayLabel": "貧單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "poor-10",
+    "title": "喜樂的好方法",
+    "description": "有一個富翁，剛開始信主的時候很喜樂。不久，他的喜樂消失了，覺得信主沒有什麼味道，就問一個傳道…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 286,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 10,
+      "dayLabel": "貧單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "poor-11",
+    "title": "剩下的一塊錢",
+    "description": "道格拉斯因為失業太久，口袋中只剩一塊錢。主日聚會時，他把半塊（五角）投進奉獻箱。到了隔天，他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 287,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 11,
+      "dayLabel": "貧單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "poor-12",
+    "title": "石油大王的帳簿",
+    "description": "石油大王洛克菲勒是美國十九世紀的三大富翁之一。他的一生至少賺進十億美元，捐出的就有七億多，但…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 288,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "貧",
+      "english": "Poor",
+      "day": 12,
+      "dayLabel": "貧單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "constant-01",
+    "title": "愛迪生的成功",
+    "description": "愛迪生被世人稱為「發明大王」，他一生為人類提供了約二千項的發明。電燈是愛迪生著名的一項發明…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 289,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 1,
+      "dayLabel": "恆單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "constant-02",
+    "title": "需要恆心才能顯出價值",
+    "description": "在荷蘭阿姆斯特丹有一所著名的磨金剛鑽工廠。那些作工的人，把一塊塊粗陋、平常的石頭，用鉗子夾住…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 290,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 2,
+      "dayLabel": "恆單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "constant-03",
+    "title": "恆單元第3天",
+    "description": "有一位傳道人，在慕勒將死之前問他說：『你一生所求的，有沒有什麼事是神還沒有答應的？』慕勒答說…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 291,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 3,
+      "dayLabel": "恆單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "constant-04",
+    "title": "第七十次才成功",
+    "description": "譚墨蘭是一位英勇的君王，常常喜歡向朋友們述說他的早年英勇的事蹟。他說：『有一次我被仇敵追趕…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 292,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 4,
+      "dayLabel": "恆單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "constant-05",
+    "title": "花一百二十年建成方舟",
+    "description": "在挪亞的世代，地上滿了強暴、搶劫、兇殺、淫亂和不法，只有挪亞與神、與人都是對的。神為了除滅地…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 293,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 5,
+      "dayLabel": "恆單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "constant-06",
+    "title": "為了寶藏挖地",
+    "description": "在巴基斯坦有一個村莊，那裡沒有井水或泉水，所用的水要從三里以外取來。有一個人，他有兩個兒子…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 294,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 6,
+      "dayLabel": "恆單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "constant-07",
+    "title": "極有恆心的母親",
+    "description": "衛斯理約翰的母親有十九個孩子，她的生活非常忙碌，但她非常有耐心。一天，她的丈夫對她說：『我對…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 295,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 7,
+      "dayLabel": "恆單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "constant-08",
+    "title": "我還是愛你",
+    "description": "有一個婦人的女兒，在十八歲時背著母親離家出走，母親非常的想念她。有一天，母親自己照了好多張相…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 296,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 8,
+      "dayLabel": "恆單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "constant-09",
+    "title": "鍥而不捨的愛",
+    "description": "在英國蘇格蘭有一隻老鷹，突然把一個嬰兒從房子裡叼走，飛上天空後降落在高山上，每個人都非常擔心…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 297,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 9,
+      "dayLabel": "恆單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "constant-10",
+    "title": "一直麻煩神",
+    "description": "有位基督徒為她哥哥禱告多年，都沒有得答應。有一天，她很有把握的說：『我知道，我的哥哥一定會得…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 298,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 10,
+      "dayLabel": "恆單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "constant-11",
+    "title": "被拒絕二十次",
+    "description": "從前，有一位牧師去看望一個將死的工人。這工人不但不歡迎他，而且態度還很差地說：『叫他快走，我…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 299,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 11,
+      "dayLabel": "恆單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "constant-12",
+    "title": "不停止學習",
+    "description": "李常受弟兄年幼時家裡貧窮，但母親用心良苦的送他去讀語言學校，受英文教育。後來他到了美國，就能…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 300,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "恆",
+      "english": "Steadfast",
+      "day": 12,
+      "dayLabel": "恆單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "difficult-01",
+    "title": "神賜下雨水滋潤萬物",
+    "description": "有一次，美國發生旱災，不管是人還是動植物，都因為缺水而快要死亡。在嚴重的乾旱下，斐尼向神禱告…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 301,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 1,
+      "dayLabel": "難單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "difficult-02",
+    "title": "信心的翅膀",
+    "description": "一隻蜂雀孵育兩隻小蜂雀，到牠們長大，就教牠們學習飛行。其中一隻由媽媽引導，就能張開翅膀飛翔…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 302,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 2,
+      "dayLabel": "難單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "difficult-03",
+    "title": "在神沒有難成的事",
+    "description": "亞伯拉罕已經九十九歲，年紀老邁，妻子也到了年紀，無法再生育。神應許亞伯拉罕要生一個兒子，他的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 303,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 3,
+      "dayLabel": "難單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "difficult-04",
+    "title": "在風暴中歌唱",
+    "description": "有一次，有艘船載著三萬六千隻金絲雀開往對岸。開船後，本來風平浪靜，金絲雀全都安靜無聲。但是到…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 304,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 4,
+      "dayLabel": "難單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "difficult-05",
+    "title": "沉船自己浮出水面了",
+    "description": "在一條河的入口，有一艘沉船阻塞了交通，必須把這艘沉船挪走，才能恢復交通。於是，工程師派了潛水…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 305,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 5,
+      "dayLabel": "難單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "difficult-06",
+    "title": "與命運抗衡的海倫凱勒",
+    "description": "海倫凱勒在兩歲時，因為一場疾病失去了聽力與視力。她的父母在她七歲時，找到蘇利文老師來幫助她。…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 306,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 6,
+      "dayLabel": "難單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "difficult-07",
+    "title": "喀爾文逃避瘟疫",
+    "description": "喀爾文因為倫敦發生大瘟疫，想要搬到鄉下去住。他收拾了行李，準備好馬車。正要上馬車啟程的時候…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 307,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 7,
+      "dayLabel": "難單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "difficult-08",
+    "title": "難單元第8天",
+    "description": "一位神的僕人在旅行佈道時陷入低潮，因為他遇見許多難處，卻無法解決，感覺神好像沒有與他同在。因…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 308,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 8,
+      "dayLabel": "難單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "difficult-09",
+    "title": "意想不到的回報",
+    "description": "從前有一位蘇格蘭軍官，向一位傳道人說到他信主的經過。他們的軍隊中有一位士兵是基督徒，士兵們常…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 309,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 9,
+      "dayLabel": "難單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "difficult-10",
+    "title": "生長環境不富裕的總統",
+    "description": "兩百多年前，有個小男孩在九歲的時候，媽媽生病過世，爸爸是個農民，所以家境非常貧窮。他的一生斷…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 310,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 10,
+      "dayLabel": "難單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "difficult-11",
+    "title": "得到金子的移石人",
+    "description": "一位皇帝特意在大馬路上放了一塊石頭，然後偷偷躲在附近，看誰要將這塊石頭挪開。許多人走到這個地…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 311,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 11,
+      "dayLabel": "難單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "difficult-12",
+    "title": "凱瑟成為宣教士",
+    "description": "威廉凱瑟從劍橋大學畢業不久，就成了副牧師，在貧苦的人民中工作，但是神讓他看見他的工場不在英國…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 312,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "難",
+      "english": "Enduring",
+      "day": 12,
+      "dayLabel": "難單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "pressured-01",
+    "title": "多汁的西瓜",
+    "description": "有一天，一位父親買了一個大西瓜回家，孩子們都非常興奮。他問孩子怎樣才能使大西瓜進到他們裡面。…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 313,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 1,
+      "dayLabel": "壓單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "pressured-02",
+    "title": "丈夫和孩子使她變化",
+    "description": "有一位還沒有結婚的基督徒非常愛主並尋求主，人人都稱讚她。她結婚以後，因為和她的丈夫之間相處的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 314,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 2,
+      "dayLabel": "壓單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "pressured-03",
+    "title": "為人受刑罰",
+    "description": "有個基督徒名叫惠聯，身體瘦弱，在軍團中擔任號兵。軍團裡經常有人故意犯法，於是團長嚴厲告誡，若…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 315,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 3,
+      "dayLabel": "壓單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "pressured-04",
+    "title": "破布變白紙",
+    "description": "從前有一位基督徒參觀造紙工廠後，寫下了他的心得：『破布在成為白紙之前，破布必須先被撕成碎片…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 316,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 4,
+      "dayLabel": "壓單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "pressured-05",
+    "title": "是瘦長？還是肥大？",
+    "description": "有些人種黃豆芽、綠豆芽，會發現有的豆芽長得肥肥大大的，有的卻長得瘦瘦長長的。造成這些差異的原…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 317,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 5,
+      "dayLabel": "壓單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "pressured-06",
+    "title": "壓單元第6天",
+    "description": "有個姊妹在得救以前有一份收入不錯的工作，於是她花許多錢買飾品、衣物來打扮自己。後來因為她的丈…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 318,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 6,
+      "dayLabel": "壓單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "pressured-07",
+    "title": "試驗鋼鐵的性能",
+    "description": "有個人到一家大規模的鋼鐵廠試驗室去參觀，那裡有許多一間一間分開的小房間。鋼受試驗之後，工程人…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 319,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 7,
+      "dayLabel": "壓單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "pressured-08",
+    "title": "窯匠與花瓶",
+    "description": "有一位基督徒很會寫詩。有一天，他到一個窯戶那裡，觀看燒製瓷器的過程。他看見有人用泥土作好了許…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 320,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 8,
+      "dayLabel": "壓單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "pressured-09",
+    "title": "雅各生命成熟",
+    "description": "雅各生來是個抓奪者；在母腹中就和雙胞胎哥哥以掃爭誰為大。同時也是一個會打算的人。他詭詐的從哥…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 321,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 9,
+      "dayLabel": "壓單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "pressured-10",
+    "title": "保羅活出復活的生命",
+    "description": "保羅是一個經過神多次剝奪、壓榨、焚燒、打擊、折磨，以致破碎的人，在他身上滿了聖靈的組織和生命…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 322,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 10,
+      "dayLabel": "壓單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "pressured-11",
+    "title": "盔叟頓的為人",
+    "description": "盔叟頓是一位教父，他對待自己和對待別人都很嚴格，一心要改革神職人員和宮廷中的不良習俗。當時有…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 323,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 11,
+      "dayLabel": "壓單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "pressured-12",
+    "title": "我們應當像煤氣機器",
+    "description": "以前美國匹茲堡全城都是用煤氣燈。煤氣廠的廠主是一個基督徒。有一次，他遭遇了許多不順利的事情。…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 324,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "壓",
+      "english": "Bearing",
+      "day": 12,
+      "dayLabel": "壓單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "clear-01",
+    "title": "讀宇宙而受引導",
+    "description": "戴德生來中國傳福音，原先是在浙江一帶傳講。有一天，他坐船到長江下游附近的狼山，和一位同工走上…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 325,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 1,
+      "dayLabel": "明單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "clear-02",
+    "title": "大海上的詩歌聲",
+    "description": "汪洋的大海上，一艘救生船正載著一些婦人和孩子們漂蕩，船上沒有駕駛的人，只好隨著浪載浮載沉。黃…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 326,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 2,
+      "dayLabel": "明單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "clear-03",
+    "title": "各式各樣的手杖",
+    "description": "有一個基督徒每次回到故鄉探望家人的時候，他的父親常常喜歡和他一同外出，到森林、公園或人行道上…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 327,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 3,
+      "dayLabel": "明單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "clear-04",
+    "title": "深透地讀聖經",
+    "description": "李弟兄在二十歲得救後，就非常寶愛聖經，晚上睡覺前，他一讀聖經，就捨不得關燈；第二天一起床，再…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 328,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 4,
+      "dayLabel": "明單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "clear-05",
+    "title": "獨特的權利",
+    "description": "一九七一年，阿波羅十五號的太空人斯科特和歐文，在圓滿達成第四度登陸月球的任務之後，歐文向太空…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 329,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 5,
+      "dayLabel": "明單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "clear-06",
+    "title": "製造飛機的萊特兄弟",
+    "description": "萊特兄弟的父親是個牧師，每次出外傳道回家，都會送他們一些東西。有一次，父親給他們買了一個會飛…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 330,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 6,
+      "dayLabel": "明單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "clear-07",
+    "title": "不熄滅的燈塔",
+    "description": "有一天，一個遊客問一位加萊海岸的燈塔管理員說，『假若有天燈塔的燈熄滅了，那怎麼辦呢？』管理員…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 331,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 7,
+      "dayLabel": "明單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "clear-08",
+    "title": "哥白尼和日心說",
+    "description": "十六世紀初，哥白尼首次提出了地球繞太陽旋轉的日心說。他發現以太陽為中心，行星軌道的計算才合理…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 332,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 8,
+      "dayLabel": "明單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "clear-09",
+    "title": "創造花生的神",
+    "description": "黑人科學家加爾博士自幼生長在美國南部，常勸他的同胞，除了種棉花外，再種其他農作物。這樣即使棉…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 333,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 9,
+      "dayLabel": "明單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "clear-10",
+    "title": "愚人金的故事",
+    "description": "多年前，有人在美國一座山上，看到一塊黃色的大石頭，顏色看起來像真的黃金一樣，俗稱『愚人金』…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 334,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 10,
+      "dayLabel": "明單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "clear-11",
+    "title": "信仰才是無價之寶",
+    "description": "六十幾年前，波伽利的母親去看醫生時，醫生竟告訴她肚子裡的胎兒出生後會有殘疾，建議她墮胎。但是…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 335,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 11,
+      "dayLabel": "明單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "clear-12",
+    "title": "真假軍艦",
+    "description": "第二次世界大戰，英國海軍造了許多假軍艦，要欺騙敵人。首相邱吉爾親自前往視察。海軍負責人深信邱…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 336,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "明",
+      "english": "Clear",
+      "day": 12,
+      "dayLabel": "明單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "generous-01",
+    "title": "戰場上的少年鼓手",
+    "description": "有兩個國家彼此交戰，炮火十分猛烈，雙方的軍兵都在戰場上死傷慘重。有一個少年鼓手，平常在軍營裡…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 337,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 1,
+      "dayLabel": "厚單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "generous-02",
+    "title": "欠媽媽的債",
+    "description": "一天晚飯之後，德華將一張紙條放在母親枕頭底下，上面寫著：『母親欠德華的債：幫母親送信—二角五…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 338,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 2,
+      "dayLabel": "厚單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "generous-03",
+    "title": "十字架的記號",
+    "description": "法王路易十二在還沒有登基之前，有好些仇敵。當他坐上王位之後，他將從前迫害他的人列出了一張名單…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 339,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 3,
+      "dayLabel": "厚單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "generous-04",
+    "title": "教堂裡的三幅畫",
+    "description": "中古世紀時，日耳曼勳爵希利班和另一個勳爵發生衝突。他非常忿怒，決定找他決鬥。他途中經過一間教…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 340,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 4,
+      "dayLabel": "厚單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "generous-05",
+    "title": "用愛對待使他改好",
+    "description": "慕迪小時候，在附近一所小學讀書，有天班上來了一位女老師，每次上課總是先禱告，求神賜給她恩典…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 341,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 5,
+      "dayLabel": "厚單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "generous-06",
+    "title": "馬車運來的祈禱",
+    "description": "有一位基督徒住在鄉下，家裡有許多小孩，家境很貧窮。不料，有天他的腳受了重傷，臥病在床，無法工…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 342,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 6,
+      "dayLabel": "厚單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "generous-07",
+    "title": "五十年的利息",
+    "description": "德國的洛斯邱先生年輕時一度窮困潦倒，有位朋友拿出一筆錢替他應急，因為了解他的情況，所以不要求…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 343,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 7,
+      "dayLabel": "厚單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "generous-08",
+    "title": "森林中的回聲",
+    "description": "有一個小孩子在樹林中玩耍，景色非常優美，他開心的大聲喊：『哈囉！』結果，森林中也傳來了回聲…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 344,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 8,
+      "dayLabel": "厚單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "generous-09",
+    "title": "貝殼和沙灘上的字",
+    "description": "英國有位詩人和他的妻兒一塊住在海邊。這天，恰巧有位遠方的朋友幫了父親一個大忙，父親處理完事情…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 345,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 9,
+      "dayLabel": "厚單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "generous-10",
+    "title": "死刑犯的特赦令",
+    "description": "美國獨立戰爭時，有人企圖謀殺一位名叫緬拉的基督徒，但失敗被捕，判處死刑。緬拉想起神的話說，『…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 346,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 10,
+      "dayLabel": "厚單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "generous-11",
+    "title": "農夫與小偷",
+    "description": "一位德國農夫晚上偶然進麥倉，正巧遇到一個工人在偷麥子，就命令工人將他所偷的麥子背在肩上，跟他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 347,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 11,
+      "dayLabel": "厚單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "generous-12",
+    "title": "厚單元第12天",
+    "description": "路加福音二十三章三十三至三十四節說，『他們到了一個地方，名叫髑髏地，就在那裡將耶穌釘了十字架…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 348,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "厚",
+      "english": "Magnanimous",
+      "day": 12,
+      "dayLabel": "厚單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "weighty-01",
+    "title": "多找的車票錢",
+    "description": "有一位青年在演說中，熱心對人傳講誠實的重要。在場的聽眾裡，有一位售票員，臉上露出懷疑的態度…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 349,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 1,
+      "dayLabel": "重單元第1天",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "weighty-02",
+    "title": "他為我們死",
+    "description": "一陣大雨把鐵路上的鐵橋沖壞了。一個鄉下老人經過那裡，忽然遠遠聽見轟轟聲音，正有一列客車開來。…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 350,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 2,
+      "dayLabel": "重單元第2天",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "weighty-03",
+    "title": "夥計身上的耶穌",
+    "description": "有一個商人，本來不相信有神。有一天，他居然信了主耶穌，得救了。人們很驚訝，就問他是怎樣得救的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 351,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 3,
+      "dayLabel": "重單元第3天",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "weighty-04",
+    "title": "溫耐德與日本兵",
+    "description": "美國陸軍司令溫耐德在太平洋戰爭時被日軍俘擄，關在菲律賓的一個集中營裡，不僅失去自由，並且嚐盡…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 352,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 4,
+      "dayLabel": "重單元第4天",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "weighty-05",
+    "title": "盡我的本分",
+    "description": "美國波士頓有一個基督徒，他是一個商人。他沒有好的口才，又不會傳講福音；但他的心裡火熱，想要服…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 353,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 5,
+      "dayLabel": "重單元第5天",
+      "slide": 6
+    }
+  },
+  {
+    "slug": "weighty-06",
+    "title": "慕迪的文法",
+    "description": "慕迪先生從小沒有受過高深的教育，原先不過是一個鞋店裡的夥計。他被主拯救以後，非常愛主，一步一…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 354,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 6,
+      "dayLabel": "重單元第6天",
+      "slide": 7
+    }
+  },
+  {
+    "slug": "weighty-07",
+    "title": "盲眼詩人芬妮",
+    "description": "一輛馬車載著兩位乘客，其中一位是年邁、盲眼的老太太。等到馬車停在火車站，車伕隨即招呼火車站的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 355,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 7,
+      "dayLabel": "重單元第7天",
+      "slide": 8
+    }
+  },
+  {
+    "slug": "weighty-08",
+    "title": "芬妮和詩歌",
+    "description": "一九一五年二月十二日，芬妮‧克羅斯比在美國逝世。全美國的報紙都在報導，聞名全球的盲眼詩歌作者…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 356,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 8,
+      "dayLabel": "重單元第8天",
+      "slide": 9
+    }
+  },
+  {
+    "slug": "weighty-09",
+    "title": "最好的推薦信",
+    "description": "有一家店在報紙刊登廣告，要徵一位店員。應徵者有五十多人，每人都帶著推薦信前來報名。最後，店主…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 357,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 9,
+      "dayLabel": "重單元第9天",
+      "slide": 10
+    }
+  },
+  {
+    "slug": "weighty-10",
+    "title": "鑽石與枯葉",
+    "description": "有位老師正在跟學生們說耶穌的故事。有位學生問說：『耶穌一個人，怎麼能替世界上所有的人死呢?』…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 358,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 10,
+      "dayLabel": "重單元第10天",
+      "slide": 11
+    }
+  },
+  {
+    "slug": "weighty-11",
+    "title": "認真對付罪的學生",
+    "description": "有一次，一個學生蒙恩得救了。一天晚上，神光照他，將他已往的罪，一件件擺在他面前。他就隨著神的…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 359,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 11,
+      "dayLabel": "重單元第11天",
+      "slide": 12
+    }
+  },
+  {
+    "slug": "weighty-12",
+    "title": "老人的武器",
+    "description": "有一個老人趕路回家鄉，因為天色晚了，必須借住一晚，就向一家叩門。有人讓他進屋，過了不久，卻有…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-22",
+    "order": 360,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "重",
+      "english": "Grave",
+      "day": 12,
+      "dayLabel": "重單元第12天",
+      "slide": 13
+    }
+  },
+  {
+    "slug": "character-01",
+    "title": "質料決定成色",
+    "description": "中國紡織業是舉世聞名的。一件布料，無論是棉或絲綢，工人都要放進染缸裡，才會染出彩色的織品。同…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-23",
+    "order": 0.1,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "性格",
+      "english": "Character",
+      "day": 1,
+      "dayLabel": "性格總覽第1篇",
+      "slide": 2
+    }
+  },
+  {
+    "slug": "character-02",
+    "title": "習慣成就美好",
+    "description": "有個年輕人，與另外兩個人進入同一家公司。試用期間，他表現得聰慧、勤奮、友好，另外兩名競爭對手…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-23",
+    "order": 0.2,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "性格",
+      "english": "Character",
+      "day": 2,
+      "dayLabel": "性格總覽第2篇",
+      "slide": 3
+    }
+  },
+  {
+    "slug": "character-03",
+    "title": "向著目標全力以赴",
+    "description": "生活在南美洲的水獺竟然是自然界裡出名的捕魚能手。牠每次潛水，總會叼來一條肥大的魚，幾乎從沒有…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-23",
+    "order": 0.3,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "性格",
+      "english": "Character",
+      "day": 3,
+      "dayLabel": "性格總覽第3篇",
+      "slide": 4
+    }
+  },
+  {
+    "slug": "character-04",
+    "title": "懶惰人有一百種理由",
+    "description": "有一個年輕人，覺得任何工作都太辛苦了。他做過的每一份工作，從來都沒有超過十天。他的父親因此感…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-23",
+    "order": 0.4,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "性格",
+      "english": "Character",
+      "day": 4,
+      "dayLabel": "性格總覽第4篇",
+      "slide": 5
+    }
+  },
+  {
+    "slug": "character-05",
+    "title": "改變面對問題的態度",
+    "description": "有個小孩在他父親的葡萄酒廠，看守橡木桶。每天早上，他用抹布將一個個木桶擦拭乾凈，然後整齊擺放…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-23",
+    "order": 0.5,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "性格",
+      "english": "Character",
+      "day": 5,
+      "dayLabel": "性格總覽第5篇",
+      "slide": 6
+    }
   }
 ]

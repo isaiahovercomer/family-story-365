@@ -1,0 +1,302 @@
+{
+  "slug": "fair-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "23fc69bf450b3ddfe53e6e62c197692fc06a47c9e662f70a1088d61a5d60a10c",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "有位外國聖徒來到中國，看到一群孩子在那裡玩耍；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "7d9d3b9826261d258cfb71e8337ef6d4493bfff661a9c756a8c32bce06db7479",
+      "seconds": 10.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.457,
+          "text": "他觀察了一陣子，注意到有些孩子身上還背著一個小嬰孩，卻不覺得重，照常開心的玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a98231f4bf64495b702a614fa8bab5ea1e787c37678ef2ee5ca5499a33117695",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "他就對其中的一個孩子說，『你背著這麼一個重擔，實在是太辛苦了！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "60a0e0984ed5bb787538d18d5eacd182a9904e6c1934300ee56a85619ae0f30c",
+      "seconds": 9.029,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.029,
+          "text": "』不料，那個孩子挺起身子，大聲回答說：『什麼重擔？他是我的弟弟！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "28544fed1506fedb3b3b9acb20ce9e6b76f23b439a02007ace087cba9b10b744",
+      "seconds": 10.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.968,
+          "text": "』後來這位外國聖徒見證說：『一個中國孩子使我明白，什麼叫「你們各人的重擔要彼此擔當」這句話。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "8847c1cbb5ecafa8dd17a1849d7725b4e143b182abdd11b57310bb13e285ad19",
+      "seconds": 22.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.609,
+          "text": "』那些孩子都能夠照顧他們的小弟弟，而不覺得是重擔。何況我們有時候背起一個軟弱、缺乏、需要幫助的弟兄，怎麼可以唉聲嘆氣，覺得對方是重擔呢？我們應該歡喜快樂的說，『這不是重擔，他是我的弟兄！』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "23fc69bf450b3ddfe53e6e62c197692fc06a47c9e662f70a1088d61a5d60a10c",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "有位外國聖徒來到中國，看到一群孩子在那裡玩耍；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "7d9d3b9826261d258cfb71e8337ef6d4493bfff661a9c756a8c32bce06db7479",
+      "seconds": 10.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.457,
+          "text": "他觀察了一陣子，注意到有些孩子身上還背著一個小嬰孩，卻不覺得重，照常開心的玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a98231f4bf64495b702a614fa8bab5ea1e787c37678ef2ee5ca5499a33117695",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "他就對其中的一個孩子說，『你背著這麼一個重擔，實在是太辛苦了！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "60a0e0984ed5bb787538d18d5eacd182a9904e6c1934300ee56a85619ae0f30c",
+      "seconds": 9.029,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.029,
+          "text": "』不料，那個孩子挺起身子，大聲回答說：『什麼重擔？他是我的弟弟！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "28544fed1506fedb3b3b9acb20ce9e6b76f23b439a02007ace087cba9b10b744",
+      "seconds": 10.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.968,
+          "text": "』後來這位外國聖徒見證說：『一個中國孩子使我明白，什麼叫「你們各人的重擔要彼此擔當」這句話。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "8847c1cbb5ecafa8dd17a1849d7725b4e143b182abdd11b57310bb13e285ad19",
+      "seconds": 22.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.609,
+          "text": "』那些孩子都能夠照顧他們的小弟弟，而不覺得是重擔。何況我們有時候背起一個軟弱、缺乏、需要幫助的弟兄，怎麼可以唉聲嘆氣，覺得對方是重擔呢？我們應該歡喜快樂的說，『這不是重擔，他是我的弟兄！』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "23fc69bf450b3ddfe53e6e62c197692fc06a47c9e662f70a1088d61a5d60a10c",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "有位外國聖徒來到中國，看到一群孩子在那裡玩耍；"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "7d9d3b9826261d258cfb71e8337ef6d4493bfff661a9c756a8c32bce06db7479",
+      "seconds": 10.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.457,
+          "text": "他觀察了一陣子，注意到有些孩子身上還背著一個小嬰孩，卻不覺得重，照常開心的玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a98231f4bf64495b702a614fa8bab5ea1e787c37678ef2ee5ca5499a33117695",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "他就對其中的一個孩子說，『你背著這麼一個重擔，實在是太辛苦了！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "60a0e0984ed5bb787538d18d5eacd182a9904e6c1934300ee56a85619ae0f30c",
+      "seconds": 9.029,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.029,
+          "text": "』不料，那個孩子挺起身子，大聲回答說：『什麼重擔？他是我的弟弟！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "28544fed1506fedb3b3b9acb20ce9e6b76f23b439a02007ace087cba9b10b744",
+      "seconds": 10.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.968,
+          "text": "』後來這位外國聖徒見證說：『一個中國孩子使我明白，什麼叫「你們各人的重擔要彼此擔當」這句話。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "8847c1cbb5ecafa8dd17a1849d7725b4e143b182abdd11b57310bb13e285ad19",
+      "seconds": 22.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.609,
+          "text": "』那些孩子都能夠照顧他們的小弟弟，而不覺得是重擔。何況我們有時候背起一個軟弱、缺乏、需要幫助的弟兄，怎麼可以唉聲嘆氣，覺得對方是重擔呢？我們應該歡喜快樂的說，『這不是重擔，他是我的弟兄！』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "1e9724a1a5b5ec6b66c7046ab4ab140f2753f2baff8745ff9c9ce078157e3720",
+      "seconds": 15.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.542,
+          "text": "有位外國聖徒來到中國，看到一群孩子在那裡玩耍；他觀察了一陣子，注意到有些孩子身上還背著一個小嬰孩，卻不覺得重，照常開心的玩遊戲。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "feb44b8f400afc4f8bc609c269d4fef69c47e53dfabde3bc052003a126952dfd",
+      "seconds": 15.194,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.194,
+          "text": "他就對其中的一個孩子說，『你背著這麼一個重擔，實在是太辛苦了！』不料，那個孩子挺起身子，大聲回答說：『什麼重擔？他是我的弟弟！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b2bafdcff3303a2916916f8beff1dbd3ab316440b6511968a6967e4067657249",
+      "seconds": 32.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 32.296,
+          "text": "』後來這位外國聖徒見證說：『一個中國孩子使我明白，什麼叫「你們各人的重擔要彼此擔當」這句話。』那些孩子都能夠照顧他們的小弟弟，而不覺得是重擔。何況我們有時候背起一個軟弱、缺乏、需要幫助的弟兄，怎麼可以唉聲嘆氣，覺得對方是重擔呢？我們應該歡喜快樂的說，『這不是重擔，他是我的弟兄！』"
+        }
+      ]
+    }
+  ]
+}

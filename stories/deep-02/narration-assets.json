@@ -1,0 +1,302 @@
+{
+  "slug": "deep-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a2efc8d28b63ef3fec080f65581bfb51943dab286077701e6193c82a4d987bb3",
+      "seconds": 6.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.266,
+          "text": "有一天，慕勒在禱告中，覺得神要他回德國一趟。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "d250f6095e1a72f1bd436e8646d28fb0c358dcbe3a2fb1f4193642d826d44a50",
+      "seconds": 12.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.076,
+          "text": "他對神說，『我現在不能回去：因為第一，如果和妻子一起去，三個孩子沒有人照顧；第二，我缺乏路費；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "52be4ed4ca3fe05eb19b012f72eb9b6953887f95491aa1474b177ef97a8bd23a",
+      "seconds": 12.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.552,
+          "text": "第三，需要有一個人替我管理孤兒院。我不知道你是否要我回去，如果是，在這些事上，求你為我預備。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "89d018b2aff6f557b948e5068db81b8b2b1395741a4e09eb0b70a4205cff3628",
+      "seconds": 12.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.843,
+          "text": "』之後有一天，有一個人來到，慕勒認為請他管理孤兒院，再合式不過了，就對神說，有了一樣，還有兩樣怎麼辦呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "28fa2639feb7e9c8d18a8751faa95580c5f235d796c4dbcb44924292efafcd87",
+      "seconds": 9.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.093,
+          "text": "不久，有一位姊妹要到他的家住幾個月，正好可以看顧他的孩子；第二樣又有了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ecc1d2dde28beb37fd8a40ce97a4b8579a633dca5505d55ce1fb0948cf1888c6",
+      "seconds": 17.268,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.268,
+          "text": "又有人送他個人一筆費用，第三樣也有了。因此他就問神，現在可不可以動身？像這些事，在他的日記中記得很清楚，他總是一步一步學習對付神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a2efc8d28b63ef3fec080f65581bfb51943dab286077701e6193c82a4d987bb3",
+      "seconds": 6.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.266,
+          "text": "有一天，慕勒在禱告中，覺得神要他回德國一趟。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "d250f6095e1a72f1bd436e8646d28fb0c358dcbe3a2fb1f4193642d826d44a50",
+      "seconds": 12.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.076,
+          "text": "他對神說，『我現在不能回去：因為第一，如果和妻子一起去，三個孩子沒有人照顧；第二，我缺乏路費；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "52be4ed4ca3fe05eb19b012f72eb9b6953887f95491aa1474b177ef97a8bd23a",
+      "seconds": 12.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.552,
+          "text": "第三，需要有一個人替我管理孤兒院。我不知道你是否要我回去，如果是，在這些事上，求你為我預備。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "89d018b2aff6f557b948e5068db81b8b2b1395741a4e09eb0b70a4205cff3628",
+      "seconds": 12.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.843,
+          "text": "』之後有一天，有一個人來到，慕勒認為請他管理孤兒院，再合式不過了，就對神說，有了一樣，還有兩樣怎麼辦呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "28fa2639feb7e9c8d18a8751faa95580c5f235d796c4dbcb44924292efafcd87",
+      "seconds": 9.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.093,
+          "text": "不久，有一位姊妹要到他的家住幾個月，正好可以看顧他的孩子；第二樣又有了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ecc1d2dde28beb37fd8a40ce97a4b8579a633dca5505d55ce1fb0948cf1888c6",
+      "seconds": 17.268,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.268,
+          "text": "又有人送他個人一筆費用，第三樣也有了。因此他就問神，現在可不可以動身？像這些事，在他的日記中記得很清楚，他總是一步一步學習對付神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a2efc8d28b63ef3fec080f65581bfb51943dab286077701e6193c82a4d987bb3",
+      "seconds": 6.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.266,
+          "text": "有一天，慕勒在禱告中，覺得神要他回德國一趟。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "d250f6095e1a72f1bd436e8646d28fb0c358dcbe3a2fb1f4193642d826d44a50",
+      "seconds": 12.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.076,
+          "text": "他對神說，『我現在不能回去：因為第一，如果和妻子一起去，三個孩子沒有人照顧；第二，我缺乏路費；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "52be4ed4ca3fe05eb19b012f72eb9b6953887f95491aa1474b177ef97a8bd23a",
+      "seconds": 12.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.552,
+          "text": "第三，需要有一個人替我管理孤兒院。我不知道你是否要我回去，如果是，在這些事上，求你為我預備。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "89d018b2aff6f557b948e5068db81b8b2b1395741a4e09eb0b70a4205cff3628",
+      "seconds": 12.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.843,
+          "text": "』之後有一天，有一個人來到，慕勒認為請他管理孤兒院，再合式不過了，就對神說，有了一樣，還有兩樣怎麼辦呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "28fa2639feb7e9c8d18a8751faa95580c5f235d796c4dbcb44924292efafcd87",
+      "seconds": 9.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.093,
+          "text": "不久，有一位姊妹要到他的家住幾個月，正好可以看顧他的孩子；第二樣又有了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ecc1d2dde28beb37fd8a40ce97a4b8579a633dca5505d55ce1fb0948cf1888c6",
+      "seconds": 17.268,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.268,
+          "text": "又有人送他個人一筆費用，第三樣也有了。因此他就問神，現在可不可以動身？像這些事，在他的日記中記得很清楚，他總是一步一步學習對付神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5652648afc5b3504adcf38029bfc79c0ddd3c1bc68789c3644253dbd76845203",
+      "seconds": 17.836,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.836,
+          "text": "有一天，慕勒在禱告中，覺得神要他回德國一趟。他對神說，『我現在不能回去：因為第一，如果和妻子一起去，三個孩子沒有人照顧；第二，我缺乏路費；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6f073aadc7a1df15dedfd3707cbb5b861d293a0dcd199f311cbb1432b136ced3",
+      "seconds": 24.938,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.938,
+          "text": "第三，需要有一個人替我管理孤兒院。我不知道你是否要我回去，如果是，在這些事上，求你為我預備。』之後有一天，有一個人來到，慕勒認為請他管理孤兒院，再合式不過了，就對神說，有了一樣，還有兩樣怎麼辦呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "8c0cc3dda368d3426914a3d2d45adbbe1733af7a38c0c6e1151e1efea0f3934f",
+      "seconds": 25.904,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.904,
+          "text": "不久，有一位姊妹要到他的家住幾個月，正好可以看顧他的孩子；第二樣又有了。又有人送他個人一筆費用，第三樣也有了。因此他就問神，現在可不可以動身？像這些事，在他的日記中記得很清楚，他總是一步一步學習對付神。"
+        }
+      ]
+    }
+  ]
+}

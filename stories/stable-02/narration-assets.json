@@ -1,0 +1,302 @@
+{
+  "slug": "stable-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "52a97b9114f69b39bad277a0772533715bad86aff145acd1bc1a2379428f4721",
+      "seconds": 13.937,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.937,
+          "text": "有一天，父親到地下室拿東西，他的兒子跑來找他，站在門口，下面一片漆黑，什麼也看不見，兒子便大聲喊叫：『爸爸！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3f9f1cc20d4e97e23921c6ce633a1bffcaa91ea2d3de68488eca8a4cb50bbece",
+      "seconds": 6.735,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.735,
+          "text": "』父親問說：『找我有什麼事？』兒子說，『我要到你那裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "76af32d7006bdcd2923e16c636f596831a092002d3caa01af916e29af8814e15",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "』父親抬頭望見兒子，回答說，『你跳下來吧！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a1d660de2eb8a86b1ee9f0e9faa38048569fb36324c54d02d24962c615b699db",
+      "seconds": 6.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.181,
+          "text": "』兒子說，『我什麼都看不見，跳下去會不會跌倒呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "1a62a6da0fb761eb5ea6eb14e22d3b840c97b44ae608df15c5f5b411f4495152",
+      "seconds": 5.727,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.727,
+          "text": "』父親答說，『爸爸就在這裡，你只管跳下來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "6e41b91c424a3fb2a782d83d81eedda32a5649d550a0de558fbb5b9756e5c842",
+      "seconds": 22.239,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.239,
+          "text": "』兒子看著漆黑的地下室，心中忐忑不安，但他想到父親是可靠的，就鼓起勇氣，跳了下去。父親立刻把他接在懷中。真正的信心就像這位小孩一樣，不看環境如何，只信靠那位信實穩妥的主。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "52a97b9114f69b39bad277a0772533715bad86aff145acd1bc1a2379428f4721",
+      "seconds": 13.937,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.937,
+          "text": "有一天，父親到地下室拿東西，他的兒子跑來找他，站在門口，下面一片漆黑，什麼也看不見，兒子便大聲喊叫：『爸爸！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3f9f1cc20d4e97e23921c6ce633a1bffcaa91ea2d3de68488eca8a4cb50bbece",
+      "seconds": 6.735,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.735,
+          "text": "』父親問說：『找我有什麼事？』兒子說，『我要到你那裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "76af32d7006bdcd2923e16c636f596831a092002d3caa01af916e29af8814e15",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "』父親抬頭望見兒子，回答說，『你跳下來吧！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a1d660de2eb8a86b1ee9f0e9faa38048569fb36324c54d02d24962c615b699db",
+      "seconds": 6.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.181,
+          "text": "』兒子說，『我什麼都看不見，跳下去會不會跌倒呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "1a62a6da0fb761eb5ea6eb14e22d3b840c97b44ae608df15c5f5b411f4495152",
+      "seconds": 5.727,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.727,
+          "text": "』父親答說，『爸爸就在這裡，你只管跳下來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "6e41b91c424a3fb2a782d83d81eedda32a5649d550a0de558fbb5b9756e5c842",
+      "seconds": 22.239,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.239,
+          "text": "』兒子看著漆黑的地下室，心中忐忑不安，但他想到父親是可靠的，就鼓起勇氣，跳了下去。父親立刻把他接在懷中。真正的信心就像這位小孩一樣，不看環境如何，只信靠那位信實穩妥的主。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "52a97b9114f69b39bad277a0772533715bad86aff145acd1bc1a2379428f4721",
+      "seconds": 13.937,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.937,
+          "text": "有一天，父親到地下室拿東西，他的兒子跑來找他，站在門口，下面一片漆黑，什麼也看不見，兒子便大聲喊叫：『爸爸！"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3f9f1cc20d4e97e23921c6ce633a1bffcaa91ea2d3de68488eca8a4cb50bbece",
+      "seconds": 6.735,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.735,
+          "text": "』父親問說：『找我有什麼事？』兒子說，『我要到你那裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "76af32d7006bdcd2923e16c636f596831a092002d3caa01af916e29af8814e15",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "』父親抬頭望見兒子，回答說，『你跳下來吧！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a1d660de2eb8a86b1ee9f0e9faa38048569fb36324c54d02d24962c615b699db",
+      "seconds": 6.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.181,
+          "text": "』兒子說，『我什麼都看不見，跳下去會不會跌倒呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "1a62a6da0fb761eb5ea6eb14e22d3b840c97b44ae608df15c5f5b411f4495152",
+      "seconds": 5.727,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.727,
+          "text": "』父親答說，『爸爸就在這裡，你只管跳下來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "6e41b91c424a3fb2a782d83d81eedda32a5649d550a0de558fbb5b9756e5c842",
+      "seconds": 22.239,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.239,
+          "text": "』兒子看著漆黑的地下室，心中忐忑不安，但他想到父親是可靠的，就鼓起勇氣，跳了下去。父親立刻把他接在懷中。真正的信心就像這位小孩一樣，不看環境如何，只信靠那位信實穩妥的主。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "beff4135f7f8dd646bb8f7a4ddc68f409ead4fd0779d1dd959c4c6848bf5ba4a",
+      "seconds": 19.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.363,
+          "text": "有一天，父親到地下室拿東西，他的兒子跑來找他，站在門口，下面一片漆黑，什麼也看不見，兒子便大聲喊叫：『爸爸！』父親問說：『找我有什麼事？』兒子說，『我要到你那裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "5def7ce1a386376fba06d815b7424d6809ea3b1dac81f68a11e127dfb45f33f9",
+      "seconds": 10.897,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.897,
+          "text": "』父親抬頭望見兒子，回答說，『你跳下來吧！』兒子說，『我什麼都看不見，跳下去會不會跌倒呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c09be3eff4b372389fa2d89cabbd837fd73f91ae342b9c9167caf5ae3b7ff3d1",
+      "seconds": 26.43,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.43,
+          "text": "』父親答說，『爸爸就在這裡，你只管跳下來。』兒子看著漆黑的地下室，心中忐忑不安，但他想到父親是可靠的，就鼓起勇氣，跳了下去。父親立刻把他接在懷中。真正的信心就像這位小孩一樣，不看環境如何，只信靠那位信實穩妥的主。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9df75af8c3b68ba1f6761eb8800ea5e30c7575e8f34e8ee106f3cddb7c9677ce",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "一輛馬車載著兩位乘客，其中一位是年邁、盲眼的老太太。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "425ba7cc79b4ea9f79c807e38bb40a3d80ee517ded3117b9e7359d5b1417f6b9",
+      "seconds": 12.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.73,
+          "text": "等到馬車停在火車站，車伕隨即招呼火車站的員警，說，『這位是寫出「安穩在耶穌的手臂裡」的芬妮‧克羅斯比。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "edc331286b95c5f795cb3ad86c1917fd52d46722ea7ef1a1ad7c128568bdac0f",
+      "seconds": 16.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.451,
+          "text": "』那員警聽完，心情激動的對芬妮說，『上週，在我小女兒的葬禮上，我們大家唱了你寫的詩歌「安穩在耶穌的手臂裡」…』員警眼睛紅了起來，眼淚奪眶而出。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "fb1e896d4f8cd215e74d01a48e0b476aac76b0ff4a295052cc7ed50c44e65c64",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "芬妮雖然看不見，但她抱住員警的手臂，滿有愛心的說，『我的孩子，神賜福給你心愛的女兒，我將為你們禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "907ade2230c1ae90f3e4b5c7f1af0855b6ddffd5a485b1f0bad209c03775f146",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "請代我向你妻子問候，說你們心愛的小女兒安穩在耶穌的懷抱裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "1d06c76185a067a77b741719f3842e61a6bfb79eea2aac2ecd91a4d9183d68d3",
+      "seconds": 14.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.242,
+          "text": "』那員警聽了，再也忍不住，當眾哭泣。芬妮在世的時候，曾說過一句話：『我希望每一天都能被主用，成為祂合用的器皿。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9df75af8c3b68ba1f6761eb8800ea5e30c7575e8f34e8ee106f3cddb7c9677ce",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "一輛馬車載著兩位乘客，其中一位是年邁、盲眼的老太太。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "425ba7cc79b4ea9f79c807e38bb40a3d80ee517ded3117b9e7359d5b1417f6b9",
+      "seconds": 12.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.73,
+          "text": "等到馬車停在火車站，車伕隨即招呼火車站的員警，說，『這位是寫出「安穩在耶穌的手臂裡」的芬妮‧克羅斯比。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "edc331286b95c5f795cb3ad86c1917fd52d46722ea7ef1a1ad7c128568bdac0f",
+      "seconds": 16.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.451,
+          "text": "』那員警聽完，心情激動的對芬妮說，『上週，在我小女兒的葬禮上，我們大家唱了你寫的詩歌「安穩在耶穌的手臂裡」…』員警眼睛紅了起來，眼淚奪眶而出。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "fb1e896d4f8cd215e74d01a48e0b476aac76b0ff4a295052cc7ed50c44e65c64",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "芬妮雖然看不見，但她抱住員警的手臂，滿有愛心的說，『我的孩子，神賜福給你心愛的女兒，我將為你們禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "907ade2230c1ae90f3e4b5c7f1af0855b6ddffd5a485b1f0bad209c03775f146",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "請代我向你妻子問候，說你們心愛的小女兒安穩在耶穌的懷抱裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "1d06c76185a067a77b741719f3842e61a6bfb79eea2aac2ecd91a4d9183d68d3",
+      "seconds": 14.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.242,
+          "text": "』那員警聽了，再也忍不住，當眾哭泣。芬妮在世的時候，曾說過一句話：『我希望每一天都能被主用，成為祂合用的器皿。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9df75af8c3b68ba1f6761eb8800ea5e30c7575e8f34e8ee106f3cddb7c9677ce",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "一輛馬車載著兩位乘客，其中一位是年邁、盲眼的老太太。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "425ba7cc79b4ea9f79c807e38bb40a3d80ee517ded3117b9e7359d5b1417f6b9",
+      "seconds": 12.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.73,
+          "text": "等到馬車停在火車站，車伕隨即招呼火車站的員警，說，『這位是寫出「安穩在耶穌的手臂裡」的芬妮‧克羅斯比。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "edc331286b95c5f795cb3ad86c1917fd52d46722ea7ef1a1ad7c128568bdac0f",
+      "seconds": 16.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.451,
+          "text": "』那員警聽完，心情激動的對芬妮說，『上週，在我小女兒的葬禮上，我們大家唱了你寫的詩歌「安穩在耶穌的手臂裡」…』員警眼睛紅了起來，眼淚奪眶而出。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "fb1e896d4f8cd215e74d01a48e0b476aac76b0ff4a295052cc7ed50c44e65c64",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "芬妮雖然看不見，但她抱住員警的手臂，滿有愛心的說，『我的孩子，神賜福給你心愛的女兒，我將為你們禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "907ade2230c1ae90f3e4b5c7f1af0855b6ddffd5a485b1f0bad209c03775f146",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "請代我向你妻子問候，說你們心愛的小女兒安穩在耶穌的懷抱裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "1d06c76185a067a77b741719f3842e61a6bfb79eea2aac2ecd91a4d9183d68d3",
+      "seconds": 14.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.242,
+          "text": "』那員警聽了，再也忍不住，當眾哭泣。芬妮在世的時候，曾說過一句話：『我希望每一天都能被主用，成為祂合用的器皿。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "4514072deb9634126e2cbf44028b8bf4dab46268d787c04a21ef281a4933db15",
+      "seconds": 19.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.455,
+          "text": "一輛馬車載著兩位乘客，其中一位是年邁、盲眼的老太太。等到馬車停在火車站，車伕隨即招呼火車站的員警，說，『這位是寫出「安穩在耶穌的手臂裡」的芬妮‧克羅斯比。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "3d77c5ad73a77cad77dc693a6806aec632881ac209e24511b4c617e117e13302",
+      "seconds": 28.234,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.234,
+          "text": "』那員警聽完，心情激動的對芬妮說，『上週，在我小女兒的葬禮上，我們大家唱了你寫的詩歌「安穩在耶穌的手臂裡」…』員警眼睛紅了起來，眼淚奪眶而出。芬妮雖然看不見，但她抱住員警的手臂，滿有愛心的說，『我的孩子，神賜福給你心愛的女兒，我將為你們禱告。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "179b005b6ca5c2ca84731216ef354194d5782dfb48e6d3426c6872e61e111888",
+      "seconds": 21.288,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.288,
+          "text": "請代我向你妻子問候，說你們心愛的小女兒安穩在耶穌的懷抱裡。』那員警聽了，再也忍不住，當眾哭泣。芬妮在世的時候，曾說過一句話：『我希望每一天都能被主用，成為祂合用的器皿。』"
+        }
+      ]
+    }
+  ]
+}

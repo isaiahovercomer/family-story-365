@@ -1,0 +1,302 @@
+{
+  "slug": "open-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b185b4ebfdb2459d101af0805e2ea6c8411fe3e89a6aac43e68c665cba23d474",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "曾有一隻船航行於南太平洋，中途遇到狂風暴雨，旅客們各個提心吊膽，以為船會沉沒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "0d365b409daf759e0d9d18808acd53a50fe843f6f49f7b237bdd696dedc7f743",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "其中一位旅客鼓起勇氣，冒著風雨，登上艙面。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c665d10a211826663caf72f127a786825922a6c4a5262ac6d37cd6dc163e3f1d",
+      "seconds": 5.855,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.855,
+          "text": "他看見船長安閒自在的在甲板前的高臺上散步。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "78cab2094c4a7d786913bdc1ad06e1430f74115a89f9e01eeae37fc434531759",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "船長臉上絲毫沒有惶恐、煩擾的氣色，從容的指揮水手駕駛船隻。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7d84583102f2bf122a217dc2033f777c70920de43396063e4d22d98c5374f515",
+      "seconds": 7.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.474,
+          "text": "他就走回船艙，一群驚慌失措的旅客紛紛向他詢問情況如何。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c80fc5a8567a623c7c6946e9af6689643eb0d4caf32ab399d31f99a69b5b00cc",
+      "seconds": 15.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.869,
+          "text": "他從容的回答說：『放心吧，我看見船長的臉了！』當我們遭遇艱難的時候，不要自己煩悶，應當仰起臉來，瞻仰主的面容，靈裡就必得安息與平安。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b185b4ebfdb2459d101af0805e2ea6c8411fe3e89a6aac43e68c665cba23d474",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "曾有一隻船航行於南太平洋，中途遇到狂風暴雨，旅客們各個提心吊膽，以為船會沉沒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "0d365b409daf759e0d9d18808acd53a50fe843f6f49f7b237bdd696dedc7f743",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "其中一位旅客鼓起勇氣，冒著風雨，登上艙面。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c665d10a211826663caf72f127a786825922a6c4a5262ac6d37cd6dc163e3f1d",
+      "seconds": 5.855,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.855,
+          "text": "他看見船長安閒自在的在甲板前的高臺上散步。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "78cab2094c4a7d786913bdc1ad06e1430f74115a89f9e01eeae37fc434531759",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "船長臉上絲毫沒有惶恐、煩擾的氣色，從容的指揮水手駕駛船隻。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7d84583102f2bf122a217dc2033f777c70920de43396063e4d22d98c5374f515",
+      "seconds": 7.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.474,
+          "text": "他就走回船艙，一群驚慌失措的旅客紛紛向他詢問情況如何。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c80fc5a8567a623c7c6946e9af6689643eb0d4caf32ab399d31f99a69b5b00cc",
+      "seconds": 15.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.869,
+          "text": "他從容的回答說：『放心吧，我看見船長的臉了！』當我們遭遇艱難的時候，不要自己煩悶，應當仰起臉來，瞻仰主的面容，靈裡就必得安息與平安。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b185b4ebfdb2459d101af0805e2ea6c8411fe3e89a6aac43e68c665cba23d474",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "曾有一隻船航行於南太平洋，中途遇到狂風暴雨，旅客們各個提心吊膽，以為船會沉沒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "0d365b409daf759e0d9d18808acd53a50fe843f6f49f7b237bdd696dedc7f743",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "其中一位旅客鼓起勇氣，冒著風雨，登上艙面。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c665d10a211826663caf72f127a786825922a6c4a5262ac6d37cd6dc163e3f1d",
+      "seconds": 5.855,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.855,
+          "text": "他看見船長安閒自在的在甲板前的高臺上散步。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "78cab2094c4a7d786913bdc1ad06e1430f74115a89f9e01eeae37fc434531759",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "船長臉上絲毫沒有惶恐、煩擾的氣色，從容的指揮水手駕駛船隻。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7d84583102f2bf122a217dc2033f777c70920de43396063e4d22d98c5374f515",
+      "seconds": 7.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.474,
+          "text": "他就走回船艙，一群驚慌失措的旅客紛紛向他詢問情況如何。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c80fc5a8567a623c7c6946e9af6689643eb0d4caf32ab399d31f99a69b5b00cc",
+      "seconds": 15.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.869,
+          "text": "他從容的回答說：『放心吧，我看見船長的臉了！』當我們遭遇艱難的時候，不要自己煩悶，應當仰起臉來，瞻仰主的面容，靈裡就必得安息與平安。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "b7d3b18d91f23f9313843443ea5c85194eceb33344ab58d750c1074ed61debe2",
+      "seconds": 16.046,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.046,
+          "text": "曾有一隻船航行於南太平洋，中途遇到狂風暴雨，旅客們各個提心吊膽，以為船會沉沒。其中一位旅客鼓起勇氣，冒著風雨，登上艙面。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c0c3a9c0f0018b29f2bdf2e43b999f522cfc6911db91a21a8650bad555e5d7fa",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "他看見船長安閒自在的在甲板前的高臺上散步。船長臉上絲毫沒有惶恐、煩擾的氣色，從容的指揮水手駕駛船隻。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "61ebfa942a6ac4579d12534a60a45b146bdee8624a20f82968d2e0ce5d024e5f",
+      "seconds": 22.836,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.836,
+          "text": "他就走回船艙，一群驚慌失措的旅客紛紛向他詢問情況如何。他從容的回答說：『放心吧，我看見船長的臉了！』當我們遭遇艱難的時候，不要自己煩悶，應當仰起臉來，瞻仰主的面容，靈裡就必得安息與平安。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "fine-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "025047aaec53e26f7bd68a7de3d806e5e86b1f34c410844aad51f89900ada382",
+      "seconds": 9.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.065,
+          "text": "很久以前，如果有人到阿拉伯的大沙漠旅遊或作生意，都必須倚靠那裏的嚮導帶路。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "8ad363039985cfa4cc2b13bfca236278e87a9fcc482a04615a07682e92cc7822",
+      "seconds": 5.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.926,
+          "text": "有一個嚮導從來不會迷路；他的綽號叫作『鴿人』。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "6bf517b0e3a5cc7c6bda0ea522dcd4d9bdfc29cd0d82059d611171a22f6dc206",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "因為當他走在沙漠中的時候，總是在懷裡藏著一隻鴿子，鴿子腳上綁了一根細繩。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "84e5ff3f2ecf3d5ddf05593fb2150522a1ce53e7d44eaf60e43d76cfb07d0ab8",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "每當嚮導捉摸不定方向的時候，立刻放出鴿子，牽著繩子，對準鴿子飛翔的方向領路。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "dc4c59c882b4cd3e98bb1895b4e7645d0ff9ae9f2522f565057d2718101cabf7",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "照樣，聖靈是天上的鴿子，祂絲毫無差錯的領導我們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "d266c32fd09ab3e894c487bede1616a6a27f7488763d3f10650f94d72b2128ee",
+      "seconds": 13.66,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.66,
+          "text": "但是這樣的領導，仍然需要一個條件，就是我們『積極的跟隨』。只有在完全降服的生命裡，我們才能清楚知道聖靈柔細的引領。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "025047aaec53e26f7bd68a7de3d806e5e86b1f34c410844aad51f89900ada382",
+      "seconds": 9.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.065,
+          "text": "很久以前，如果有人到阿拉伯的大沙漠旅遊或作生意，都必須倚靠那裏的嚮導帶路。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "8ad363039985cfa4cc2b13bfca236278e87a9fcc482a04615a07682e92cc7822",
+      "seconds": 5.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.926,
+          "text": "有一個嚮導從來不會迷路；他的綽號叫作『鴿人』。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "6bf517b0e3a5cc7c6bda0ea522dcd4d9bdfc29cd0d82059d611171a22f6dc206",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "因為當他走在沙漠中的時候，總是在懷裡藏著一隻鴿子，鴿子腳上綁了一根細繩。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "84e5ff3f2ecf3d5ddf05593fb2150522a1ce53e7d44eaf60e43d76cfb07d0ab8",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "每當嚮導捉摸不定方向的時候，立刻放出鴿子，牽著繩子，對準鴿子飛翔的方向領路。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "dc4c59c882b4cd3e98bb1895b4e7645d0ff9ae9f2522f565057d2718101cabf7",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "照樣，聖靈是天上的鴿子，祂絲毫無差錯的領導我們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "d266c32fd09ab3e894c487bede1616a6a27f7488763d3f10650f94d72b2128ee",
+      "seconds": 13.66,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.66,
+          "text": "但是這樣的領導，仍然需要一個條件，就是我們『積極的跟隨』。只有在完全降服的生命裡，我們才能清楚知道聖靈柔細的引領。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "025047aaec53e26f7bd68a7de3d806e5e86b1f34c410844aad51f89900ada382",
+      "seconds": 9.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.065,
+          "text": "很久以前，如果有人到阿拉伯的大沙漠旅遊或作生意，都必須倚靠那裏的嚮導帶路。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "8ad363039985cfa4cc2b13bfca236278e87a9fcc482a04615a07682e92cc7822",
+      "seconds": 5.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.926,
+          "text": "有一個嚮導從來不會迷路；他的綽號叫作『鴿人』。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "6bf517b0e3a5cc7c6bda0ea522dcd4d9bdfc29cd0d82059d611171a22f6dc206",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "因為當他走在沙漠中的時候，總是在懷裡藏著一隻鴿子，鴿子腳上綁了一根細繩。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "84e5ff3f2ecf3d5ddf05593fb2150522a1ce53e7d44eaf60e43d76cfb07d0ab8",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "每當嚮導捉摸不定方向的時候，立刻放出鴿子，牽著繩子，對準鴿子飛翔的方向領路。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "dc4c59c882b4cd3e98bb1895b4e7645d0ff9ae9f2522f565057d2718101cabf7",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "照樣，聖靈是天上的鴿子，祂絲毫無差錯的領導我們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "d266c32fd09ab3e894c487bede1616a6a27f7488763d3f10650f94d72b2128ee",
+      "seconds": 13.66,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.66,
+          "text": "但是這樣的領導，仍然需要一個條件，就是我們『積極的跟隨』。只有在完全降服的生命裡，我們才能清楚知道聖靈柔細的引領。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ed2d7e86bf6485fe60ed6b8270f9f96b0fe14cc830d96c5588a5c1e3983e65f2",
+      "seconds": 14.484,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.484,
+          "text": "很久以前，如果有人到阿拉伯的大沙漠旅遊或作生意，都必須倚靠那裏的嚮導帶路。有一個嚮導從來不會迷路；他的綽號叫作『鴿人』。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0ed9f51c75ff05b9275fe0a7d53d98e461214284678bb085195fae356b4bc148",
+      "seconds": 18.802,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.802,
+          "text": "因為當他走在沙漠中的時候，總是在懷裡藏著一隻鴿子，鴿子腳上綁了一根細繩。每當嚮導捉摸不定方向的時候，立刻放出鴿子，牽著繩子，對準鴿子飛翔的方向領路。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5baf5fb6936139adce184bd680889b572549c714999d61cca4e40a5861dda1b8",
+      "seconds": 20.009,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.009,
+          "text": "照樣，聖靈是天上的鴿子，祂絲毫無差錯的領導我們。但是這樣的領導，仍然需要一個條件，就是我們『積極的跟隨』。只有在完全降服的生命裡，我們才能清楚知道聖靈柔細的引領。"
+        }
+      ]
+    }
+  ]
+}

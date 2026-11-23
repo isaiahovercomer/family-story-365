@@ -1,0 +1,302 @@
+{
+  "slug": "gentle-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e56322996903fe19b6fbc5058fdedcae477e39da3bf90a6cb5ede041f56c9595",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "衛斯理約翰讀大學的時候，有一天深夜，學校的守衛巡邏走到他的房間。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "be6bb7eb080a91b2108d24a1c48c8dfebddf85c20ba571b6cb8f044ac9451c67",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "衛斯理與他談了幾句話以後，看出守衛只穿一件簡單的上衣，而且已經一整天沒有吃東西了；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "14c37c58bca1a3a0a73ace873e659040696754e5fca1c24ffa695893b7d2a5a8",
+      "seconds": 5.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.102,
+          "text": "然而，他的心對於神的恩慈滿了感謝。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "556346eded39d33fd6e18399c992bdcb33e3a34eb78ba83e5d79184ecba95cec",
+      "seconds": 11.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.806,
+          "text": "衛斯理覺得很納悶，就問他說，『你沒有好的衣服穿，沒有東西吃，也沒有可以安歇的地方，還要向神感謝。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d55ff60ab17e0813c893b7f7aa8e8c64e8ad782a134100b4d82273ed27702171",
+      "seconds": 3.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.34,
+          "text": "你到底感謝祂什麼呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "b87e4349926632e441d28e0f24638607a9ea94f9a699c7b5905fb1f6ba517fa6",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "』守衛回答說，『我感謝神，因為祂賜給我生命，並且賜給我一顆柔軟、愛祂的心。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e56322996903fe19b6fbc5058fdedcae477e39da3bf90a6cb5ede041f56c9595",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "衛斯理約翰讀大學的時候，有一天深夜，學校的守衛巡邏走到他的房間。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "be6bb7eb080a91b2108d24a1c48c8dfebddf85c20ba571b6cb8f044ac9451c67",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "衛斯理與他談了幾句話以後，看出守衛只穿一件簡單的上衣，而且已經一整天沒有吃東西了；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "14c37c58bca1a3a0a73ace873e659040696754e5fca1c24ffa695893b7d2a5a8",
+      "seconds": 5.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.102,
+          "text": "然而，他的心對於神的恩慈滿了感謝。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "556346eded39d33fd6e18399c992bdcb33e3a34eb78ba83e5d79184ecba95cec",
+      "seconds": 11.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.806,
+          "text": "衛斯理覺得很納悶，就問他說，『你沒有好的衣服穿，沒有東西吃，也沒有可以安歇的地方，還要向神感謝。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d55ff60ab17e0813c893b7f7aa8e8c64e8ad782a134100b4d82273ed27702171",
+      "seconds": 3.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.34,
+          "text": "你到底感謝祂什麼呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "b87e4349926632e441d28e0f24638607a9ea94f9a699c7b5905fb1f6ba517fa6",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "』守衛回答說，『我感謝神，因為祂賜給我生命，並且賜給我一顆柔軟、愛祂的心。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e56322996903fe19b6fbc5058fdedcae477e39da3bf90a6cb5ede041f56c9595",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "衛斯理約翰讀大學的時候，有一天深夜，學校的守衛巡邏走到他的房間。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "be6bb7eb080a91b2108d24a1c48c8dfebddf85c20ba571b6cb8f044ac9451c67",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "衛斯理與他談了幾句話以後，看出守衛只穿一件簡單的上衣，而且已經一整天沒有吃東西了；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "14c37c58bca1a3a0a73ace873e659040696754e5fca1c24ffa695893b7d2a5a8",
+      "seconds": 5.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.102,
+          "text": "然而，他的心對於神的恩慈滿了感謝。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "556346eded39d33fd6e18399c992bdcb33e3a34eb78ba83e5d79184ecba95cec",
+      "seconds": 11.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.806,
+          "text": "衛斯理覺得很納悶，就問他說，『你沒有好的衣服穿，沒有東西吃，也沒有可以安歇的地方，還要向神感謝。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d55ff60ab17e0813c893b7f7aa8e8c64e8ad782a134100b4d82273ed27702171",
+      "seconds": 3.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.34,
+          "text": "你到底感謝祂什麼呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "b87e4349926632e441d28e0f24638607a9ea94f9a699c7b5905fb1f6ba517fa6",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "』守衛回答說，『我感謝神，因為祂賜給我生命，並且賜給我一顆柔軟、愛祂的心。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "632d3aa67342187b05beb82f1267c5c5f75a4bb69aa636b88cbed6c035808d32",
+      "seconds": 18.077,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.077,
+          "text": "衛斯理約翰讀大學的時候，有一天深夜，學校的守衛巡邏走到他的房間。衛斯理與他談了幾句話以後，看出守衛只穿一件簡單的上衣，而且已經一整天沒有吃東西了；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "537d6091f1a8aacfe98500f4c220a9cd3d17c6420d241f40df1788781f6fbf31",
+      "seconds": 16.401,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.401,
+          "text": "然而，他的心對於神的恩慈滿了感謝。衛斯理覺得很納悶，就問他說，『你沒有好的衣服穿，沒有東西吃，也沒有可以安歇的地方，還要向神感謝。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2b0aecf97acf9ebf2f6797927f3ea72709f8a49c1c27fb7231b162fc62b84f08",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "你到底感謝祂什麼呢？』守衛回答說，『我感謝神，因為祂賜給我生命，並且賜給我一顆柔軟、愛祂的心。』"
+        }
+      ]
+    }
+  ]
+}

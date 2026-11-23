@@ -1,0 +1,302 @@
+{
+  "slug": "focused-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "4e3970798ee87b572e54e3b094fe26b67afd2115f5ebf794f3099fe41f392fa5",
+      "seconds": 6.863,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.863,
+          "text": "愛迪生年老時，曾說過一句話勸勉少年人：『不要看鐘。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "0828505c500ee84969ee6fc3f4ac81d2f20f16fae15eda2ddbbefd62789f78d6",
+      "seconds": 7.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.559,
+          "text": "』乍聽之下，這句話似乎很奇怪，因為有些人是非看鐘不可的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c9a440ffb4245015dac3cd4e89ee9b005315b2421f0f7d6f303a4dd69681b113",
+      "seconds": 5.755,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.755,
+          "text": "火車站的站長若不看鐘，必定會讓火車誤點。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "2843560513790c85cb88549121217777c8420ac049a19f1168f4d5d3908104a7",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "學生若不看鐘，早晨就會起得太晚，夜裡也會睡得太遲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "5151aba7081e45bf17109908f9ecf1fa4dc239d99a7d6a72ee43fff49b3bca7d",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "那麼，這位老科學家為什麼會這樣說呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "e7e610b455fd92875f0782b8f6b7f54b25f405f37b970755466218b9d845f32e",
+      "seconds": 25.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.947,
+          "text": "他的意思是，常常看鐘的人，必是作事失敗的人，因為他沒有用心專注在當下的事，急於將事情脫手，怕多作事，心不在焉，一等時間到了就走。惟有從心裡作事的人，必定全心、全意、全力去作，以致忘了時間，終必成功大事。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "4e3970798ee87b572e54e3b094fe26b67afd2115f5ebf794f3099fe41f392fa5",
+      "seconds": 6.863,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.863,
+          "text": "愛迪生年老時，曾說過一句話勸勉少年人：『不要看鐘。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "0828505c500ee84969ee6fc3f4ac81d2f20f16fae15eda2ddbbefd62789f78d6",
+      "seconds": 7.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.559,
+          "text": "』乍聽之下，這句話似乎很奇怪，因為有些人是非看鐘不可的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c9a440ffb4245015dac3cd4e89ee9b005315b2421f0f7d6f303a4dd69681b113",
+      "seconds": 5.755,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.755,
+          "text": "火車站的站長若不看鐘，必定會讓火車誤點。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "2843560513790c85cb88549121217777c8420ac049a19f1168f4d5d3908104a7",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "學生若不看鐘，早晨就會起得太晚，夜裡也會睡得太遲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "5151aba7081e45bf17109908f9ecf1fa4dc239d99a7d6a72ee43fff49b3bca7d",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "那麼，這位老科學家為什麼會這樣說呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "e7e610b455fd92875f0782b8f6b7f54b25f405f37b970755466218b9d845f32e",
+      "seconds": 25.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.947,
+          "text": "他的意思是，常常看鐘的人，必是作事失敗的人，因為他沒有用心專注在當下的事，急於將事情脫手，怕多作事，心不在焉，一等時間到了就走。惟有從心裡作事的人，必定全心、全意、全力去作，以致忘了時間，終必成功大事。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "4e3970798ee87b572e54e3b094fe26b67afd2115f5ebf794f3099fe41f392fa5",
+      "seconds": 6.863,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.863,
+          "text": "愛迪生年老時，曾說過一句話勸勉少年人：『不要看鐘。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "0828505c500ee84969ee6fc3f4ac81d2f20f16fae15eda2ddbbefd62789f78d6",
+      "seconds": 7.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.559,
+          "text": "』乍聽之下，這句話似乎很奇怪，因為有些人是非看鐘不可的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c9a440ffb4245015dac3cd4e89ee9b005315b2421f0f7d6f303a4dd69681b113",
+      "seconds": 5.755,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.755,
+          "text": "火車站的站長若不看鐘，必定會讓火車誤點。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "2843560513790c85cb88549121217777c8420ac049a19f1168f4d5d3908104a7",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "學生若不看鐘，早晨就會起得太晚，夜裡也會睡得太遲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "5151aba7081e45bf17109908f9ecf1fa4dc239d99a7d6a72ee43fff49b3bca7d",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "那麼，這位老科學家為什麼會這樣說呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "e7e610b455fd92875f0782b8f6b7f54b25f405f37b970755466218b9d845f32e",
+      "seconds": 25.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.947,
+          "text": "他的意思是，常常看鐘的人，必是作事失敗的人，因為他沒有用心專注在當下的事，急於將事情脫手，怕多作事，心不在焉，一等時間到了就走。惟有從心裡作事的人，必定全心、全意、全力去作，以致忘了時間，終必成功大事。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "f1f495f340beeb35139ba8e98897adfd3b1cee5d695f02eaaaf64853cfc02cdf",
+      "seconds": 13.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.113,
+          "text": "愛迪生年老時，曾說過一句話勸勉少年人：『不要看鐘。』乍聽之下，這句話似乎很奇怪，因為有些人是非看鐘不可的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "3ccaf71c0ade5f581bbf17a901f52b5d56e9ebb3006b2860481e982c2d3d5c65",
+      "seconds": 12.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.296,
+          "text": "火車站的站長若不看鐘，必定會讓火車誤點。學生若不看鐘，早晨就會起得太晚，夜裡也會睡得太遲。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "60e2089604759f058c2a821da762f47bbdc47e2efddc5cfd8772585e4a2f0689",
+      "seconds": 30.634,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.634,
+          "text": "那麼，這位老科學家為什麼會這樣說呢？他的意思是，常常看鐘的人，必是作事失敗的人，因為他沒有用心專注在當下的事，急於將事情脫手，怕多作事，心不在焉，一等時間到了就走。惟有從心裡作事的人，必定全心、全意、全力去作，以致忘了時間，終必成功大事。"
+        }
+      ]
+    }
+  ]
+}

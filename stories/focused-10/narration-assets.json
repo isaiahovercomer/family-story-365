@@ -1,0 +1,302 @@
+{
+  "slug": "focused-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "57851d0ddf03ba954eb7b7825ae000dc84d689c089f34215e34e2854c16d1ed8",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "有一次，一位基督徒夜晚在山上的小路走著。當時他住在山頂，手裡沒有手電筒，也沒有火把。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "29f9e7d86124e86ab16f84cda363031bdaa3c43bdc9bd1677439df57233c1fb2",
+      "seconds": 13.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.262,
+          "text": "在漆黑的夜裡，下著毛毛細雨，路上都是爛泥和小水窪。不巧他又戴著一副不合度數的眼鏡，在黑暗中摸索前進。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "0e67d0fe2b500f44fee309bd1fdc63db2953c09aa9539ca8e7fa6094126852ca",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "這時，他看見後面有人拿著手電筒走過來。他就決意停下來，讓那個人先走，這樣就可借他的一點光。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "b05da9f93ec73672b59bd2bc6a6f4b5a97ee92f9afeae74d0b42244dd79964ef",
+      "seconds": 10.109,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.109,
+          "text": "但走沒幾步，那個人就走向另一條小路。不久，又有另一個人拿著手電筒趕上了他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "8796ec29c29eafcca4e5f1b93fea7e97d43ccc5f0a8b98f0df884c6de367d0bf",
+      "seconds": 10.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.954,
+          "text": "他連忙緊追在那人後面，但是亮光究竟不在自己手中，所以走沒多久，就被那人遠遠拋在後面！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "99f55672c0a03f6f117df7ed8dcbc812bed379718b921e9b13f06b14dd58f555",
+      "seconds": 15.009,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.009,
+          "text": "就這樣，他一路上借了好幾個人的光，直到深夜才回到家，但已經弄得滿身是泥巴，疲憊不堪！那一次他深深嘗到沒有光走路的痛苦！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "57851d0ddf03ba954eb7b7825ae000dc84d689c089f34215e34e2854c16d1ed8",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "有一次，一位基督徒夜晚在山上的小路走著。當時他住在山頂，手裡沒有手電筒，也沒有火把。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "29f9e7d86124e86ab16f84cda363031bdaa3c43bdc9bd1677439df57233c1fb2",
+      "seconds": 13.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.262,
+          "text": "在漆黑的夜裡，下著毛毛細雨，路上都是爛泥和小水窪。不巧他又戴著一副不合度數的眼鏡，在黑暗中摸索前進。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "0e67d0fe2b500f44fee309bd1fdc63db2953c09aa9539ca8e7fa6094126852ca",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "這時，他看見後面有人拿著手電筒走過來。他就決意停下來，讓那個人先走，這樣就可借他的一點光。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "b05da9f93ec73672b59bd2bc6a6f4b5a97ee92f9afeae74d0b42244dd79964ef",
+      "seconds": 10.109,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.109,
+          "text": "但走沒幾步，那個人就走向另一條小路。不久，又有另一個人拿著手電筒趕上了他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "8796ec29c29eafcca4e5f1b93fea7e97d43ccc5f0a8b98f0df884c6de367d0bf",
+      "seconds": 10.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.954,
+          "text": "他連忙緊追在那人後面，但是亮光究竟不在自己手中，所以走沒多久，就被那人遠遠拋在後面！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "99f55672c0a03f6f117df7ed8dcbc812bed379718b921e9b13f06b14dd58f555",
+      "seconds": 15.009,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.009,
+          "text": "就這樣，他一路上借了好幾個人的光，直到深夜才回到家，但已經弄得滿身是泥巴，疲憊不堪！那一次他深深嘗到沒有光走路的痛苦！"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "57851d0ddf03ba954eb7b7825ae000dc84d689c089f34215e34e2854c16d1ed8",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "有一次，一位基督徒夜晚在山上的小路走著。當時他住在山頂，手裡沒有手電筒，也沒有火把。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "29f9e7d86124e86ab16f84cda363031bdaa3c43bdc9bd1677439df57233c1fb2",
+      "seconds": 13.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.262,
+          "text": "在漆黑的夜裡，下著毛毛細雨，路上都是爛泥和小水窪。不巧他又戴著一副不合度數的眼鏡，在黑暗中摸索前進。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "0e67d0fe2b500f44fee309bd1fdc63db2953c09aa9539ca8e7fa6094126852ca",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "這時，他看見後面有人拿著手電筒走過來。他就決意停下來，讓那個人先走，這樣就可借他的一點光。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "b05da9f93ec73672b59bd2bc6a6f4b5a97ee92f9afeae74d0b42244dd79964ef",
+      "seconds": 10.109,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.109,
+          "text": "但走沒幾步，那個人就走向另一條小路。不久，又有另一個人拿著手電筒趕上了他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "8796ec29c29eafcca4e5f1b93fea7e97d43ccc5f0a8b98f0df884c6de367d0bf",
+      "seconds": 10.954,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.954,
+          "text": "他連忙緊追在那人後面，但是亮光究竟不在自己手中，所以走沒多久，就被那人遠遠拋在後面！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "99f55672c0a03f6f117df7ed8dcbc812bed379718b921e9b13f06b14dd58f555",
+      "seconds": 15.009,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.009,
+          "text": "就這樣，他一路上借了好幾個人的光，直到深夜才回到家，但已經弄得滿身是泥巴，疲憊不堪！那一次他深深嘗到沒有光走路的痛苦！"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "39c33de95a919eda0170fcafca07d6b70695dc4df82fa247260a4dab8c321d10",
+      "seconds": 24.427,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.427,
+          "text": "有一次，一位基督徒夜晚在山上的小路走著。當時他住在山頂，手裡沒有手電筒，也沒有火把。在漆黑的夜裡，下著毛毛細雨，路上都是爛泥和小水窪。不巧他又戴著一副不合度數的眼鏡，在黑暗中摸索前進。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "66e6061156469d6f1f7e9b7fdb93d524b49ae8e7a8ecb9993ddf2959691a904e",
+      "seconds": 21.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.827,
+          "text": "這時，他看見後面有人拿著手電筒走過來。他就決意停下來，讓那個人先走，這樣就可借他的一點光。但走沒幾步，那個人就走向另一條小路。不久，又有另一個人拿著手電筒趕上了他。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1695a7be5fd347cddd4cba51920514a588c3877b470f7a84b3b6684255aba25d",
+      "seconds": 25.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.506,
+          "text": "他連忙緊追在那人後面，但是亮光究竟不在自己手中，所以走沒多久，就被那人遠遠拋在後面！就這樣，他一路上借了好幾個人的光，直到深夜才回到家，但已經弄得滿身是泥巴，疲憊不堪！那一次他深深嘗到沒有光走路的痛苦！"
+        }
+      ]
+    }
+  ]
+}

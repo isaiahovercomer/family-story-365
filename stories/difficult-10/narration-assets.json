@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "bb295ddd7dca10caabf410929f72be06f8301108d3552c13fbae4f4a55becb6a",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "兩百多年前，有個小男孩在九歲的時候，媽媽生病過世，爸爸是個農民，所以家境非常貧窮。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "b0a61ba753cecb71aad74bbcc4a4751ae6ee0c052516708139b9c0919af85a39",
+      "seconds": 14.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.974,
+          "text": "他的一生斷斷續續接受正規教育的時間，加起來還不到一年，但他從小就養成了熱愛知識、追求學問、善良正直、和不畏艱難的好品格。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "e48df7b81ba1be653278577db9c8e4496d9df89d3d6f91787383b93c78d5c9ab",
+      "seconds": 12.424,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.424,
+          "text": "他買不起紙和筆，就用木炭在木板上寫字，用木棍在地上練字。他抓緊一切時間看書學習，練習演講。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "11fc09fcb54865dd63df88a022fd62569e76a2b7856ea038f39d934540817da1",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "他失業過，作過工人，也當過律師。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b4539b5ea8eb06c81ff3d7a394954327ec30c21a2caf656e8d699b97d4ba1a93",
+      "seconds": 9.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.406,
+          "text": "他從二十九歲起，開始競選議員和總統，前後嘗試過十一次，失敗過九次。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "3f19aa73b4d21505155bd954376c9fd516ef44d4e9e06b2f7747a39ff020f42c",
+      "seconds": 19.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.81,
+          "text": "在他五十一歲那年，成為總統，他就是美國第十六屆總統─林肯。他不怕困難，廢除了奴隸制度，解放所有奴隸，維持國家的合一，因此被譽為『自由總統』，受到人們的敬仰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "bb295ddd7dca10caabf410929f72be06f8301108d3552c13fbae4f4a55becb6a",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "兩百多年前，有個小男孩在九歲的時候，媽媽生病過世，爸爸是個農民，所以家境非常貧窮。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "b0a61ba753cecb71aad74bbcc4a4751ae6ee0c052516708139b9c0919af85a39",
+      "seconds": 14.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.974,
+          "text": "他的一生斷斷續續接受正規教育的時間，加起來還不到一年，但他從小就養成了熱愛知識、追求學問、善良正直、和不畏艱難的好品格。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "e48df7b81ba1be653278577db9c8e4496d9df89d3d6f91787383b93c78d5c9ab",
+      "seconds": 12.424,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.424,
+          "text": "他買不起紙和筆，就用木炭在木板上寫字，用木棍在地上練字。他抓緊一切時間看書學習，練習演講。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "11fc09fcb54865dd63df88a022fd62569e76a2b7856ea038f39d934540817da1",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "他失業過，作過工人，也當過律師。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b4539b5ea8eb06c81ff3d7a394954327ec30c21a2caf656e8d699b97d4ba1a93",
+      "seconds": 9.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.406,
+          "text": "他從二十九歲起，開始競選議員和總統，前後嘗試過十一次，失敗過九次。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "3f19aa73b4d21505155bd954376c9fd516ef44d4e9e06b2f7747a39ff020f42c",
+      "seconds": 19.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.81,
+          "text": "在他五十一歲那年，成為總統，他就是美國第十六屆總統─林肯。他不怕困難，廢除了奴隸制度，解放所有奴隸，維持國家的合一，因此被譽為『自由總統』，受到人們的敬仰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "bb295ddd7dca10caabf410929f72be06f8301108d3552c13fbae4f4a55becb6a",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "兩百多年前，有個小男孩在九歲的時候，媽媽生病過世，爸爸是個農民，所以家境非常貧窮。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "b0a61ba753cecb71aad74bbcc4a4751ae6ee0c052516708139b9c0919af85a39",
+      "seconds": 14.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.974,
+          "text": "他的一生斷斷續續接受正規教育的時間，加起來還不到一年，但他從小就養成了熱愛知識、追求學問、善良正直、和不畏艱難的好品格。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "e48df7b81ba1be653278577db9c8e4496d9df89d3d6f91787383b93c78d5c9ab",
+      "seconds": 12.424,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.424,
+          "text": "他買不起紙和筆，就用木炭在木板上寫字，用木棍在地上練字。他抓緊一切時間看書學習，練習演講。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "11fc09fcb54865dd63df88a022fd62569e76a2b7856ea038f39d934540817da1",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "他失業過，作過工人，也當過律師。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b4539b5ea8eb06c81ff3d7a394954327ec30c21a2caf656e8d699b97d4ba1a93",
+      "seconds": 9.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.406,
+          "text": "他從二十九歲起，開始競選議員和總統，前後嘗試過十一次，失敗過九次。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "3f19aa73b4d21505155bd954376c9fd516ef44d4e9e06b2f7747a39ff020f42c",
+      "seconds": 19.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.81,
+          "text": "在他五十一歲那年，成為總統，他就是美國第十六屆總統─林肯。他不怕困難，廢除了奴隸制度，解放所有奴隸，維持國家的合一，因此被譽為『自由總統』，受到人們的敬仰。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "1171b9d9b26cc2783eacb293dba1e8542b72c1e0961d7969db647af4ace2c631",
+      "seconds": 25.208,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.208,
+          "text": "兩百多年前，有個小男孩在九歲的時候，媽媽生病過世，爸爸是個農民，所以家境非常貧窮。他的一生斷斷續續接受正規教育的時間，加起來還不到一年，但他從小就養成了熱愛知識、追求學問、善良正直、和不畏艱難的好品格。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "51340e26ebf889c2ebad9b63c4589a2472b341b831d682ef9e7435f3c53b6107",
+      "seconds": 17.253,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.253,
+          "text": "他買不起紙和筆，就用木炭在木板上寫字，用木棍在地上練字。他抓緊一切時間看書學習，練習演講。他失業過，作過工人，也當過律師。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3644a128d626fc9f42e1db634c99c34e63e9915fed1cbdfab6b23ee011ad9a7d",
+      "seconds": 28.759,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.759,
+          "text": "他從二十九歲起，開始競選議員和總統，前後嘗試過十一次，失敗過九次。在他五十一歲那年，成為總統，他就是美國第十六屆總統─林肯。他不怕困難，廢除了奴隸制度，解放所有奴隸，維持國家的合一，因此被譽為『自由總統』，受到人們的敬仰。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "constant-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "4f1b10c19c8b71d721d5bb7258ff12aa7feb4440b96dd78afdde9a46a22dfa09",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "衛斯理約翰的母親有十九個孩子，她的生活非常忙碌，但她非常有耐心。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "11ab877eda900c3cfc1e10069fd34feaf66a0f404223c7160eeb52ec295dfd82",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "一天，她的丈夫對她說：『我對你的耐性感到驚訝，一件事情你竟然能跟孩子們講二十遍，而不覺得麻煩。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d605949cbee1016108fd304cba2903a85e6ae310707e2372117f311f1e697f97",
+      "seconds": 10.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.485,
+          "text": "』她回答說：『我如果只說了十九遍就不再說，孩子沒有聽進去，那之前花的工夫不都白費了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6bbd52280adcce313bcd4f54380361973c646ca9eb5ca4f66c12038f41ed8326",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "』她每天除了公開教育十九個孩子外，還要每天帶一個小孩到房間裡，一起向神禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ee3d4c674adcba6ec76f3d0e8fae10dd7bad4153ed968764afcabe9b6e84f810",
+      "seconds": 10.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.514,
+          "text": "有時還要對他們個別談話、講故事，今天對這個講，明天對那個說，輪流實行屬靈的教育。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "516e5fdda79b7090f83b3f0912539a880c33615a47ff89aa495c6aa375bb43e5",
+      "seconds": 9.434,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.434,
+          "text": "後來這十九個中，出了兩個世界有名的佈道家，就是衛斯理約翰，和他的兄弟查理。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "4f1b10c19c8b71d721d5bb7258ff12aa7feb4440b96dd78afdde9a46a22dfa09",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "衛斯理約翰的母親有十九個孩子，她的生活非常忙碌，但她非常有耐心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "11ab877eda900c3cfc1e10069fd34feaf66a0f404223c7160eeb52ec295dfd82",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "一天，她的丈夫對她說：『我對你的耐性感到驚訝，一件事情你竟然能跟孩子們講二十遍，而不覺得麻煩。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d605949cbee1016108fd304cba2903a85e6ae310707e2372117f311f1e697f97",
+      "seconds": 10.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.485,
+          "text": "』她回答說：『我如果只說了十九遍就不再說，孩子沒有聽進去，那之前花的工夫不都白費了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6bbd52280adcce313bcd4f54380361973c646ca9eb5ca4f66c12038f41ed8326",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "』她每天除了公開教育十九個孩子外，還要每天帶一個小孩到房間裡，一起向神禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ee3d4c674adcba6ec76f3d0e8fae10dd7bad4153ed968764afcabe9b6e84f810",
+      "seconds": 10.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.514,
+          "text": "有時還要對他們個別談話、講故事，今天對這個講，明天對那個說，輪流實行屬靈的教育。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "516e5fdda79b7090f83b3f0912539a880c33615a47ff89aa495c6aa375bb43e5",
+      "seconds": 9.434,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.434,
+          "text": "後來這十九個中，出了兩個世界有名的佈道家，就是衛斯理約翰，和他的兄弟查理。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "4f1b10c19c8b71d721d5bb7258ff12aa7feb4440b96dd78afdde9a46a22dfa09",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "衛斯理約翰的母親有十九個孩子，她的生活非常忙碌，但她非常有耐心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "11ab877eda900c3cfc1e10069fd34feaf66a0f404223c7160eeb52ec295dfd82",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "一天，她的丈夫對她說：『我對你的耐性感到驚訝，一件事情你竟然能跟孩子們講二十遍，而不覺得麻煩。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d605949cbee1016108fd304cba2903a85e6ae310707e2372117f311f1e697f97",
+      "seconds": 10.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.485,
+          "text": "』她回答說：『我如果只說了十九遍就不再說，孩子沒有聽進去，那之前花的工夫不都白費了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6bbd52280adcce313bcd4f54380361973c646ca9eb5ca4f66c12038f41ed8326",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "』她每天除了公開教育十九個孩子外，還要每天帶一個小孩到房間裡，一起向神禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ee3d4c674adcba6ec76f3d0e8fae10dd7bad4153ed968764afcabe9b6e84f810",
+      "seconds": 10.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.514,
+          "text": "有時還要對他們個別談話、講故事，今天對這個講，明天對那個說，輪流實行屬靈的教育。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "516e5fdda79b7090f83b3f0912539a880c33615a47ff89aa495c6aa375bb43e5",
+      "seconds": 9.434,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.434,
+          "text": "後來這十九個中，出了兩個世界有名的佈道家，就是衛斯理約翰，和他的兄弟查理。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "10cad9318dcf6fb9ed3cc067800efb03a010d591198d254da9352bcde7c6e0d4",
+      "seconds": 19.413,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.413,
+          "text": "衛斯理約翰的母親有十九個孩子，她的生活非常忙碌，但她非常有耐心。一天，她的丈夫對她說：『我對你的耐性感到驚訝，一件事情你竟然能跟孩子們講二十遍，而不覺得麻煩。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "ab3ba0e75b708b9e59a65210e12773b40f4dca676e0d1c7275b78061a376c91a",
+      "seconds": 18.639,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.639,
+          "text": "』她回答說：『我如果只說了十九遍就不再說，孩子沒有聽進去，那之前花的工夫不都白費了嗎？』她每天除了公開教育十九個孩子外，還要每天帶一個小孩到房間裡，一起向神禱告。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "75cf9cd3cd6fb26664162c09b7865246adde87980f41600eedfec3274509c961",
+      "seconds": 19.441,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.441,
+          "text": "有時還要對他們個別談話、講故事，今天對這個講，明天對那個說，輪流實行屬靈的教育。後來這十九個中，出了兩個世界有名的佈道家，就是衛斯理約翰，和他的兄弟查理。"
+        }
+      ]
+    }
+  ]
+}

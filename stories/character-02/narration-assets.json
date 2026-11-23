@@ -1,0 +1,302 @@
+{
+  "slug": "character-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "98ef4d47edcd0dd5583e4ffe4f71ba4a1161692e090e76fd441fb4dcc9168f93",
+      "seconds": 14.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.81,
+          "text": "有個年輕人，與另外兩個人進入同一家公司。試用期間，他表現得聰慧、勤奮、友好，另外兩名競爭對手也一樣出色。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "92f177c48db4769122cec3d90ad5100018c3f2ff359d593d74f3c3523e1559ae",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "一個月後，老闆告訴他，三天後他將結束試用期，被淘汰出局。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "4a1f598226e5b6370385f4a0e3ab8a6e793cf76b238ccaa80fa47aabee045022",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "聽到這個消息，他愣了一下，依然認真做著手邊的工作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c797b5ab58b3034c9dcca66ac058938fb4900f419eb96e130f195fb0af834720",
+      "seconds": 9.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.022,
+          "text": "另外兩名競爭對手在聽到同樣消息後，顯得頹喪和懶散，第二天就離開了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "51f2f7eaf887a0f11d89d6f4687f221a48e50930a3523b2d1ebd161581a97568",
+      "seconds": 10.89,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.89,
+          "text": "而這位年輕人依然盡心盡責把未完的工作做完。老闆說：『要走的人，為什麼還這麼認真？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "1b25e1337d2eae850ed73ebec60bcef191cdb4d0c54bab440f765f9aa6811327",
+      "seconds": 21.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.728,
+          "text": "』年輕人說：『這是我的習慣，我總得對得起薪水，否則我不安心。』因為這句話，老闆留下了他。老闆對別人說：『一個有良好習慣的人，我沒有不用的理由。』習慣就是一個人的方向盤，可以讓人生脫胎換骨。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "98ef4d47edcd0dd5583e4ffe4f71ba4a1161692e090e76fd441fb4dcc9168f93",
+      "seconds": 14.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.81,
+          "text": "有個年輕人，與另外兩個人進入同一家公司。試用期間，他表現得聰慧、勤奮、友好，另外兩名競爭對手也一樣出色。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "92f177c48db4769122cec3d90ad5100018c3f2ff359d593d74f3c3523e1559ae",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "一個月後，老闆告訴他，三天後他將結束試用期，被淘汰出局。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "4a1f598226e5b6370385f4a0e3ab8a6e793cf76b238ccaa80fa47aabee045022",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "聽到這個消息，他愣了一下，依然認真做著手邊的工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c797b5ab58b3034c9dcca66ac058938fb4900f419eb96e130f195fb0af834720",
+      "seconds": 9.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.022,
+          "text": "另外兩名競爭對手在聽到同樣消息後，顯得頹喪和懶散，第二天就離開了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "51f2f7eaf887a0f11d89d6f4687f221a48e50930a3523b2d1ebd161581a97568",
+      "seconds": 10.89,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.89,
+          "text": "而這位年輕人依然盡心盡責把未完的工作做完。老闆說：『要走的人，為什麼還這麼認真？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "1b25e1337d2eae850ed73ebec60bcef191cdb4d0c54bab440f765f9aa6811327",
+      "seconds": 21.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.728,
+          "text": "』年輕人說：『這是我的習慣，我總得對得起薪水，否則我不安心。』因為這句話，老闆留下了他。老闆對別人說：『一個有良好習慣的人，我沒有不用的理由。』習慣就是一個人的方向盤，可以讓人生脫胎換骨。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "98ef4d47edcd0dd5583e4ffe4f71ba4a1161692e090e76fd441fb4dcc9168f93",
+      "seconds": 14.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.81,
+          "text": "有個年輕人，與另外兩個人進入同一家公司。試用期間，他表現得聰慧、勤奮、友好，另外兩名競爭對手也一樣出色。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "92f177c48db4769122cec3d90ad5100018c3f2ff359d593d74f3c3523e1559ae",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "一個月後，老闆告訴他，三天後他將結束試用期，被淘汰出局。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "4a1f598226e5b6370385f4a0e3ab8a6e793cf76b238ccaa80fa47aabee045022",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "聽到這個消息，他愣了一下，依然認真做著手邊的工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c797b5ab58b3034c9dcca66ac058938fb4900f419eb96e130f195fb0af834720",
+      "seconds": 9.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.022,
+          "text": "另外兩名競爭對手在聽到同樣消息後，顯得頹喪和懶散，第二天就離開了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "51f2f7eaf887a0f11d89d6f4687f221a48e50930a3523b2d1ebd161581a97568",
+      "seconds": 10.89,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.89,
+          "text": "而這位年輕人依然盡心盡責把未完的工作做完。老闆說：『要走的人，為什麼還這麼認真？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "1b25e1337d2eae850ed73ebec60bcef191cdb4d0c54bab440f765f9aa6811327",
+      "seconds": 21.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.728,
+          "text": "』年輕人說：『這是我的習慣，我總得對得起薪水，否則我不安心。』因為這句話，老闆留下了他。老闆對別人說：『一個有良好習慣的人，我沒有不用的理由。』習慣就是一個人的方向盤，可以讓人生脫胎換骨。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7b62fdab8ddd2815a620fea878d1229658f8fed2e6f77191364cab29cec1aa80",
+      "seconds": 22.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.538,
+          "text": "有個年輕人，與另外兩個人進入同一家公司。試用期間，他表現得聰慧、勤奮、友好，另外兩名競爭對手也一樣出色。一個月後，老闆告訴他，三天後他將結束試用期，被淘汰出局。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "e006591178ef1f53b14e3b079da60219b716c4735b95c65d9911cfa921a4997f",
+      "seconds": 15.336,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.336,
+          "text": "聽到這個消息，他愣了一下，依然認真做著手邊的工作。另外兩名競爭對手在聽到同樣消息後，顯得頹喪和懶散，第二天就離開了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "85586dc30a0b2d24bab1a6550ab5aceb2cd425bb169b9c05b077bbb7c8eaed0e",
+      "seconds": 31.501,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.501,
+          "text": "而這位年輕人依然盡心盡責把未完的工作做完。老闆說：『要走的人，為什麼還這麼認真？』年輕人說：『這是我的習慣，我總得對得起薪水，否則我不安心。』因為這句話，老闆留下了他。老闆對別人說：『一個有良好習慣的人，我沒有不用的理由。』習慣就是一個人的方向盤，可以讓人生脫胎換骨。"
+        }
+      ]
+    }
+  ]
+}

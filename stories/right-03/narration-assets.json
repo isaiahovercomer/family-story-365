@@ -1,0 +1,302 @@
+{
+  "slug": "right-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "4997cd75f722f74763dff3ad1fa652779f8cc2d9744d0689dac4be012ce80fd2",
+      "seconds": 9.057,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.057,
+          "text": "有一次，李將軍搭乘火車到另一個地方。那輛火車坐滿了軍官和士兵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "59c4fd8888a7054a8935f89cbc439de36fea766f62cec210d1d700113c77163f",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "恰巧有一個衣衫襤褸的老婦人，同時上了那輛火車。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7fd8945425a3290d9f3f33d198a351da390409ed4e7b903d2c252e589ffe2cea",
+      "seconds": 5.428,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.428,
+          "text": "她一直在尋找空位，卻沒有人肯讓位給她。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "562481db42c7edfa2b41c3a649ace9dcbd4923b33ba4225a1883dec8f5fdd9af",
+      "seconds": 8.369,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.369,
+          "text": "最後，這位婦人經過李將軍身旁，李將軍便起身，讓座給老婦人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "71aaf27d575cee44a67bab2507426c216da23f26d6a1f4f0025b0406b3336d1e",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "立刻有好幾位士兵跳起來，把座位讓給李將軍。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "7d246cfa399863946d800bf2df9dcc9bda064a0d215c48c471f4b1a16dd7972e",
+      "seconds": 17.339,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.339,
+          "text": "他拒絕說，『你們若是沒有讓位給老婦人的客氣，也不必讓位給我。』基督徒待人需要公平、正直、不偏私。我們如果只照著外貌來待人，就與神的性情不相符了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "4997cd75f722f74763dff3ad1fa652779f8cc2d9744d0689dac4be012ce80fd2",
+      "seconds": 9.057,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.057,
+          "text": "有一次，李將軍搭乘火車到另一個地方。那輛火車坐滿了軍官和士兵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "59c4fd8888a7054a8935f89cbc439de36fea766f62cec210d1d700113c77163f",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "恰巧有一個衣衫襤褸的老婦人，同時上了那輛火車。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7fd8945425a3290d9f3f33d198a351da390409ed4e7b903d2c252e589ffe2cea",
+      "seconds": 5.428,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.428,
+          "text": "她一直在尋找空位，卻沒有人肯讓位給她。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "562481db42c7edfa2b41c3a649ace9dcbd4923b33ba4225a1883dec8f5fdd9af",
+      "seconds": 8.369,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.369,
+          "text": "最後，這位婦人經過李將軍身旁，李將軍便起身，讓座給老婦人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "71aaf27d575cee44a67bab2507426c216da23f26d6a1f4f0025b0406b3336d1e",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "立刻有好幾位士兵跳起來，把座位讓給李將軍。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "7d246cfa399863946d800bf2df9dcc9bda064a0d215c48c471f4b1a16dd7972e",
+      "seconds": 17.339,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.339,
+          "text": "他拒絕說，『你們若是沒有讓位給老婦人的客氣，也不必讓位給我。』基督徒待人需要公平、正直、不偏私。我們如果只照著外貌來待人，就與神的性情不相符了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "4997cd75f722f74763dff3ad1fa652779f8cc2d9744d0689dac4be012ce80fd2",
+      "seconds": 9.057,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.057,
+          "text": "有一次，李將軍搭乘火車到另一個地方。那輛火車坐滿了軍官和士兵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "59c4fd8888a7054a8935f89cbc439de36fea766f62cec210d1d700113c77163f",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "恰巧有一個衣衫襤褸的老婦人，同時上了那輛火車。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7fd8945425a3290d9f3f33d198a351da390409ed4e7b903d2c252e589ffe2cea",
+      "seconds": 5.428,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.428,
+          "text": "她一直在尋找空位，卻沒有人肯讓位給她。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "562481db42c7edfa2b41c3a649ace9dcbd4923b33ba4225a1883dec8f5fdd9af",
+      "seconds": 8.369,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.369,
+          "text": "最後，這位婦人經過李將軍身旁，李將軍便起身，讓座給老婦人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "71aaf27d575cee44a67bab2507426c216da23f26d6a1f4f0025b0406b3336d1e",
+      "seconds": 5.84,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.84,
+          "text": "立刻有好幾位士兵跳起來，把座位讓給李將軍。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "7d246cfa399863946d800bf2df9dcc9bda064a0d215c48c471f4b1a16dd7972e",
+      "seconds": 17.339,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.339,
+          "text": "他拒絕說，『你們若是沒有讓位給老婦人的客氣，也不必讓位給我。』基督徒待人需要公平、正直、不偏私。我們如果只照著外貌來待人，就與神的性情不相符了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5e6b903f57687821b38e2655939366b9f9732768a3790f247e33f2a6c96e3797",
+      "seconds": 14.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.853,
+          "text": "有一次，李將軍搭乘火車到另一個地方。那輛火車坐滿了軍官和士兵。恰巧有一個衣衫襤褸的老婦人，同時上了那輛火車。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "09f251e8c3adcf3b38799d317995dc2fbd5f80cd3b1d5e0d8b339073c5c779f3",
+      "seconds": 13.29,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.29,
+          "text": "她一直在尋找空位，卻沒有人肯讓位給她。最後，這位婦人經過李將軍身旁，李將軍便起身，讓座給老婦人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "8c3c6d007ba72d1d3dcdb5ba1e44eb95184b454c81eeaf94f7180ffdafeaa4f8",
+      "seconds": 22.722,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.722,
+          "text": "立刻有好幾位士兵跳起來，把座位讓給李將軍。他拒絕說，『你們若是沒有讓位給老婦人的客氣，也不必讓位給我。』基督徒待人需要公平、正直、不偏私。我們如果只照著外貌來待人，就與神的性情不相符了。"
+        }
+      ]
+    }
+  ]
+}

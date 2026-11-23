@@ -1,0 +1,302 @@
+{
+  "slug": "clear-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "037c0593107658d312ff9caf8d68c135ea5a6eab1020614a997a149b9fed7a78",
+      "seconds": 11.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.593,
+          "text": "汪洋的大海上，一艘救生船正載著一些婦人和孩子們漂蕩，船上沒有駕駛的人，只好隨著浪載浮載沉。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "8bf2e8e9946e25942a4891fdb95fe922c435fb31cb41b2a8f15489e7b1a8168c",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "黃昏的時候，岸上的人看見這艘危險的小船，想盡辦法要搭救船上乘客的性命。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3f9399ed9ec54a4497b3dc73d6ba0f366740ba50499ccea659dddb851a50bd0a",
+      "seconds": 6.536,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.536,
+          "text": "然而黑夜來臨，他們視線不清楚，更找不著船的蹤影。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "589bb7d1a1afe730bd036192ac7387bf31f8930f7e43126ec425814bf15c68bf",
+      "seconds": 15.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.471,
+          "text": "正束手無策，想要回到岸上時，忽然聽到風雨中有個清晰的聲音唱著：『救主耶穌，我的太陽，有你同在，夜也明亮…』（詩歌407首。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "add62f61fd1ba5e46b2eba7b8f0bcf9ee0a1edd59bd350fc74147d4fb4cb8d81",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "）因這詩歌的聲音，他們很快的找到了船，將船上的人們都搭救上岸。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "38d7e7d3dd3700b03e7b616f9dc0510c416305ab6514ef659b9e338e2b455df7",
+      "seconds": 12.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.36,
+          "text": "在黑暗的人生旅途中，聖經的話如同一盞明亮的燈，照在那裏，使我們能辨明方向，等候基督如黎明的光臨到我們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "037c0593107658d312ff9caf8d68c135ea5a6eab1020614a997a149b9fed7a78",
+      "seconds": 11.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.593,
+          "text": "汪洋的大海上，一艘救生船正載著一些婦人和孩子們漂蕩，船上沒有駕駛的人，只好隨著浪載浮載沉。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "8bf2e8e9946e25942a4891fdb95fe922c435fb31cb41b2a8f15489e7b1a8168c",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "黃昏的時候，岸上的人看見這艘危險的小船，想盡辦法要搭救船上乘客的性命。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3f9399ed9ec54a4497b3dc73d6ba0f366740ba50499ccea659dddb851a50bd0a",
+      "seconds": 6.536,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.536,
+          "text": "然而黑夜來臨，他們視線不清楚，更找不著船的蹤影。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "589bb7d1a1afe730bd036192ac7387bf31f8930f7e43126ec425814bf15c68bf",
+      "seconds": 15.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.471,
+          "text": "正束手無策，想要回到岸上時，忽然聽到風雨中有個清晰的聲音唱著：『救主耶穌，我的太陽，有你同在，夜也明亮…』（詩歌407首。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "add62f61fd1ba5e46b2eba7b8f0bcf9ee0a1edd59bd350fc74147d4fb4cb8d81",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "）因這詩歌的聲音，他們很快的找到了船，將船上的人們都搭救上岸。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "38d7e7d3dd3700b03e7b616f9dc0510c416305ab6514ef659b9e338e2b455df7",
+      "seconds": 12.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.36,
+          "text": "在黑暗的人生旅途中，聖經的話如同一盞明亮的燈，照在那裏，使我們能辨明方向，等候基督如黎明的光臨到我們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "037c0593107658d312ff9caf8d68c135ea5a6eab1020614a997a149b9fed7a78",
+      "seconds": 11.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.593,
+          "text": "汪洋的大海上，一艘救生船正載著一些婦人和孩子們漂蕩，船上沒有駕駛的人，只好隨著浪載浮載沉。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "8bf2e8e9946e25942a4891fdb95fe922c435fb31cb41b2a8f15489e7b1a8168c",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "黃昏的時候，岸上的人看見這艘危險的小船，想盡辦法要搭救船上乘客的性命。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3f9399ed9ec54a4497b3dc73d6ba0f366740ba50499ccea659dddb851a50bd0a",
+      "seconds": 6.536,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.536,
+          "text": "然而黑夜來臨，他們視線不清楚，更找不著船的蹤影。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "589bb7d1a1afe730bd036192ac7387bf31f8930f7e43126ec425814bf15c68bf",
+      "seconds": 15.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.471,
+          "text": "正束手無策，想要回到岸上時，忽然聽到風雨中有個清晰的聲音唱著：『救主耶穌，我的太陽，有你同在，夜也明亮…』（詩歌407首。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "add62f61fd1ba5e46b2eba7b8f0bcf9ee0a1edd59bd350fc74147d4fb4cb8d81",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "）因這詩歌的聲音，他們很快的找到了船，將船上的人們都搭救上岸。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "38d7e7d3dd3700b03e7b616f9dc0510c416305ab6514ef659b9e338e2b455df7",
+      "seconds": 12.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.36,
+          "text": "在黑暗的人生旅途中，聖經的話如同一盞明亮的燈，照在那裏，使我們能辨明方向，等候基督如黎明的光臨到我們。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "85f35479fac88ce62adf356e754775bb8c6961b1ad5c6a0bf01651a9e6a24456",
+      "seconds": 20.35,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.35,
+          "text": "汪洋的大海上，一艘救生船正載著一些婦人和孩子們漂蕩，船上沒有駕駛的人，只好隨著浪載浮載沉。黃昏的時候，岸上的人看見這艘危險的小船，想盡辦法要搭救船上乘客的性命。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "532ca2e3c331cfceb4b5c74cc567c99a64689075b7cc98fdacd0b2796aa106f3",
+      "seconds": 21.501,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.501,
+          "text": "然而黑夜來臨，他們視線不清楚，更找不著船的蹤影。正束手無策，想要回到岸上時，忽然聽到風雨中有個清晰的聲音唱著：『救主耶穌，我的太陽，有你同在，夜也明亮…』（詩歌407首。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "73357e08f587c1f313a2ad6e1c93bb8ffc52ccec578c63d4a962a292aca549c4",
+      "seconds": 19.597,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.597,
+          "text": "）因這詩歌的聲音，他們很快的找到了船，將船上的人們都搭救上岸。在黑暗的人生旅途中，聖經的話如同一盞明亮的燈，照在那裏，使我們能辨明方向，等候基督如黎明的光臨到我們。"
+        }
+      ]
+    }
+  ]
+}

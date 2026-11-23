@@ -1,0 +1,302 @@
+{
+  "slug": "constant-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "f3d37ef1484c257161ea35d9d5940b8d44c4adb8dde708e79d17f010fbc7e13f",
+      "seconds": 10.116,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.116,
+          "text": "有一位傳道人，在慕勒將死之前問他說：『你一生所求的，有沒有什麼事是神還沒有答應的？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3b28e79b94b69bb962052bce350c09897ece5de1b7ef59a5fa3743c3fe8a1dbb",
+      "seconds": 11.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.551,
+          "text": "』慕勒答說：『我曾為兩個人得救的事，禱告了六十二年三個月五天零兩個鐘頭，可是他們沒有任何悔改的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "9867e371e3ebbee021210fa2f0f70603e228045de4b746c8fbc7ed00e5a8a96b",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "』傳道人說：『你希望神救這兩個人嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "524ef0be87cc0cd50377855f1695c468e63d6dc892aacf6301383bf6eaa19d21",
+      "seconds": 7.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.758,
+          "text": "』慕勒說：『一定，你想神會把祂孩子六十多年的禱告擺在一邊不顧嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e449a43698cc99402faeaa3cbc925a6f5afe2b7748595073269e84be5b366aa0",
+      "seconds": 8.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.909,
+          "text": "』慕勒死後不久，那位傳道人接替慕勒在禮拜堂講道，就對大眾提起這件事情。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "aa83d02778038ffe3b631fe49340941f057f8b39c99b65c2dee4cf5c5910e64f",
+      "seconds": 14.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.406,
+          "text": "一位太太馬上說：『您所提起的那兩個人，其中一位是我的舅舅，他已經得救，前幾週被主接去了；另一位在柏林，也已經蒙恩歸主了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "f3d37ef1484c257161ea35d9d5940b8d44c4adb8dde708e79d17f010fbc7e13f",
+      "seconds": 10.116,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.116,
+          "text": "有一位傳道人，在慕勒將死之前問他說：『你一生所求的，有沒有什麼事是神還沒有答應的？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3b28e79b94b69bb962052bce350c09897ece5de1b7ef59a5fa3743c3fe8a1dbb",
+      "seconds": 11.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.551,
+          "text": "』慕勒答說：『我曾為兩個人得救的事，禱告了六十二年三個月五天零兩個鐘頭，可是他們沒有任何悔改的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "9867e371e3ebbee021210fa2f0f70603e228045de4b746c8fbc7ed00e5a8a96b",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "』傳道人說：『你希望神救這兩個人嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "524ef0be87cc0cd50377855f1695c468e63d6dc892aacf6301383bf6eaa19d21",
+      "seconds": 7.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.758,
+          "text": "』慕勒說：『一定，你想神會把祂孩子六十多年的禱告擺在一邊不顧嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e449a43698cc99402faeaa3cbc925a6f5afe2b7748595073269e84be5b366aa0",
+      "seconds": 8.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.909,
+          "text": "』慕勒死後不久，那位傳道人接替慕勒在禮拜堂講道，就對大眾提起這件事情。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "aa83d02778038ffe3b631fe49340941f057f8b39c99b65c2dee4cf5c5910e64f",
+      "seconds": 14.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.406,
+          "text": "一位太太馬上說：『您所提起的那兩個人，其中一位是我的舅舅，他已經得救，前幾週被主接去了；另一位在柏林，也已經蒙恩歸主了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "f3d37ef1484c257161ea35d9d5940b8d44c4adb8dde708e79d17f010fbc7e13f",
+      "seconds": 10.116,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.116,
+          "text": "有一位傳道人，在慕勒將死之前問他說：『你一生所求的，有沒有什麼事是神還沒有答應的？"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3b28e79b94b69bb962052bce350c09897ece5de1b7ef59a5fa3743c3fe8a1dbb",
+      "seconds": 11.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.551,
+          "text": "』慕勒答說：『我曾為兩個人得救的事，禱告了六十二年三個月五天零兩個鐘頭，可是他們沒有任何悔改的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "9867e371e3ebbee021210fa2f0f70603e228045de4b746c8fbc7ed00e5a8a96b",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "』傳道人說：『你希望神救這兩個人嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "524ef0be87cc0cd50377855f1695c468e63d6dc892aacf6301383bf6eaa19d21",
+      "seconds": 7.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.758,
+          "text": "』慕勒說：『一定，你想神會把祂孩子六十多年的禱告擺在一邊不顧嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e449a43698cc99402faeaa3cbc925a6f5afe2b7748595073269e84be5b366aa0",
+      "seconds": 8.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.909,
+          "text": "』慕勒死後不久，那位傳道人接替慕勒在禮拜堂講道，就對大眾提起這件事情。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "aa83d02778038ffe3b631fe49340941f057f8b39c99b65c2dee4cf5c5910e64f",
+      "seconds": 14.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.406,
+          "text": "一位太太馬上說：『您所提起的那兩個人，其中一位是我的舅舅，他已經得救，前幾週被主接去了；另一位在柏林，也已經蒙恩歸主了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "c6b6bf3e8c4d1f9b6c2e64f2a5c877b703ea99964ef8d98887762cb9378c2267",
+      "seconds": 20.428,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.428,
+          "text": "有一位傳道人，在慕勒將死之前問他說：『你一生所求的，有沒有什麼事是神還沒有答應的？』慕勒答說：『我曾為兩個人得救的事，禱告了六十二年三個月五天零兩個鐘頭，可是他們沒有任何悔改的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f93b8306f6f48f72e3aca4eda64f07c6d78cedea79c2e550bd41457649af8b80",
+      "seconds": 11.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.693,
+          "text": "』傳道人說：『你希望神救這兩個人嗎？』慕勒說：『一定，你想神會把祂孩子六十多年的禱告擺在一邊不顧嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "309087229a02ec3eceaa1a12927197f13f0ba33eba9e91b19057400dc047cf73",
+      "seconds": 22.807,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.807,
+          "text": "』慕勒死後不久，那位傳道人接替慕勒在禮拜堂講道，就對大眾提起這件事情。一位太太馬上說：『您所提起的那兩個人，其中一位是我的舅舅，他已經得救，前幾週被主接去了；另一位在柏林，也已經蒙恩歸主了。』"
+        }
+      ]
+    }
+  ]
+}

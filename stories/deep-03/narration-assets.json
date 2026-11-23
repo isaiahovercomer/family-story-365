@@ -1,0 +1,302 @@
+{
+  "slug": "deep-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e10edd0ad70b98f5b0be80fca97187fa50f20d9324d510fd286199656aa222ca",
+      "seconds": 8.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.582,
+          "text": "勞倫斯是一位在廚房裡工作的弟兄，他每天從早到晚要給許多人預備食物。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "0b877f5e90aae625625313610ca1e64098b9a23458a63e7db70ec0ef72dcd2a0",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "用餐的時候，許多人向他要食物，聲音嘈雜，盤子亂響，但是勞倫斯的裡面不受他們影響。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "4f85f7be8f43b6648b889b1f8f8e854470508037b30e1b082a0af2a44f654a90",
+      "seconds": 11.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.153,
+          "text": "如果是我們的話，就忙得好像與神要失去來往了，但是勞倫斯裡面與神的來往一點不受外面事情的影響。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "fe2ac7cf8130fc68cadb4b60070850f9015f34bea1cbd88e19912bfe632de0ce",
+      "seconds": 11.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.281,
+          "text": "他在禱告的時候感覺神的同在，他在工作忙碌的時候也感覺神的同在，外面的聲音不影響到他裡面去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "0adaa8d39211bbd678d0fd25c0bfdaf0bd384f68a4ad8c97a4f054215bc436d8",
+      "seconds": 11.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.145,
+          "text": "他真是一個認識神，與神同在的人。他外面是一直在那裡忙，但是裡面是一直坐在主的腳前。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "4845ed4f45d1c77f66de5feb0bbb0607ae23d47b22576b3dc03a1f3cf548b0a4",
+      "seconds": 14.498,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.498,
+          "text": "外面也許有許許多多的事情要作，但是裡面一點都沒有被外面的事煩擾。他是一直在靈裡深處與神禱告、來往，享受神的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e10edd0ad70b98f5b0be80fca97187fa50f20d9324d510fd286199656aa222ca",
+      "seconds": 8.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.582,
+          "text": "勞倫斯是一位在廚房裡工作的弟兄，他每天從早到晚要給許多人預備食物。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "0b877f5e90aae625625313610ca1e64098b9a23458a63e7db70ec0ef72dcd2a0",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "用餐的時候，許多人向他要食物，聲音嘈雜，盤子亂響，但是勞倫斯的裡面不受他們影響。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "4f85f7be8f43b6648b889b1f8f8e854470508037b30e1b082a0af2a44f654a90",
+      "seconds": 11.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.153,
+          "text": "如果是我們的話，就忙得好像與神要失去來往了，但是勞倫斯裡面與神的來往一點不受外面事情的影響。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "fe2ac7cf8130fc68cadb4b60070850f9015f34bea1cbd88e19912bfe632de0ce",
+      "seconds": 11.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.281,
+          "text": "他在禱告的時候感覺神的同在，他在工作忙碌的時候也感覺神的同在，外面的聲音不影響到他裡面去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "0adaa8d39211bbd678d0fd25c0bfdaf0bd384f68a4ad8c97a4f054215bc436d8",
+      "seconds": 11.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.145,
+          "text": "他真是一個認識神，與神同在的人。他外面是一直在那裡忙，但是裡面是一直坐在主的腳前。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "4845ed4f45d1c77f66de5feb0bbb0607ae23d47b22576b3dc03a1f3cf548b0a4",
+      "seconds": 14.498,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.498,
+          "text": "外面也許有許許多多的事情要作，但是裡面一點都沒有被外面的事煩擾。他是一直在靈裡深處與神禱告、來往，享受神的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e10edd0ad70b98f5b0be80fca97187fa50f20d9324d510fd286199656aa222ca",
+      "seconds": 8.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.582,
+          "text": "勞倫斯是一位在廚房裡工作的弟兄，他每天從早到晚要給許多人預備食物。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "0b877f5e90aae625625313610ca1e64098b9a23458a63e7db70ec0ef72dcd2a0",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "用餐的時候，許多人向他要食物，聲音嘈雜，盤子亂響，但是勞倫斯的裡面不受他們影響。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "4f85f7be8f43b6648b889b1f8f8e854470508037b30e1b082a0af2a44f654a90",
+      "seconds": 11.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.153,
+          "text": "如果是我們的話，就忙得好像與神要失去來往了，但是勞倫斯裡面與神的來往一點不受外面事情的影響。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "fe2ac7cf8130fc68cadb4b60070850f9015f34bea1cbd88e19912bfe632de0ce",
+      "seconds": 11.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.281,
+          "text": "他在禱告的時候感覺神的同在，他在工作忙碌的時候也感覺神的同在，外面的聲音不影響到他裡面去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "0adaa8d39211bbd678d0fd25c0bfdaf0bd384f68a4ad8c97a4f054215bc436d8",
+      "seconds": 11.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.145,
+          "text": "他真是一個認識神，與神同在的人。他外面是一直在那裡忙，但是裡面是一直坐在主的腳前。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "4845ed4f45d1c77f66de5feb0bbb0607ae23d47b22576b3dc03a1f3cf548b0a4",
+      "seconds": 14.498,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.498,
+          "text": "外面也許有許許多多的事情要作，但是裡面一點都沒有被外面的事煩擾。他是一直在靈裡深處與神禱告、來往，享受神的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "17bfd50bb3fda54afa4f7d055f6d4ae8f06024b62dc63c1cc89d1f14feacdaf1",
+      "seconds": 18.887,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.887,
+          "text": "勞倫斯是一位在廚房裡工作的弟兄，他每天從早到晚要給許多人預備食物。用餐的時候，許多人向他要食物，聲音嘈雜，盤子亂響，但是勞倫斯的裡面不受他們影響。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "417850b212d204a860941142bee18a500b058511cb05db6b3811672f2ed045d9",
+      "seconds": 21.927,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.927,
+          "text": "如果是我們的話，就忙得好像與神要失去來往了，但是勞倫斯裡面與神的來往一點不受外面事情的影響。他在禱告的時候感覺神的同在，他在工作忙碌的時候也感覺神的同在，外面的聲音不影響到他裡面去。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "26b5d5a52209774ed7aafb937cde1cb38a6df19eaefb6c054bea3dc64762999d",
+      "seconds": 25.236,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.236,
+          "text": "他真是一個認識神，與神同在的人。他外面是一直在那裡忙，但是裡面是一直坐在主的腳前。外面也許有許許多多的事情要作，但是裡面一點都沒有被外面的事煩擾。他是一直在靈裡深處與神禱告、來往，享受神的人。"
+        }
+      ]
+    }
+  ]
+}

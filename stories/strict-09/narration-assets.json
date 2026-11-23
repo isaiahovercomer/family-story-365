@@ -1,0 +1,302 @@
+{
+  "slug": "strict-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "bc9e5a591bb5f30914e3c9317e527a5ddee2bd43b115352725af86a62654ce0f",
+      "seconds": 12.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.048,
+          "text": "慕迪說到他一生中所犯最大的一次錯誤，是一次他在芝加哥的福音聚會，那時他已經連續五個主日晚上傳講福音。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c4953acdad58277dccd051fccb0f3ea557c3972aeed94f63126d2d7d00b53cb3",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "正傳講時，大廳外面傳來警鐘聲，是消防車的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "436a231caa348a5ea8dc1fd2bf07860146143f927fa5e7e0ac7f24156faf1456",
+      "seconds": 12.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.758,
+          "text": "慕迪向聽眾說，『現在我要你們將這問題帶回去好好思想，下個主日晚上，我願意你們回來告訴我，你們怎麼對待基督？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "fd12d40d6e9fdf3d2d2aff10ee9d0d8a257b857e41799f24c8a13893e0e60fa0",
+      "seconds": 13.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.866,
+          "text": "』沒有人想到，那天晚上的火災，將整個芝加哥夷為平地，當晚傳講的大廈全被燒燬，就連慕迪的住宅也在熊熊烈火中化為灰燼。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "add5b091439261d3fcddb598dafa4cc22860d112c3759ddbae061954d886065a",
+      "seconds": 8.781,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.781,
+          "text": "慕迪悲痛的說，『從此以後，我再也不敢給任何聽眾遲延一週來思想他們的得救。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "3c1c6aaae0df23df33e999e01b285966a26b283e68473c406558db59f825e5c3",
+      "seconds": 4.775,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.775,
+          "text": "如果他們滅亡，他們要起來審判我。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "bc9e5a591bb5f30914e3c9317e527a5ddee2bd43b115352725af86a62654ce0f",
+      "seconds": 12.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.048,
+          "text": "慕迪說到他一生中所犯最大的一次錯誤，是一次他在芝加哥的福音聚會，那時他已經連續五個主日晚上傳講福音。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c4953acdad58277dccd051fccb0f3ea557c3972aeed94f63126d2d7d00b53cb3",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "正傳講時，大廳外面傳來警鐘聲，是消防車的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "436a231caa348a5ea8dc1fd2bf07860146143f927fa5e7e0ac7f24156faf1456",
+      "seconds": 12.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.758,
+          "text": "慕迪向聽眾說，『現在我要你們將這問題帶回去好好思想，下個主日晚上，我願意你們回來告訴我，你們怎麼對待基督？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "fd12d40d6e9fdf3d2d2aff10ee9d0d8a257b857e41799f24c8a13893e0e60fa0",
+      "seconds": 13.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.866,
+          "text": "』沒有人想到，那天晚上的火災，將整個芝加哥夷為平地，當晚傳講的大廈全被燒燬，就連慕迪的住宅也在熊熊烈火中化為灰燼。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "add5b091439261d3fcddb598dafa4cc22860d112c3759ddbae061954d886065a",
+      "seconds": 8.781,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.781,
+          "text": "慕迪悲痛的說，『從此以後，我再也不敢給任何聽眾遲延一週來思想他們的得救。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "3c1c6aaae0df23df33e999e01b285966a26b283e68473c406558db59f825e5c3",
+      "seconds": 4.775,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.775,
+          "text": "如果他們滅亡，他們要起來審判我。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "bc9e5a591bb5f30914e3c9317e527a5ddee2bd43b115352725af86a62654ce0f",
+      "seconds": 12.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.048,
+          "text": "慕迪說到他一生中所犯最大的一次錯誤，是一次他在芝加哥的福音聚會，那時他已經連續五個主日晚上傳講福音。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c4953acdad58277dccd051fccb0f3ea557c3972aeed94f63126d2d7d00b53cb3",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "正傳講時，大廳外面傳來警鐘聲，是消防車的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "436a231caa348a5ea8dc1fd2bf07860146143f927fa5e7e0ac7f24156faf1456",
+      "seconds": 12.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.758,
+          "text": "慕迪向聽眾說，『現在我要你們將這問題帶回去好好思想，下個主日晚上，我願意你們回來告訴我，你們怎麼對待基督？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "fd12d40d6e9fdf3d2d2aff10ee9d0d8a257b857e41799f24c8a13893e0e60fa0",
+      "seconds": 13.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.866,
+          "text": "』沒有人想到，那天晚上的火災，將整個芝加哥夷為平地，當晚傳講的大廈全被燒燬，就連慕迪的住宅也在熊熊烈火中化為灰燼。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "add5b091439261d3fcddb598dafa4cc22860d112c3759ddbae061954d886065a",
+      "seconds": 8.781,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.781,
+          "text": "慕迪悲痛的說，『從此以後，我再也不敢給任何聽眾遲延一週來思想他們的得救。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "3c1c6aaae0df23df33e999e01b285966a26b283e68473c406558db59f825e5c3",
+      "seconds": 4.775,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.775,
+          "text": "如果他們滅亡，他們要起來審判我。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d4e63416983b205d67617e0a24608d6f24690436eff97b44d673369f689b08a4",
+      "seconds": 18.361,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.361,
+          "text": "慕迪說到他一生中所犯最大的一次錯誤，是一次他在芝加哥的福音聚會，那時他已經連續五個主日晚上傳講福音。正傳講時，大廳外面傳來警鐘聲，是消防車的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "32b574cdefaacd4cf2c09e8bf8c0331b76f45ca753b8613cd1028306d538c075",
+      "seconds": 25.414,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.414,
+          "text": "慕迪向聽眾說，『現在我要你們將這問題帶回去好好思想，下個主日晚上，我願意你們回來告訴我，你們怎麼對待基督？』沒有人想到，那天晚上的火災，將整個芝加哥夷為平地，當晚傳講的大廈全被燒燬，就連慕迪的住宅也在熊熊烈火中化為灰燼。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "0f2e4ec7a1991ea04e7d7ad4b46e2ca9947d1e08706563b40207c6dee4c882fd",
+      "seconds": 13.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.049,
+          "text": "慕迪悲痛的說，『從此以後，我再也不敢給任何聽眾遲延一週來思想他們的得救。如果他們滅亡，他們要起來審判我。』"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "open-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "26d7977825e7b3c853aa2e90157f0b4fc2f469158e3f7cea3f0353f48bc21d7b",
+      "seconds": 10.059,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.059,
+          "text": "一次，有一個荷蘭人看見一個黑人在念聖經，就帶著輕視的口吻對黑人說：『你也讀聖經阿？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c6da58d0b179e8f9f4427872e2916f3750e179305909527600a15696d80280df",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "』黑人回答說：『是的，因它也是屬於我的。』荷蘭人再問：『你怎麼知道呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f998dd81da6799b7a6ffdeef2f89513ff444f883d7f6ad6b24f59a6942dff133",
+      "seconds": 9.051,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.051,
+          "text": "』黑人坦然回答說：『因為我的名字記在那裡。』荷蘭人驚訝的說：『你的名字記在哪裡？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "49432b94d0b47b9d7dd7805bf27feb295e4c4ab92b9ecbb7ce732f6520efdd15",
+      "seconds": 6.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.444,
+          "text": "這是不可能的事。』黑人說：『是的，你看！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "73159dd98063d9f0ca8790a1bc4c45a760cdbddef2823dbd8cec52b9c64a2244",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "這裡記著：「基督耶穌降世，為要拯救罪人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "15c07cebffe6d1d5cffce624484b616c1657d845ebf31ccb19c4bc851ee749d8",
+      "seconds": 13.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.262,
+          "text": "」罪人就是我的名字，因此這本書我也有分。』聖經是向著所有的人敞開的，只要我們願意敞開心，就能接受祂的豐富。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "26d7977825e7b3c853aa2e90157f0b4fc2f469158e3f7cea3f0353f48bc21d7b",
+      "seconds": 10.059,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.059,
+          "text": "一次，有一個荷蘭人看見一個黑人在念聖經，就帶著輕視的口吻對黑人說：『你也讀聖經阿？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c6da58d0b179e8f9f4427872e2916f3750e179305909527600a15696d80280df",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "』黑人回答說：『是的，因它也是屬於我的。』荷蘭人再問：『你怎麼知道呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f998dd81da6799b7a6ffdeef2f89513ff444f883d7f6ad6b24f59a6942dff133",
+      "seconds": 9.051,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.051,
+          "text": "』黑人坦然回答說：『因為我的名字記在那裡。』荷蘭人驚訝的說：『你的名字記在哪裡？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "49432b94d0b47b9d7dd7805bf27feb295e4c4ab92b9ecbb7ce732f6520efdd15",
+      "seconds": 6.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.444,
+          "text": "這是不可能的事。』黑人說：『是的，你看！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "73159dd98063d9f0ca8790a1bc4c45a760cdbddef2823dbd8cec52b9c64a2244",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "這裡記著：「基督耶穌降世，為要拯救罪人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "15c07cebffe6d1d5cffce624484b616c1657d845ebf31ccb19c4bc851ee749d8",
+      "seconds": 13.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.262,
+          "text": "」罪人就是我的名字，因此這本書我也有分。』聖經是向著所有的人敞開的，只要我們願意敞開心，就能接受祂的豐富。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "26d7977825e7b3c853aa2e90157f0b4fc2f469158e3f7cea3f0353f48bc21d7b",
+      "seconds": 10.059,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.059,
+          "text": "一次，有一個荷蘭人看見一個黑人在念聖經，就帶著輕視的口吻對黑人說：『你也讀聖經阿？"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c6da58d0b179e8f9f4427872e2916f3750e179305909527600a15696d80280df",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "』黑人回答說：『是的，因它也是屬於我的。』荷蘭人再問：『你怎麼知道呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f998dd81da6799b7a6ffdeef2f89513ff444f883d7f6ad6b24f59a6942dff133",
+      "seconds": 9.051,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.051,
+          "text": "』黑人坦然回答說：『因為我的名字記在那裡。』荷蘭人驚訝的說：『你的名字記在哪裡？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "49432b94d0b47b9d7dd7805bf27feb295e4c4ab92b9ecbb7ce732f6520efdd15",
+      "seconds": 6.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.444,
+          "text": "這是不可能的事。』黑人說：『是的，你看！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "73159dd98063d9f0ca8790a1bc4c45a760cdbddef2823dbd8cec52b9c64a2244",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "這裡記著：「基督耶穌降世，為要拯救罪人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "15c07cebffe6d1d5cffce624484b616c1657d845ebf31ccb19c4bc851ee749d8",
+      "seconds": 13.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.262,
+          "text": "」罪人就是我的名字，因此這本書我也有分。』聖經是向著所有的人敞開的，只要我們願意敞開心，就能接受祂的豐富。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "840fa43864c59b2150febea70b2ee3c639647b9e28a79c62ac7440f5bbcef5ea",
+      "seconds": 16.991,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.991,
+          "text": "一次，有一個荷蘭人看見一個黑人在念聖經，就帶著輕視的口吻對黑人說：『你也讀聖經阿？』黑人回答說：『是的，因它也是屬於我的。』荷蘭人再問：『你怎麼知道呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6b31255c94ebb3590c6e1ee367713f00f254ccaf1e4c105efd837820cb5ec223",
+      "seconds": 14.171,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.171,
+          "text": "』黑人坦然回答說：『因為我的名字記在那裡。』荷蘭人驚訝的說：『你的名字記在哪裡？這是不可能的事。』黑人說：『是的，你看！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "a26d773fe39346a715d53f60a3ddf41ef1078c94021e8a8194d1354bc5c290ae",
+      "seconds": 17.722,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.722,
+          "text": "這裡記著：「基督耶穌降世，為要拯救罪人。」罪人就是我的名字，因此這本書我也有分。』聖經是向著所有的人敞開的，只要我們願意敞開心，就能接受祂的豐富。"
+        }
+      ]
+    }
+  ]
+}

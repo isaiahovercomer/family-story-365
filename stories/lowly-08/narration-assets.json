@@ -1,0 +1,302 @@
+{
+  "slug": "lowly-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "5c03a1790a798abe5ac30209ab3aa16b1cb1f804716651d28d952abb0f183403",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "科學家牛頓因為一顆蘋果落地，發現了萬有引力，被人尊稱為『力學之父』。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "eb8efb9915bd19a1ce2c4d4e614fdd8b168f99abdaf5f9416d4635ac77ce3dba",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "在熱學上，他確定了冷卻定律。在數學上，他提出了『流數法』，建立了二項定理。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "6c78d7e1d5e6a94cf35889d262940ea7c74377b6b7ebae02e658eb43f81b0f78",
+      "seconds": 14.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.086,
+          "text": "他和萊布尼茲幾乎同時創立了微積分學，開闢了數學上的一個新紀元。當他觀察到這宇宙的偉大、無限、奇妙與規律時，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "20db6e3c646dadb6d89a60ecb5a62beb4b232b35d2fb76f2191e1e1c436d56a3",
+      "seconds": 8.213,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.213,
+          "text": "他更體會這宇宙背後造物主的偉大和無限，以及他自己的渺小和有限，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e1ad767a73945e78af5b18cec05caf8d412f7ac8542a50f77febbb3bc650290a",
+      "seconds": 11.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.124,
+          "text": "所以在他發明了多項科學理論與定理之後，他仍然非常謙卑的說，『我覺得我只是一個在海邊玩耍的孩童，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "779963d95086377fa3882d35d67736196905bd3ab61d37d9080d58c31d370a29",
+      "seconds": 11.664,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.664,
+          "text": "把自己投入比平常所見更漂亮的貝殼與平滑的石子而已，但展現在我面前的，是一片尚未被發掘的真理海洋。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "5c03a1790a798abe5ac30209ab3aa16b1cb1f804716651d28d952abb0f183403",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "科學家牛頓因為一顆蘋果落地，發現了萬有引力，被人尊稱為『力學之父』。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "eb8efb9915bd19a1ce2c4d4e614fdd8b168f99abdaf5f9416d4635ac77ce3dba",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "在熱學上，他確定了冷卻定律。在數學上，他提出了『流數法』，建立了二項定理。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "6c78d7e1d5e6a94cf35889d262940ea7c74377b6b7ebae02e658eb43f81b0f78",
+      "seconds": 14.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.086,
+          "text": "他和萊布尼茲幾乎同時創立了微積分學，開闢了數學上的一個新紀元。當他觀察到這宇宙的偉大、無限、奇妙與規律時，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "20db6e3c646dadb6d89a60ecb5a62beb4b232b35d2fb76f2191e1e1c436d56a3",
+      "seconds": 8.213,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.213,
+          "text": "他更體會這宇宙背後造物主的偉大和無限，以及他自己的渺小和有限，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e1ad767a73945e78af5b18cec05caf8d412f7ac8542a50f77febbb3bc650290a",
+      "seconds": 11.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.124,
+          "text": "所以在他發明了多項科學理論與定理之後，他仍然非常謙卑的說，『我覺得我只是一個在海邊玩耍的孩童，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "779963d95086377fa3882d35d67736196905bd3ab61d37d9080d58c31d370a29",
+      "seconds": 11.664,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.664,
+          "text": "把自己投入比平常所見更漂亮的貝殼與平滑的石子而已，但展現在我面前的，是一片尚未被發掘的真理海洋。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "5c03a1790a798abe5ac30209ab3aa16b1cb1f804716651d28d952abb0f183403",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "科學家牛頓因為一顆蘋果落地，發現了萬有引力，被人尊稱為『力學之父』。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "eb8efb9915bd19a1ce2c4d4e614fdd8b168f99abdaf5f9416d4635ac77ce3dba",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "在熱學上，他確定了冷卻定律。在數學上，他提出了『流數法』，建立了二項定理。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "6c78d7e1d5e6a94cf35889d262940ea7c74377b6b7ebae02e658eb43f81b0f78",
+      "seconds": 14.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.086,
+          "text": "他和萊布尼茲幾乎同時創立了微積分學，開闢了數學上的一個新紀元。當他觀察到這宇宙的偉大、無限、奇妙與規律時，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "20db6e3c646dadb6d89a60ecb5a62beb4b232b35d2fb76f2191e1e1c436d56a3",
+      "seconds": 8.213,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.213,
+          "text": "他更體會這宇宙背後造物主的偉大和無限，以及他自己的渺小和有限，"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e1ad767a73945e78af5b18cec05caf8d412f7ac8542a50f77febbb3bc650290a",
+      "seconds": 11.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.124,
+          "text": "所以在他發明了多項科學理論與定理之後，他仍然非常謙卑的說，『我覺得我只是一個在海邊玩耍的孩童，"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "779963d95086377fa3882d35d67736196905bd3ab61d37d9080d58c31d370a29",
+      "seconds": 11.664,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.664,
+          "text": "把自己投入比平常所見更漂亮的貝殼與平滑的石子而已，但展現在我面前的，是一片尚未被發掘的真理海洋。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "388b0f8c439a9ea3c9bc8fbf8984eb1cfe74fc41a18e133e2ae4b5b4ee9f9c30",
+      "seconds": 18.333,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.333,
+          "text": "科學家牛頓因為一顆蘋果落地，發現了萬有引力，被人尊稱為『力學之父』。在熱學上，他確定了冷卻定律。在數學上，他提出了『流數法』，建立了二項定理。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "8606242a7bec72b067fe7cb392c016c98348096a3b29ac9bd4321c58a93d8971",
+      "seconds": 21.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.032,
+          "text": "他和萊布尼茲幾乎同時創立了微積分學，開闢了數學上的一個新紀元。當他觀察到這宇宙的偉大、無限、奇妙與規律時，他更體會這宇宙背後造物主的偉大和無限，以及他自己的渺小和有限，"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "f32d3646f75a2afba3cb791d62c8fcdbb9d53a8b3c7957f7b1a6cd3d6701ed71",
+      "seconds": 21.409,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.409,
+          "text": "所以在他發明了多項科學理論與定理之後，他仍然非常謙卑的說，『我覺得我只是一個在海邊玩耍的孩童，把自己投入比平常所見更漂亮的貝殼與平滑的石子而已，但展現在我面前的，是一片尚未被發掘的真理海洋。"
+        }
+      ]
+    }
+  ]
+}

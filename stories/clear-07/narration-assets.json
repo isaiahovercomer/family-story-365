@@ -1,0 +1,302 @@
+{
+  "slug": "clear-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "dc5aaee3f2a32332c2aa9f8902f70a3024906cf27d7afcab76b46ea762055f36",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "有一天，一個遊客問一位加萊海岸的燈塔管理員說，『假若有天燈塔的燈熄滅了，那怎麼辦呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "9c855ca5aa07084af79eac9635b6179cc25536ff94704beb74aeabc526a80ea4",
+      "seconds": 9.199,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.199,
+          "text": "』管理員回答說，『那是絕對不可能的！因為全世界人的眼睛都在注視著我們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "e72d5583aca811dd4e7f0f131d9985b71e4f36d498d571f04335b9b791b340b4",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "晚上在海岸那邊，每時每刻都有船開往世界各處。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a2edc88373cf16460a7d76070772d5301c25f79e72363875b83b22b7b3551176",
+      "seconds": 4.931,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.931,
+          "text": "如果今晚塔上燈光暗了，或是熄了；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2a251768a2b0c11b557bd27bd04bbd9c42d74b943afbb47cd0a88428fbf780f2",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "幾個月後，就會有信由外國寄來，責備管理的人，在哪一天失職了…。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "086052f250acb859b56fe2d27bed96077616d27a1f61f33253da068018d55b58",
+      "seconds": 15.222,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.222,
+          "text": "燈塔不亮，又有哪一艘輪船差點遇到危險…。』照樣，世人的眼睛每時每刻都在看著神的兒女，看著他們的行事為人，如同神光明的兒女。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "dc5aaee3f2a32332c2aa9f8902f70a3024906cf27d7afcab76b46ea762055f36",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "有一天，一個遊客問一位加萊海岸的燈塔管理員說，『假若有天燈塔的燈熄滅了，那怎麼辦呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "9c855ca5aa07084af79eac9635b6179cc25536ff94704beb74aeabc526a80ea4",
+      "seconds": 9.199,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.199,
+          "text": "』管理員回答說，『那是絕對不可能的！因為全世界人的眼睛都在注視著我們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "e72d5583aca811dd4e7f0f131d9985b71e4f36d498d571f04335b9b791b340b4",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "晚上在海岸那邊，每時每刻都有船開往世界各處。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a2edc88373cf16460a7d76070772d5301c25f79e72363875b83b22b7b3551176",
+      "seconds": 4.931,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.931,
+          "text": "如果今晚塔上燈光暗了，或是熄了；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2a251768a2b0c11b557bd27bd04bbd9c42d74b943afbb47cd0a88428fbf780f2",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "幾個月後，就會有信由外國寄來，責備管理的人，在哪一天失職了…。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "086052f250acb859b56fe2d27bed96077616d27a1f61f33253da068018d55b58",
+      "seconds": 15.222,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.222,
+          "text": "燈塔不亮，又有哪一艘輪船差點遇到危險…。』照樣，世人的眼睛每時每刻都在看著神的兒女，看著他們的行事為人，如同神光明的兒女。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "dc5aaee3f2a32332c2aa9f8902f70a3024906cf27d7afcab76b46ea762055f36",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "有一天，一個遊客問一位加萊海岸的燈塔管理員說，『假若有天燈塔的燈熄滅了，那怎麼辦呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "9c855ca5aa07084af79eac9635b6179cc25536ff94704beb74aeabc526a80ea4",
+      "seconds": 9.199,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.199,
+          "text": "』管理員回答說，『那是絕對不可能的！因為全世界人的眼睛都在注視著我們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "e72d5583aca811dd4e7f0f131d9985b71e4f36d498d571f04335b9b791b340b4",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "晚上在海岸那邊，每時每刻都有船開往世界各處。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a2edc88373cf16460a7d76070772d5301c25f79e72363875b83b22b7b3551176",
+      "seconds": 4.931,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.931,
+          "text": "如果今晚塔上燈光暗了，或是熄了；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2a251768a2b0c11b557bd27bd04bbd9c42d74b943afbb47cd0a88428fbf780f2",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "幾個月後，就會有信由外國寄來，責備管理的人，在哪一天失職了…。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "086052f250acb859b56fe2d27bed96077616d27a1f61f33253da068018d55b58",
+      "seconds": 15.222,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.222,
+          "text": "燈塔不亮，又有哪一艘輪船差點遇到危險…。』照樣，世人的眼睛每時每刻都在看著神的兒女，看著他們的行事為人，如同神光明的兒女。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3c4099983ec04a3ed4238397b7903e2c21a2a8ccc7df259fc649a5a276b6b172",
+      "seconds": 18.205,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.205,
+          "text": "有一天，一個遊客問一位加萊海岸的燈塔管理員說，『假若有天燈塔的燈熄滅了，那怎麼辦呢？』管理員回答說，『那是絕對不可能的！因為全世界人的眼睛都在注視著我們。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "7739da11ea58b17734e9b3aa73595660e7251ffb4ee79606821ee171207cd1f7",
+      "seconds": 10.677,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.677,
+          "text": "晚上在海岸那邊，每時每刻都有船開往世界各處。如果今晚塔上燈光暗了，或是熄了；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b9fe3dd6ea1292b00aa44b7f64d2e0520217c3de44e1ebcc56daf0b2c0deaaf6",
+      "seconds": 22.893,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.893,
+          "text": "幾個月後，就會有信由外國寄來，責備管理的人，在哪一天失職了…。燈塔不亮，又有哪一艘輪船差點遇到危險…。』照樣，世人的眼睛每時每刻都在看著神的兒女，看著他們的行事為人，如同神光明的兒女。"
+        }
+      ]
+    }
+  ]
+}

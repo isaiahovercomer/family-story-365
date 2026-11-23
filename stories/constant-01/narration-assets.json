@@ -1,0 +1,302 @@
+{
+  "slug": "constant-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "6e29e7ae41d746b4d6c52ef925089e8c76a7f45c5e339d2d3c4b4bcec71ada07",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "愛迪生被世人稱為「發明大王」，他一生為人類提供了約二千項的發明。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a4b5a6c40838a6b132a4119c550bc05ba87ea4bf04bd49f24bead5ae269d5c9c",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "電燈是愛迪生著名的一項發明，對人類帶來了極大的貢獻。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ae8fc3fd2e5990fc4b0053efba4af992b3b89a6c348804cbca485f5c5a1f1f9e",
+      "seconds": 9.335,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.335,
+          "text": "他為了尋找燈泡內的耐熱材料，大約試過六千種纖維材料，最後找到了碳化竹絲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "4c570b4d1a6c26aa69b100b3a02230791b10100583790c1e35e043dfafe929b8",
+      "seconds": 12.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.09,
+          "text": "第一盞竹絲燈雖然亮了一千二百個小時，但他不斷探索、改進，最後發展到鎢絲燈，前後花了二十年的時間。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d6281a3e9cf9560580bfc4ec2683d0784713bb511e91b74a8f045a916122967b",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "過程中愛迪生失敗了很多次，他曾用到一千多種材料作燈絲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "0ed8b999ce92dc277295ff15ef6ca8f6b812fe7ae2846e3fdf24b035225be4d8",
+      "seconds": 21.991,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.991,
+          "text": "愛迪生的助手對他說：『你已經失敗了一千多次了，成功已經變得渺茫，還是放棄吧！』但愛迪生卻說：『到現在我的收穫還不錯，起碼我發現有一千多種材料不能作燈絲。』最後，他經過六千多次的實驗，終於成功了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "6e29e7ae41d746b4d6c52ef925089e8c76a7f45c5e339d2d3c4b4bcec71ada07",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "愛迪生被世人稱為「發明大王」，他一生為人類提供了約二千項的發明。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a4b5a6c40838a6b132a4119c550bc05ba87ea4bf04bd49f24bead5ae269d5c9c",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "電燈是愛迪生著名的一項發明，對人類帶來了極大的貢獻。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ae8fc3fd2e5990fc4b0053efba4af992b3b89a6c348804cbca485f5c5a1f1f9e",
+      "seconds": 9.335,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.335,
+          "text": "他為了尋找燈泡內的耐熱材料，大約試過六千種纖維材料，最後找到了碳化竹絲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "4c570b4d1a6c26aa69b100b3a02230791b10100583790c1e35e043dfafe929b8",
+      "seconds": 12.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.09,
+          "text": "第一盞竹絲燈雖然亮了一千二百個小時，但他不斷探索、改進，最後發展到鎢絲燈，前後花了二十年的時間。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d6281a3e9cf9560580bfc4ec2683d0784713bb511e91b74a8f045a916122967b",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "過程中愛迪生失敗了很多次，他曾用到一千多種材料作燈絲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "0ed8b999ce92dc277295ff15ef6ca8f6b812fe7ae2846e3fdf24b035225be4d8",
+      "seconds": 21.991,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.991,
+          "text": "愛迪生的助手對他說：『你已經失敗了一千多次了，成功已經變得渺茫，還是放棄吧！』但愛迪生卻說：『到現在我的收穫還不錯，起碼我發現有一千多種材料不能作燈絲。』最後，他經過六千多次的實驗，終於成功了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "6e29e7ae41d746b4d6c52ef925089e8c76a7f45c5e339d2d3c4b4bcec71ada07",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "愛迪生被世人稱為「發明大王」，他一生為人類提供了約二千項的發明。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a4b5a6c40838a6b132a4119c550bc05ba87ea4bf04bd49f24bead5ae269d5c9c",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "電燈是愛迪生著名的一項發明，對人類帶來了極大的貢獻。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ae8fc3fd2e5990fc4b0053efba4af992b3b89a6c348804cbca485f5c5a1f1f9e",
+      "seconds": 9.335,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.335,
+          "text": "他為了尋找燈泡內的耐熱材料，大約試過六千種纖維材料，最後找到了碳化竹絲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "4c570b4d1a6c26aa69b100b3a02230791b10100583790c1e35e043dfafe929b8",
+      "seconds": 12.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.09,
+          "text": "第一盞竹絲燈雖然亮了一千二百個小時，但他不斷探索、改進，最後發展到鎢絲燈，前後花了二十年的時間。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d6281a3e9cf9560580bfc4ec2683d0784713bb511e91b74a8f045a916122967b",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "過程中愛迪生失敗了很多次，他曾用到一千多種材料作燈絲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "0ed8b999ce92dc277295ff15ef6ca8f6b812fe7ae2846e3fdf24b035225be4d8",
+      "seconds": 21.991,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.991,
+          "text": "愛迪生的助手對他說：『你已經失敗了一千多次了，成功已經變得渺茫，還是放棄吧！』但愛迪生卻說：『到現在我的收穫還不錯，起碼我發現有一千多種材料不能作燈絲。』最後，他經過六千多次的實驗，終於成功了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8e6785d8c2620f339cc123d7e59becc404024fb25fbc20cafba5d4b1813a20bd",
+      "seconds": 14.441,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.441,
+          "text": "愛迪生被世人稱為「發明大王」，他一生為人類提供了約二千項的發明。電燈是愛迪生著名的一項發明，對人類帶來了極大的貢獻。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "5966e5c1dd07ae883f3c69b42fbb617d6accab5d932ae55148907dc521ba900a",
+      "seconds": 20.918,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.918,
+          "text": "他為了尋找燈泡內的耐熱材料，大約試過六千種纖維材料，最後找到了碳化竹絲。第一盞竹絲燈雖然亮了一千二百個小時，但他不斷探索、改進，最後發展到鎢絲燈，前後花了二十年的時間。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5bef12257f3ec52eb30d245c3dea00b151288753cb707a499248f19327bc3f1e",
+      "seconds": 28.688,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.688,
+          "text": "過程中愛迪生失敗了很多次，他曾用到一千多種材料作燈絲。愛迪生的助手對他說：『你已經失敗了一千多次了，成功已經變得渺茫，還是放棄吧！』但愛迪生卻說：『到現在我的收穫還不錯，起碼我發現有一千多種材料不能作燈絲。』最後，他經過六千多次的實驗，終於成功了。"
+        }
+      ]
+    }
+  ]
+}

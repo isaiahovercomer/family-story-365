@@ -1,0 +1,302 @@
+{
+  "slug": "fine-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e3fc1047174efec444dd48e7a220bc175708e2f79ef809b62164b1ecad9cf79a",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "從前有一個人到遠方去旅行，他走到一個涼亭，口渴得很，看見路旁有一棵梨樹，結實纍纍。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4780da7b083fc69655eb9cd15987747011bcde8db0c6c2bd1ad4bc318f897806",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "路人看他口渴得很，就問他：『你為什麼不摘梨子來解渴？』他說：『梨子不是我的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3095b82210c73b9c4d6ac37e77bb4d68d69696fcfd04678299621783b56d523d",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "』路人說：『梨樹並沒有主人，你可以摘下來吃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d42c2acc936cf2fa6d653b8d487465f348237f406aca0f78e77737cf52314ca2",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "』他卻很肯定的說，『雖然梨樹沒有主人，但我的心中有主，所以我不作這樣的事。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "41f8b97ad3d48a08528b8745b215f781270494dfdb57e0fdd2336ebd98fba392",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "』世人有良心在裡面定是非，替神管理他們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "3c07e2e86f7461cbeeae8b8f6c7f08a5c8df9237c28682a0f4fb14100114a8d7",
+      "seconds": 18.376,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.376,
+          "text": "基督徒更有基督在心中作主，藉著膏油的塗抹，一面將神的成分塗抹在他們裡面，一面在凡事上教導他們。我們應當照著主所給我們各樣柔細的感覺，來生活、行動。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e3fc1047174efec444dd48e7a220bc175708e2f79ef809b62164b1ecad9cf79a",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "從前有一個人到遠方去旅行，他走到一個涼亭，口渴得很，看見路旁有一棵梨樹，結實纍纍。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4780da7b083fc69655eb9cd15987747011bcde8db0c6c2bd1ad4bc318f897806",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "路人看他口渴得很，就問他：『你為什麼不摘梨子來解渴？』他說：『梨子不是我的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3095b82210c73b9c4d6ac37e77bb4d68d69696fcfd04678299621783b56d523d",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "』路人說：『梨樹並沒有主人，你可以摘下來吃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d42c2acc936cf2fa6d653b8d487465f348237f406aca0f78e77737cf52314ca2",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "』他卻很肯定的說，『雖然梨樹沒有主人，但我的心中有主，所以我不作這樣的事。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "41f8b97ad3d48a08528b8745b215f781270494dfdb57e0fdd2336ebd98fba392",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "』世人有良心在裡面定是非，替神管理他們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "3c07e2e86f7461cbeeae8b8f6c7f08a5c8df9237c28682a0f4fb14100114a8d7",
+      "seconds": 18.376,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.376,
+          "text": "基督徒更有基督在心中作主，藉著膏油的塗抹，一面將神的成分塗抹在他們裡面，一面在凡事上教導他們。我們應當照著主所給我們各樣柔細的感覺，來生活、行動。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e3fc1047174efec444dd48e7a220bc175708e2f79ef809b62164b1ecad9cf79a",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "從前有一個人到遠方去旅行，他走到一個涼亭，口渴得很，看見路旁有一棵梨樹，結實纍纍。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4780da7b083fc69655eb9cd15987747011bcde8db0c6c2bd1ad4bc318f897806",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "路人看他口渴得很，就問他：『你為什麼不摘梨子來解渴？』他說：『梨子不是我的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3095b82210c73b9c4d6ac37e77bb4d68d69696fcfd04678299621783b56d523d",
+      "seconds": 5.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.94,
+          "text": "』路人說：『梨樹並沒有主人，你可以摘下來吃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d42c2acc936cf2fa6d653b8d487465f348237f406aca0f78e77737cf52314ca2",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "』他卻很肯定的說，『雖然梨樹沒有主人，但我的心中有主，所以我不作這樣的事。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "41f8b97ad3d48a08528b8745b215f781270494dfdb57e0fdd2336ebd98fba392",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "』世人有良心在裡面定是非，替神管理他們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "3c07e2e86f7461cbeeae8b8f6c7f08a5c8df9237c28682a0f4fb14100114a8d7",
+      "seconds": 18.376,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.376,
+          "text": "基督徒更有基督在心中作主，藉著膏油的塗抹，一面將神的成分塗抹在他們裡面，一面在凡事上教導他們。我們應當照著主所給我們各樣柔細的感覺，來生活、行動。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5a66739a5d5badf71c5a23d739676db520caeac87df378075b964ce1a5c94892",
+      "seconds": 19.54,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.54,
+          "text": "從前有一個人到遠方去旅行，他走到一個涼亭，口渴得很，看見路旁有一棵梨樹，結實纍纍。路人看他口渴得很，就問他：『你為什麼不摘梨子來解渴？』他說：『梨子不是我的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "b8a6ca03045b14f084a8102e969c4e3f2eeaa7db0dbafc3fddf6d92791865fa2",
+      "seconds": 13.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.866,
+          "text": "』路人說：『梨樹並沒有主人，你可以摘下來吃。』他卻很肯定的說，『雖然梨樹沒有主人，但我的心中有主，所以我不作這樣的事。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c6a1572e1043b1993188937ede8695db2d8fa6aace6df2c00b3da38ba94b9b24",
+      "seconds": 23.631,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.631,
+          "text": "』世人有良心在裡面定是非，替神管理他們。基督徒更有基督在心中作主，藉著膏油的塗抹，一面將神的成分塗抹在他們裡面，一面在凡事上教導他們。我們應當照著主所給我們各樣柔細的感覺，來生活、行動。"
+        }
+      ]
+    }
+  ]
+}

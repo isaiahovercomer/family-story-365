@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "0c4f88b4d310d3611f338c5ceb80443ad4a965257fa5c87ac4040bd45be057cd",
+      "seconds": 9.889,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.889,
+          "text": "有個姊妹在得救以前有一份收入不錯的工作，於是她花許多錢買飾品、衣物來打扮自己。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "1a82db0f1691cb7d968862f2ffecbda9987a23b5d966572cb206d9f95cdc0f36",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "後來因為她的丈夫突然離家，丟下兩個孩子，一切都改變了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d5547bf8235212945ef6ed7821cb584176e7a7feab2a0c12bcf07ead31e6bd95",
+      "seconds": 8.71,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.71,
+          "text": "她必須獨自面對孩子生病和各種狀況，還有房屋貸款、教育費等等的壓力。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "29889a3f5ddbaea8037461bc5021b8274293384c21ee2e0d990c6b1d6aaa554f",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "在她四面受壓時，她認識了一位基督徒，也在一次福音聚會裡受浸得救了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "acdb052b846c3f3a87253433eadaafd50324205a1475546ca0a574ff7b722d33",
+      "seconds": 11.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.579,
+          "text": "有天，她因為患了急性肺炎住院，在禱告中，她得著主的應許：『任何的遭遇都不能使你與基督的愛隔絕。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "427a2fd800415301adf02b1efb7e58fe3b1aec1395a2c9e1385da1d1856aa5ba",
+      "seconds": 21.884,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.884,
+          "text": "』姊妹深知往後不管自己和孩子面臨何種情形，這位愛她的主必定會照料他們。因著專一信靠神，她在五年內還清了所有的債務。苦難把她從愛世界、不要神的光景中『壓』出來，而進入基督裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "0c4f88b4d310d3611f338c5ceb80443ad4a965257fa5c87ac4040bd45be057cd",
+      "seconds": 9.889,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.889,
+          "text": "有個姊妹在得救以前有一份收入不錯的工作，於是她花許多錢買飾品、衣物來打扮自己。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "1a82db0f1691cb7d968862f2ffecbda9987a23b5d966572cb206d9f95cdc0f36",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "後來因為她的丈夫突然離家，丟下兩個孩子，一切都改變了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d5547bf8235212945ef6ed7821cb584176e7a7feab2a0c12bcf07ead31e6bd95",
+      "seconds": 8.71,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.71,
+          "text": "她必須獨自面對孩子生病和各種狀況，還有房屋貸款、教育費等等的壓力。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "29889a3f5ddbaea8037461bc5021b8274293384c21ee2e0d990c6b1d6aaa554f",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "在她四面受壓時，她認識了一位基督徒，也在一次福音聚會裡受浸得救了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "acdb052b846c3f3a87253433eadaafd50324205a1475546ca0a574ff7b722d33",
+      "seconds": 11.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.579,
+          "text": "有天，她因為患了急性肺炎住院，在禱告中，她得著主的應許：『任何的遭遇都不能使你與基督的愛隔絕。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "427a2fd800415301adf02b1efb7e58fe3b1aec1395a2c9e1385da1d1856aa5ba",
+      "seconds": 21.884,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.884,
+          "text": "』姊妹深知往後不管自己和孩子面臨何種情形，這位愛她的主必定會照料他們。因著專一信靠神，她在五年內還清了所有的債務。苦難把她從愛世界、不要神的光景中『壓』出來，而進入基督裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "0c4f88b4d310d3611f338c5ceb80443ad4a965257fa5c87ac4040bd45be057cd",
+      "seconds": 9.889,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.889,
+          "text": "有個姊妹在得救以前有一份收入不錯的工作，於是她花許多錢買飾品、衣物來打扮自己。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "1a82db0f1691cb7d968862f2ffecbda9987a23b5d966572cb206d9f95cdc0f36",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "後來因為她的丈夫突然離家，丟下兩個孩子，一切都改變了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d5547bf8235212945ef6ed7821cb584176e7a7feab2a0c12bcf07ead31e6bd95",
+      "seconds": 8.71,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.71,
+          "text": "她必須獨自面對孩子生病和各種狀況，還有房屋貸款、教育費等等的壓力。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "29889a3f5ddbaea8037461bc5021b8274293384c21ee2e0d990c6b1d6aaa554f",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "在她四面受壓時，她認識了一位基督徒，也在一次福音聚會裡受浸得救了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "acdb052b846c3f3a87253433eadaafd50324205a1475546ca0a574ff7b722d33",
+      "seconds": 11.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.579,
+          "text": "有天，她因為患了急性肺炎住院，在禱告中，她得著主的應許：『任何的遭遇都不能使你與基督的愛隔絕。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "427a2fd800415301adf02b1efb7e58fe3b1aec1395a2c9e1385da1d1856aa5ba",
+      "seconds": 21.884,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.884,
+          "text": "』姊妹深知往後不管自己和孩子面臨何種情形，這位愛她的主必定會照料他們。因著專一信靠神，她在五年內還清了所有的債務。苦難把她從愛世界、不要神的光景中『壓』出來，而進入基督裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ef5b20255de87aa521a9ea20b296b73f4bf83935f0ac5c0ac8213bf8050035b1",
+      "seconds": 16.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.586,
+          "text": "有個姊妹在得救以前有一份收入不錯的工作，於是她花許多錢買飾品、衣物來打扮自己。後來因為她的丈夫突然離家，丟下兩個孩子，一切都改變了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "71437a0661b3b544a269783e5ace93f936cb7bfa83248a2eb96bdab18d8e2841",
+      "seconds": 16.671,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.671,
+          "text": "她必須獨自面對孩子生病和各種狀況，還有房屋貸款、教育費等等的壓力。在她四面受壓時，她認識了一位基督徒，也在一次福音聚會裡受浸得救了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3ff2ec5de36d95d9ec6b901d456d15cc5a17e7a16574c912ee3bb1a1d6fb8e8e",
+      "seconds": 32.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 32.069,
+          "text": "有天，她因為患了急性肺炎住院，在禱告中，她得著主的應許：『任何的遭遇都不能使你與基督的愛隔絕。』姊妹深知往後不管自己和孩子面臨何種情形，這位愛她的主必定會照料他們。因著專一信靠神，她在五年內還清了所有的債務。苦難把她從愛世界、不要神的光景中『壓』出來，而進入基督裡。"
+        }
+      ]
+    }
+  ]
+}

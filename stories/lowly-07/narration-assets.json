@@ -1,0 +1,302 @@
+{
+  "slug": "lowly-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e1c0aafd64c252b0a05af5ba734e8b2517ff2a715f2f3a9c0151078f2e7afa0d",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "英國有位穆恩博士，就在他極出名的時候，忽然雙眼失明。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "d5579c9b70f32ef8ef12a301843c8c495d96ba7f42784d851bc35fd805d2aa84",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "那時他大大的埋怨神說，『現在我要把自己關起來，這世界已經與我沒有任何關係了；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ff89f382fef5dc734bb17d5f8bf4e34593606fe5c42478e49349763039d67d7a",
+      "seconds": 6.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.053,
+          "text": "我所追求的學問，我所學習的技能，等於無用了！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "526b8db06c28cf40588a57a8f24e99b4ae69be82a8ff8f9d7a5460d805a76018",
+      "seconds": 11.11,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.11,
+          "text": "』正當他從人生的高峰跌至低谷時，忽然有個問題浮現在他心裡：『我有沒有可能幫助瞎眼的人讀聖經呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b2a98581dc6ac2f6c63167f75865f4632a046debe6dbce00376feea16b3d8bfb",
+      "seconds": 13.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.909,
+          "text": "』神藉著這個問題安慰並激勵了他，使他的心境轉變了，能夠安於低微與孤寂的環境，並且認識到，兩眼全盲是神賜給他的恩典。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "785cf76157a86848016f8dabc47729c831f82bb5e212d18129aa2df83bc50ada",
+      "seconds": 14.782,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.782,
+          "text": "之後，他發明了盲人認字法，叫不能看見的人也可以讀書。現在各國多採用這個方法，使世界上幾百萬人能讀他們本國語言的聖經。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e1c0aafd64c252b0a05af5ba734e8b2517ff2a715f2f3a9c0151078f2e7afa0d",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "英國有位穆恩博士，就在他極出名的時候，忽然雙眼失明。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "d5579c9b70f32ef8ef12a301843c8c495d96ba7f42784d851bc35fd805d2aa84",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "那時他大大的埋怨神說，『現在我要把自己關起來，這世界已經與我沒有任何關係了；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ff89f382fef5dc734bb17d5f8bf4e34593606fe5c42478e49349763039d67d7a",
+      "seconds": 6.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.053,
+          "text": "我所追求的學問，我所學習的技能，等於無用了！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "526b8db06c28cf40588a57a8f24e99b4ae69be82a8ff8f9d7a5460d805a76018",
+      "seconds": 11.11,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.11,
+          "text": "』正當他從人生的高峰跌至低谷時，忽然有個問題浮現在他心裡：『我有沒有可能幫助瞎眼的人讀聖經呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b2a98581dc6ac2f6c63167f75865f4632a046debe6dbce00376feea16b3d8bfb",
+      "seconds": 13.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.909,
+          "text": "』神藉著這個問題安慰並激勵了他，使他的心境轉變了，能夠安於低微與孤寂的環境，並且認識到，兩眼全盲是神賜給他的恩典。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "785cf76157a86848016f8dabc47729c831f82bb5e212d18129aa2df83bc50ada",
+      "seconds": 14.782,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.782,
+          "text": "之後，他發明了盲人認字法，叫不能看見的人也可以讀書。現在各國多採用這個方法，使世界上幾百萬人能讀他們本國語言的聖經。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e1c0aafd64c252b0a05af5ba734e8b2517ff2a715f2f3a9c0151078f2e7afa0d",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "英國有位穆恩博士，就在他極出名的時候，忽然雙眼失明。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "d5579c9b70f32ef8ef12a301843c8c495d96ba7f42784d851bc35fd805d2aa84",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "那時他大大的埋怨神說，『現在我要把自己關起來，這世界已經與我沒有任何關係了；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ff89f382fef5dc734bb17d5f8bf4e34593606fe5c42478e49349763039d67d7a",
+      "seconds": 6.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.053,
+          "text": "我所追求的學問，我所學習的技能，等於無用了！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "526b8db06c28cf40588a57a8f24e99b4ae69be82a8ff8f9d7a5460d805a76018",
+      "seconds": 11.11,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.11,
+          "text": "』正當他從人生的高峰跌至低谷時，忽然有個問題浮現在他心裡：『我有沒有可能幫助瞎眼的人讀聖經呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b2a98581dc6ac2f6c63167f75865f4632a046debe6dbce00376feea16b3d8bfb",
+      "seconds": 13.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.909,
+          "text": "』神藉著這個問題安慰並激勵了他，使他的心境轉變了，能夠安於低微與孤寂的環境，並且認識到，兩眼全盲是神賜給他的恩典。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "785cf76157a86848016f8dabc47729c831f82bb5e212d18129aa2df83bc50ada",
+      "seconds": 14.782,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.782,
+          "text": "之後，他發明了盲人認字法，叫不能看見的人也可以讀書。現在各國多採用這個方法，使世界上幾百萬人能讀他們本國語言的聖經。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5aa5bdf6eb73d57e4bd4e06aa2860b6ec9ca0e1be00b735d57e620981049e107",
+      "seconds": 15.961,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.961,
+          "text": "英國有位穆恩博士，就在他極出名的時候，忽然雙眼失明。那時他大大的埋怨神說，『現在我要把自己關起來，這世界已經與我沒有任何關係了；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "dfe04a9fcacfa5a0d8150b67ac7dbd3041c6e4da1f812b9d29ec70fc134c4c32",
+      "seconds": 16.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.657,
+          "text": "我所追求的學問，我所學習的技能，等於無用了！』正當他從人生的高峰跌至低谷時，忽然有個問題浮現在他心裡：『我有沒有可能幫助瞎眼的人讀聖經呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c3759ee010d4b92e105073ae2a60fb7603711ec0c211af6c55a93338f1258bcd",
+      "seconds": 28.234,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.234,
+          "text": "』神藉著這個問題安慰並激勵了他，使他的心境轉變了，能夠安於低微與孤寂的環境，並且認識到，兩眼全盲是神賜給他的恩典。之後，他發明了盲人認字法，叫不能看見的人也可以讀書。現在各國多採用這個方法，使世界上幾百萬人能讀他們本國語言的聖經。"
+        }
+      ]
+    }
+  ]
+}

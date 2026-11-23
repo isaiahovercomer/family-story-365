@@ -1,0 +1,302 @@
+{
+  "slug": "diligent-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c4be477c1738856a7e9d39c588f41c1f8442fe7bff67166b5e0765bfd9df14ab",
+      "seconds": 9.122,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.122,
+          "text": "有一位農夫已經七十歲了，還跟年輕人一樣，整天在田裡忙碌，勤勞不息。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "bf6ea5b9a39011adade3d97dd1384c1266c626692d3164c5fe4e8d1c96e810ed",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "他的朋友就勸他說：『你兒孫滿堂，已經可以休息養老了，為什麼還要如此勞碌呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "72cc80549e9cb5d13d9f35708b183477a8a687dfea9caa7ec0bbd06035180b2b",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "』他回答說：『人生就好像一把刀，要使它耗損的方法有兩種。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "639b042c0fbff741762e3c5cf1594add2f2ec6fe6a4951f239482816e90b13cc",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "一種是不去用它，放著讓它生鏽而壞去；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7f150ada064f61e034cfb7a6d03df5b418b6e94659ae9228b570411b573238a5",
+      "seconds": 5.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "另一種是一直使用它，久而久之，自然磨光。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "44e154e380ccd937b63fcd492dce04c2b8537afca0c626e65fb02c365ecfb38f",
+      "seconds": 19.114,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.114,
+          "text": "在這兩種之間，我寧願讓工作磨光，也不願意閒著鏽光。』我們如果是個殷勤的人，就能在每個環境中被磨練、鍛鍊，但我們如果時常閒懶、無事可做，就容易因著生鏽而毀壞。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c4be477c1738856a7e9d39c588f41c1f8442fe7bff67166b5e0765bfd9df14ab",
+      "seconds": 9.122,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.122,
+          "text": "有一位農夫已經七十歲了，還跟年輕人一樣，整天在田裡忙碌，勤勞不息。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "bf6ea5b9a39011adade3d97dd1384c1266c626692d3164c5fe4e8d1c96e810ed",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "他的朋友就勸他說：『你兒孫滿堂，已經可以休息養老了，為什麼還要如此勞碌呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "72cc80549e9cb5d13d9f35708b183477a8a687dfea9caa7ec0bbd06035180b2b",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "』他回答說：『人生就好像一把刀，要使它耗損的方法有兩種。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "639b042c0fbff741762e3c5cf1594add2f2ec6fe6a4951f239482816e90b13cc",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "一種是不去用它，放著讓它生鏽而壞去；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7f150ada064f61e034cfb7a6d03df5b418b6e94659ae9228b570411b573238a5",
+      "seconds": 5.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "另一種是一直使用它，久而久之，自然磨光。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "44e154e380ccd937b63fcd492dce04c2b8537afca0c626e65fb02c365ecfb38f",
+      "seconds": 19.114,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.114,
+          "text": "在這兩種之間，我寧願讓工作磨光，也不願意閒著鏽光。』我們如果是個殷勤的人，就能在每個環境中被磨練、鍛鍊，但我們如果時常閒懶、無事可做，就容易因著生鏽而毀壞。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c4be477c1738856a7e9d39c588f41c1f8442fe7bff67166b5e0765bfd9df14ab",
+      "seconds": 9.122,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.122,
+          "text": "有一位農夫已經七十歲了，還跟年輕人一樣，整天在田裡忙碌，勤勞不息。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "bf6ea5b9a39011adade3d97dd1384c1266c626692d3164c5fe4e8d1c96e810ed",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "他的朋友就勸他說：『你兒孫滿堂，已經可以休息養老了，為什麼還要如此勞碌呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "72cc80549e9cb5d13d9f35708b183477a8a687dfea9caa7ec0bbd06035180b2b",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "』他回答說：『人生就好像一把刀，要使它耗損的方法有兩種。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "639b042c0fbff741762e3c5cf1594add2f2ec6fe6a4951f239482816e90b13cc",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "一種是不去用它，放著讓它生鏽而壞去；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7f150ada064f61e034cfb7a6d03df5b418b6e94659ae9228b570411b573238a5",
+      "seconds": 5.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "另一種是一直使用它，久而久之，自然磨光。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "44e154e380ccd937b63fcd492dce04c2b8537afca0c626e65fb02c365ecfb38f",
+      "seconds": 19.114,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.114,
+          "text": "在這兩種之間，我寧願讓工作磨光，也不願意閒著鏽光。』我們如果是個殷勤的人，就能在每個環境中被磨練、鍛鍊，但我們如果時常閒懶、無事可做，就容易因著生鏽而毀壞。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5c1ceffc57b10d4db201cc335a922a3691ee3c8f4abae7bab6d18d83d35c0763",
+      "seconds": 17.978,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.978,
+          "text": "有一位農夫已經七十歲了，還跟年輕人一樣，整天在田裡忙碌，勤勞不息。他的朋友就勸他說：『你兒孫滿堂，已經可以休息養老了，為什麼還要如此勞碌呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "540013209a619171f4fc1bd7904eab7e2eba863d302f7f999039470766439d81",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "』他回答說：『人生就好像一把刀，要使它耗損的方法有兩種。一種是不去用它，放著讓它生鏽而壞去；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "f93ae506bef7fd38bea48b555963565ab90e5df1c1d9f9f2eab2fde46597fc14",
+      "seconds": 24.569,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.569,
+          "text": "另一種是一直使用它，久而久之，自然磨光。在這兩種之間，我寧願讓工作磨光，也不願意閒著鏽光。』我們如果是個殷勤的人，就能在每個環境中被磨練、鍛鍊，但我們如果時常閒懶、無事可做，就容易因著生鏽而毀壞。"
+        }
+      ]
+    }
+  ]
+}

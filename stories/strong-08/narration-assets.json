@@ -1,0 +1,302 @@
+{
+  "slug": "strong-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "23f5d204d3ae5fecb2eb1474dc82a88f2d52fc997ec25351e09c8c426446105c",
+      "seconds": 6.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.224,
+          "text": "從前有一個賣聖經的人，到鄉下去傳福音賣聖經。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "11eee4d4b6b4c8130fbf112d83454330f72ad6d82892e57aa77b327c6a4f0f88",
+      "seconds": 8.383,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.383,
+          "text": "他對大家說：『這本聖經有能力改變人的行為，不再受罪，也不再犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7167acbe5aeb2e060d693592ee322d3202b7bde5345632aca89ffb41b5b26d2d",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "』有個人就上前說：『在罪惡充滿的世界中，誰能不犯罪呀？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "74e4e3a02c30c254d0be19eb0bfbddb8312e8454277dae48f5383518aa5173df",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "』賣聖經的人說：『魚生活在海水中，卻不會變成鹹魚，所以何必怕環境呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "95af047237748054c841425cb0ccb76d9cd5cfc0b5369a9637090cc91f9ec5bf",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "在我們裡面的主，比那在世界上的更大。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c37e96914b1ac535fa38b8b9350cc44324ad347fe7012e1ac077decad96523d4",
+      "seconds": 8.042,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.042,
+          "text": "』我們住在主裡面，就有能力，可以剛強，勝過世界、罪與肉體。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "23f5d204d3ae5fecb2eb1474dc82a88f2d52fc997ec25351e09c8c426446105c",
+      "seconds": 6.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.224,
+          "text": "從前有一個賣聖經的人，到鄉下去傳福音賣聖經。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "11eee4d4b6b4c8130fbf112d83454330f72ad6d82892e57aa77b327c6a4f0f88",
+      "seconds": 8.383,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.383,
+          "text": "他對大家說：『這本聖經有能力改變人的行為，不再受罪，也不再犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7167acbe5aeb2e060d693592ee322d3202b7bde5345632aca89ffb41b5b26d2d",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "』有個人就上前說：『在罪惡充滿的世界中，誰能不犯罪呀？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "74e4e3a02c30c254d0be19eb0bfbddb8312e8454277dae48f5383518aa5173df",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "』賣聖經的人說：『魚生活在海水中，卻不會變成鹹魚，所以何必怕環境呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "95af047237748054c841425cb0ccb76d9cd5cfc0b5369a9637090cc91f9ec5bf",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "在我們裡面的主，比那在世界上的更大。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c37e96914b1ac535fa38b8b9350cc44324ad347fe7012e1ac077decad96523d4",
+      "seconds": 8.042,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.042,
+          "text": "』我們住在主裡面，就有能力，可以剛強，勝過世界、罪與肉體。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "23f5d204d3ae5fecb2eb1474dc82a88f2d52fc997ec25351e09c8c426446105c",
+      "seconds": 6.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.224,
+          "text": "從前有一個賣聖經的人，到鄉下去傳福音賣聖經。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "11eee4d4b6b4c8130fbf112d83454330f72ad6d82892e57aa77b327c6a4f0f88",
+      "seconds": 8.383,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.383,
+          "text": "他對大家說：『這本聖經有能力改變人的行為，不再受罪，也不再犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7167acbe5aeb2e060d693592ee322d3202b7bde5345632aca89ffb41b5b26d2d",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "』有個人就上前說：『在罪惡充滿的世界中，誰能不犯罪呀？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "74e4e3a02c30c254d0be19eb0bfbddb8312e8454277dae48f5383518aa5173df",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "』賣聖經的人說：『魚生活在海水中，卻不會變成鹹魚，所以何必怕環境呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "95af047237748054c841425cb0ccb76d9cd5cfc0b5369a9637090cc91f9ec5bf",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "在我們裡面的主，比那在世界上的更大。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c37e96914b1ac535fa38b8b9350cc44324ad347fe7012e1ac077decad96523d4",
+      "seconds": 8.042,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.042,
+          "text": "』我們住在主裡面，就有能力，可以剛強，勝過世界、罪與肉體。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "72cbe752adeb97eac8139c6405b577b4daa5e129a9790ce68e21380d69b0b6e3",
+      "seconds": 14.1,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.1,
+          "text": "從前有一個賣聖經的人，到鄉下去傳福音賣聖經。他對大家說：『這本聖經有能力改變人的行為，不再受罪，也不再犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "82af3e7bbbcddc040b6ac543af9c8773ecd81c0e350c9de5af9dd1cb9faa2a10",
+      "seconds": 14.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.661,
+          "text": "』有個人就上前說：『在罪惡充滿的世界中，誰能不犯罪呀？』賣聖經的人說：『魚生活在海水中，卻不會變成鹹魚，所以何必怕環境呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2c66d71e2b5a1ca8a89fdd3c2c256d7598dc32c05620233e37da66c04784570a",
+      "seconds": 12.623,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.623,
+          "text": "在我們裡面的主，比那在世界上的更大。』我們住在主裡面，就有能力，可以剛強，勝過世界、罪與肉體。"
+        }
+      ]
+    }
+  ]
+}

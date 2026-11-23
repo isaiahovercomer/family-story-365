@@ -1,0 +1,302 @@
+{
+  "slug": "deep-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "3beb5bab1b5b4ff3848509dc53bc2b3124a23d00281d8231b1a1c4b3abfa7f7c",
+      "seconds": 6.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.678,
+          "text": "考古學家在北非發現了一座廢墟，那座城市叫邁格那。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "8482cd682a542ecb974b1d291df61a505769540cae719ec8549b294560abd8c2",
+      "seconds": 13.61,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.61,
+          "text": "當初，這座城是羅馬帝國在非洲的政治與經濟重鎮，有船隻與各個港口來往航行，交通便利，文化發達，人口密集。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "26d4233d620a721ed1780f777d731f25b583ddc960e84979cfe2782dde1bf32c",
+      "seconds": 5.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.357,
+          "text": "最終，這座城沒落了，從地上消失了；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "30320798c2df22749193d7ee4d5aa3d09b356c37ea39dea543caa2e3c619e0f4",
+      "seconds": 10.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.599,
+          "text": "它之所以成為廢墟，不是因為戰爭，而是因為它的港灣被淤積的泥土塞住了，無法再與外界貿易。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "56d37e8a5c4aac6f857ae28302b8158e518c5f7c1027b89977ebbf76a15dc9b5",
+      "seconds": 10.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.599,
+          "text": "漸漸的，那裡的人離開、放棄了城市，多年後，大沙漠的沙石就把邁格那城埋在地底下了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "a929df4927e3be0bb5e02b7c9065a36192177cd046237a3a98eacd8c7bcbd028",
+      "seconds": 13.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.17,
+          "text": "我們要常常轉向神，與主有個人、情深的禱告，不讓神以外的人、事、物來塞住、佔有我們，而失去了與神的接觸。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "3beb5bab1b5b4ff3848509dc53bc2b3124a23d00281d8231b1a1c4b3abfa7f7c",
+      "seconds": 6.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.678,
+          "text": "考古學家在北非發現了一座廢墟，那座城市叫邁格那。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "8482cd682a542ecb974b1d291df61a505769540cae719ec8549b294560abd8c2",
+      "seconds": 13.61,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.61,
+          "text": "當初，這座城是羅馬帝國在非洲的政治與經濟重鎮，有船隻與各個港口來往航行，交通便利，文化發達，人口密集。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "26d4233d620a721ed1780f777d731f25b583ddc960e84979cfe2782dde1bf32c",
+      "seconds": 5.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.357,
+          "text": "最終，這座城沒落了，從地上消失了；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "30320798c2df22749193d7ee4d5aa3d09b356c37ea39dea543caa2e3c619e0f4",
+      "seconds": 10.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.599,
+          "text": "它之所以成為廢墟，不是因為戰爭，而是因為它的港灣被淤積的泥土塞住了，無法再與外界貿易。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "56d37e8a5c4aac6f857ae28302b8158e518c5f7c1027b89977ebbf76a15dc9b5",
+      "seconds": 10.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.599,
+          "text": "漸漸的，那裡的人離開、放棄了城市，多年後，大沙漠的沙石就把邁格那城埋在地底下了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "a929df4927e3be0bb5e02b7c9065a36192177cd046237a3a98eacd8c7bcbd028",
+      "seconds": 13.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.17,
+          "text": "我們要常常轉向神，與主有個人、情深的禱告，不讓神以外的人、事、物來塞住、佔有我們，而失去了與神的接觸。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "3beb5bab1b5b4ff3848509dc53bc2b3124a23d00281d8231b1a1c4b3abfa7f7c",
+      "seconds": 6.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.678,
+          "text": "考古學家在北非發現了一座廢墟，那座城市叫邁格那。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "8482cd682a542ecb974b1d291df61a505769540cae719ec8549b294560abd8c2",
+      "seconds": 13.61,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.61,
+          "text": "當初，這座城是羅馬帝國在非洲的政治與經濟重鎮，有船隻與各個港口來往航行，交通便利，文化發達，人口密集。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "26d4233d620a721ed1780f777d731f25b583ddc960e84979cfe2782dde1bf32c",
+      "seconds": 5.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.357,
+          "text": "最終，這座城沒落了，從地上消失了；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "30320798c2df22749193d7ee4d5aa3d09b356c37ea39dea543caa2e3c619e0f4",
+      "seconds": 10.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.599,
+          "text": "它之所以成為廢墟，不是因為戰爭，而是因為它的港灣被淤積的泥土塞住了，無法再與外界貿易。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "56d37e8a5c4aac6f857ae28302b8158e518c5f7c1027b89977ebbf76a15dc9b5",
+      "seconds": 10.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.599,
+          "text": "漸漸的，那裡的人離開、放棄了城市，多年後，大沙漠的沙石就把邁格那城埋在地底下了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "a929df4927e3be0bb5e02b7c9065a36192177cd046237a3a98eacd8c7bcbd028",
+      "seconds": 13.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.17,
+          "text": "我們要常常轉向神，與主有個人、情深的禱告，不讓神以外的人、事、物來塞住、佔有我們，而失去了與神的接觸。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "1902baa73b0ad75aca6b041d171f3b59a5a93c29498c819f28d3128a108a98ce",
+      "seconds": 19.782,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.782,
+          "text": "考古學家在北非發現了一座廢墟，那座城市叫邁格那。當初，這座城是羅馬帝國在非洲的政治與經濟重鎮，有船隻與各個港口來往航行，交通便利，文化發達，人口密集。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "78220a37843451300045673160f88e20441314c29fea27f53d2fe1a19ee443d9",
+      "seconds": 14.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.818,
+          "text": "最終，這座城沒落了，從地上消失了；它之所以成為廢墟，不是因為戰爭，而是因為它的港灣被淤積的泥土塞住了，無法再與外界貿易。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "57454500cb9aa6211c5f4bf73bc37faee47653c36c4ab8cbde61dee9e0fa481d",
+      "seconds": 23.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.262,
+          "text": "漸漸的，那裡的人離開、放棄了城市，多年後，大沙漠的沙石就把邁格那城埋在地底下了。我們要常常轉向神，與主有個人、情深的禱告，不讓神以外的人、事、物來塞住、佔有我們，而失去了與神的接觸。"
+        }
+      ]
+    }
+  ]
+}

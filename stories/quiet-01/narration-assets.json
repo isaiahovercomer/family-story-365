@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "33d362c34a08b26768f5183aecc02b4872456d44fae3836201d7319f4ed09db3",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "有一次，路德馬丁非常灰心，不知如何是好。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fde93250ca4205787dab010beed16a0845e998a1a72de8c71dba6db1f7256317",
+      "seconds": 8.539,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.539,
+          "text": "忽然間，他聽見一隻小鳥在唱歌，唱完之後，就將頭放在翼下安睡了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "769cc2fce3b6da720e9827bdd1ee1e9c72917e5e3b62142ea4fa16a181021f63",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "路德馬丁就對自己說：『這一隻小鳥已經吃完晚餐，現今準備安睡；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c7747079ea5edd52d0b87f1a50b01cc89d18d120ffa2f928e8b084b94bfaa607",
+      "seconds": 9.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.853,
+          "text": "牠的心是何等滿足，一點沒有為明天的食物憂慮。這隻鳥就像以色列的王大衛一樣；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e4a42095d7ecc800a47f6e4fcbbdf42b1593b5e8a2bebb42b2e37d435015bcb7",
+      "seconds": 10.236,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.236,
+          "text": "住在全能者的蔭下。牠在樹枝上何等平靜安息，完全讓神來顧念牠，為牠安排。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "efeb8ca685ad3eebf2053c45095091e4fc3f83b62c58ef4db2b31381254e737f",
+      "seconds": 11.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.032,
+          "text": "』我們的父神，連一隻最小的小鳥都看顧，我們為什麼還要憂慮呢？何不安息在父神的胸懷中呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "33d362c34a08b26768f5183aecc02b4872456d44fae3836201d7319f4ed09db3",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "有一次，路德馬丁非常灰心，不知如何是好。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fde93250ca4205787dab010beed16a0845e998a1a72de8c71dba6db1f7256317",
+      "seconds": 8.539,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.539,
+          "text": "忽然間，他聽見一隻小鳥在唱歌，唱完之後，就將頭放在翼下安睡了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "769cc2fce3b6da720e9827bdd1ee1e9c72917e5e3b62142ea4fa16a181021f63",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "路德馬丁就對自己說：『這一隻小鳥已經吃完晚餐，現今準備安睡；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c7747079ea5edd52d0b87f1a50b01cc89d18d120ffa2f928e8b084b94bfaa607",
+      "seconds": 9.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.853,
+          "text": "牠的心是何等滿足，一點沒有為明天的食物憂慮。這隻鳥就像以色列的王大衛一樣；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e4a42095d7ecc800a47f6e4fcbbdf42b1593b5e8a2bebb42b2e37d435015bcb7",
+      "seconds": 10.236,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.236,
+          "text": "住在全能者的蔭下。牠在樹枝上何等平靜安息，完全讓神來顧念牠，為牠安排。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "efeb8ca685ad3eebf2053c45095091e4fc3f83b62c58ef4db2b31381254e737f",
+      "seconds": 11.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.032,
+          "text": "』我們的父神，連一隻最小的小鳥都看顧，我們為什麼還要憂慮呢？何不安息在父神的胸懷中呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "33d362c34a08b26768f5183aecc02b4872456d44fae3836201d7319f4ed09db3",
+      "seconds": 5.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.997,
+          "text": "有一次，路德馬丁非常灰心，不知如何是好。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fde93250ca4205787dab010beed16a0845e998a1a72de8c71dba6db1f7256317",
+      "seconds": 8.539,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.539,
+          "text": "忽然間，他聽見一隻小鳥在唱歌，唱完之後，就將頭放在翼下安睡了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "769cc2fce3b6da720e9827bdd1ee1e9c72917e5e3b62142ea4fa16a181021f63",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "路德馬丁就對自己說：『這一隻小鳥已經吃完晚餐，現今準備安睡；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c7747079ea5edd52d0b87f1a50b01cc89d18d120ffa2f928e8b084b94bfaa607",
+      "seconds": 9.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.853,
+          "text": "牠的心是何等滿足，一點沒有為明天的食物憂慮。這隻鳥就像以色列的王大衛一樣；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e4a42095d7ecc800a47f6e4fcbbdf42b1593b5e8a2bebb42b2e37d435015bcb7",
+      "seconds": 10.236,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.236,
+          "text": "住在全能者的蔭下。牠在樹枝上何等平靜安息，完全讓神來顧念牠，為牠安排。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "efeb8ca685ad3eebf2053c45095091e4fc3f83b62c58ef4db2b31381254e737f",
+      "seconds": 11.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.032,
+          "text": "』我們的父神，連一隻最小的小鳥都看顧，我們為什麼還要憂慮呢？何不安息在父神的胸懷中呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3f0bf1ac7f3f314f67bd964d3980339a7e7cc1e41b70991f17f620ef23c87f2e",
+      "seconds": 14.029,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.029,
+          "text": "有一次，路德馬丁非常灰心，不知如何是好。忽然間，他聽見一隻小鳥在唱歌，唱完之後，就將頭放在翼下安睡了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "bbfe5db5afa6135d5b379da7666e8947cb64182ad43a4f68a76dc789c42cf301",
+      "seconds": 16.77,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.77,
+          "text": "路德馬丁就對自己說：『這一隻小鳥已經吃完晚餐，現今準備安睡；牠的心是何等滿足，一點沒有為明天的食物憂慮。這隻鳥就像以色列的王大衛一樣；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "9ab9abe39e65cb45f4ed089c72552a0ba722ac267b22d7948090cc4fd60b2a28",
+      "seconds": 20.861,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.861,
+          "text": "住在全能者的蔭下。牠在樹枝上何等平靜安息，完全讓神來顧念牠，為牠安排。』我們的父神，連一隻最小的小鳥都看顧，我們為什麼還要憂慮呢？何不安息在父神的胸懷中呢？"
+        }
+      ]
+    }
+  ]
+}

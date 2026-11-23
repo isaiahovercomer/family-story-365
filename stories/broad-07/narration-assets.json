@@ -1,0 +1,302 @@
+{
+  "slug": "broad-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e1446df388a55624a8577902faa1686561dcc9868c21805e70e666363414ac6a",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "一位母親帶著她的小孩去一間雜貨店買日常用品。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a4db5395fb743389eb02f8592bc5fba110197b08840e882c6e4f70fcca72956c",
+      "seconds": 9.221,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.221,
+          "text": "雜貨店的主人對那孩子說：『請拿一些櫻桃吃吧。』小孩站在那裡，猶豫了很久。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d3d58e9e07fae858896c295c135664cbe4b101f1fac6cc229a9f9498c30895d6",
+      "seconds": 7.275,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.275,
+          "text": "主人又說：『你不愛吃櫻桃嗎？』小孩說：『我很愛吃櫻桃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "641f0f7d0b9e8f8b0d8f51f3107b24055ec61b8d1f257bb31bc6bbb9a8f5a579",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "』於是店主伸手，抓一大把櫻桃放在小孩的兩隻小手中。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "112d994dbf3fb33a3f84edd80daf590b7a1afef2030656cd7a3cedf522930b53",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "後來，小孩的母親問他，為什麼不自己伸手去拿，卻等著店主伸手拿呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c0c3b8f92fbc2cd341a145f88ef88111f6897bde875e45364793e0d9eee6e976",
+      "seconds": 18.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.468,
+          "text": "小孩說：『因為他的手比我的大！』藉此，我們可以得到一個屬靈功課：信徒不必為自己圖謀什麼，為自己抓取，只要專心的等候神；祂所豫備的比我們自己掙扎得來的更多、更美！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e1446df388a55624a8577902faa1686561dcc9868c21805e70e666363414ac6a",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "一位母親帶著她的小孩去一間雜貨店買日常用品。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a4db5395fb743389eb02f8592bc5fba110197b08840e882c6e4f70fcca72956c",
+      "seconds": 9.221,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.221,
+          "text": "雜貨店的主人對那孩子說：『請拿一些櫻桃吃吧。』小孩站在那裡，猶豫了很久。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d3d58e9e07fae858896c295c135664cbe4b101f1fac6cc229a9f9498c30895d6",
+      "seconds": 7.275,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.275,
+          "text": "主人又說：『你不愛吃櫻桃嗎？』小孩說：『我很愛吃櫻桃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "641f0f7d0b9e8f8b0d8f51f3107b24055ec61b8d1f257bb31bc6bbb9a8f5a579",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "』於是店主伸手，抓一大把櫻桃放在小孩的兩隻小手中。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "112d994dbf3fb33a3f84edd80daf590b7a1afef2030656cd7a3cedf522930b53",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "後來，小孩的母親問他，為什麼不自己伸手去拿，卻等著店主伸手拿呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c0c3b8f92fbc2cd341a145f88ef88111f6897bde875e45364793e0d9eee6e976",
+      "seconds": 18.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.468,
+          "text": "小孩說：『因為他的手比我的大！』藉此，我們可以得到一個屬靈功課：信徒不必為自己圖謀什麼，為自己抓取，只要專心的等候神；祂所豫備的比我們自己掙扎得來的更多、更美！"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e1446df388a55624a8577902faa1686561dcc9868c21805e70e666363414ac6a",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "一位母親帶著她的小孩去一間雜貨店買日常用品。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a4db5395fb743389eb02f8592bc5fba110197b08840e882c6e4f70fcca72956c",
+      "seconds": 9.221,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.221,
+          "text": "雜貨店的主人對那孩子說：『請拿一些櫻桃吃吧。』小孩站在那裡，猶豫了很久。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d3d58e9e07fae858896c295c135664cbe4b101f1fac6cc229a9f9498c30895d6",
+      "seconds": 7.275,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.275,
+          "text": "主人又說：『你不愛吃櫻桃嗎？』小孩說：『我很愛吃櫻桃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "641f0f7d0b9e8f8b0d8f51f3107b24055ec61b8d1f257bb31bc6bbb9a8f5a579",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "』於是店主伸手，抓一大把櫻桃放在小孩的兩隻小手中。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "112d994dbf3fb33a3f84edd80daf590b7a1afef2030656cd7a3cedf522930b53",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "後來，小孩的母親問他，為什麼不自己伸手去拿，卻等著店主伸手拿呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c0c3b8f92fbc2cd341a145f88ef88111f6897bde875e45364793e0d9eee6e976",
+      "seconds": 18.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.468,
+          "text": "小孩說：『因為他的手比我的大！』藉此，我們可以得到一個屬靈功課：信徒不必為自己圖謀什麼，為自己抓取，只要專心的等候神；祂所豫備的比我們自己掙扎得來的更多、更美！"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "507cc23f7418077ea6fdff2ba1f991ce245be4f87feb5024921f7dfc393ed8b0",
+      "seconds": 14.682,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.682,
+          "text": "一位母親帶著她的小孩去一間雜貨店買日常用品。雜貨店的主人對那孩子說：『請拿一些櫻桃吃吧。』小孩站在那裡，猶豫了很久。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "24dcfac87641b3af6824a2578ef0e0b65bdf05ff2e9daecf07c1515bbdef4e36",
+      "seconds": 12.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.531,
+          "text": "主人又說：『你不愛吃櫻桃嗎？』小孩說：『我很愛吃櫻桃。』於是店主伸手，抓一大把櫻桃放在小孩的兩隻小手中。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2a15397092ac69937ada46d33bb3ab55f0f20202abc626d10ca24d3469577cf1",
+      "seconds": 26.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.444,
+          "text": "後來，小孩的母親問他，為什麼不自己伸手去拿，卻等著店主伸手拿呢？小孩說：『因為他的手比我的大！』藉此，我們可以得到一個屬靈功課：信徒不必為自己圖謀什麼，為自己抓取，只要專心的等候神；祂所豫備的比我們自己掙扎得來的更多、更美！"
+        }
+      ]
+    }
+  ]
+}

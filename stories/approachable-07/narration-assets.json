@@ -1,0 +1,302 @@
+{
+  "slug": "approachable-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a1061c72be5aef6853722e00a697bddf5fe0892a3b885f62803b8669024d0649",
+      "seconds": 12.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.921,
+          "text": "有一個少年人反抗父親，逃到外邊，與一群強盜合夥。他的父親很願意饒恕他，但沒有人肯冒險去送信給他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a3f5740838b69ae8a5ff1e3e4ecbaedea3d3094bf0a02a124f821f678088871a",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "他有一個哥哥十分愛他，對父親說，要親自去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "2f72c632521a5276c3381e89c852c25d0a868c0375a6d50ebae1c5de75bd0d39",
+      "seconds": 17.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.09,
+          "text": "於是哥哥帶著父親的使命去了，卻在路上落在強盜手裡，他們搶去他的財物，並且把他打成重傷，他告訴他們說，『這些錢我不在意，只求你們領我去見你們的首領。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "8d5146f822be65fca13dee2ad008eddc8ebf59222fe9658e6341fef3dc0c3459",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "』他們就領他去；他的兄弟從他的聲音裡認出他，見他受傷，心裡難過。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "43c63220a244ad481a3b82fea918d142dbb97d90f2e8ce7dd6691e0e6e758a28",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "他對兄弟說，『我是帶著父親的使命來的，他還是愛你，你若是現在回去，他一定赦免你。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "d6b922c72a6a66bbd8d530e5de45b730bced32b200b565a2130a76d8cf4331d2",
+      "seconds": 14.015,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.015,
+          "text": "』說了這話，他的性命就為他的兄弟犧牲了。他的兄弟因此悔改，回到父親那裡去，永遠記念和哀悼這位為他捨命的哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a1061c72be5aef6853722e00a697bddf5fe0892a3b885f62803b8669024d0649",
+      "seconds": 12.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.921,
+          "text": "有一個少年人反抗父親，逃到外邊，與一群強盜合夥。他的父親很願意饒恕他，但沒有人肯冒險去送信給他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a3f5740838b69ae8a5ff1e3e4ecbaedea3d3094bf0a02a124f821f678088871a",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "他有一個哥哥十分愛他，對父親說，要親自去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "2f72c632521a5276c3381e89c852c25d0a868c0375a6d50ebae1c5de75bd0d39",
+      "seconds": 17.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.09,
+          "text": "於是哥哥帶著父親的使命去了，卻在路上落在強盜手裡，他們搶去他的財物，並且把他打成重傷，他告訴他們說，『這些錢我不在意，只求你們領我去見你們的首領。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "8d5146f822be65fca13dee2ad008eddc8ebf59222fe9658e6341fef3dc0c3459",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "』他們就領他去；他的兄弟從他的聲音裡認出他，見他受傷，心裡難過。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "43c63220a244ad481a3b82fea918d142dbb97d90f2e8ce7dd6691e0e6e758a28",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "他對兄弟說，『我是帶著父親的使命來的，他還是愛你，你若是現在回去，他一定赦免你。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "d6b922c72a6a66bbd8d530e5de45b730bced32b200b565a2130a76d8cf4331d2",
+      "seconds": 14.015,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.015,
+          "text": "』說了這話，他的性命就為他的兄弟犧牲了。他的兄弟因此悔改，回到父親那裡去，永遠記念和哀悼這位為他捨命的哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a1061c72be5aef6853722e00a697bddf5fe0892a3b885f62803b8669024d0649",
+      "seconds": 12.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.921,
+          "text": "有一個少年人反抗父親，逃到外邊，與一群強盜合夥。他的父親很願意饒恕他，但沒有人肯冒險去送信給他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a3f5740838b69ae8a5ff1e3e4ecbaedea3d3094bf0a02a124f821f678088871a",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "他有一個哥哥十分愛他，對父親說，要親自去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "2f72c632521a5276c3381e89c852c25d0a868c0375a6d50ebae1c5de75bd0d39",
+      "seconds": 17.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.09,
+          "text": "於是哥哥帶著父親的使命去了，卻在路上落在強盜手裡，他們搶去他的財物，並且把他打成重傷，他告訴他們說，『這些錢我不在意，只求你們領我去見你們的首領。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "8d5146f822be65fca13dee2ad008eddc8ebf59222fe9658e6341fef3dc0c3459",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "』他們就領他去；他的兄弟從他的聲音裡認出他，見他受傷，心裡難過。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "43c63220a244ad481a3b82fea918d142dbb97d90f2e8ce7dd6691e0e6e758a28",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "他對兄弟說，『我是帶著父親的使命來的，他還是愛你，你若是現在回去，他一定赦免你。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "d6b922c72a6a66bbd8d530e5de45b730bced32b200b565a2130a76d8cf4331d2",
+      "seconds": 14.015,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.015,
+          "text": "』說了這話，他的性命就為他的兄弟犧牲了。他的兄弟因此悔改，回到父親那裡去，永遠記念和哀悼這位為他捨命的哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7b34d13b989457d858941fad5e2d56884565ac48ca640816d5b90efbe88febc1",
+      "seconds": 18.589,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.589,
+          "text": "有一個少年人反抗父親，逃到外邊，與一群強盜合夥。他的父親很願意饒恕他，但沒有人肯冒險去送信給他。他有一個哥哥十分愛他，對父親說，要親自去。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "218d5cc8e4af606b17637e9f59fb1a29f1aadea6509361135d172bb1371bf0e8",
+      "seconds": 24.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.363,
+          "text": "於是哥哥帶著父親的使命去了，卻在路上落在強盜手裡，他們搶去他的財物，並且把他打成重傷，他告訴他們說，『這些錢我不在意，只求你們領我去見你們的首領。』他們就領他去；他的兄弟從他的聲音裡認出他，見他受傷，心裡難過。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "7e77b798def71e229f64f53b6eeb15ee9fa104d2706989bee8480674d44deca4",
+      "seconds": 22.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.523,
+          "text": "他對兄弟說，『我是帶著父親的使命來的，他還是愛你，你若是現在回去，他一定赦免你。』說了這話，他的性命就為他的兄弟犧牲了。他的兄弟因此悔改，回到父親那裡去，永遠記念和哀悼這位為他捨命的哥哥。"
+        }
+      ]
+    }
+  ]
+}

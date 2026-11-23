@@ -1,0 +1,302 @@
+{
+  "slug": "enduring-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "492280c4e4d93894da716ebbc1f7112e96e6507206be9380ed16f134beaa539a",
+      "seconds": 4.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.818,
+          "text": "慕迪在蘇格蘭曾去看望一位聖徒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "689893a499026104941b286a94690884dcb02a80cafdcc3189dc7907f3ee77f8",
+      "seconds": 12.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.09,
+          "text": "這位聖徒十五歲時就跌傷了背骨，躺在病榻上有四十年之久，稍微一轉動就會感到劇痛，每天飽嘗這痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "03c7f5fd6a4d44f89aff61433fb86bf1c8c8dda00ba2fcddfe52db73ec9c5ae6",
+      "seconds": 11.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.139,
+          "text": "如果在四十年以前，有人先告訴他說，他要躺在床上吃四十年的苦；他一定回答說這件事他作不來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "583a2d67aaa2cef049423e93a526120a127389a2571ea4a79f57ac4f0ffac9dc",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "但是一天過一天，神賜給他恩典，他不只沒有怨言，反而常常喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6251198aa008a505f2a96c67b938ffcca01a95b97106c6a5a514a59338d084bc",
+      "seconds": 10.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.542,
+          "text": "慕迪對他說：『我的朋友，撒但從來沒有試探過你，叫你疑惑神，覺得神是一位殘忍的主人嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "0bee7e90a57591b239753608c2583c1d187c16babb12d51c7b2547036b12b9fe",
+      "seconds": 18.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.986,
+          "text": "撒但這樣試探你，你怎麼辦呢？』他回答：『哦，我就宣告，撒但在一千八百多年以前，在十字架那裡，已經被主打傷了頭，在那裡恐懼戰抖了。撒但便離開我了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "492280c4e4d93894da716ebbc1f7112e96e6507206be9380ed16f134beaa539a",
+      "seconds": 4.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.818,
+          "text": "慕迪在蘇格蘭曾去看望一位聖徒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "689893a499026104941b286a94690884dcb02a80cafdcc3189dc7907f3ee77f8",
+      "seconds": 12.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.09,
+          "text": "這位聖徒十五歲時就跌傷了背骨，躺在病榻上有四十年之久，稍微一轉動就會感到劇痛，每天飽嘗這痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "03c7f5fd6a4d44f89aff61433fb86bf1c8c8dda00ba2fcddfe52db73ec9c5ae6",
+      "seconds": 11.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.139,
+          "text": "如果在四十年以前，有人先告訴他說，他要躺在床上吃四十年的苦；他一定回答說這件事他作不來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "583a2d67aaa2cef049423e93a526120a127389a2571ea4a79f57ac4f0ffac9dc",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "但是一天過一天，神賜給他恩典，他不只沒有怨言，反而常常喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6251198aa008a505f2a96c67b938ffcca01a95b97106c6a5a514a59338d084bc",
+      "seconds": 10.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.542,
+          "text": "慕迪對他說：『我的朋友，撒但從來沒有試探過你，叫你疑惑神，覺得神是一位殘忍的主人嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "0bee7e90a57591b239753608c2583c1d187c16babb12d51c7b2547036b12b9fe",
+      "seconds": 18.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.986,
+          "text": "撒但這樣試探你，你怎麼辦呢？』他回答：『哦，我就宣告，撒但在一千八百多年以前，在十字架那裡，已經被主打傷了頭，在那裡恐懼戰抖了。撒但便離開我了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "492280c4e4d93894da716ebbc1f7112e96e6507206be9380ed16f134beaa539a",
+      "seconds": 4.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.818,
+          "text": "慕迪在蘇格蘭曾去看望一位聖徒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "689893a499026104941b286a94690884dcb02a80cafdcc3189dc7907f3ee77f8",
+      "seconds": 12.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.09,
+          "text": "這位聖徒十五歲時就跌傷了背骨，躺在病榻上有四十年之久，稍微一轉動就會感到劇痛，每天飽嘗這痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "03c7f5fd6a4d44f89aff61433fb86bf1c8c8dda00ba2fcddfe52db73ec9c5ae6",
+      "seconds": 11.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.139,
+          "text": "如果在四十年以前，有人先告訴他說，他要躺在床上吃四十年的苦；他一定回答說這件事他作不來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "583a2d67aaa2cef049423e93a526120a127389a2571ea4a79f57ac4f0ffac9dc",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "但是一天過一天，神賜給他恩典，他不只沒有怨言，反而常常喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6251198aa008a505f2a96c67b938ffcca01a95b97106c6a5a514a59338d084bc",
+      "seconds": 10.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.542,
+          "text": "慕迪對他說：『我的朋友，撒但從來沒有試探過你，叫你疑惑神，覺得神是一位殘忍的主人嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "0bee7e90a57591b239753608c2583c1d187c16babb12d51c7b2547036b12b9fe",
+      "seconds": 18.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.986,
+          "text": "撒但這樣試探你，你怎麼辦呢？』他回答：『哦，我就宣告，撒但在一千八百多年以前，在十字架那裡，已經被主打傷了頭，在那裡恐懼戰抖了。撒但便離開我了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "b527635b287e0ca615ad1fbe0ee86776b1d1eed4108dbb673a457657909b3879",
+      "seconds": 16.401,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.401,
+          "text": "慕迪在蘇格蘭曾去看望一位聖徒。這位聖徒十五歲時就跌傷了背骨，躺在病榻上有四十年之久，稍微一轉動就會感到劇痛，每天飽嘗這痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0b52d586da973bebaecf0ae12e5b55e0e0074621c8960c734d3b2cb96bc1e01c",
+      "seconds": 18.745,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.745,
+          "text": "如果在四十年以前，有人先告訴他說，他要躺在床上吃四十年的苦；他一定回答說這件事他作不來。但是一天過一天，神賜給他恩典，他不只沒有怨言，反而常常喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4023dd5d2a236f8d2b91c0167fe462f662facddae9a9270a5650c8185ce478bc",
+      "seconds": 28.248,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.248,
+          "text": "慕迪對他說：『我的朋友，撒但從來沒有試探過你，叫你疑惑神，覺得神是一位殘忍的主人嗎？撒但這樣試探你，你怎麼辦呢？』他回答：『哦，我就宣告，撒但在一千八百多年以前，在十字架那裡，已經被主打傷了頭，在那裡恐懼戰抖了。撒但便離開我了。』"
+        }
+      ]
+    }
+  ]
+}

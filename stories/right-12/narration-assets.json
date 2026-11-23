@@ -1,0 +1,302 @@
+{
+  "slug": "right-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "1b004fb24d6684d3423f7ef6dbe5e0522763fbd57babffb8c4add798f291043e",
+      "seconds": 8.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.596,
+          "text": "有一個原則是不變的，就是房屋的主人是什麼樣的人，房子就會作什麼用途；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "2347cd600ebdc707815eea2d9207a17a39228620222d7b2633cfbe347d53eee1",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.728,
+          "text": "房子的名稱，常是跟著它的主人變更的。假設房屋的主人是一個愛跳舞的人，他的房子就要變成舞廳；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d36b21a1c5995e7c0db206a4c52f12d2d6cdc7f1fbc95ee31691c15664021b7a",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "如果主人是一個熱愛賭博的人，這所房子就要變作賭場；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "eb33ad39a4274a41d90eab1754f09621788cadd20431f7e3dfdfe9e451a6655d",
+      "seconds": 6.963,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.963,
+          "text": "如果主人是一個喜好喝酒的人，結果那房子就要變成酒館；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "af74ca983e898d06b4d3f4b81904f3ee047cc1afc265109c405e9b3887b6665b",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "假如房屋的主人是一個敬畏神的人，他的房子就要變作讓聖徒聚會、敬拜神的地方。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "5929ced2d8119f9fb541e2125ce22f15e04a9d6e5b2c6854f638e01340320916",
+      "seconds": 17.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.46,
+          "text": "照樣，如果你把你的這個房子—就是你的身體—奉獻給主；你作房子，祂作房屋的主人，你就要像主耶穌，行事為人能正確而配得過神，在每一件事上都彰顯祂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "1b004fb24d6684d3423f7ef6dbe5e0522763fbd57babffb8c4add798f291043e",
+      "seconds": 8.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.596,
+          "text": "有一個原則是不變的，就是房屋的主人是什麼樣的人，房子就會作什麼用途；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "2347cd600ebdc707815eea2d9207a17a39228620222d7b2633cfbe347d53eee1",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.728,
+          "text": "房子的名稱，常是跟著它的主人變更的。假設房屋的主人是一個愛跳舞的人，他的房子就要變成舞廳；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d36b21a1c5995e7c0db206a4c52f12d2d6cdc7f1fbc95ee31691c15664021b7a",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "如果主人是一個熱愛賭博的人，這所房子就要變作賭場；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "eb33ad39a4274a41d90eab1754f09621788cadd20431f7e3dfdfe9e451a6655d",
+      "seconds": 6.963,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.963,
+          "text": "如果主人是一個喜好喝酒的人，結果那房子就要變成酒館；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "af74ca983e898d06b4d3f4b81904f3ee047cc1afc265109c405e9b3887b6665b",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "假如房屋的主人是一個敬畏神的人，他的房子就要變作讓聖徒聚會、敬拜神的地方。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "5929ced2d8119f9fb541e2125ce22f15e04a9d6e5b2c6854f638e01340320916",
+      "seconds": 17.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.46,
+          "text": "照樣，如果你把你的這個房子—就是你的身體—奉獻給主；你作房子，祂作房屋的主人，你就要像主耶穌，行事為人能正確而配得過神，在每一件事上都彰顯祂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "1b004fb24d6684d3423f7ef6dbe5e0522763fbd57babffb8c4add798f291043e",
+      "seconds": 8.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.596,
+          "text": "有一個原則是不變的，就是房屋的主人是什麼樣的人，房子就會作什麼用途；"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "2347cd600ebdc707815eea2d9207a17a39228620222d7b2633cfbe347d53eee1",
+      "seconds": 11.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.728,
+          "text": "房子的名稱，常是跟著它的主人變更的。假設房屋的主人是一個愛跳舞的人，他的房子就要變成舞廳；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d36b21a1c5995e7c0db206a4c52f12d2d6cdc7f1fbc95ee31691c15664021b7a",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "如果主人是一個熱愛賭博的人，這所房子就要變作賭場；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "eb33ad39a4274a41d90eab1754f09621788cadd20431f7e3dfdfe9e451a6655d",
+      "seconds": 6.963,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.963,
+          "text": "如果主人是一個喜好喝酒的人，結果那房子就要變成酒館；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "af74ca983e898d06b4d3f4b81904f3ee047cc1afc265109c405e9b3887b6665b",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "假如房屋的主人是一個敬畏神的人，他的房子就要變作讓聖徒聚會、敬拜神的地方。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "5929ced2d8119f9fb541e2125ce22f15e04a9d6e5b2c6854f638e01340320916",
+      "seconds": 17.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.46,
+          "text": "照樣，如果你把你的這個房子—就是你的身體—奉獻給主；你作房子，祂作房屋的主人，你就要像主耶穌，行事為人能正確而配得過神，在每一件事上都彰顯祂。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5c1bc3755f62364ff3c431ae57e077976ea8bfb40521dcf09a05b5909f90f2a7",
+      "seconds": 19.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.128,
+          "text": "有一個原則是不變的，就是房屋的主人是什麼樣的人，房子就會作什麼用途；房子的名稱，常是跟著它的主人變更的。假設房屋的主人是一個愛跳舞的人，他的房子就要變成舞廳；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "680af7c6ea244c4479b31a2634922a62ba33c2b77371d0fdcb730e4dfcd31051",
+      "seconds": 12.488,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.488,
+          "text": "如果主人是一個熱愛賭博的人，這所房子就要變作賭場；如果主人是一個喜好喝酒的人，結果那房子就要變成酒館；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "10666f357197748086490de4f4376caccb11bb1b68fd7b37886eea62da65acae",
+      "seconds": 26.316,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.316,
+          "text": "假如房屋的主人是一個敬畏神的人，他的房子就要變作讓聖徒聚會、敬拜神的地方。照樣，如果你把你的這個房子—就是你的身體—奉獻給主；你作房子，祂作房屋的主人，你就要像主耶穌，行事為人能正確而配得過神，在每一件事上都彰顯祂。"
+        }
+      ]
+    }
+  ]
+}

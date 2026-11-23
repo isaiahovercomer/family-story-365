@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "54fa3a8a8fb1a02740bb6470a9dc71a607f464654ad0b6bd0a5f1aa29d91c358",
+      "seconds": 11.941,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.941,
+          "text": "有位基督徒脾氣很暴躁，她的家人都很怕她。過了多年，她學會了跟主禱告，靠主勝過自己的脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ffd426c264354a81ab78214443d955267e08afd0a3a5f54e54634d0a327cad4e",
+      "seconds": 11.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.032,
+          "text": "一天早晨，她遇到一個很大的試驗。她在樓上，她的丈夫和佣人在樓下準備要掛一盞水晶燈。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "00a8e4a67d03a8fac3ec367ef7d7544d7d3be4bd5b1658d208d1d9902c999adf",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "這燈相當名貴，值不少錢。他們正掛的時候，不料那盞水晶燈落在地上，砸得粉碎。剛好她從樓上下來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "01ddbe93094b75a54da3ff5666d2e2b9d28acc48613f1ed252a250a2c4f0aebe",
+      "seconds": 12.14,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.14,
+          "text": "丈夫見她下來，一下子愣住了，以為她要大發脾氣。哪知她心平氣和的說：『燈打碎了，掃掉就是了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2f262294a7d24de07056df9cde8511717aab5f1e3545e32068ea7e1bbf393e42",
+      "seconds": 13.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.397,
+          "text": "』她丈夫想：平時若是打破杯子、餐碗，她都責罵，今天也許要大鬧一番了，哪知她的態度平靜，就問她：『你還好嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "245e9edcae1551d27d23aa6383463822fddb1a94e00676f2da04ceead613ce14",
+      "seconds": 9.469,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.469,
+          "text": "有沒有生病？』她回答說：『我沒有生病，是神行神蹟把我發脾氣的病治好了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "54fa3a8a8fb1a02740bb6470a9dc71a607f464654ad0b6bd0a5f1aa29d91c358",
+      "seconds": 11.941,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.941,
+          "text": "有位基督徒脾氣很暴躁，她的家人都很怕她。過了多年，她學會了跟主禱告，靠主勝過自己的脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ffd426c264354a81ab78214443d955267e08afd0a3a5f54e54634d0a327cad4e",
+      "seconds": 11.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.032,
+          "text": "一天早晨，她遇到一個很大的試驗。她在樓上，她的丈夫和佣人在樓下準備要掛一盞水晶燈。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "00a8e4a67d03a8fac3ec367ef7d7544d7d3be4bd5b1658d208d1d9902c999adf",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "這燈相當名貴，值不少錢。他們正掛的時候，不料那盞水晶燈落在地上，砸得粉碎。剛好她從樓上下來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "01ddbe93094b75a54da3ff5666d2e2b9d28acc48613f1ed252a250a2c4f0aebe",
+      "seconds": 12.14,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.14,
+          "text": "丈夫見她下來，一下子愣住了，以為她要大發脾氣。哪知她心平氣和的說：『燈打碎了，掃掉就是了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2f262294a7d24de07056df9cde8511717aab5f1e3545e32068ea7e1bbf393e42",
+      "seconds": 13.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.397,
+          "text": "』她丈夫想：平時若是打破杯子、餐碗，她都責罵，今天也許要大鬧一番了，哪知她的態度平靜，就問她：『你還好嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "245e9edcae1551d27d23aa6383463822fddb1a94e00676f2da04ceead613ce14",
+      "seconds": 9.469,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.469,
+          "text": "有沒有生病？』她回答說：『我沒有生病，是神行神蹟把我發脾氣的病治好了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "54fa3a8a8fb1a02740bb6470a9dc71a607f464654ad0b6bd0a5f1aa29d91c358",
+      "seconds": 11.941,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.941,
+          "text": "有位基督徒脾氣很暴躁，她的家人都很怕她。過了多年，她學會了跟主禱告，靠主勝過自己的脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ffd426c264354a81ab78214443d955267e08afd0a3a5f54e54634d0a327cad4e",
+      "seconds": 11.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.032,
+          "text": "一天早晨，她遇到一個很大的試驗。她在樓上，她的丈夫和佣人在樓下準備要掛一盞水晶燈。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "00a8e4a67d03a8fac3ec367ef7d7544d7d3be4bd5b1658d208d1d9902c999adf",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "這燈相當名貴，值不少錢。他們正掛的時候，不料那盞水晶燈落在地上，砸得粉碎。剛好她從樓上下來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "01ddbe93094b75a54da3ff5666d2e2b9d28acc48613f1ed252a250a2c4f0aebe",
+      "seconds": 12.14,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.14,
+          "text": "丈夫見她下來，一下子愣住了，以為她要大發脾氣。哪知她心平氣和的說：『燈打碎了，掃掉就是了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2f262294a7d24de07056df9cde8511717aab5f1e3545e32068ea7e1bbf393e42",
+      "seconds": 13.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.397,
+          "text": "』她丈夫想：平時若是打破杯子、餐碗，她都責罵，今天也許要大鬧一番了，哪知她的態度平靜，就問她：『你還好嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "245e9edcae1551d27d23aa6383463822fddb1a94e00676f2da04ceead613ce14",
+      "seconds": 9.469,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.469,
+          "text": "有沒有生病？』她回答說：『我沒有生病，是神行神蹟把我發脾氣的病治好了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "b2ae358fd08282aab2161380351692aacdbf938fe8ceb24294f18c5a565a40bc",
+      "seconds": 22.566,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.566,
+          "text": "有位基督徒脾氣很暴躁，她的家人都很怕她。過了多年，她學會了跟主禱告，靠主勝過自己的脾氣。一天早晨，她遇到一個很大的試驗。她在樓上，她的丈夫和佣人在樓下準備要掛一盞水晶燈。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a7d754f578d1d5f63d3f4a68f2deb60d8496dbdea9e8faf7096eca3029b3af52",
+      "seconds": 25.194,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.194,
+          "text": "這燈相當名貴，值不少錢。他們正掛的時候，不料那盞水晶燈落在地上，砸得粉碎。剛好她從樓上下來。丈夫見她下來，一下子愣住了，以為她要大發脾氣。哪知她心平氣和的說：『燈打碎了，掃掉就是了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "f699caf1895b2bef09d52b46962101821dd05e7498e06e1aa1d9c989493c5f21",
+      "seconds": 21.699,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.699,
+          "text": "』她丈夫想：平時若是打破杯子、餐碗，她都責罵，今天也許要大鬧一番了，哪知她的態度平靜，就問她：『你還好嗎？有沒有生病？』她回答說：『我沒有生病，是神行神蹟把我發脾氣的病治好了。』"
+        }
+      ]
+    }
+  ]
+}

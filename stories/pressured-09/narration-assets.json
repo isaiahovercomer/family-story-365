@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e4caf321de4ec2219ce9b6ecd0ff2443ffb959347be89dee98bb990e9fbfad9c",
+      "seconds": 10.833,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.833,
+          "text": "雅各生來是個抓奪者；在母腹中就和雙胞胎哥哥以掃爭誰為大。同時也是一個會打算的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "82664b7f8a74e7ea0a7eaff863c0efd86bff149610e80549ea410628e16bc7b1",
+      "seconds": 13.148,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.148,
+          "text": "他詭詐的從哥哥取得長子名分，又騙取父親的祝福。在他被迫離開慈母和父家後，神管教的手就一直在他身上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "97e6d87e4aa74b50108ec5e72cee92e0f8aece132936f3ae60e32de0b582fa9a",
+      "seconds": 15.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.514,
+          "text": "首先，雅各來到了舅舅拉班的家，受拉班的壓榨，服事他二十年，其間被改了十次工資，白日受乾熱銷磨，黑夜受寒霜侵蝕，不得合眼睡覺。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "ff35831bd37ac2fc3ca9d3b7cce1228b9ad1a2a5a08cf6fad738b2564d7e85fa",
+      "seconds": 5.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.499,
+          "text": "雅各還被要求賠上被野獸撕裂或被偷去的羊。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "132d764337e06fa412b575fa7ca986aca07f3abf763bcaf1c66e66a9ce6164d9",
+      "seconds": 13.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.198,
+          "text": "在五十多年裡，神用他的哥哥、舅舅、四個妻子、十二個兒子、和一個女兒，使他多受重壓和為難，好叫他變化。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "94e24a6408fa5ba2cdd8f0b0861bdf15f12bff6265ec47c53f609f98c3802b65",
+      "seconds": 10.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.819,
+          "text": "雅各經過受壓與變化過程，他抓奪的手成了祝福的手。他祝福法老、自己的兒子和孫子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e4caf321de4ec2219ce9b6ecd0ff2443ffb959347be89dee98bb990e9fbfad9c",
+      "seconds": 10.833,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.833,
+          "text": "雅各生來是個抓奪者；在母腹中就和雙胞胎哥哥以掃爭誰為大。同時也是一個會打算的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "82664b7f8a74e7ea0a7eaff863c0efd86bff149610e80549ea410628e16bc7b1",
+      "seconds": 13.148,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.148,
+          "text": "他詭詐的從哥哥取得長子名分，又騙取父親的祝福。在他被迫離開慈母和父家後，神管教的手就一直在他身上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "97e6d87e4aa74b50108ec5e72cee92e0f8aece132936f3ae60e32de0b582fa9a",
+      "seconds": 15.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.514,
+          "text": "首先，雅各來到了舅舅拉班的家，受拉班的壓榨，服事他二十年，其間被改了十次工資，白日受乾熱銷磨，黑夜受寒霜侵蝕，不得合眼睡覺。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "ff35831bd37ac2fc3ca9d3b7cce1228b9ad1a2a5a08cf6fad738b2564d7e85fa",
+      "seconds": 5.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.499,
+          "text": "雅各還被要求賠上被野獸撕裂或被偷去的羊。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "132d764337e06fa412b575fa7ca986aca07f3abf763bcaf1c66e66a9ce6164d9",
+      "seconds": 13.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.198,
+          "text": "在五十多年裡，神用他的哥哥、舅舅、四個妻子、十二個兒子、和一個女兒，使他多受重壓和為難，好叫他變化。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "94e24a6408fa5ba2cdd8f0b0861bdf15f12bff6265ec47c53f609f98c3802b65",
+      "seconds": 10.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.819,
+          "text": "雅各經過受壓與變化過程，他抓奪的手成了祝福的手。他祝福法老、自己的兒子和孫子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e4caf321de4ec2219ce9b6ecd0ff2443ffb959347be89dee98bb990e9fbfad9c",
+      "seconds": 10.833,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.833,
+          "text": "雅各生來是個抓奪者；在母腹中就和雙胞胎哥哥以掃爭誰為大。同時也是一個會打算的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "82664b7f8a74e7ea0a7eaff863c0efd86bff149610e80549ea410628e16bc7b1",
+      "seconds": 13.148,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.148,
+          "text": "他詭詐的從哥哥取得長子名分，又騙取父親的祝福。在他被迫離開慈母和父家後，神管教的手就一直在他身上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "97e6d87e4aa74b50108ec5e72cee92e0f8aece132936f3ae60e32de0b582fa9a",
+      "seconds": 15.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.514,
+          "text": "首先，雅各來到了舅舅拉班的家，受拉班的壓榨，服事他二十年，其間被改了十次工資，白日受乾熱銷磨，黑夜受寒霜侵蝕，不得合眼睡覺。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "ff35831bd37ac2fc3ca9d3b7cce1228b9ad1a2a5a08cf6fad738b2564d7e85fa",
+      "seconds": 5.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.499,
+          "text": "雅各還被要求賠上被野獸撕裂或被偷去的羊。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "132d764337e06fa412b575fa7ca986aca07f3abf763bcaf1c66e66a9ce6164d9",
+      "seconds": 13.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.198,
+          "text": "在五十多年裡，神用他的哥哥、舅舅、四個妻子、十二個兒子、和一個女兒，使他多受重壓和為難，好叫他變化。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "94e24a6408fa5ba2cdd8f0b0861bdf15f12bff6265ec47c53f609f98c3802b65",
+      "seconds": 10.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.819,
+          "text": "雅各經過受壓與變化過程，他抓奪的手成了祝福的手。他祝福法老、自己的兒子和孫子。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "632d2903d91aed4356e61490aa6daabdc4d38a2667b82517bbc58c383bdcf0de",
+      "seconds": 23.574,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.574,
+          "text": "雅各生來是個抓奪者；在母腹中就和雙胞胎哥哥以掃爭誰為大。同時也是一個會打算的人。他詭詐的從哥哥取得長子名分，又騙取父親的祝福。在他被迫離開慈母和父家後，神管教的手就一直在他身上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f680c5093db5e398afe6398c508c4e0a9bc1204bf83b501dfb8ba997ee161f3e",
+      "seconds": 20.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.506,
+          "text": "首先，雅各來到了舅舅拉班的家，受拉班的壓榨，服事他二十年，其間被改了十次工資，白日受乾熱銷磨，黑夜受寒霜侵蝕，不得合眼睡覺。雅各還被要求賠上被野獸撕裂或被偷去的羊。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "6d65479e7099e58beed8cc80e5ffc73675e57bd0a403074ce8cd4b23f5874930",
+      "seconds": 23.56,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.56,
+          "text": "在五十多年裡，神用他的哥哥、舅舅、四個妻子、十二個兒子、和一個女兒，使他多受重壓和為難，好叫他變化。雅各經過受壓與變化過程，他抓奪的手成了祝福的手。他祝福法老、自己的兒子和孫子。"
+        }
+      ]
+    }
+  ]
+}

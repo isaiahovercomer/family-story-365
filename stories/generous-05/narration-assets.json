@@ -1,0 +1,302 @@
+{
+  "slug": "generous-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "abfd4c49d2444cea548152c922786b9523e47ca20fb7914d65e445713f7f7123",
+      "seconds": 14.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.036,
+          "text": "慕迪小時候，在附近一所小學讀書，有天班上來了一位女老師，每次上課總是先禱告，求神賜給她恩典，使她能用愛管理學生。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fa5a0ff696a827054a5f3f0654bc536b1d616c61bf55d339fe84fabf8beaa8b2",
+      "seconds": 13.333,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.333,
+          "text": "學生們都覺得很希奇。可是後來有一個人破壞了校規，那就是小慕迪。老師通知他，下課之後要見他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "1c910d140d643451a7a5eea278f874f72fd667a6c783a4f45c8426a161f6c5ad",
+      "seconds": 6.167,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.167,
+          "text": "小慕迪以為籐條就要拿出來打他了，非常緊張。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "36fd894ac0b43ff33c27cb34eb2fdaaade487b1cafd0eabfbca27d09a997be47",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "但是下課之後，老師坐在小慕迪旁邊，告訴他說，她是多麼愛他，怎樣禱告，求能用愛來管理學生。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "a59dddad203b349cb2a7b784a4905adfa610f77eb831275c9fc14c4caed3c2f1",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "最後，她對小慕迪說，『我求你一件事，就是你如果愛我，就應當作個好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ea78b87c50cf522b8d23a8fa23b0c614d850cded7e9b54e9283a34683b243a81",
+      "seconds": 19.583,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.583,
+          "text": "』小慕迪深深的受感動，從此之後，再沒有使女老師難過。她用恩愛對待小慕迪，使他改好了。慕迪長大後非常愛主，創辦主日學學校，以主的恩愛帶領許多孩子歸主。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "abfd4c49d2444cea548152c922786b9523e47ca20fb7914d65e445713f7f7123",
+      "seconds": 14.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.036,
+          "text": "慕迪小時候，在附近一所小學讀書，有天班上來了一位女老師，每次上課總是先禱告，求神賜給她恩典，使她能用愛管理學生。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fa5a0ff696a827054a5f3f0654bc536b1d616c61bf55d339fe84fabf8beaa8b2",
+      "seconds": 13.333,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.333,
+          "text": "學生們都覺得很希奇。可是後來有一個人破壞了校規，那就是小慕迪。老師通知他，下課之後要見他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "1c910d140d643451a7a5eea278f874f72fd667a6c783a4f45c8426a161f6c5ad",
+      "seconds": 6.167,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.167,
+          "text": "小慕迪以為籐條就要拿出來打他了，非常緊張。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "36fd894ac0b43ff33c27cb34eb2fdaaade487b1cafd0eabfbca27d09a997be47",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "但是下課之後，老師坐在小慕迪旁邊，告訴他說，她是多麼愛他，怎樣禱告，求能用愛來管理學生。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "a59dddad203b349cb2a7b784a4905adfa610f77eb831275c9fc14c4caed3c2f1",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "最後，她對小慕迪說，『我求你一件事，就是你如果愛我，就應當作個好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ea78b87c50cf522b8d23a8fa23b0c614d850cded7e9b54e9283a34683b243a81",
+      "seconds": 19.583,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.583,
+          "text": "』小慕迪深深的受感動，從此之後，再沒有使女老師難過。她用恩愛對待小慕迪，使他改好了。慕迪長大後非常愛主，創辦主日學學校，以主的恩愛帶領許多孩子歸主。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "abfd4c49d2444cea548152c922786b9523e47ca20fb7914d65e445713f7f7123",
+      "seconds": 14.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.036,
+          "text": "慕迪小時候，在附近一所小學讀書，有天班上來了一位女老師，每次上課總是先禱告，求神賜給她恩典，使她能用愛管理學生。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fa5a0ff696a827054a5f3f0654bc536b1d616c61bf55d339fe84fabf8beaa8b2",
+      "seconds": 13.333,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.333,
+          "text": "學生們都覺得很希奇。可是後來有一個人破壞了校規，那就是小慕迪。老師通知他，下課之後要見他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "1c910d140d643451a7a5eea278f874f72fd667a6c783a4f45c8426a161f6c5ad",
+      "seconds": 6.167,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.167,
+          "text": "小慕迪以為籐條就要拿出來打他了，非常緊張。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "36fd894ac0b43ff33c27cb34eb2fdaaade487b1cafd0eabfbca27d09a997be47",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "但是下課之後，老師坐在小慕迪旁邊，告訴他說，她是多麼愛他，怎樣禱告，求能用愛來管理學生。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "a59dddad203b349cb2a7b784a4905adfa610f77eb831275c9fc14c4caed3c2f1",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "最後，她對小慕迪說，『我求你一件事，就是你如果愛我，就應當作個好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ea78b87c50cf522b8d23a8fa23b0c614d850cded7e9b54e9283a34683b243a81",
+      "seconds": 19.583,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.583,
+          "text": "』小慕迪深深的受感動，從此之後，再沒有使女老師難過。她用恩愛對待小慕迪，使他改好了。慕迪長大後非常愛主，創辦主日學學校，以主的恩愛帶領許多孩子歸主。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "aee5f676e7b05a6a27c10fae57912d38b1c34f1eb4612104db54cc97cd1efd5f",
+      "seconds": 26.913,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.913,
+          "text": "慕迪小時候，在附近一所小學讀書，有天班上來了一位女老師，每次上課總是先禱告，求神賜給她恩典，使她能用愛管理學生。學生們都覺得很希奇。可是後來有一個人破壞了校規，那就是小慕迪。老師通知他，下課之後要見他。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "59fd1027f180bcf0a8d61bf3e491469c38f4831e297a67e9ea9d7ff595ea5efc",
+      "seconds": 17.381,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.381,
+          "text": "小慕迪以為籐條就要拿出來打他了，非常緊張。但是下課之後，老師坐在小慕迪旁邊，告訴他說，她是多麼愛他，怎樣禱告，求能用愛來管理學生。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "a90f323f0e08ab225e9d9857cc5b5404252c7d949e08eb51d6b87f07adeefc64",
+      "seconds": 27.438,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.438,
+          "text": "最後，她對小慕迪說，『我求你一件事，就是你如果愛我，就應當作個好孩子。』小慕迪深深的受感動，從此之後，再沒有使女老師難過。她用恩愛對待小慕迪，使他改好了。慕迪長大後非常愛主，創辦主日學學校，以主的恩愛帶領許多孩子歸主。"
+        }
+      ]
+    }
+  ]
+}

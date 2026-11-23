@@ -1,0 +1,302 @@
+{
+  "slug": "patient-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "0acbbc6bd0bb2d44f0e8aa32feef148cb0833df614b80b58797a75bf1cae145a",
+      "seconds": 11.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.707,
+          "text": "馬禮遜是英國人，想去中國傳福音，但當時控制通往遠東航道的東印度公司，禁止馬禮遜自英國啟程。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "97ba50d649c1dd6ad42b0ae785a709a8be297cf2ff5f2969e082cad5793ebf87",
+      "seconds": 5.315,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.315,
+          "text": "他們害怕這會損害彼此間有利的貿易關係。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "1ccc5617ae6de01f2867158beefa0091b5825388d47260967afe7c27d3c71adf",
+      "seconds": 8.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.823,
+          "text": "於是，馬禮遜從美國搭乘商船，歷經二百二十天的航程，終於抵達廣州。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "65a56a85040b45222641f4a031d554765d8f073c14e651b0894f8abb430f3f44",
+      "seconds": 14.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.065,
+          "text": "馬禮遜絕大部分時間都是獨居，經過十七年持續殷勤的勞苦，他完成一部中文聖經的完整譯本，將神寫出的話呈現在中國人面前。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "47fbb9f5115ae73e5f78976151e755a5f9cc806f0949b51fd474acb959b82613",
+      "seconds": 8.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.305,
+          "text": "他於一八三四年逝世。在這廣大的國家中，他只帶了一個人得救。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "67422cc2d65ca8a27953e1b98b31e4dac4fe9c80a6cb7c6093b4d9675dae06aa",
+      "seconds": 19.697,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.697,
+          "text": "儘管沒有表面上的成果，他終究不灰心，因為在澳門他的墓碑上所刻的遺言是：『一百年後，一萬倍的繁增。』今天這話已經成真了。無數的中國人藉著聽見福音而得救，成為愛主的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "0acbbc6bd0bb2d44f0e8aa32feef148cb0833df614b80b58797a75bf1cae145a",
+      "seconds": 11.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.707,
+          "text": "馬禮遜是英國人，想去中國傳福音，但當時控制通往遠東航道的東印度公司，禁止馬禮遜自英國啟程。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "97ba50d649c1dd6ad42b0ae785a709a8be297cf2ff5f2969e082cad5793ebf87",
+      "seconds": 5.315,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.315,
+          "text": "他們害怕這會損害彼此間有利的貿易關係。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "1ccc5617ae6de01f2867158beefa0091b5825388d47260967afe7c27d3c71adf",
+      "seconds": 8.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.823,
+          "text": "於是，馬禮遜從美國搭乘商船，歷經二百二十天的航程，終於抵達廣州。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "65a56a85040b45222641f4a031d554765d8f073c14e651b0894f8abb430f3f44",
+      "seconds": 14.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.065,
+          "text": "馬禮遜絕大部分時間都是獨居，經過十七年持續殷勤的勞苦，他完成一部中文聖經的完整譯本，將神寫出的話呈現在中國人面前。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "47fbb9f5115ae73e5f78976151e755a5f9cc806f0949b51fd474acb959b82613",
+      "seconds": 8.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.305,
+          "text": "他於一八三四年逝世。在這廣大的國家中，他只帶了一個人得救。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "67422cc2d65ca8a27953e1b98b31e4dac4fe9c80a6cb7c6093b4d9675dae06aa",
+      "seconds": 19.697,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.697,
+          "text": "儘管沒有表面上的成果，他終究不灰心，因為在澳門他的墓碑上所刻的遺言是：『一百年後，一萬倍的繁增。』今天這話已經成真了。無數的中國人藉著聽見福音而得救，成為愛主的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "0acbbc6bd0bb2d44f0e8aa32feef148cb0833df614b80b58797a75bf1cae145a",
+      "seconds": 11.707,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.707,
+          "text": "馬禮遜是英國人，想去中國傳福音，但當時控制通往遠東航道的東印度公司，禁止馬禮遜自英國啟程。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "97ba50d649c1dd6ad42b0ae785a709a8be297cf2ff5f2969e082cad5793ebf87",
+      "seconds": 5.315,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.315,
+          "text": "他們害怕這會損害彼此間有利的貿易關係。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "1ccc5617ae6de01f2867158beefa0091b5825388d47260967afe7c27d3c71adf",
+      "seconds": 8.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.823,
+          "text": "於是，馬禮遜從美國搭乘商船，歷經二百二十天的航程，終於抵達廣州。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "65a56a85040b45222641f4a031d554765d8f073c14e651b0894f8abb430f3f44",
+      "seconds": 14.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.065,
+          "text": "馬禮遜絕大部分時間都是獨居，經過十七年持續殷勤的勞苦，他完成一部中文聖經的完整譯本，將神寫出的話呈現在中國人面前。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "47fbb9f5115ae73e5f78976151e755a5f9cc806f0949b51fd474acb959b82613",
+      "seconds": 8.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.305,
+          "text": "他於一八三四年逝世。在這廣大的國家中，他只帶了一個人得救。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "67422cc2d65ca8a27953e1b98b31e4dac4fe9c80a6cb7c6093b4d9675dae06aa",
+      "seconds": 19.697,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.697,
+          "text": "儘管沒有表面上的成果，他終究不灰心，因為在澳門他的墓碑上所刻的遺言是：『一百年後，一萬倍的繁增。』今天這話已經成真了。無數的中國人藉著聽見福音而得救，成為愛主的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "bcdea11ee517249aeeca27682201691800ad6fc8a6225d9063038b385527abe5",
+      "seconds": 16.515,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.515,
+          "text": "馬禮遜是英國人，想去中國傳福音，但當時控制通往遠東航道的東印度公司，禁止馬禮遜自英國啟程。他們害怕這會損害彼此間有利的貿易關係。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0575bb9592da2968b88ea877d44afa8be0731cb0996e97bfcf6b9cc578d4db63",
+      "seconds": 22.381,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.381,
+          "text": "於是，馬禮遜從美國搭乘商船，歷經二百二十天的航程，終於抵達廣州。馬禮遜絕大部分時間都是獨居，經過十七年持續殷勤的勞苦，他完成一部中文聖經的完整譯本，將神寫出的話呈現在中國人面前。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "302a1617d8bb496ae0e87ac6dc3754a63d476d7a689a4d69c53b4be82e69b6bc",
+      "seconds": 27.594,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.594,
+          "text": "他於一八三四年逝世。在這廣大的國家中，他只帶了一個人得救。儘管沒有表面上的成果，他終究不灰心，因為在澳門他的墓碑上所刻的遺言是：『一百年後，一萬倍的繁增。』今天這話已經成真了。無數的中國人藉著聽見福音而得救，成為愛主的人。"
+        }
+      ]
+    }
+  ]
+}

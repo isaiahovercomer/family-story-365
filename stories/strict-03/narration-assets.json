@@ -1,0 +1,302 @@
+{
+  "slug": "strict-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "ed042f4d88c832e3facc3a48f79aa2e25927007535ae5eddf941f09d4d27210f",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "義大利有一個風俗，每個女孩子出嫁的時候，都有一個口袋。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c72be7c310246646a7bb7120e1a77ddf4a519e007a8de45a8a9d1fd1c985eeb1",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "每年正月初一，她必須去採一朵玫瑰花，放進口袋裡面。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "cffccbbe790a90c705adc607054468f33bd4118ad329429108266cf613d56208",
+      "seconds": 8.553,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.553,
+          "text": "一直到她死的時候，就用這盛滿了玫瑰花的口袋，給她放在棺材裡作枕頭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "5c9dd906b4260aad6b03d53e145fb9fc899da5c6ae8d289398a53e2457df32ee",
+      "seconds": 7.346,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.346,
+          "text": "意思是，讓你這些年所採玫瑰花的香氣，留給你聞到永遠。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f1d0979d4e9ff013600e17179772513f8e9c27a198e617ada711aa00717feb54",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "我們一天過一天，也當採我們的玫瑰花，預備聞它的香氣到永遠。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "89536585a194c08e37974cb07624718a50d933ee002626fa5465815a1b99026c",
+      "seconds": 19.966,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.966,
+          "text": "我們應當贖回我們的光陰，不要失去我們的機會。如果你這樣讓一天天過去，你不是基督徒，將來必定有一天要懊悔你沒有得救；你是基督徒的話，將來必定有一天要懊悔，你沒有完全事奉主。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "ed042f4d88c832e3facc3a48f79aa2e25927007535ae5eddf941f09d4d27210f",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "義大利有一個風俗，每個女孩子出嫁的時候，都有一個口袋。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c72be7c310246646a7bb7120e1a77ddf4a519e007a8de45a8a9d1fd1c985eeb1",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "每年正月初一，她必須去採一朵玫瑰花，放進口袋裡面。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "cffccbbe790a90c705adc607054468f33bd4118ad329429108266cf613d56208",
+      "seconds": 8.553,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.553,
+          "text": "一直到她死的時候，就用這盛滿了玫瑰花的口袋，給她放在棺材裡作枕頭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "5c9dd906b4260aad6b03d53e145fb9fc899da5c6ae8d289398a53e2457df32ee",
+      "seconds": 7.346,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.346,
+          "text": "意思是，讓你這些年所採玫瑰花的香氣，留給你聞到永遠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f1d0979d4e9ff013600e17179772513f8e9c27a198e617ada711aa00717feb54",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "我們一天過一天，也當採我們的玫瑰花，預備聞它的香氣到永遠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "89536585a194c08e37974cb07624718a50d933ee002626fa5465815a1b99026c",
+      "seconds": 19.966,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.966,
+          "text": "我們應當贖回我們的光陰，不要失去我們的機會。如果你這樣讓一天天過去，你不是基督徒，將來必定有一天要懊悔你沒有得救；你是基督徒的話，將來必定有一天要懊悔，你沒有完全事奉主。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "ed042f4d88c832e3facc3a48f79aa2e25927007535ae5eddf941f09d4d27210f",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "義大利有一個風俗，每個女孩子出嫁的時候，都有一個口袋。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c72be7c310246646a7bb7120e1a77ddf4a519e007a8de45a8a9d1fd1c985eeb1",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "每年正月初一，她必須去採一朵玫瑰花，放進口袋裡面。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "cffccbbe790a90c705adc607054468f33bd4118ad329429108266cf613d56208",
+      "seconds": 8.553,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.553,
+          "text": "一直到她死的時候，就用這盛滿了玫瑰花的口袋，給她放在棺材裡作枕頭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "5c9dd906b4260aad6b03d53e145fb9fc899da5c6ae8d289398a53e2457df32ee",
+      "seconds": 7.346,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.346,
+          "text": "意思是，讓你這些年所採玫瑰花的香氣，留給你聞到永遠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f1d0979d4e9ff013600e17179772513f8e9c27a198e617ada711aa00717feb54",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "我們一天過一天，也當採我們的玫瑰花，預備聞它的香氣到永遠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "89536585a194c08e37974cb07624718a50d933ee002626fa5465815a1b99026c",
+      "seconds": 19.966,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.966,
+          "text": "我們應當贖回我們的光陰，不要失去我們的機會。如果你這樣讓一天天過去，你不是基督徒，將來必定有一天要懊悔你沒有得救；你是基督徒的話，將來必定有一天要懊悔，你沒有完全事奉主。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "cdf7e28126de004e44f059355b774dcab4660a041249fb58b19102a98bb9c2f7",
+      "seconds": 13.603,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.603,
+          "text": "義大利有一個風俗，每個女孩子出嫁的時候，都有一個口袋。每年正月初一，她必須去採一朵玫瑰花，放進口袋裡面。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "3df441bc73c01cb00c42a9c2f9cffd4fba90cc639a076afb06073ae4ba441599",
+      "seconds": 15.393,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.393,
+          "text": "一直到她死的時候，就用這盛滿了玫瑰花的口袋，給她放在棺材裡作枕頭。意思是，讓你這些年所採玫瑰花的香氣，留給你聞到永遠。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1b66ae057082ed6905dc549bd4b7c956ced6fe5be6c5c3a154dadcbfd063bf98",
+      "seconds": 26.87,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.87,
+          "text": "我們一天過一天，也當採我們的玫瑰花，預備聞它的香氣到永遠。我們應當贖回我們的光陰，不要失去我們的機會。如果你這樣讓一天天過去，你不是基督徒，將來必定有一天要懊悔你沒有得救；你是基督徒的話，將來必定有一天要懊悔，你沒有完全事奉主。"
+        }
+      ]
+    }
+  ]
+}

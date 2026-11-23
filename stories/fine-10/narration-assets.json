@@ -1,0 +1,302 @@
+{
+  "slug": "fine-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e8c6e2e8c358315d68689368d9a7bd302884ed99b27875bfa890ec5cd98c39eb",
+      "seconds": 10.677,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.677,
+          "text": "在美洲大沙漠上，有一個印第安小孩失蹤了。眾人成群出去尋找，找了很久都沒有結果。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fcfb9132185a0cae549b00c14e802428ae6e1cf467845254645acdb880737111",
+      "seconds": 10.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.293,
+          "text": "最後，尋找的人全都失望，灰心回去。惟獨一人沒有灰心，就是那個小孩的母親。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c4ba24bb9af0fd13588bab6614a634d155acf0952f43500efe0fd38da77b5a7b",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "她說：『我一定要找到他，到死也不放棄。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f5971ef3af2b92895f9fbd4c282481048bde5ecfa242269f3e8300dbd7b289b6",
+      "seconds": 13.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.397,
+          "text": "』她獨自在沙漠上，四處尋找，最後她疲憊到一個地步，用膝蓋跪著爬行，仍然不放棄的向四圍細看，搜尋孩子的蹤跡；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e4ecaeaccd79c71102b4984f992936799e2288a38b522bbcfa4479fce0802348",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "一面用耳朵仔細聽孩子的聲音。後來她聽見小孩微弱的哭聲，立刻跳起來，說：『我聽到他的哭聲了！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "583de2c8aed6e178fc277867ac53fa0658b82280682cbcd44ac41ace5f027288",
+      "seconds": 15.165,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.165,
+          "text": "』立即順著聲音的方向前去尋找。不久，母子互相擁抱，非常喜樂。我們若是愛主，必會常常在主面前，細聽主的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e8c6e2e8c358315d68689368d9a7bd302884ed99b27875bfa890ec5cd98c39eb",
+      "seconds": 10.677,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.677,
+          "text": "在美洲大沙漠上，有一個印第安小孩失蹤了。眾人成群出去尋找，找了很久都沒有結果。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fcfb9132185a0cae549b00c14e802428ae6e1cf467845254645acdb880737111",
+      "seconds": 10.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.293,
+          "text": "最後，尋找的人全都失望，灰心回去。惟獨一人沒有灰心，就是那個小孩的母親。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c4ba24bb9af0fd13588bab6614a634d155acf0952f43500efe0fd38da77b5a7b",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "她說：『我一定要找到他，到死也不放棄。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f5971ef3af2b92895f9fbd4c282481048bde5ecfa242269f3e8300dbd7b289b6",
+      "seconds": 13.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.397,
+          "text": "』她獨自在沙漠上，四處尋找，最後她疲憊到一個地步，用膝蓋跪著爬行，仍然不放棄的向四圍細看，搜尋孩子的蹤跡；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e4ecaeaccd79c71102b4984f992936799e2288a38b522bbcfa4479fce0802348",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "一面用耳朵仔細聽孩子的聲音。後來她聽見小孩微弱的哭聲，立刻跳起來，說：『我聽到他的哭聲了！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "583de2c8aed6e178fc277867ac53fa0658b82280682cbcd44ac41ace5f027288",
+      "seconds": 15.165,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.165,
+          "text": "』立即順著聲音的方向前去尋找。不久，母子互相擁抱，非常喜樂。我們若是愛主，必會常常在主面前，細聽主的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e8c6e2e8c358315d68689368d9a7bd302884ed99b27875bfa890ec5cd98c39eb",
+      "seconds": 10.677,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.677,
+          "text": "在美洲大沙漠上，有一個印第安小孩失蹤了。眾人成群出去尋找，找了很久都沒有結果。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fcfb9132185a0cae549b00c14e802428ae6e1cf467845254645acdb880737111",
+      "seconds": 10.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.293,
+          "text": "最後，尋找的人全都失望，灰心回去。惟獨一人沒有灰心，就是那個小孩的母親。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c4ba24bb9af0fd13588bab6614a634d155acf0952f43500efe0fd38da77b5a7b",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "她說：『我一定要找到他，到死也不放棄。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f5971ef3af2b92895f9fbd4c282481048bde5ecfa242269f3e8300dbd7b289b6",
+      "seconds": 13.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.397,
+          "text": "』她獨自在沙漠上，四處尋找，最後她疲憊到一個地步，用膝蓋跪著爬行，仍然不放棄的向四圍細看，搜尋孩子的蹤跡；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e4ecaeaccd79c71102b4984f992936799e2288a38b522bbcfa4479fce0802348",
+      "seconds": 12.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.126,
+          "text": "一面用耳朵仔細聽孩子的聲音。後來她聽見小孩微弱的哭聲，立刻跳起來，說：『我聽到他的哭聲了！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "583de2c8aed6e178fc277867ac53fa0658b82280682cbcd44ac41ace5f027288",
+      "seconds": 15.165,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.165,
+          "text": "』立即順著聲音的方向前去尋找。不久，母子互相擁抱，非常喜樂。我們若是愛主，必會常常在主面前，細聽主的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "46400b8fc0fd756c295eff31470bd19aab7e082bc097a331fe43b36c5c659180",
+      "seconds": 20.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.563,
+          "text": "在美洲大沙漠上，有一個印第安小孩失蹤了。眾人成群出去尋找，找了很久都沒有結果。最後，尋找的人全都失望，灰心回去。惟獨一人沒有灰心，就是那個小孩的母親。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "89e09ded8a45e0cff269f6ad65e5baa66e6e133b2e9300876abebd4c3e4da57c",
+      "seconds": 17.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.431,
+          "text": "她說：『我一定要找到他，到死也不放棄。』她獨自在沙漠上，四處尋找，最後她疲憊到一個地步，用膝蓋跪著爬行，仍然不放棄的向四圍細看，搜尋孩子的蹤跡；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b036a9841f83a4af94476cb343333dd93428cde8fab14b7ba2ae2652c237d669",
+      "seconds": 26.089,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.089,
+          "text": "一面用耳朵仔細聽孩子的聲音。後來她聽見小孩微弱的哭聲，立刻跳起來，說：『我聽到他的哭聲了！』立即順著聲音的方向前去尋找。不久，母子互相擁抱，非常喜樂。我們若是愛主，必會常常在主面前，細聽主的聲音。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "open-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "5555e6837ee85bcb4620144ef2d7a575ed828e2953a3d3568e587b9763d6e779",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "從前有一位老人，無論走到什麼地方，身邊總是帶著一小罐油。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "d2be73fcc37c1c82d96f0057c6b3a9e6632b399a2d70697b5c48d461e80a4b4c",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "如果他走過一扇門，門上發出『咿軋』的響聲，他就倒一些油在鉸鏈上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3933625c4d407f6cd46cf4f399cd7cab4536848c1c97956266dfc7a4f477afa6",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "如果他遇到一扇難開的門，他就塗一些油在門閂上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a1a01664d187c0ebe2cddf51b9c6153ec8486bc558253a225fc8f0f0ffcb2a45",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "他一生就是這樣作加油的工作，使別人得到便利。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7c768d690fc841aa163638d9d6cd945680508c01dab5ee718dfa3dd72365ea45",
+      "seconds": 9.803,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.803,
+          "text": "雖然人稱他作怪人，但是這位老人依然常常這麼做，罐裡的油倒空了再裝，倒空了再裝。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "b180c1c916c4375ea48970a041f2b068c90087e5d96d59579a5cfa98f3acbeee",
+      "seconds": 19.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.299,
+          "text": "有許多人，他們每天的生活很不和諧，充滿了軋軋聲、咒罵聲…，他們需要喜樂的油、溫柔的油、關切的油…。你有沒有向主敞開，不斷禱告主，經常裝油，並一直分油呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "5555e6837ee85bcb4620144ef2d7a575ed828e2953a3d3568e587b9763d6e779",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "從前有一位老人，無論走到什麼地方，身邊總是帶著一小罐油。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "d2be73fcc37c1c82d96f0057c6b3a9e6632b399a2d70697b5c48d461e80a4b4c",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "如果他走過一扇門，門上發出『咿軋』的響聲，他就倒一些油在鉸鏈上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3933625c4d407f6cd46cf4f399cd7cab4536848c1c97956266dfc7a4f477afa6",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "如果他遇到一扇難開的門，他就塗一些油在門閂上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a1a01664d187c0ebe2cddf51b9c6153ec8486bc558253a225fc8f0f0ffcb2a45",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "他一生就是這樣作加油的工作，使別人得到便利。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7c768d690fc841aa163638d9d6cd945680508c01dab5ee718dfa3dd72365ea45",
+      "seconds": 9.803,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.803,
+          "text": "雖然人稱他作怪人，但是這位老人依然常常這麼做，罐裡的油倒空了再裝，倒空了再裝。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "b180c1c916c4375ea48970a041f2b068c90087e5d96d59579a5cfa98f3acbeee",
+      "seconds": 19.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.299,
+          "text": "有許多人，他們每天的生活很不和諧，充滿了軋軋聲、咒罵聲…，他們需要喜樂的油、溫柔的油、關切的油…。你有沒有向主敞開，不斷禱告主，經常裝油，並一直分油呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "5555e6837ee85bcb4620144ef2d7a575ed828e2953a3d3568e587b9763d6e779",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "從前有一位老人，無論走到什麼地方，身邊總是帶著一小罐油。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "d2be73fcc37c1c82d96f0057c6b3a9e6632b399a2d70697b5c48d461e80a4b4c",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "如果他走過一扇門，門上發出『咿軋』的響聲，他就倒一些油在鉸鏈上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3933625c4d407f6cd46cf4f399cd7cab4536848c1c97956266dfc7a4f477afa6",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "如果他遇到一扇難開的門，他就塗一些油在門閂上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a1a01664d187c0ebe2cddf51b9c6153ec8486bc558253a225fc8f0f0ffcb2a45",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "他一生就是這樣作加油的工作，使別人得到便利。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7c768d690fc841aa163638d9d6cd945680508c01dab5ee718dfa3dd72365ea45",
+      "seconds": 9.803,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.803,
+          "text": "雖然人稱他作怪人，但是這位老人依然常常這麼做，罐裡的油倒空了再裝，倒空了再裝。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "b180c1c916c4375ea48970a041f2b068c90087e5d96d59579a5cfa98f3acbeee",
+      "seconds": 19.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.299,
+          "text": "有許多人，他們每天的生活很不和諧，充滿了軋軋聲、咒罵聲…，他們需要喜樂的油、溫柔的油、關切的油…。你有沒有向主敞開，不斷禱告主，經常裝油，並一直分油呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "fcaab84dfaedb20259b52842fa31206b37e3e1f4ddd568efc0e9136b61437ef3",
+      "seconds": 15.208,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.208,
+          "text": "從前有一位老人，無論走到什麼地方，身邊總是帶著一小罐油。如果他走過一扇門，門上發出『咿軋』的響聲，他就倒一些油在鉸鏈上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "12ab41622688d92c06f434ba9f9c2d33152fd2983134985d614d98858651b222",
+      "seconds": 11.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.898,
+          "text": "如果他遇到一扇難開的門，他就塗一些油在門閂上。他一生就是這樣作加油的工作，使別人得到便利。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "629464f584e09219a200b62cc0f5c0e4d61503fec97d0b67e181785dc18a5b52",
+      "seconds": 28.645,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.645,
+          "text": "雖然人稱他作怪人，但是這位老人依然常常這麼做，罐裡的油倒空了再裝，倒空了再裝。有許多人，他們每天的生活很不和諧，充滿了軋軋聲、咒罵聲…，他們需要喜樂的油、溫柔的油、關切的油…。你有沒有向主敞開，不斷禱告主，經常裝油，並一直分油呢？"
+        }
+      ]
+    }
+  ]
+}

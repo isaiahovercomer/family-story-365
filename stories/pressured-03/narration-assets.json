@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "23585d943eee1b1b0233d5ebbf662a75d6b391b4f9dfb2f52d7769da7900ad72",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "有個基督徒名叫惠聯，身體瘦弱，在軍團中擔任號兵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "bc6157285b1fee2ad8386dbebaf5077ab340eb7a28b010c4507cdea97d87e262",
+      "seconds": 8.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.894,
+          "text": "軍團裡經常有人故意犯法，於是團長嚴厲告誡，若再故意違反，就要重罰。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "21f17cb6b676caa6ecc0eede90ba28169fd872aaa2c6bd0471c8326a20ddf9ad",
+      "seconds": 7.516,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.516,
+          "text": "有一天，有人又把槍靶推倒，經過調查是惠聯同營的人所作的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d2803c9d270a647b9dfec61f6735d9ac70ca95e68138c8278d0ffe8633c2a7e9",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "團長召集全營，命令犯法的人出來受罰，否則全營都得受軍棍十下。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "487369f71f645e6a5ee22925fa873012331e0ba89a4f21a73af3fde8f0f650ba",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "許久未見動靜，全體將要受罰時，惠聯突然從隊中出來接受刑罰。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ab53bac9fa909ce14820c6ac92b88a35c5027040e2ec7f33c72e8897de1bdd84",
+      "seconds": 30.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.947,
+          "text": "打到第四棍時，他的嘴脣已變灰白，幾乎昏厥過去，吉姆衝出來向團長認罪，請求團長停止責罰惠聯，但惠聯阻止他。第二天，惠聯快要斷氣，吉姆跪在他的床邊，問惠聯為什麼要替他受罰。惠聯說：『我這樣作是想讓你明白基督救贖的恩典，祂死為要拯救罪人。』說完就斷氣了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "23585d943eee1b1b0233d5ebbf662a75d6b391b4f9dfb2f52d7769da7900ad72",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "有個基督徒名叫惠聯，身體瘦弱，在軍團中擔任號兵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "bc6157285b1fee2ad8386dbebaf5077ab340eb7a28b010c4507cdea97d87e262",
+      "seconds": 8.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.894,
+          "text": "軍團裡經常有人故意犯法，於是團長嚴厲告誡，若再故意違反，就要重罰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "21f17cb6b676caa6ecc0eede90ba28169fd872aaa2c6bd0471c8326a20ddf9ad",
+      "seconds": 7.516,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.516,
+          "text": "有一天，有人又把槍靶推倒，經過調查是惠聯同營的人所作的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d2803c9d270a647b9dfec61f6735d9ac70ca95e68138c8278d0ffe8633c2a7e9",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "團長召集全營，命令犯法的人出來受罰，否則全營都得受軍棍十下。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "487369f71f645e6a5ee22925fa873012331e0ba89a4f21a73af3fde8f0f650ba",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "許久未見動靜，全體將要受罰時，惠聯突然從隊中出來接受刑罰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ab53bac9fa909ce14820c6ac92b88a35c5027040e2ec7f33c72e8897de1bdd84",
+      "seconds": 30.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.947,
+          "text": "打到第四棍時，他的嘴脣已變灰白，幾乎昏厥過去，吉姆衝出來向團長認罪，請求團長停止責罰惠聯，但惠聯阻止他。第二天，惠聯快要斷氣，吉姆跪在他的床邊，問惠聯為什麼要替他受罰。惠聯說：『我這樣作是想讓你明白基督救贖的恩典，祂死為要拯救罪人。』說完就斷氣了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "23585d943eee1b1b0233d5ebbf662a75d6b391b4f9dfb2f52d7769da7900ad72",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "有個基督徒名叫惠聯，身體瘦弱，在軍團中擔任號兵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "bc6157285b1fee2ad8386dbebaf5077ab340eb7a28b010c4507cdea97d87e262",
+      "seconds": 8.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.894,
+          "text": "軍團裡經常有人故意犯法，於是團長嚴厲告誡，若再故意違反，就要重罰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "21f17cb6b676caa6ecc0eede90ba28169fd872aaa2c6bd0471c8326a20ddf9ad",
+      "seconds": 7.516,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.516,
+          "text": "有一天，有人又把槍靶推倒，經過調查是惠聯同營的人所作的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d2803c9d270a647b9dfec61f6735d9ac70ca95e68138c8278d0ffe8633c2a7e9",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "團長召集全營，命令犯法的人出來受罰，否則全營都得受軍棍十下。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "487369f71f645e6a5ee22925fa873012331e0ba89a4f21a73af3fde8f0f650ba",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "許久未見動靜，全體將要受罰時，惠聯突然從隊中出來接受刑罰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ab53bac9fa909ce14820c6ac92b88a35c5027040e2ec7f33c72e8897de1bdd84",
+      "seconds": 30.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.947,
+          "text": "打到第四棍時，他的嘴脣已變灰白，幾乎昏厥過去，吉姆衝出來向團長認罪，請求團長停止責罰惠聯，但惠聯阻止他。第二天，惠聯快要斷氣，吉姆跪在他的床邊，問惠聯為什麼要替他受罰。惠聯說：『我這樣作是想讓你明白基督救贖的恩典，祂死為要拯救罪人。』說完就斷氣了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "6179807b5bf89d3fe3344ae4944a5ba367a7ba2f3f51948c00e08b7c5d077337",
+      "seconds": 15.464,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.464,
+          "text": "有個基督徒名叫惠聯，身體瘦弱，在軍團中擔任號兵。軍團裡經常有人故意犯法，於是團長嚴厲告誡，若再故意違反，就要重罰。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "3cdacf7b9dc1e3d0db41a6a81459217ba1d4adf7be8bc7e6d9674fe095a3fa01",
+      "seconds": 15.194,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.194,
+          "text": "有一天，有人又把槍靶推倒，經過調查是惠聯同營的人所作的。團長召集全營，命令犯法的人出來受罰，否則全營都得受軍棍十下。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5813cfb6e99d73b9677ccbac84bcfa3612579e2fc924c7d9f11ac8acbada0e1e",
+      "seconds": 38.716,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 38.716,
+          "text": "許久未見動靜，全體將要受罰時，惠聯突然從隊中出來接受刑罰。打到第四棍時，他的嘴脣已變灰白，幾乎昏厥過去，吉姆衝出來向團長認罪，請求團長停止責罰惠聯，但惠聯阻止他。第二天，惠聯快要斷氣，吉姆跪在他的床邊，問惠聯為什麼要替他受罰。惠聯說：『我這樣作是想讓你明白基督救贖的恩典，祂死為要拯救罪人。』說完就斷氣了。"
+        }
+      ]
+    }
+  ]
+}

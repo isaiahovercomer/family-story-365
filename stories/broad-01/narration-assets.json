@@ -1,0 +1,302 @@
+{
+  "slug": "broad-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9477aa6c22174976f76cf3576b6bd8c23c0ad161ad08b6eb26dd651d124ae6eb",
+      "seconds": 9.725,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.725,
+          "text": "在美國和加拿大的交界處，有五個大湖。在伊利湖和安大略湖中間有一道河。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "923a8b2fa9e7ac5df9d415e6784b5c477e82fc09a3c106638e5c46e9a6c556ef",
+      "seconds": 9.874,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.874,
+          "text": "這河從很高的斷崖直瀉而下，形成了非常美麗壯觀的大瀑布，就是世界最大的尼加拉瀑布。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "668478fc94ad4a4405f083d72f05a3dc34cc80d17bd7234135baba3c04726cf9",
+      "seconds": 6.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.082,
+          "text": "有一個外地人第一次來到這裡，要等瀑布的水流完。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c4663c6fc7fa29f8f80dc53b600754dd9c3248a7956fccb32d13496979b59f06",
+      "seconds": 7.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.63,
+          "text": "等了一個鐘頭，就問當地的人說：『要到什麼時候這水才能流完呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "0a63401aa395027a410b666f951376dc2d6c47f212b1bc548dcbdd902e794eb2",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "』那人回答說：『這水是從未流完的，是長流不息的！』為什麼這水能夠長流不息呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "fab9c2775346ac284d3a77b689feeef0217617d994370b36e1c3192f11c3eb81",
+      "seconds": 19.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.839,
+          "text": "因為有眾多的河流注入伊利湖，經過此處要流往安大略湖，所以這水就能長流不息了。照樣，神的恩典非常豐富，也是長流不息，只要我們願意接受，就能取之不盡，用之不竭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9477aa6c22174976f76cf3576b6bd8c23c0ad161ad08b6eb26dd651d124ae6eb",
+      "seconds": 9.725,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.725,
+          "text": "在美國和加拿大的交界處，有五個大湖。在伊利湖和安大略湖中間有一道河。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "923a8b2fa9e7ac5df9d415e6784b5c477e82fc09a3c106638e5c46e9a6c556ef",
+      "seconds": 9.874,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.874,
+          "text": "這河從很高的斷崖直瀉而下，形成了非常美麗壯觀的大瀑布，就是世界最大的尼加拉瀑布。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "668478fc94ad4a4405f083d72f05a3dc34cc80d17bd7234135baba3c04726cf9",
+      "seconds": 6.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.082,
+          "text": "有一個外地人第一次來到這裡，要等瀑布的水流完。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c4663c6fc7fa29f8f80dc53b600754dd9c3248a7956fccb32d13496979b59f06",
+      "seconds": 7.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.63,
+          "text": "等了一個鐘頭，就問當地的人說：『要到什麼時候這水才能流完呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "0a63401aa395027a410b666f951376dc2d6c47f212b1bc548dcbdd902e794eb2",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "』那人回答說：『這水是從未流完的，是長流不息的！』為什麼這水能夠長流不息呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "fab9c2775346ac284d3a77b689feeef0217617d994370b36e1c3192f11c3eb81",
+      "seconds": 19.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.839,
+          "text": "因為有眾多的河流注入伊利湖，經過此處要流往安大略湖，所以這水就能長流不息了。照樣，神的恩典非常豐富，也是長流不息，只要我們願意接受，就能取之不盡，用之不竭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9477aa6c22174976f76cf3576b6bd8c23c0ad161ad08b6eb26dd651d124ae6eb",
+      "seconds": 9.725,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.725,
+          "text": "在美國和加拿大的交界處，有五個大湖。在伊利湖和安大略湖中間有一道河。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "923a8b2fa9e7ac5df9d415e6784b5c477e82fc09a3c106638e5c46e9a6c556ef",
+      "seconds": 9.874,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.874,
+          "text": "這河從很高的斷崖直瀉而下，形成了非常美麗壯觀的大瀑布，就是世界最大的尼加拉瀑布。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "668478fc94ad4a4405f083d72f05a3dc34cc80d17bd7234135baba3c04726cf9",
+      "seconds": 6.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.082,
+          "text": "有一個外地人第一次來到這裡，要等瀑布的水流完。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c4663c6fc7fa29f8f80dc53b600754dd9c3248a7956fccb32d13496979b59f06",
+      "seconds": 7.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.63,
+          "text": "等了一個鐘頭，就問當地的人說：『要到什麼時候這水才能流完呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "0a63401aa395027a410b666f951376dc2d6c47f212b1bc548dcbdd902e794eb2",
+      "seconds": 9.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.164,
+          "text": "』那人回答說：『這水是從未流完的，是長流不息的！』為什麼這水能夠長流不息呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "fab9c2775346ac284d3a77b689feeef0217617d994370b36e1c3192f11c3eb81",
+      "seconds": 19.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.839,
+          "text": "因為有眾多的河流注入伊利湖，經過此處要流往安大略湖，所以這水就能長流不息了。照樣，神的恩典非常豐富，也是長流不息，只要我們願意接受，就能取之不盡，用之不竭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "9bb720841deb497a50e7ed5686707fff5ff2a74f1fc278fce5eae3ea63c0c327",
+      "seconds": 19.143,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.143,
+          "text": "在美國和加拿大的交界處，有五個大湖。在伊利湖和安大略湖中間有一道河。這河從很高的斷崖直瀉而下，形成了非常美麗壯觀的大瀑布，就是世界最大的尼加拉瀑布。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "49f63a062cefd374bef68bd6650bd31b4ba59f7ac16fc56ec8ae9925e848cd81",
+      "seconds": 13.205,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.205,
+          "text": "有一個外地人第一次來到這裡，要等瀑布的水流完。等了一個鐘頭，就問當地的人說：『要到什麼時候這水才能流完呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "25bfadd7c95087a47a1995af155c8c77a1932a8b3759a5584ec792f5d617bae0",
+      "seconds": 28.546,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.546,
+          "text": "』那人回答說：『這水是從未流完的，是長流不息的！』為什麼這水能夠長流不息呢？因為有眾多的河流注入伊利湖，經過此處要流往安大略湖，所以這水就能長流不息了。照樣，神的恩典非常豐富，也是長流不息，只要我們願意接受，就能取之不盡，用之不竭。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "56734cab7de2ba311d7e16a2bfeab425d462ef79ff7513e05f26d757d1217d32",
+      "seconds": 7.417,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.417,
+          "text": "有一位還沒有結婚的基督徒非常愛主並尋求主，人人都稱讚她。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "b3f7a2d9db84315acb6644b703d573ca09ef0441d776b114805b670eae7e916f",
+      "seconds": 7.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.758,
+          "text": "她結婚以後，因為和她的丈夫之間相處的不愉快，而流淚好幾次。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "225de87fa4e3ffedfafa555bfb4b78a538edeb976f5c136588385a58b5fcc01e",
+      "seconds": 3.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.909,
+          "text": "之後，她生了幾個孩子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "999b20fe1a3bb37e368d4fcf52db8b5acfa1d52ada7b4d054b9a376eef43ba7a",
+      "seconds": 6.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.593,
+          "text": "孩子們日漸長大，她卻在孩子的教育上面臨許多問題。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "4fd4585dd34c999f8ac5d80f5c3ebb16ef9492f6c06603ae322ce0880b9c1114",
+      "seconds": 9.391,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.391,
+          "text": "聖靈在這位基督徒的環境中，安排丈夫和孩子來燒她、壓她，使她經過變化。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "04ffee8a9523eadd4aeb4fccc1c27b4c5b281483e94c208598d7e1e75c946b02",
+      "seconds": 16.699,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.699,
+          "text": "她學了一切的功課之後，就見證說：『我結婚以前的屬靈完全是虛假的。今天，主使我經過丈夫和孩子的熱與壓之後，我能說有神的生命在我裡面加多。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "56734cab7de2ba311d7e16a2bfeab425d462ef79ff7513e05f26d757d1217d32",
+      "seconds": 7.417,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.417,
+          "text": "有一位還沒有結婚的基督徒非常愛主並尋求主，人人都稱讚她。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "b3f7a2d9db84315acb6644b703d573ca09ef0441d776b114805b670eae7e916f",
+      "seconds": 7.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.758,
+          "text": "她結婚以後，因為和她的丈夫之間相處的不愉快，而流淚好幾次。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "225de87fa4e3ffedfafa555bfb4b78a538edeb976f5c136588385a58b5fcc01e",
+      "seconds": 3.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.909,
+          "text": "之後，她生了幾個孩子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "999b20fe1a3bb37e368d4fcf52db8b5acfa1d52ada7b4d054b9a376eef43ba7a",
+      "seconds": 6.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.593,
+          "text": "孩子們日漸長大，她卻在孩子的教育上面臨許多問題。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "4fd4585dd34c999f8ac5d80f5c3ebb16ef9492f6c06603ae322ce0880b9c1114",
+      "seconds": 9.391,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.391,
+          "text": "聖靈在這位基督徒的環境中，安排丈夫和孩子來燒她、壓她，使她經過變化。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "04ffee8a9523eadd4aeb4fccc1c27b4c5b281483e94c208598d7e1e75c946b02",
+      "seconds": 16.699,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.699,
+          "text": "她學了一切的功課之後，就見證說：『我結婚以前的屬靈完全是虛假的。今天，主使我經過丈夫和孩子的熱與壓之後，我能說有神的生命在我裡面加多。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "56734cab7de2ba311d7e16a2bfeab425d462ef79ff7513e05f26d757d1217d32",
+      "seconds": 7.417,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.417,
+          "text": "有一位還沒有結婚的基督徒非常愛主並尋求主，人人都稱讚她。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "b3f7a2d9db84315acb6644b703d573ca09ef0441d776b114805b670eae7e916f",
+      "seconds": 7.758,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.758,
+          "text": "她結婚以後，因為和她的丈夫之間相處的不愉快，而流淚好幾次。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "225de87fa4e3ffedfafa555bfb4b78a538edeb976f5c136588385a58b5fcc01e",
+      "seconds": 3.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.909,
+          "text": "之後，她生了幾個孩子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "999b20fe1a3bb37e368d4fcf52db8b5acfa1d52ada7b4d054b9a376eef43ba7a",
+      "seconds": 6.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.593,
+          "text": "孩子們日漸長大，她卻在孩子的教育上面臨許多問題。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "4fd4585dd34c999f8ac5d80f5c3ebb16ef9492f6c06603ae322ce0880b9c1114",
+      "seconds": 9.391,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.391,
+          "text": "聖靈在這位基督徒的環境中，安排丈夫和孩子來燒她、壓她，使她經過變化。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "04ffee8a9523eadd4aeb4fccc1c27b4c5b281483e94c208598d7e1e75c946b02",
+      "seconds": 16.699,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.699,
+          "text": "她學了一切的功課之後，就見證說：『我結婚以前的屬靈完全是虛假的。今天，主使我經過丈夫和孩子的熱與壓之後，我能說有神的生命在我裡面加多。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "2cdf6f64c881545308896e6f7d1e7c4a2ee40ed1268b3be39430d738dccbfa58",
+      "seconds": 14.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.668,
+          "text": "有一位還沒有結婚的基督徒非常愛主並尋求主，人人都稱讚她。她結婚以後，因為和她的丈夫之間相處的不愉快，而流淚好幾次。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0f4bc7f22fdc2aa3c4a6a81d47ad1b524c15b89a0a6d040504cd71a85859c845",
+      "seconds": 9.995,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.995,
+          "text": "之後，她生了幾個孩子。孩子們日漸長大，她卻在孩子的教育上面臨許多問題。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "26d2fc96967cb5aadfa87b8843e20f6d2a95240777d85c1552e1cb1762947488",
+      "seconds": 25.634,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.634,
+          "text": "聖靈在這位基督徒的環境中，安排丈夫和孩子來燒她、壓她，使她經過變化。她學了一切的功課之後，就見證說：『我結婚以前的屬靈完全是虛假的。今天，主使我經過丈夫和孩子的熱與壓之後，我能說有神的生命在我裡面加多。』"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e5086be535a84b8ac5309ee4ca72d18a609559ca66edd3ed9710aefdef6cc7d3",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "有一個貧窮的女人，不但瞎眼，而且患了很痛苦的疾病，臥病在床已經很久了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "5cb5c569e71583e121a1ecd42341e2c6bbfe46e11f65193de47cd7c071e24d7b",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "有一天，一位基督徒來探望她，安慰她說：『你的痛苦真的是一般人所不能夠忍受的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a110978b9d8a50fe4120848343344e0d9d90a4011ee9b7e0ccb59e5cea8ee7bc",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "』她回答說：『有一次我聽見一位基督徒說，他去探望一位將死的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a460ba16b7df856b430dbacdf0d37d6bd0ffe96e7b20eb21dc6bc5a45714f1e8",
+      "seconds": 5.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.514,
+          "text": "基督徒問那將死的人說：「你現在覺得怎樣？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b051c65ebf2c19483d23e9536f978a7ff6a34093971ce581ea4a6bd46dcafb2d",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "」將死的人回答說：「我將我的頭安息在三個枕頭上：第一個枕頭是神的全能；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "6afa9611ebdc146cbfe9425221ba058d995ff13a5ddc77a47974239f0ed1af4f",
+      "seconds": 12.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.921,
+          "text": "第二個枕頭是神的全愛；第三個枕頭是神的全智。」現今，我也照樣安息在這三個枕頭上，所以我的心安然無慮。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e5086be535a84b8ac5309ee4ca72d18a609559ca66edd3ed9710aefdef6cc7d3",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "有一個貧窮的女人，不但瞎眼，而且患了很痛苦的疾病，臥病在床已經很久了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "5cb5c569e71583e121a1ecd42341e2c6bbfe46e11f65193de47cd7c071e24d7b",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "有一天，一位基督徒來探望她，安慰她說：『你的痛苦真的是一般人所不能夠忍受的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a110978b9d8a50fe4120848343344e0d9d90a4011ee9b7e0ccb59e5cea8ee7bc",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "』她回答說：『有一次我聽見一位基督徒說，他去探望一位將死的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a460ba16b7df856b430dbacdf0d37d6bd0ffe96e7b20eb21dc6bc5a45714f1e8",
+      "seconds": 5.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.514,
+          "text": "基督徒問那將死的人說：「你現在覺得怎樣？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b051c65ebf2c19483d23e9536f978a7ff6a34093971ce581ea4a6bd46dcafb2d",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "」將死的人回答說：「我將我的頭安息在三個枕頭上：第一個枕頭是神的全能；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "6afa9611ebdc146cbfe9425221ba058d995ff13a5ddc77a47974239f0ed1af4f",
+      "seconds": 12.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.921,
+          "text": "第二個枕頭是神的全愛；第三個枕頭是神的全智。」現今，我也照樣安息在這三個枕頭上，所以我的心安然無慮。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e5086be535a84b8ac5309ee4ca72d18a609559ca66edd3ed9710aefdef6cc7d3",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "有一個貧窮的女人，不但瞎眼，而且患了很痛苦的疾病，臥病在床已經很久了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "5cb5c569e71583e121a1ecd42341e2c6bbfe46e11f65193de47cd7c071e24d7b",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "有一天，一位基督徒來探望她，安慰她說：『你的痛苦真的是一般人所不能夠忍受的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a110978b9d8a50fe4120848343344e0d9d90a4011ee9b7e0ccb59e5cea8ee7bc",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "』她回答說：『有一次我聽見一位基督徒說，他去探望一位將死的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a460ba16b7df856b430dbacdf0d37d6bd0ffe96e7b20eb21dc6bc5a45714f1e8",
+      "seconds": 5.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.514,
+          "text": "基督徒問那將死的人說：「你現在覺得怎樣？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b051c65ebf2c19483d23e9536f978a7ff6a34093971ce581ea4a6bd46dcafb2d",
+      "seconds": 8.468,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.468,
+          "text": "」將死的人回答說：「我將我的頭安息在三個枕頭上：第一個枕頭是神的全能；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "6afa9611ebdc146cbfe9425221ba058d995ff13a5ddc77a47974239f0ed1af4f",
+      "seconds": 12.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.921,
+          "text": "第二個枕頭是神的全愛；第三個枕頭是神的全智。」現今，我也照樣安息在這三個枕頭上，所以我的心安然無慮。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "c34c45e95f6e20a349d259bf8d7c668861a51606bd6587913d701d3510afc9bb",
+      "seconds": 17.978,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.978,
+          "text": "有一個貧窮的女人，不但瞎眼，而且患了很痛苦的疾病，臥病在床已經很久了。有一天，一位基督徒來探望她，安慰她說：『你的痛苦真的是一般人所不能夠忍受的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c8419b3e9d9080f0059d065d759e35a72382c33d82a1e533528d1ec9e5e30723",
+      "seconds": 12.935,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.935,
+          "text": "』她回答說：『有一次我聽見一位基督徒說，他去探望一位將死的人。基督徒問那將死的人說：「你現在覺得怎樣？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "69c4db49bf2715e91b6e1a03887253da4ff2a570e49b0d60f9a73b550384f7f7",
+      "seconds": 19.391,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.391,
+          "text": "」將死的人回答說：「我將我的頭安息在三個枕頭上：第一個枕頭是神的全能；第二個枕頭是神的全愛；第三個枕頭是神的全智。」現今，我也照樣安息在這三個枕頭上，所以我的心安然無慮。』"
+        }
+      ]
+    }
+  ]
+}

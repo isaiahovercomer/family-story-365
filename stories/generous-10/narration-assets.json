@@ -1,0 +1,302 @@
+{
+  "slug": "generous-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "6e372b7505e2c1bfe01bb72a8222950fda2fb176f3dc69b2af55b5702dbf9976",
+      "seconds": 9.59,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.59,
+          "text": "美國獨立戰爭時，有人企圖謀殺一位名叫緬拉的基督徒，但失敗被捕，判處死刑。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "96ef1b886efe497b1a2d60fb0f4fd4f9918b4010bbd0cdfabf75012aa89fa786",
+      "seconds": 9.178,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.178,
+          "text": "緬拉想起神的話說，『要愛你們的仇敵。』就去求見華盛頓，請求赦免對方死罪。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c2bdb8ebe4f0c88c40af468eeb4408ef8e3f61d13bdc97760a7c9cae1b0579ca",
+      "seconds": 10.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.585,
+          "text": "華盛頓不答應，說，『我不能赦免你朋友的死罪。』緬拉說，『他不是我的朋友，是謀殺我的仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f4869cd6d3cb8a754bcdde71cc4ce958146805eedecda24dca8c96c46c7b9ce5",
+      "seconds": 10.656,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.656,
+          "text": "』華盛頓深受感動說：『你為了拯救你的仇敵，竟然遠道而來，因著你的愛心，我赦免他的死罪。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b36cd8b00300ce08d28944f586bb0ff4f1c878e20c53d0998ede822da4c20414",
+      "seconds": 12.594,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.594,
+          "text": "』於是寫好特赦令，給他帶去刑場。臨刑前半小時，緬拉趕到，犯人一看到他，以為是來看他被處死的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "f817d1a75e8d6873811e9934061e728729a872c08e31a9d946e6d8ff37df82a1",
+      "seconds": 13.816,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.816,
+          "text": "緬拉急忙走到執刑官面前，遞上特赦令，執刑官就宣佈特赦。那個人立刻跪在緬拉面前，流淚感謝緬拉饒恕他的罪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "6e372b7505e2c1bfe01bb72a8222950fda2fb176f3dc69b2af55b5702dbf9976",
+      "seconds": 9.59,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.59,
+          "text": "美國獨立戰爭時，有人企圖謀殺一位名叫緬拉的基督徒，但失敗被捕，判處死刑。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "96ef1b886efe497b1a2d60fb0f4fd4f9918b4010bbd0cdfabf75012aa89fa786",
+      "seconds": 9.178,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.178,
+          "text": "緬拉想起神的話說，『要愛你們的仇敵。』就去求見華盛頓，請求赦免對方死罪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c2bdb8ebe4f0c88c40af468eeb4408ef8e3f61d13bdc97760a7c9cae1b0579ca",
+      "seconds": 10.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.585,
+          "text": "華盛頓不答應，說，『我不能赦免你朋友的死罪。』緬拉說，『他不是我的朋友，是謀殺我的仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f4869cd6d3cb8a754bcdde71cc4ce958146805eedecda24dca8c96c46c7b9ce5",
+      "seconds": 10.656,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.656,
+          "text": "』華盛頓深受感動說：『你為了拯救你的仇敵，竟然遠道而來，因著你的愛心，我赦免他的死罪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b36cd8b00300ce08d28944f586bb0ff4f1c878e20c53d0998ede822da4c20414",
+      "seconds": 12.594,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.594,
+          "text": "』於是寫好特赦令，給他帶去刑場。臨刑前半小時，緬拉趕到，犯人一看到他，以為是來看他被處死的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "f817d1a75e8d6873811e9934061e728729a872c08e31a9d946e6d8ff37df82a1",
+      "seconds": 13.816,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.816,
+          "text": "緬拉急忙走到執刑官面前，遞上特赦令，執刑官就宣佈特赦。那個人立刻跪在緬拉面前，流淚感謝緬拉饒恕他的罪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "6e372b7505e2c1bfe01bb72a8222950fda2fb176f3dc69b2af55b5702dbf9976",
+      "seconds": 9.59,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.59,
+          "text": "美國獨立戰爭時，有人企圖謀殺一位名叫緬拉的基督徒，但失敗被捕，判處死刑。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "96ef1b886efe497b1a2d60fb0f4fd4f9918b4010bbd0cdfabf75012aa89fa786",
+      "seconds": 9.178,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.178,
+          "text": "緬拉想起神的話說，『要愛你們的仇敵。』就去求見華盛頓，請求赦免對方死罪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c2bdb8ebe4f0c88c40af468eeb4408ef8e3f61d13bdc97760a7c9cae1b0579ca",
+      "seconds": 10.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.585,
+          "text": "華盛頓不答應，說，『我不能赦免你朋友的死罪。』緬拉說，『他不是我的朋友，是謀殺我的仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f4869cd6d3cb8a754bcdde71cc4ce958146805eedecda24dca8c96c46c7b9ce5",
+      "seconds": 10.656,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.656,
+          "text": "』華盛頓深受感動說：『你為了拯救你的仇敵，竟然遠道而來，因著你的愛心，我赦免他的死罪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b36cd8b00300ce08d28944f586bb0ff4f1c878e20c53d0998ede822da4c20414",
+      "seconds": 12.594,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.594,
+          "text": "』於是寫好特赦令，給他帶去刑場。臨刑前半小時，緬拉趕到，犯人一看到他，以為是來看他被處死的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "f817d1a75e8d6873811e9934061e728729a872c08e31a9d946e6d8ff37df82a1",
+      "seconds": 13.816,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.816,
+          "text": "緬拉急忙走到執刑官面前，遞上特赦令，執刑官就宣佈特赦。那個人立刻跪在緬拉面前，流淚感謝緬拉饒恕他的罪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "1b41144b7f39ea34822254eadd64e0c537d6efc5239eeb9717790178fe5fea15",
+      "seconds": 18.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.262,
+          "text": "美國獨立戰爭時，有人企圖謀殺一位名叫緬拉的基督徒，但失敗被捕，判處死刑。緬拉想起神的話說，『要愛你們的仇敵。』就去求見華盛頓，請求赦免對方死罪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "b0fb5fd02a696ebd2326b5670aa71386f83aa0bf168fb21e7743b818672d833e",
+      "seconds": 19.676,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.676,
+          "text": "華盛頓不答應，說，『我不能赦免你朋友的死罪。』緬拉說，『他不是我的朋友，是謀殺我的仇敵。』華盛頓深受感動說：『你為了拯救你的仇敵，竟然遠道而來，因著你的愛心，我赦免他的死罪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3036c3d625e04cc3616da6a04788628329d898213e3f5f41db547d1e25195c2c",
+      "seconds": 26.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.003,
+          "text": "』於是寫好特赦令，給他帶去刑場。臨刑前半小時，緬拉趕到，犯人一看到他，以為是來看他被處死的。緬拉急忙走到執刑官面前，遞上特赦令，執刑官就宣佈特赦。那個人立刻跪在緬拉面前，流淚感謝緬拉饒恕他的罪。"
+        }
+      ]
+    }
+  ]
+}

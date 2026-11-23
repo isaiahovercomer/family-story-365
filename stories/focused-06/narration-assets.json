@@ -1,0 +1,302 @@
+{
+  "slug": "focused-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "5aa2f8d375cad603e8cf495aaced6da4097c6d10b8e331c293b8ef2df0f13000",
+      "seconds": 10.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.769,
+          "text": "一次，有一個圖畫展覽會，其中許多畫要遠看才好看，而有一幅要近看，才能看出它的意思。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "7a3de0f74270730254f3cca1aa9671192ff873219c76c28709862eb60b27fe5c",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "那幅畫中有一個小孩子，周圍有各式各樣小孩喜歡的玩具。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "80237d07686eadd6c61bb27d1a85925a431accbe40e815b598820ecae342a9a8",
+      "seconds": 8.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.823,
+          "text": "但是這個孩子好像一點都不在意，卻注視著面前的窗戶，兩手也向前伸去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "34610ad54e5096a2728547554ad02db31ee952bf997e43f5917abdeb53ef4974",
+      "seconds": 6.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.451,
+          "text": "如果仔細看，就會發現窗戶上有一隻美麗的小鴿子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2aa27e3b9cbcb2f780ce99b91913fe56c6864fccb4f42a4e8f29fe38491026c6",
+      "seconds": 9.42,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.42,
+          "text": "畫上註明說，這個小孩子因為想要那美麗的小鴿子，所以把所有的玩具都丟在地上了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "a81bc88cb597e36cce00f0a76aab0e170e9b077136a9e1e239b559b2d9fa6890",
+      "seconds": 21.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.103,
+          "text": "從這幅圖畫的故事看來，這個孩子因著要得到那更好的，才把那些次好的捨棄。神從來沒有叫我們丟掉什麼，神是把更好的放在我們面前。我們如果一心巴望去得著，自然會把許多事物丟棄了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "5aa2f8d375cad603e8cf495aaced6da4097c6d10b8e331c293b8ef2df0f13000",
+      "seconds": 10.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.769,
+          "text": "一次，有一個圖畫展覽會，其中許多畫要遠看才好看，而有一幅要近看，才能看出它的意思。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "7a3de0f74270730254f3cca1aa9671192ff873219c76c28709862eb60b27fe5c",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "那幅畫中有一個小孩子，周圍有各式各樣小孩喜歡的玩具。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "80237d07686eadd6c61bb27d1a85925a431accbe40e815b598820ecae342a9a8",
+      "seconds": 8.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.823,
+          "text": "但是這個孩子好像一點都不在意，卻注視著面前的窗戶，兩手也向前伸去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "34610ad54e5096a2728547554ad02db31ee952bf997e43f5917abdeb53ef4974",
+      "seconds": 6.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.451,
+          "text": "如果仔細看，就會發現窗戶上有一隻美麗的小鴿子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2aa27e3b9cbcb2f780ce99b91913fe56c6864fccb4f42a4e8f29fe38491026c6",
+      "seconds": 9.42,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.42,
+          "text": "畫上註明說，這個小孩子因為想要那美麗的小鴿子，所以把所有的玩具都丟在地上了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "a81bc88cb597e36cce00f0a76aab0e170e9b077136a9e1e239b559b2d9fa6890",
+      "seconds": 21.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.103,
+          "text": "從這幅圖畫的故事看來，這個孩子因著要得到那更好的，才把那些次好的捨棄。神從來沒有叫我們丟掉什麼，神是把更好的放在我們面前。我們如果一心巴望去得著，自然會把許多事物丟棄了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "5aa2f8d375cad603e8cf495aaced6da4097c6d10b8e331c293b8ef2df0f13000",
+      "seconds": 10.769,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.769,
+          "text": "一次，有一個圖畫展覽會，其中許多畫要遠看才好看，而有一幅要近看，才能看出它的意思。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "7a3de0f74270730254f3cca1aa9671192ff873219c76c28709862eb60b27fe5c",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "那幅畫中有一個小孩子，周圍有各式各樣小孩喜歡的玩具。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "80237d07686eadd6c61bb27d1a85925a431accbe40e815b598820ecae342a9a8",
+      "seconds": 8.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.823,
+          "text": "但是這個孩子好像一點都不在意，卻注視著面前的窗戶，兩手也向前伸去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "34610ad54e5096a2728547554ad02db31ee952bf997e43f5917abdeb53ef4974",
+      "seconds": 6.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.451,
+          "text": "如果仔細看，就會發現窗戶上有一隻美麗的小鴿子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2aa27e3b9cbcb2f780ce99b91913fe56c6864fccb4f42a4e8f29fe38491026c6",
+      "seconds": 9.42,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.42,
+          "text": "畫上註明說，這個小孩子因為想要那美麗的小鴿子，所以把所有的玩具都丟在地上了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "a81bc88cb597e36cce00f0a76aab0e170e9b077136a9e1e239b559b2d9fa6890",
+      "seconds": 21.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.103,
+          "text": "從這幅圖畫的故事看來，這個孩子因著要得到那更好的，才把那些次好的捨棄。神從來沒有叫我們丟掉什麼，神是把更好的放在我們面前。我們如果一心巴望去得著，自然會把許多事物丟棄了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8f76982db671c1c614bbffd8befdc8ff46cb204234da4d0f4963e3995867878f",
+      "seconds": 17.182,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.182,
+          "text": "一次，有一個圖畫展覽會，其中許多畫要遠看才好看，而有一幅要近看，才能看出它的意思。那幅畫中有一個小孩子，周圍有各式各樣小孩喜歡的玩具。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "bfd2ad852058db11f17ff2fe3edb3684f4083405153e9a44cee8c20dbcfd2a08",
+      "seconds": 14.768,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.768,
+          "text": "但是這個孩子好像一點都不在意，卻注視著面前的窗戶，兩手也向前伸去。如果仔細看，就會發現窗戶上有一隻美麗的小鴿子。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4bbb0abbcc4a1951779260f7e67e1faa7041f1ca24af718400ff47ccba5d0791",
+      "seconds": 30.066,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.066,
+          "text": "畫上註明說，這個小孩子因為想要那美麗的小鴿子，所以把所有的玩具都丟在地上了。從這幅圖畫的故事看來，這個孩子因著要得到那更好的，才把那些次好的捨棄。神從來沒有叫我們丟掉什麼，神是把更好的放在我們面前。我們如果一心巴望去得著，自然會把許多事物丟棄了。"
+        }
+      ]
+    }
+  ]
+}

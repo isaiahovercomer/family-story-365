@@ -1,0 +1,302 @@
+{
+  "slug": "right-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "53e91c5b1ecea07ee1effe203a02cc8d9d08e7074d93e1aee2b5a01e6ff6518d",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "有一位董弟兄在民航公司作事，公司發了一套新西裝制服，質料非常好。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3ed0df2a02de5e6cd0025bb562ca19b59c0e44efda9936a6e3ecf6f0922be8a9",
+      "seconds": 11.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.48,
+          "text": "董弟兄很喜歡穿這套制服，愛護得無微不至，走路、坐下都非常小心，深怕西裝被弄髒、扯破。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "8102b5962a49850b75c8ac833f74532c13638d9e43b0db54e400673c8cc220db",
+      "seconds": 9.008,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.008,
+          "text": "有一天，他在座位上辦公，有位女工友端了一碗油膩的肉湯，從他身旁經過；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "7b3c0669685d6b9991d595419d5b36ae40311aa11029f38f87df209bd1c27812",
+      "seconds": 10.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.67,
+          "text": "碰巧一位同事也從旁經過，兩個人不小心撞到，肉湯灑出，恰巧濺在董弟兄的新制服上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b47102b3f11234635c7b3aab591037e6080600d987f00d45de88b0261a595d6e",
+      "seconds": 5.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.585,
+          "text": "女工友連連說對不起，要給董弟兄洗西裝。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "f0ce880e12bfdaff5bcda631d9b0212a914507a562f6ef40a9f3de545a05a53a",
+      "seconds": 22.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.538,
+          "text": "然而，董弟兄知道這事是出於主，為了要對付他太愛新制服，所以他一點也不怨天尤人，也沒有讓女工友幫她清洗西裝，反而在神面前悔改認罪。我們的心需要正直的愛主，不讓任何事物偏離、頂替我們對主的愛。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "53e91c5b1ecea07ee1effe203a02cc8d9d08e7074d93e1aee2b5a01e6ff6518d",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "有一位董弟兄在民航公司作事，公司發了一套新西裝制服，質料非常好。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3ed0df2a02de5e6cd0025bb562ca19b59c0e44efda9936a6e3ecf6f0922be8a9",
+      "seconds": 11.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.48,
+          "text": "董弟兄很喜歡穿這套制服，愛護得無微不至，走路、坐下都非常小心，深怕西裝被弄髒、扯破。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "8102b5962a49850b75c8ac833f74532c13638d9e43b0db54e400673c8cc220db",
+      "seconds": 9.008,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.008,
+          "text": "有一天，他在座位上辦公，有位女工友端了一碗油膩的肉湯，從他身旁經過；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "7b3c0669685d6b9991d595419d5b36ae40311aa11029f38f87df209bd1c27812",
+      "seconds": 10.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.67,
+          "text": "碰巧一位同事也從旁經過，兩個人不小心撞到，肉湯灑出，恰巧濺在董弟兄的新制服上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b47102b3f11234635c7b3aab591037e6080600d987f00d45de88b0261a595d6e",
+      "seconds": 5.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.585,
+          "text": "女工友連連說對不起，要給董弟兄洗西裝。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "f0ce880e12bfdaff5bcda631d9b0212a914507a562f6ef40a9f3de545a05a53a",
+      "seconds": 22.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.538,
+          "text": "然而，董弟兄知道這事是出於主，為了要對付他太愛新制服，所以他一點也不怨天尤人，也沒有讓女工友幫她清洗西裝，反而在神面前悔改認罪。我們的心需要正直的愛主，不讓任何事物偏離、頂替我們對主的愛。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "53e91c5b1ecea07ee1effe203a02cc8d9d08e7074d93e1aee2b5a01e6ff6518d",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "有一位董弟兄在民航公司作事，公司發了一套新西裝制服，質料非常好。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3ed0df2a02de5e6cd0025bb562ca19b59c0e44efda9936a6e3ecf6f0922be8a9",
+      "seconds": 11.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.48,
+          "text": "董弟兄很喜歡穿這套制服，愛護得無微不至，走路、坐下都非常小心，深怕西裝被弄髒、扯破。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "8102b5962a49850b75c8ac833f74532c13638d9e43b0db54e400673c8cc220db",
+      "seconds": 9.008,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.008,
+          "text": "有一天，他在座位上辦公，有位女工友端了一碗油膩的肉湯，從他身旁經過；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "7b3c0669685d6b9991d595419d5b36ae40311aa11029f38f87df209bd1c27812",
+      "seconds": 10.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.67,
+          "text": "碰巧一位同事也從旁經過，兩個人不小心撞到，肉湯灑出，恰巧濺在董弟兄的新制服上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b47102b3f11234635c7b3aab591037e6080600d987f00d45de88b0261a595d6e",
+      "seconds": 5.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.585,
+          "text": "女工友連連說對不起，要給董弟兄洗西裝。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "f0ce880e12bfdaff5bcda631d9b0212a914507a562f6ef40a9f3de545a05a53a",
+      "seconds": 22.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.538,
+          "text": "然而，董弟兄知道這事是出於主，為了要對付他太愛新制服，所以他一點也不怨天尤人，也沒有讓女工友幫她清洗西裝，反而在神面前悔改認罪。我們的心需要正直的愛主，不讓任何事物偏離、頂替我們對主的愛。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ba1d5ab4150d5cf71aa0dbef72129cc788342ec9fe07fd699e7d3c3b55da0487",
+      "seconds": 19.725,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.725,
+          "text": "有一位董弟兄在民航公司作事，公司發了一套新西裝制服，質料非常好。董弟兄很喜歡穿這套制服，愛護得無微不至，走路、坐下都非常小心，深怕西裝被弄髒、扯破。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "5e2e2fdb9aa251961012e72eed2a06b325a4fc8da931c395d138cac0ea49b038",
+      "seconds": 18.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.198,
+          "text": "有一天，他在座位上辦公，有位女工友端了一碗油膩的肉湯，從他身旁經過；碰巧一位同事也從旁經過，兩個人不小心撞到，肉湯灑出，恰巧濺在董弟兄的新制服上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5b3fe5a6a637a5e059dbd33c5f00ce595d09e4d6279fdc96adaf8761ffd2603a",
+      "seconds": 27.665,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.665,
+          "text": "女工友連連說對不起，要給董弟兄洗西裝。然而，董弟兄知道這事是出於主，為了要對付他太愛新制服，所以他一點也不怨天尤人，也沒有讓女工友幫她清洗西裝，反而在神面前悔改認罪。我們的心需要正直的愛主，不讓任何事物偏離、頂替我們對主的愛。"
+        }
+      ]
+    }
+  ]
+}

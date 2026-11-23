@@ -1,0 +1,302 @@
+{
+  "slug": "deep-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "2e653b60b69e04b91681279e5ea675b8d6d20c05fc845cb9a179e76ce5ef989e",
+      "seconds": 10.961,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.961,
+          "text": "帕格尼尼是一位傑出的小提琴音樂家。一次演奏會上，他忽然發現他手中的小提琴有點不對。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "5e9fd64d18ff1f1c6db45e64b39a428bd5b88db2017db36110c9d4c2815ce8c1",
+      "seconds": 12.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.452,
+          "text": "仔細一看，並不是他平常珍愛的那把貴重的提琴。他愣了一會兒，在幕後反覆思索他的琴到底放在什麼地方。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7cd57ff1534a3e45c0fceab4939ad24d34346f660d51c8a58a384a4cd18085e0",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "不久就發現有人把他的琴偷走了，換了一把破舊的琴留在原處。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "aaef926a4b5352a540217fa7f59f4f6920c1facc93e66f3bcf47cb932280b685",
+      "seconds": 13.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.667,
+          "text": "他懊惱了一會兒，仍然出來，站在聽眾面前說，『各位來賓，今天我要證明給你們看：音樂並不是在樂器裡，而是在人的心裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6af2beb942b08bee935f98df9929175588acc62ebe6faad942931685b02adfb6",
+      "seconds": 7.488,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.488,
+          "text": "』他就用心來演奏；從那破舊的樂器裡，流出了悠揚悅耳的音樂。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "bb9ddf0fe3dfb9058a60247d4e80e67671aa8ab9eafaa06cc9160562c296ed7a",
+      "seconds": 13.617,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.617,
+          "text": "聽眾個個得到激勵，喝采聲震耳欲聾。照樣，我們人生的音樂並不是在環境裡，也不是在外表裡，而是在我們的心裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "2e653b60b69e04b91681279e5ea675b8d6d20c05fc845cb9a179e76ce5ef989e",
+      "seconds": 10.961,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.961,
+          "text": "帕格尼尼是一位傑出的小提琴音樂家。一次演奏會上，他忽然發現他手中的小提琴有點不對。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "5e9fd64d18ff1f1c6db45e64b39a428bd5b88db2017db36110c9d4c2815ce8c1",
+      "seconds": 12.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.452,
+          "text": "仔細一看，並不是他平常珍愛的那把貴重的提琴。他愣了一會兒，在幕後反覆思索他的琴到底放在什麼地方。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7cd57ff1534a3e45c0fceab4939ad24d34346f660d51c8a58a384a4cd18085e0",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "不久就發現有人把他的琴偷走了，換了一把破舊的琴留在原處。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "aaef926a4b5352a540217fa7f59f4f6920c1facc93e66f3bcf47cb932280b685",
+      "seconds": 13.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.667,
+          "text": "他懊惱了一會兒，仍然出來，站在聽眾面前說，『各位來賓，今天我要證明給你們看：音樂並不是在樂器裡，而是在人的心裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6af2beb942b08bee935f98df9929175588acc62ebe6faad942931685b02adfb6",
+      "seconds": 7.488,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.488,
+          "text": "』他就用心來演奏；從那破舊的樂器裡，流出了悠揚悅耳的音樂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "bb9ddf0fe3dfb9058a60247d4e80e67671aa8ab9eafaa06cc9160562c296ed7a",
+      "seconds": 13.617,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.617,
+          "text": "聽眾個個得到激勵，喝采聲震耳欲聾。照樣，我們人生的音樂並不是在環境裡，也不是在外表裡，而是在我們的心裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "2e653b60b69e04b91681279e5ea675b8d6d20c05fc845cb9a179e76ce5ef989e",
+      "seconds": 10.961,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.961,
+          "text": "帕格尼尼是一位傑出的小提琴音樂家。一次演奏會上，他忽然發現他手中的小提琴有點不對。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "5e9fd64d18ff1f1c6db45e64b39a428bd5b88db2017db36110c9d4c2815ce8c1",
+      "seconds": 12.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.452,
+          "text": "仔細一看，並不是他平常珍愛的那把貴重的提琴。他愣了一會兒，在幕後反覆思索他的琴到底放在什麼地方。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7cd57ff1534a3e45c0fceab4939ad24d34346f660d51c8a58a384a4cd18085e0",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "不久就發現有人把他的琴偷走了，換了一把破舊的琴留在原處。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "aaef926a4b5352a540217fa7f59f4f6920c1facc93e66f3bcf47cb932280b685",
+      "seconds": 13.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.667,
+          "text": "他懊惱了一會兒，仍然出來，站在聽眾面前說，『各位來賓，今天我要證明給你們看：音樂並不是在樂器裡，而是在人的心裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6af2beb942b08bee935f98df9929175588acc62ebe6faad942931685b02adfb6",
+      "seconds": 7.488,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.488,
+          "text": "』他就用心來演奏；從那破舊的樂器裡，流出了悠揚悅耳的音樂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "bb9ddf0fe3dfb9058a60247d4e80e67671aa8ab9eafaa06cc9160562c296ed7a",
+      "seconds": 13.617,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.617,
+          "text": "聽眾個個得到激勵，喝采聲震耳欲聾。照樣，我們人生的音樂並不是在環境裡，也不是在外表裡，而是在我們的心裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7c2819e0e46739d8bb2c2be9abfbfe8e1041af5cf753356f1019b635dad65bdf",
+      "seconds": 23.006,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.006,
+          "text": "帕格尼尼是一位傑出的小提琴音樂家。一次演奏會上，他忽然發現他手中的小提琴有點不對。仔細一看，並不是他平常珍愛的那把貴重的提琴。他愣了一會兒，在幕後反覆思索他的琴到底放在什麼地方。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "8a220ba78c476f8f62dc97b9c310d504ce648005136101dfea8300badeba1603",
+      "seconds": 20.393,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.393,
+          "text": "不久就發現有人把他的琴偷走了，換了一把破舊的琴留在原處。他懊惱了一會兒，仍然出來，站在聽眾面前說，『各位來賓，今天我要證明給你們看：音樂並不是在樂器裡，而是在人的心裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "6e3a20337bf7411e537605438b81f90dacaa2416e219907a31dd01d816190194",
+      "seconds": 20.648,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.648,
+          "text": "』他就用心來演奏；從那破舊的樂器裡，流出了悠揚悅耳的音樂。聽眾個個得到激勵，喝采聲震耳欲聾。照樣，我們人生的音樂並不是在環境裡，也不是在外表裡，而是在我們的心裡。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "constant-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "f4ccbd650f52fb6af4c91b7c3989ed618b9e74efae1c9bdd10dca96e032c329a",
+      "seconds": 8.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.397,
+          "text": "譚墨蘭是一位英勇的君王，常常喜歡向朋友們述說他的早年英勇的事蹟。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "b9065923ad987947a3e36de68a66976dd1f748751e444034b6b2032920be54de",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "他說：『有一次我被仇敵追趕，不得已藏在一間破舊的屋子中。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "50583560d5451a47f313e9b440ca53b8c7fc1ab9640cf7bd1816f74e4ad0e58a",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "我在那裡獨自坐了幾個鐘頭，十分絕望，再也沒有勇氣往前了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "676d1f367a4144a8c1eb203e6cd521bc8acc8e56a0d02141449b4f64dbbade36",
+      "seconds": 9.931,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.931,
+          "text": "在絕望中，我看見一隻小小的螞蟻，背著一粒比牠大好幾倍的穀粒，沿著牆壁盡力向上走。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "73869d4d1d348a233750d4be0c857c213c72a3448120cc9a3ce0ba566ac905b8",
+      "seconds": 10.492,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.492,
+          "text": "牠跌下來許多次，但是每一次牠仍然努力向上。我曾經數過，牠一共跌下來六十九次；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c56c1e76ccfa6bbb61ba6d1098a527f1a6de5a93756ebc7285a422fc1c3d6a0d",
+      "seconds": 12.992,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.992,
+          "text": "可是牠並不灰心、不氣餒。第七十次，牠終於爬到了牆上。我受到牠的激勵，終生不能遺忘這個故事。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "f4ccbd650f52fb6af4c91b7c3989ed618b9e74efae1c9bdd10dca96e032c329a",
+      "seconds": 8.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.397,
+          "text": "譚墨蘭是一位英勇的君王，常常喜歡向朋友們述說他的早年英勇的事蹟。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "b9065923ad987947a3e36de68a66976dd1f748751e444034b6b2032920be54de",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "他說：『有一次我被仇敵追趕，不得已藏在一間破舊的屋子中。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "50583560d5451a47f313e9b440ca53b8c7fc1ab9640cf7bd1816f74e4ad0e58a",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "我在那裡獨自坐了幾個鐘頭，十分絕望，再也沒有勇氣往前了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "676d1f367a4144a8c1eb203e6cd521bc8acc8e56a0d02141449b4f64dbbade36",
+      "seconds": 9.931,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.931,
+          "text": "在絕望中，我看見一隻小小的螞蟻，背著一粒比牠大好幾倍的穀粒，沿著牆壁盡力向上走。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "73869d4d1d348a233750d4be0c857c213c72a3448120cc9a3ce0ba566ac905b8",
+      "seconds": 10.492,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.492,
+          "text": "牠跌下來許多次，但是每一次牠仍然努力向上。我曾經數過，牠一共跌下來六十九次；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c56c1e76ccfa6bbb61ba6d1098a527f1a6de5a93756ebc7285a422fc1c3d6a0d",
+      "seconds": 12.992,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.992,
+          "text": "可是牠並不灰心、不氣餒。第七十次，牠終於爬到了牆上。我受到牠的激勵，終生不能遺忘這個故事。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "f4ccbd650f52fb6af4c91b7c3989ed618b9e74efae1c9bdd10dca96e032c329a",
+      "seconds": 8.397,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.397,
+          "text": "譚墨蘭是一位英勇的君王，常常喜歡向朋友們述說他的早年英勇的事蹟。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "b9065923ad987947a3e36de68a66976dd1f748751e444034b6b2032920be54de",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "他說：『有一次我被仇敵追趕，不得已藏在一間破舊的屋子中。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "50583560d5451a47f313e9b440ca53b8c7fc1ab9640cf7bd1816f74e4ad0e58a",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "我在那裡獨自坐了幾個鐘頭，十分絕望，再也沒有勇氣往前了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "676d1f367a4144a8c1eb203e6cd521bc8acc8e56a0d02141449b4f64dbbade36",
+      "seconds": 9.931,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.931,
+          "text": "在絕望中，我看見一隻小小的螞蟻，背著一粒比牠大好幾倍的穀粒，沿著牆壁盡力向上走。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "73869d4d1d348a233750d4be0c857c213c72a3448120cc9a3ce0ba566ac905b8",
+      "seconds": 10.492,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.492,
+          "text": "牠跌下來許多次，但是每一次牠仍然努力向上。我曾經數過，牠一共跌下來六十九次；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c56c1e76ccfa6bbb61ba6d1098a527f1a6de5a93756ebc7285a422fc1c3d6a0d",
+      "seconds": 12.992,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.992,
+          "text": "可是牠並不灰心、不氣餒。第七十次，牠終於爬到了牆上。我受到牠的激勵，終生不能遺忘這個故事。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "6c8fe1abbe19e8951282476355a9c50a2f525eeaeed62de19afd46c9f70529d7",
+      "seconds": 14.952,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.952,
+          "text": "譚墨蘭是一位英勇的君王，常常喜歡向朋友們述說他的早年英勇的事蹟。他說：『有一次我被仇敵追趕，不得已藏在一間破舊的屋子中。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6977403f6442f7b761b066d31028ef2c72bb541bc377996d5f518c034bbbb5d8",
+      "seconds": 16.856,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.856,
+          "text": "我在那裡獨自坐了幾個鐘頭，十分絕望，再也沒有勇氣往前了。在絕望中，我看見一隻小小的螞蟻，背著一粒比牠大好幾倍的穀粒，沿著牆壁盡力向上走。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "590b05e734c7e988d77b2698b6c88cf1425bdaacc2a53576ca374be302884da6",
+      "seconds": 22.253,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.253,
+          "text": "牠跌下來許多次，但是每一次牠仍然努力向上。我曾經數過，牠一共跌下來六十九次；可是牠並不灰心、不氣餒。第七十次，牠終於爬到了牆上。我受到牠的激勵，終生不能遺忘這個故事。』"
+        }
+      ]
+    }
+  ]
+}

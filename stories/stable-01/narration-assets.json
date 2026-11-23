@@ -1,0 +1,302 @@
+{
+  "slug": "stable-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "aa2b6b998b25596dc4e8f6226cd53cbf249e157fc796ddf438a8132cf2a0e897",
+      "seconds": 13.624,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.624,
+          "text": "衛斯理查理有一次坐船返回英國，途中遇到暴風雨，風浪非常大，船裡浸滿了水，船主認為船已無法挽救，準備棄船。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "005de6d7250cf68746c81d88b80d2b21c41e44a9f2284a29428051dc858006b3",
+      "seconds": 13.369,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.369,
+          "text": "在這驚恐的時刻，查理從心中感謝神，他經歷神賜給他豐滿的平安與盼望，是世人所無法給他，也無法從他心中奪去的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "5569daa1ce822c0a3b2f44ba0a39005d0c7e3e35e6b3f1d389dd3990e7053d2a",
+      "seconds": 13.006,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.006,
+          "text": "等到天亮時，海終於平靜下來。回到英國後，他立即與哥哥約翰一道去愛爾蘭傳福音，那裏卻有人要謀害他們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "5dc7fc1f5a287e353f4a5bc63c4f9a71afdfc30f1a6fcb32986361f7b7af5afe",
+      "seconds": 5.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "兩人逃到一間小屋子，屋子裡的婦人收留了他們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "be50284b5e9c8f73606808c2a04d75b6a591d9557428dc4be150093af81dc1af",
+      "seconds": 6.906,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.906,
+          "text": "後來那些人搜尋到這屋子，婦人又幫助他們逃到樹林裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c579ac4b8fb1cd75b59227f480cd6cfbf5b91c0511d5d02b11b0a586f9445991",
+      "seconds": 17.41,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.41,
+          "text": "那些人進入樹林裡搜查，好幾次從他們藏身的大樹旁走過，但神使那些人眼睛迷糊，找不著他們。他們經歷了看不見之神的保守，平安、穩妥的度過危難。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "aa2b6b998b25596dc4e8f6226cd53cbf249e157fc796ddf438a8132cf2a0e897",
+      "seconds": 13.624,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.624,
+          "text": "衛斯理查理有一次坐船返回英國，途中遇到暴風雨，風浪非常大，船裡浸滿了水，船主認為船已無法挽救，準備棄船。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "005de6d7250cf68746c81d88b80d2b21c41e44a9f2284a29428051dc858006b3",
+      "seconds": 13.369,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.369,
+          "text": "在這驚恐的時刻，查理從心中感謝神，他經歷神賜給他豐滿的平安與盼望，是世人所無法給他，也無法從他心中奪去的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "5569daa1ce822c0a3b2f44ba0a39005d0c7e3e35e6b3f1d389dd3990e7053d2a",
+      "seconds": 13.006,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.006,
+          "text": "等到天亮時，海終於平靜下來。回到英國後，他立即與哥哥約翰一道去愛爾蘭傳福音，那裏卻有人要謀害他們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "5dc7fc1f5a287e353f4a5bc63c4f9a71afdfc30f1a6fcb32986361f7b7af5afe",
+      "seconds": 5.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "兩人逃到一間小屋子，屋子裡的婦人收留了他們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "be50284b5e9c8f73606808c2a04d75b6a591d9557428dc4be150093af81dc1af",
+      "seconds": 6.906,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.906,
+          "text": "後來那些人搜尋到這屋子，婦人又幫助他們逃到樹林裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c579ac4b8fb1cd75b59227f480cd6cfbf5b91c0511d5d02b11b0a586f9445991",
+      "seconds": 17.41,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.41,
+          "text": "那些人進入樹林裡搜查，好幾次從他們藏身的大樹旁走過，但神使那些人眼睛迷糊，找不著他們。他們經歷了看不見之神的保守，平安、穩妥的度過危難。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "aa2b6b998b25596dc4e8f6226cd53cbf249e157fc796ddf438a8132cf2a0e897",
+      "seconds": 13.624,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.624,
+          "text": "衛斯理查理有一次坐船返回英國，途中遇到暴風雨，風浪非常大，船裡浸滿了水，船主認為船已無法挽救，準備棄船。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "005de6d7250cf68746c81d88b80d2b21c41e44a9f2284a29428051dc858006b3",
+      "seconds": 13.369,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.369,
+          "text": "在這驚恐的時刻，查理從心中感謝神，他經歷神賜給他豐滿的平安與盼望，是世人所無法給他，也無法從他心中奪去的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "5569daa1ce822c0a3b2f44ba0a39005d0c7e3e35e6b3f1d389dd3990e7053d2a",
+      "seconds": 13.006,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.006,
+          "text": "等到天亮時，海終於平靜下來。回到英國後，他立即與哥哥約翰一道去愛爾蘭傳福音，那裏卻有人要謀害他們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "5dc7fc1f5a287e353f4a5bc63c4f9a71afdfc30f1a6fcb32986361f7b7af5afe",
+      "seconds": 5.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.911,
+          "text": "兩人逃到一間小屋子，屋子裡的婦人收留了他們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "be50284b5e9c8f73606808c2a04d75b6a591d9557428dc4be150093af81dc1af",
+      "seconds": 6.906,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.906,
+          "text": "後來那些人搜尋到這屋子，婦人又幫助他們逃到樹林裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c579ac4b8fb1cd75b59227f480cd6cfbf5b91c0511d5d02b11b0a586f9445991",
+      "seconds": 17.41,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.41,
+          "text": "那些人進入樹林裡搜查，好幾次從他們藏身的大樹旁走過，但神使那些人眼睛迷糊，找不著他們。他們經歷了看不見之神的保守，平安、穩妥的度過危難。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "2174083120287b11ad9385dd938f620ed9d553a51f3b1161de203f22c05c5b9d",
+      "seconds": 26.486,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.486,
+          "text": "衛斯理查理有一次坐船返回英國，途中遇到暴風雨，風浪非常大，船裡浸滿了水，船主認為船已無法挽救，準備棄船。在這驚恐的時刻，查理從心中感謝神，他經歷神賜給他豐滿的平安與盼望，是世人所無法給他，也無法從他心中奪去的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "2909a8460ea0c4965594afd768e2148063fd6ad3914618edc45fcddfa9ca24a9",
+      "seconds": 18.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.461,
+          "text": "等到天亮時，海終於平靜下來。回到英國後，他立即與哥哥約翰一道去愛爾蘭傳福音，那裏卻有人要謀害他們。兩人逃到一間小屋子，屋子裡的婦人收留了他們。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5c3a23d4c3ced6ecc4461b9f3a1aabb898f6ae5ee637a0295efea02adafd935b",
+      "seconds": 23.859,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.859,
+          "text": "後來那些人搜尋到這屋子，婦人又幫助他們逃到樹林裡。那些人進入樹林裡搜查，好幾次從他們藏身的大樹旁走過，但神使那些人眼睛迷糊，找不著他們。他們經歷了看不見之神的保守，平安、穩妥的度過危難。"
+        }
+      ]
+    }
+  ]
+}

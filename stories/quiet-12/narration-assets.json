@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9e6d258fa019cd1769ca66493127bf3b5234db517a6d4a0dd6adb6c5f6d58ed6",
+      "seconds": 5.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.67,
+          "text": "有個乘客因遲到而晚到火車站，錯過了火車。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "6b15744b91cae333e3e66f8d8d78ce1f3784d8ef5a669801cb7277d432496421",
+      "seconds": 10.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.926,
+          "text": "在那時候，除了安靜等候搭乘下一班列車之外，別無其他辦法，但是這位乘客的心卻無法定下來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "60bc95c5fc8d78ebe927c4f6b1b939806578a7666d60f7d5eff91ff1599f6d28",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "此時老站長對他說：『先生，在這裡有一間舒適的候車室，不知你願意進去坐坐嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "dedad034ed734eb34878e23f02c73cdbac9a38a45561d1d80580a9b6a36726ba",
+      "seconds": 10.627,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.627,
+          "text": "』這位乘客就跟著他進去候車室，屋外有玫瑰花，室內有一個圓桌，上面放著好多張福音單張。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "675dd20a75b7bf05d20ca6b6f7a1e032faedadda6c337fdd731aa975f392d653",
+      "seconds": 14.704,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.704,
+          "text": "後來火車即將進站，已有些乘客陸續來到，這位乘客仍在原處坐著，低頭看著一張福音單張，他被其中的內容所吸引，幾乎忘了時間。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "42561db61af06e6715a39614244cf615ab86e42772a1114fbe65b3b22f4db944",
+      "seconds": 16.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.799,
+          "text": "站長趕緊來催促他上火車。一個月後，這位乘客找到老站長，對他說：『我大可不必那樣焦躁。那天早晨我錯過了火車，卻得著了救主基督。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9e6d258fa019cd1769ca66493127bf3b5234db517a6d4a0dd6adb6c5f6d58ed6",
+      "seconds": 5.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.67,
+          "text": "有個乘客因遲到而晚到火車站，錯過了火車。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "6b15744b91cae333e3e66f8d8d78ce1f3784d8ef5a669801cb7277d432496421",
+      "seconds": 10.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.926,
+          "text": "在那時候，除了安靜等候搭乘下一班列車之外，別無其他辦法，但是這位乘客的心卻無法定下來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "60bc95c5fc8d78ebe927c4f6b1b939806578a7666d60f7d5eff91ff1599f6d28",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "此時老站長對他說：『先生，在這裡有一間舒適的候車室，不知你願意進去坐坐嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "dedad034ed734eb34878e23f02c73cdbac9a38a45561d1d80580a9b6a36726ba",
+      "seconds": 10.627,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.627,
+          "text": "』這位乘客就跟著他進去候車室，屋外有玫瑰花，室內有一個圓桌，上面放著好多張福音單張。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "675dd20a75b7bf05d20ca6b6f7a1e032faedadda6c337fdd731aa975f392d653",
+      "seconds": 14.704,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.704,
+          "text": "後來火車即將進站，已有些乘客陸續來到，這位乘客仍在原處坐著，低頭看著一張福音單張，他被其中的內容所吸引，幾乎忘了時間。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "42561db61af06e6715a39614244cf615ab86e42772a1114fbe65b3b22f4db944",
+      "seconds": 16.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.799,
+          "text": "站長趕緊來催促他上火車。一個月後，這位乘客找到老站長，對他說：『我大可不必那樣焦躁。那天早晨我錯過了火車，卻得著了救主基督。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9e6d258fa019cd1769ca66493127bf3b5234db517a6d4a0dd6adb6c5f6d58ed6",
+      "seconds": 5.67,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.67,
+          "text": "有個乘客因遲到而晚到火車站，錯過了火車。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "6b15744b91cae333e3e66f8d8d78ce1f3784d8ef5a669801cb7277d432496421",
+      "seconds": 10.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.926,
+          "text": "在那時候，除了安靜等候搭乘下一班列車之外，別無其他辦法，但是這位乘客的心卻無法定下來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "60bc95c5fc8d78ebe927c4f6b1b939806578a7666d60f7d5eff91ff1599f6d28",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "此時老站長對他說：『先生，在這裡有一間舒適的候車室，不知你願意進去坐坐嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "dedad034ed734eb34878e23f02c73cdbac9a38a45561d1d80580a9b6a36726ba",
+      "seconds": 10.627,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.627,
+          "text": "』這位乘客就跟著他進去候車室，屋外有玫瑰花，室內有一個圓桌，上面放著好多張福音單張。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "675dd20a75b7bf05d20ca6b6f7a1e032faedadda6c337fdd731aa975f392d653",
+      "seconds": 14.704,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.704,
+          "text": "後來火車即將進站，已有些乘客陸續來到，這位乘客仍在原處坐著，低頭看著一張福音單張，他被其中的內容所吸引，幾乎忘了時間。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "42561db61af06e6715a39614244cf615ab86e42772a1114fbe65b3b22f4db944",
+      "seconds": 16.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.799,
+          "text": "站長趕緊來催促他上火車。一個月後，這位乘客找到老站長，對他說：『我大可不必那樣焦躁。那天早晨我錯過了火車，卻得著了救主基督。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "718335396886bbf03b3e0ad74b9c7c48be57c94019d6e1315d2736527829cd9d",
+      "seconds": 16.089,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.089,
+          "text": "有個乘客因遲到而晚到火車站，錯過了火車。在那時候，除了安靜等候搭乘下一班列車之外，別無其他辦法，但是這位乘客的心卻無法定下來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0b317e24401d8647d94c0135b8af5cbb4be412a4f87104e5f492cf7988d86d17",
+      "seconds": 18.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.795,
+          "text": "此時老站長對他說：『先生，在這裡有一間舒適的候車室，不知你願意進去坐坐嗎？』這位乘客就跟著他進去候車室，屋外有玫瑰花，室內有一個圓桌，上面放著好多張福音單張。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1a23cf7b26a8e0c81d534e8694fa44ebcf3eb7dffdb5b88e3f4d0ac3b3aabbda",
+      "seconds": 31.046,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.046,
+          "text": "後來火車即將進站，已有些乘客陸續來到，這位乘客仍在原處坐著，低頭看著一張福音單張，他被其中的內容所吸引，幾乎忘了時間。站長趕緊來催促他上火車。一個月後，這位乘客找到老站長，對他說：『我大可不必那樣焦躁。那天早晨我錯過了火車，卻得著了救主基督。』"
+        }
+      ]
+    }
+  ]
+}

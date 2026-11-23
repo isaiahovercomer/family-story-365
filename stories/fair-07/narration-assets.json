@@ -1,0 +1,302 @@
+{
+  "slug": "fair-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "383c9b590e07879316c3c62f96e7c71015d90b0e84fcb048e33ae892cdcc0277",
+      "seconds": 6.664,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.664,
+          "text": "有一次，柯斯塔爵士在倫敦指揮一個規模龐大的樂團。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ef0f7b882c4019c0c0fe199559b38e42c70e769432b1c4eeba0abc37ba430aa0",
+      "seconds": 8.937,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.937,
+          "text": "在練習的時候，樂隊的小洋琴手因為覺得小洋琴的樂聲很微小，而疏忽了彈奏。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "2ab6c91948f85499c3ecedbbc84f93a5db541975087a65c390fceaaaf16241ab",
+      "seconds": 8.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.305,
+          "text": "柯斯塔爵士立刻揮手要大家停下演奏，大聲喊說：『停！停！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "71ca31421cc30047577e5dfa26239b7e79ead57eddbbd994f45ab22d4bfd4fc1",
+      "seconds": 3.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.752,
+          "text": "小洋琴聲音到哪裡去了？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7116112b2867fdd8b7064acb015ecec44686ec02c762c8d48c7db68e96324d48",
+      "seconds": 6.323,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.323,
+          "text": "』不錯，缺少一件小樂器，樂團的演出就不完全。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "d0bf982e91a6d948350791d2afa416cb03c96725801e6a1818b773864e11cf58",
+      "seconds": 16.387,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.387,
+          "text": "神從來沒有創造兩個完全一樣的人，缺了你，神計畫中的工作就不完全。我們要知道，就算是一個小小的肢體，也是身體上不可或缺的重要部分。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "383c9b590e07879316c3c62f96e7c71015d90b0e84fcb048e33ae892cdcc0277",
+      "seconds": 6.664,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.664,
+          "text": "有一次，柯斯塔爵士在倫敦指揮一個規模龐大的樂團。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ef0f7b882c4019c0c0fe199559b38e42c70e769432b1c4eeba0abc37ba430aa0",
+      "seconds": 8.937,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.937,
+          "text": "在練習的時候，樂隊的小洋琴手因為覺得小洋琴的樂聲很微小，而疏忽了彈奏。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "2ab6c91948f85499c3ecedbbc84f93a5db541975087a65c390fceaaaf16241ab",
+      "seconds": 8.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.305,
+          "text": "柯斯塔爵士立刻揮手要大家停下演奏，大聲喊說：『停！停！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "71ca31421cc30047577e5dfa26239b7e79ead57eddbbd994f45ab22d4bfd4fc1",
+      "seconds": 3.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.752,
+          "text": "小洋琴聲音到哪裡去了？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7116112b2867fdd8b7064acb015ecec44686ec02c762c8d48c7db68e96324d48",
+      "seconds": 6.323,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.323,
+          "text": "』不錯，缺少一件小樂器，樂團的演出就不完全。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "d0bf982e91a6d948350791d2afa416cb03c96725801e6a1818b773864e11cf58",
+      "seconds": 16.387,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.387,
+          "text": "神從來沒有創造兩個完全一樣的人，缺了你，神計畫中的工作就不完全。我們要知道，就算是一個小小的肢體，也是身體上不可或缺的重要部分。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "383c9b590e07879316c3c62f96e7c71015d90b0e84fcb048e33ae892cdcc0277",
+      "seconds": 6.664,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.664,
+          "text": "有一次，柯斯塔爵士在倫敦指揮一個規模龐大的樂團。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ef0f7b882c4019c0c0fe199559b38e42c70e769432b1c4eeba0abc37ba430aa0",
+      "seconds": 8.937,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.937,
+          "text": "在練習的時候，樂隊的小洋琴手因為覺得小洋琴的樂聲很微小，而疏忽了彈奏。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "2ab6c91948f85499c3ecedbbc84f93a5db541975087a65c390fceaaaf16241ab",
+      "seconds": 8.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.305,
+          "text": "柯斯塔爵士立刻揮手要大家停下演奏，大聲喊說：『停！停！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "71ca31421cc30047577e5dfa26239b7e79ead57eddbbd994f45ab22d4bfd4fc1",
+      "seconds": 3.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.752,
+          "text": "小洋琴聲音到哪裡去了？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7116112b2867fdd8b7064acb015ecec44686ec02c762c8d48c7db68e96324d48",
+      "seconds": 6.323,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.323,
+          "text": "』不錯，缺少一件小樂器，樂團的演出就不完全。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "d0bf982e91a6d948350791d2afa416cb03c96725801e6a1818b773864e11cf58",
+      "seconds": 16.387,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.387,
+          "text": "神從來沒有創造兩個完全一樣的人，缺了你，神計畫中的工作就不完全。我們要知道，就算是一個小小的肢體，也是身體上不可或缺的重要部分。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3976a22da5d7df61456dae3c7615643a52730441777b907be7021333ff221f3d",
+      "seconds": 15.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.094,
+          "text": "有一次，柯斯塔爵士在倫敦指揮一個規模龐大的樂團。在練習的時候，樂隊的小洋琴手因為覺得小洋琴的樂聲很微小，而疏忽了彈奏。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "ce6113a0a13e0f6130100e24a35eb51a982a2df09d22ad836b9e6cae95903fb6",
+      "seconds": 11.6,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.6,
+          "text": "柯斯塔爵士立刻揮手要大家停下演奏，大聲喊說：『停！停！小洋琴聲音到哪裡去了？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "211942f0f58f66480a4a571e94c22d10cb82de1435ab62653467f72d3cf4334b",
+      "seconds": 22.253,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.253,
+          "text": "』不錯，缺少一件小樂器，樂團的演出就不完全。神從來沒有創造兩個完全一樣的人，缺了你，神計畫中的工作就不完全。我們要知道，就算是一個小小的肢體，也是身體上不可或缺的重要部分。"
+        }
+      ]
+    }
+  ]
+}

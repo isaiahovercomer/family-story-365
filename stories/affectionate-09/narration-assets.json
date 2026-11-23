@@ -1,0 +1,302 @@
+{
+  "slug": "affectionate-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "6769532bea6d21032528cf07b76bb9bb96f8509153bd020b18eb75815a90feca",
+      "seconds": 10.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.499,
+          "text": "十九世紀，美國有一位著名的文學家見證說，我得救以前是個浪子，後來窮途末路只好回家。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "02a75639b73fc88a0ef558c8dd22e746978df0d8659b923894c93c6bd4ca6e6c",
+      "seconds": 4.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.86,
+          "text": "父親待我非常好，我卻懊悔回家了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7c32491a5b00c09fcb74be68c76eb02a851c6e139759edc767a29b3a298dc719",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "因為父親老邁，體弱多病，還每天勉強出去工作，換麵包回來給我們吃；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "7d1419f5450e31576d748dc5f44e6e46005827634f70fc646e4104a20c172cd4",
+      "seconds": 11.628,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.628,
+          "text": "後來我不忍心，堅持出去工作，他就陪我離開家門。直到他累了不能再向前走了，只得和我道別。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ffd15fe4f5e428650e8d4c46207d655f0876390d25f12258116c884dc5a2e0a8",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "走不了兩步，他回頭喊我，淚眼汪汪，從衣袋裏摸出五毛錢給我。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "d3b1ccbd7dcac8def06cfcf90d8102dbe7dc3076a95ec1ee1137c448b88eede9",
+      "seconds": 22.665,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.665,
+          "text": "因著父親把僅有的都給我，我一生頭一次知道他愛我！從那天起，我整個人改變了。有一天，我聽慕迪先生講道，原來聖經中那位浪子的父親和我父親的愛是一樣的。我就相信並接受耶穌作我的救主。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "6769532bea6d21032528cf07b76bb9bb96f8509153bd020b18eb75815a90feca",
+      "seconds": 10.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.499,
+          "text": "十九世紀，美國有一位著名的文學家見證說，我得救以前是個浪子，後來窮途末路只好回家。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "02a75639b73fc88a0ef558c8dd22e746978df0d8659b923894c93c6bd4ca6e6c",
+      "seconds": 4.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.86,
+          "text": "父親待我非常好，我卻懊悔回家了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7c32491a5b00c09fcb74be68c76eb02a851c6e139759edc767a29b3a298dc719",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "因為父親老邁，體弱多病，還每天勉強出去工作，換麵包回來給我們吃；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "7d1419f5450e31576d748dc5f44e6e46005827634f70fc646e4104a20c172cd4",
+      "seconds": 11.628,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.628,
+          "text": "後來我不忍心，堅持出去工作，他就陪我離開家門。直到他累了不能再向前走了，只得和我道別。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ffd15fe4f5e428650e8d4c46207d655f0876390d25f12258116c884dc5a2e0a8",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "走不了兩步，他回頭喊我，淚眼汪汪，從衣袋裏摸出五毛錢給我。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "d3b1ccbd7dcac8def06cfcf90d8102dbe7dc3076a95ec1ee1137c448b88eede9",
+      "seconds": 22.665,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.665,
+          "text": "因著父親把僅有的都給我，我一生頭一次知道他愛我！從那天起，我整個人改變了。有一天，我聽慕迪先生講道，原來聖經中那位浪子的父親和我父親的愛是一樣的。我就相信並接受耶穌作我的救主。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "6769532bea6d21032528cf07b76bb9bb96f8509153bd020b18eb75815a90feca",
+      "seconds": 10.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.499,
+          "text": "十九世紀，美國有一位著名的文學家見證說，我得救以前是個浪子，後來窮途末路只好回家。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "02a75639b73fc88a0ef558c8dd22e746978df0d8659b923894c93c6bd4ca6e6c",
+      "seconds": 4.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.86,
+          "text": "父親待我非常好，我卻懊悔回家了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7c32491a5b00c09fcb74be68c76eb02a851c6e139759edc767a29b3a298dc719",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "因為父親老邁，體弱多病，還每天勉強出去工作，換麵包回來給我們吃；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "7d1419f5450e31576d748dc5f44e6e46005827634f70fc646e4104a20c172cd4",
+      "seconds": 11.628,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.628,
+          "text": "後來我不忍心，堅持出去工作，他就陪我離開家門。直到他累了不能再向前走了，只得和我道別。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ffd15fe4f5e428650e8d4c46207d655f0876390d25f12258116c884dc5a2e0a8",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "走不了兩步，他回頭喊我，淚眼汪汪，從衣袋裏摸出五毛錢給我。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "d3b1ccbd7dcac8def06cfcf90d8102dbe7dc3076a95ec1ee1137c448b88eede9",
+      "seconds": 22.665,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.665,
+          "text": "因著父親把僅有的都給我，我一生頭一次知道他愛我！從那天起，我整個人改變了。有一天，我聽慕迪先生講道，原來聖經中那位浪子的父親和我父親的愛是一樣的。我就相信並接受耶穌作我的救主。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "a0e9bc403ec797806aadf41502e098b42b6c3a092be0e8b790b7caf9b16be7ba",
+      "seconds": 14.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.853,
+          "text": "十九世紀，美國有一位著名的文學家見證說，我得救以前是個浪子，後來窮途末路只好回家。父親待我非常好，我卻懊悔回家了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "1806bdecab699707dc024b076ac902d3b583903537e1488db7cd6d8932da0b0a",
+      "seconds": 19.256,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.256,
+          "text": "因為父親老邁，體弱多病，還每天勉強出去工作，換麵包回來給我們吃；後來我不忍心，堅持出去工作，他就陪我離開家門。直到他累了不能再向前走了，只得和我道別。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "6473c41e4a99bd02a9e3db35f82aa358c607da49f9e65f279696d3918058b10a",
+      "seconds": 30.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.293,
+          "text": "走不了兩步，他回頭喊我，淚眼汪汪，從衣袋裏摸出五毛錢給我。因著父親把僅有的都給我，我一生頭一次知道他愛我！從那天起，我整個人改變了。有一天，我聽慕迪先生講道，原來聖經中那位浪子的父親和我父親的愛是一樣的。我就相信並接受耶穌作我的救主。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "warm-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "85efd6dcb6a2e0fbb6720c9cab5e2f648807eac3643ccbdfd14717982cf60807",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "傑弗遜是個貧窮的黑人，以作曬衣夾維生，作好出去後就沿街叫賣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "5d976e1a8de80ae98c1c4e6f0bb245b6550e5335ff9a7e075648e89755f202a4",
+      "seconds": 10.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.102,
+          "text": "有一天，有一對母女向他買了幾個曬衣夾，然後說：『傑弗遜，你可以給我們唱一首歌聽嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "bf992a58b9db502f9976e7d120d02201552092b723cad49da17babd89423932e",
+      "seconds": 10.222,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.222,
+          "text": "』傑弗遜立即唱起來：『耶穌受苦替我』。唱完後，母女兩人淚流滿面，哭了起來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "e6ab667c7b8210b39d948319038ca6e563b1b3e01335da43979dad81cc3acfed",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "傑弗遜以為闖了禍，嚇得趕快逃跑，再也不敢來了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "cd6a31511acefc800307547a539905f90c8a74bbc3792183ca8b92dafcbcddb8",
+      "seconds": 15.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.002,
+          "text": "過了大約二十年後，傑弗遜已經成為一個傳道人，有一天，一位婦人過來和他拉手，說，『你記不記得二十年前，你曾經在街上唱詩歌呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "d1229b7c93fd09d60e326924a54ccae28fc8e8b9de1585b1bf46f5ef586d852d",
+      "seconds": 17.395,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.395,
+          "text": "』傑弗遜說，『我記得。』婦人說，『我和女兒就是因為你唱的那首詩歌得了救恩。我現在也是作了傳道人。』主能藉各種方法來救人；只要你肯讓主使用，祂就能用你。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "85efd6dcb6a2e0fbb6720c9cab5e2f648807eac3643ccbdfd14717982cf60807",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "傑弗遜是個貧窮的黑人，以作曬衣夾維生，作好出去後就沿街叫賣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "5d976e1a8de80ae98c1c4e6f0bb245b6550e5335ff9a7e075648e89755f202a4",
+      "seconds": 10.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.102,
+          "text": "有一天，有一對母女向他買了幾個曬衣夾，然後說：『傑弗遜，你可以給我們唱一首歌聽嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "bf992a58b9db502f9976e7d120d02201552092b723cad49da17babd89423932e",
+      "seconds": 10.222,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.222,
+          "text": "』傑弗遜立即唱起來：『耶穌受苦替我』。唱完後，母女兩人淚流滿面，哭了起來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "e6ab667c7b8210b39d948319038ca6e563b1b3e01335da43979dad81cc3acfed",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "傑弗遜以為闖了禍，嚇得趕快逃跑，再也不敢來了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "cd6a31511acefc800307547a539905f90c8a74bbc3792183ca8b92dafcbcddb8",
+      "seconds": 15.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.002,
+          "text": "過了大約二十年後，傑弗遜已經成為一個傳道人，有一天，一位婦人過來和他拉手，說，『你記不記得二十年前，你曾經在街上唱詩歌呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "d1229b7c93fd09d60e326924a54ccae28fc8e8b9de1585b1bf46f5ef586d852d",
+      "seconds": 17.395,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.395,
+          "text": "』傑弗遜說，『我記得。』婦人說，『我和女兒就是因為你唱的那首詩歌得了救恩。我現在也是作了傳道人。』主能藉各種方法來救人；只要你肯讓主使用，祂就能用你。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "85efd6dcb6a2e0fbb6720c9cab5e2f648807eac3643ccbdfd14717982cf60807",
+      "seconds": 8.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.127,
+          "text": "傑弗遜是個貧窮的黑人，以作曬衣夾維生，作好出去後就沿街叫賣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "5d976e1a8de80ae98c1c4e6f0bb245b6550e5335ff9a7e075648e89755f202a4",
+      "seconds": 10.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.102,
+          "text": "有一天，有一對母女向他買了幾個曬衣夾，然後說：『傑弗遜，你可以給我們唱一首歌聽嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "bf992a58b9db502f9976e7d120d02201552092b723cad49da17babd89423932e",
+      "seconds": 10.222,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.222,
+          "text": "』傑弗遜立即唱起來：『耶穌受苦替我』。唱完後，母女兩人淚流滿面，哭了起來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "e6ab667c7b8210b39d948319038ca6e563b1b3e01335da43979dad81cc3acfed",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "傑弗遜以為闖了禍，嚇得趕快逃跑，再也不敢來了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "cd6a31511acefc800307547a539905f90c8a74bbc3792183ca8b92dafcbcddb8",
+      "seconds": 15.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.002,
+          "text": "過了大約二十年後，傑弗遜已經成為一個傳道人，有一天，一位婦人過來和他拉手，說，『你記不記得二十年前，你曾經在街上唱詩歌呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "d1229b7c93fd09d60e326924a54ccae28fc8e8b9de1585b1bf46f5ef586d852d",
+      "seconds": 17.395,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.395,
+          "text": "』傑弗遜說，『我記得。』婦人說，『我和女兒就是因為你唱的那首詩歌得了救恩。我現在也是作了傳道人。』主能藉各種方法來救人；只要你肯讓主使用，祂就能用你。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "949a486a2c63f78f04926e436dfb035824ab884fdf97446da3c11051e296f6d5",
+      "seconds": 17.722,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.722,
+          "text": "傑弗遜是個貧窮的黑人，以作曬衣夾維生，作好出去後就沿街叫賣。有一天，有一對母女向他買了幾個曬衣夾，然後說：『傑弗遜，你可以給我們唱一首歌聽嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "14ad05fbc04b2bffdcc2081733cb9bffa8582d751ef3bf66dbd1654add3a999d",
+      "seconds": 16.231,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.231,
+          "text": "』傑弗遜立即唱起來：『耶穌受苦替我』。唱完後，母女兩人淚流滿面，哭了起來。傑弗遜以為闖了禍，嚇得趕快逃跑，再也不敢來了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "fa27f38630c7d2bac671bb04e2f499e82b3e863f5ad39b4be6e2ff9eae00eddc",
+      "seconds": 30.975,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.975,
+          "text": "過了大約二十年後，傑弗遜已經成為一個傳道人，有一天，一位婦人過來和他拉手，說，『你記不記得二十年前，你曾經在街上唱詩歌呢？』傑弗遜說，『我記得。』婦人說，『我和女兒就是因為你唱的那首詩歌得了救恩。我現在也是作了傳道人。』主能藉各種方法來救人；只要你肯讓主使用，祂就能用你。"
+        }
+      ]
+    }
+  ]
+}

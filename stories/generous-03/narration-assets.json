@@ -1,0 +1,302 @@
+{
+  "slug": "generous-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "7ca3b5569891e1e2b23dfba9e222fa43814c978cd9d06953bb3a7e4365a3f5eb",
+      "seconds": 8.901,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.901,
+          "text": "法王路易十二在還沒有登基之前，有好些仇敵。當他坐上王位之後，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3cae34b28648c3ae4396dd8669f1a518e64e775413b3b4fb8c7f23caaf500fe6",
+      "seconds": 9.249,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.249,
+          "text": "他將從前迫害他的人列出了一張名單，並且在每一個名字上作了一個黑十字架的記號。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a9321b1d39fc5dce068333dde206eeba339f97d883ceb3047cbdfe9590dbb581",
+      "seconds": 14.952,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.952,
+          "text": "國王的仇敵們聽見了這件事，每個都十分害怕，以為王一定要刑罰他們，於是紛紛計畫要逃亡到國外去。當國王聽到他們害怕的情形，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "20623f6cf9869e5abec1dfff687e1b1af77ce414777c001086a6cb9d9ec37456",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "他立即宣佈並保證要赦免他們。他解釋說，『我在每一個名字上加一個黑十字架的記號，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "38a15d7a55c8ad6e4d5899085bfbdfc89a13303c9947159da19c0baba2f0601f",
+      "seconds": 10.698,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.698,
+          "text": "是要提醒自己，要回想耶穌基督的十字架，叫我能傚法耶穌基督的榜樣，為仇敵禱告：「父阿，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "0a8ab842d9ee3e330ab7da673a0f6653e6412c4638c539c235c2c48dcb7465c7",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "赦免他們，因為他們所作的，他們不曉得。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "7ca3b5569891e1e2b23dfba9e222fa43814c978cd9d06953bb3a7e4365a3f5eb",
+      "seconds": 8.901,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.901,
+          "text": "法王路易十二在還沒有登基之前，有好些仇敵。當他坐上王位之後，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3cae34b28648c3ae4396dd8669f1a518e64e775413b3b4fb8c7f23caaf500fe6",
+      "seconds": 9.249,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.249,
+          "text": "他將從前迫害他的人列出了一張名單，並且在每一個名字上作了一個黑十字架的記號。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a9321b1d39fc5dce068333dde206eeba339f97d883ceb3047cbdfe9590dbb581",
+      "seconds": 14.952,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.952,
+          "text": "國王的仇敵們聽見了這件事，每個都十分害怕，以為王一定要刑罰他們，於是紛紛計畫要逃亡到國外去。當國王聽到他們害怕的情形，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "20623f6cf9869e5abec1dfff687e1b1af77ce414777c001086a6cb9d9ec37456",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "他立即宣佈並保證要赦免他們。他解釋說，『我在每一個名字上加一個黑十字架的記號，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "38a15d7a55c8ad6e4d5899085bfbdfc89a13303c9947159da19c0baba2f0601f",
+      "seconds": 10.698,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.698,
+          "text": "是要提醒自己，要回想耶穌基督的十字架，叫我能傚法耶穌基督的榜樣，為仇敵禱告：「父阿，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "0a8ab842d9ee3e330ab7da673a0f6653e6412c4638c539c235c2c48dcb7465c7",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "赦免他們，因為他們所作的，他們不曉得。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "7ca3b5569891e1e2b23dfba9e222fa43814c978cd9d06953bb3a7e4365a3f5eb",
+      "seconds": 8.901,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.901,
+          "text": "法王路易十二在還沒有登基之前，有好些仇敵。當他坐上王位之後，"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3cae34b28648c3ae4396dd8669f1a518e64e775413b3b4fb8c7f23caaf500fe6",
+      "seconds": 9.249,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.249,
+          "text": "他將從前迫害他的人列出了一張名單，並且在每一個名字上作了一個黑十字架的記號。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a9321b1d39fc5dce068333dde206eeba339f97d883ceb3047cbdfe9590dbb581",
+      "seconds": 14.952,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.952,
+          "text": "國王的仇敵們聽見了這件事，每個都十分害怕，以為王一定要刑罰他們，於是紛紛計畫要逃亡到國外去。當國王聽到他們害怕的情形，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "20623f6cf9869e5abec1dfff687e1b1af77ce414777c001086a6cb9d9ec37456",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "他立即宣佈並保證要赦免他們。他解釋說，『我在每一個名字上加一個黑十字架的記號，"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "38a15d7a55c8ad6e4d5899085bfbdfc89a13303c9947159da19c0baba2f0601f",
+      "seconds": 10.698,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.698,
+          "text": "是要提醒自己，要回想耶穌基督的十字架，叫我能傚法耶穌基督的榜樣，為仇敵禱告：「父阿，"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "0a8ab842d9ee3e330ab7da673a0f6653e6412c4638c539c235c2c48dcb7465c7",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "赦免他們，因為他們所作的，他們不曉得。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "48d8787354fe34e8e10ef306d11c02628f2a525259ada7d45984bbc971b5ffcc",
+      "seconds": 16.77,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.77,
+          "text": "法王路易十二在還沒有登基之前，有好些仇敵。當他坐上王位之後，他將從前迫害他的人列出了一張名單，並且在每一個名字上作了一個黑十字架的記號。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "d282247b94fa6d0e4e38a057039ade18f37e3ba54fc67c829debc52a64f29045",
+      "seconds": 23.702,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.702,
+          "text": "國王的仇敵們聽見了這件事，每個都十分害怕，以為王一定要刑罰他們，於是紛紛計畫要逃亡到國外去。當國王聽到他們害怕的情形，他立即宣佈並保證要赦免他們。他解釋說，『我在每一個名字上加一個黑十字架的記號，"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c0e6256c1565524d4e19eddd7061e989e38756bd223ebb38aaa375577fcd2a3b",
+      "seconds": 15.116,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.116,
+          "text": "是要提醒自己，要回想耶穌基督的十字架，叫我能傚法耶穌基督的榜樣，為仇敵禱告：「父阿，赦免他們，因為他們所作的，他們不曉得。"
+        }
+      ]
+    }
+  ]
+}

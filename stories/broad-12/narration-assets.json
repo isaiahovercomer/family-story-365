@@ -1,0 +1,302 @@
+{
+  "slug": "broad-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "329e9fd2b53e53a64aca155d03461d5a0abeced6e11e33cda6ead584da063d3e",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "亞伯拉罕蒙神呼召，帶著姪兒羅得離開迦勒底的吾珥，往迦南地去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "9d0287e740a300a5a8fd2c5d9091474cd82d256be628ae667279c0082071df3f",
+      "seconds": 9.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.193,
+          "text": "他與羅得的財物越變越多，那地容不下他們，亞伯拉罕的牧人就和羅得的牧人相爭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3abfc89c78549f628193e30123b1f5731bc47b235daa1e0672cae249f34e3153",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "亞伯拉罕不為自己爭奪或揀選，只信靠神的看顧，因此他讓羅得選擇土地。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "95cfe50ea71d4ba4cf5897b56a0e4fcb6725d63664d4c15d9a197d761a885bef",
+      "seconds": 6.849,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.849,
+          "text": "結果羅得選擇了肥美的約但河全平原，就離開亞伯拉罕。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ada670e17db5102e68a953624dfc69a53b88b66922d159eda93eb923240db572",
+      "seconds": 9.576,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.576,
+          "text": "之後，神向亞伯拉罕顯現，對他說：『從你所在的地方，舉目向東西南北觀看；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "b6046be61fd9614cc1ea909ef123eb58afc6560b26316bb38f9cdf48c6205901",
+      "seconds": 24.057,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.057,
+          "text": "凡你所看見的一切地，我都要賜給你和你的後裔，直到永遠。我也要使你的後裔如同地上的塵沙那樣多。』從亞伯拉罕的經歷中我們認識，無論在何種景況中，我們都不需要為自己爭奪什麼，神會進來把一切可揀選的賜給我們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "329e9fd2b53e53a64aca155d03461d5a0abeced6e11e33cda6ead584da063d3e",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "亞伯拉罕蒙神呼召，帶著姪兒羅得離開迦勒底的吾珥，往迦南地去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "9d0287e740a300a5a8fd2c5d9091474cd82d256be628ae667279c0082071df3f",
+      "seconds": 9.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.193,
+          "text": "他與羅得的財物越變越多，那地容不下他們，亞伯拉罕的牧人就和羅得的牧人相爭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3abfc89c78549f628193e30123b1f5731bc47b235daa1e0672cae249f34e3153",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "亞伯拉罕不為自己爭奪或揀選，只信靠神的看顧，因此他讓羅得選擇土地。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "95cfe50ea71d4ba4cf5897b56a0e4fcb6725d63664d4c15d9a197d761a885bef",
+      "seconds": 6.849,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.849,
+          "text": "結果羅得選擇了肥美的約但河全平原，就離開亞伯拉罕。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ada670e17db5102e68a953624dfc69a53b88b66922d159eda93eb923240db572",
+      "seconds": 9.576,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.576,
+          "text": "之後，神向亞伯拉罕顯現，對他說：『從你所在的地方，舉目向東西南北觀看；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "b6046be61fd9614cc1ea909ef123eb58afc6560b26316bb38f9cdf48c6205901",
+      "seconds": 24.057,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.057,
+          "text": "凡你所看見的一切地，我都要賜給你和你的後裔，直到永遠。我也要使你的後裔如同地上的塵沙那樣多。』從亞伯拉罕的經歷中我們認識，無論在何種景況中，我們都不需要為自己爭奪什麼，神會進來把一切可揀選的賜給我們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "329e9fd2b53e53a64aca155d03461d5a0abeced6e11e33cda6ead584da063d3e",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "亞伯拉罕蒙神呼召，帶著姪兒羅得離開迦勒底的吾珥，往迦南地去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "9d0287e740a300a5a8fd2c5d9091474cd82d256be628ae667279c0082071df3f",
+      "seconds": 9.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.193,
+          "text": "他與羅得的財物越變越多，那地容不下他們，亞伯拉罕的牧人就和羅得的牧人相爭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3abfc89c78549f628193e30123b1f5731bc47b235daa1e0672cae249f34e3153",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "亞伯拉罕不為自己爭奪或揀選，只信靠神的看顧，因此他讓羅得選擇土地。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "95cfe50ea71d4ba4cf5897b56a0e4fcb6725d63664d4c15d9a197d761a885bef",
+      "seconds": 6.849,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.849,
+          "text": "結果羅得選擇了肥美的約但河全平原，就離開亞伯拉罕。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ada670e17db5102e68a953624dfc69a53b88b66922d159eda93eb923240db572",
+      "seconds": 9.576,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.576,
+          "text": "之後，神向亞伯拉罕顯現，對他說：『從你所在的地方，舉目向東西南北觀看；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "b6046be61fd9614cc1ea909ef123eb58afc6560b26316bb38f9cdf48c6205901",
+      "seconds": 24.057,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.057,
+          "text": "凡你所看見的一切地，我都要賜給你和你的後裔，直到永遠。我也要使你的後裔如同地上的塵沙那樣多。』從亞伯拉罕的經歷中我們認識，無論在何種景況中，我們都不需要為自己爭奪什麼，神會進來把一切可揀選的賜給我們。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "fe5d14186b8341502fd4516da6aa0d34b4ddf33e80e1d90a24480a14369639ab",
+      "seconds": 16.543,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.543,
+          "text": "亞伯拉罕蒙神呼召，帶著姪兒羅得離開迦勒底的吾珥，往迦南地去。他與羅得的財物越變越多，那地容不下他們，亞伯拉罕的牧人就和羅得的牧人相爭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "933594992366f8ba0cbc6280bacfaf92180a916c0d42739397fbab30d897b581",
+      "seconds": 15.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.094,
+          "text": "亞伯拉罕不為自己爭奪或揀選，只信靠神的看顧，因此他讓羅得選擇土地。結果羅得選擇了肥美的約但河全平原，就離開亞伯拉罕。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "621759d529b8b5aa2eb6230307ea9bded89aef9cc7188ed37d2c7aed238659a0",
+      "seconds": 31.501,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.501,
+          "text": "之後，神向亞伯拉罕顯現，對他說：『從你所在的地方，舉目向東西南北觀看；凡你所看見的一切地，我都要賜給你和你的後裔，直到永遠。我也要使你的後裔如同地上的塵沙那樣多。』從亞伯拉罕的經歷中我們認識，無論在何種景況中，我們都不需要為自己爭奪什麼，神會進來把一切可揀選的賜給我們。"
+        }
+      ]
+    }
+  ]
+}

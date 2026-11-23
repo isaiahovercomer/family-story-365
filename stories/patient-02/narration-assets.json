@@ -1,0 +1,302 @@
+{
+  "slug": "patient-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "2faf554501b3c6d4b8db39bc81ba548892c6078fbb0eb483e0c120835799078a",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "有一次，一個人在倫敦街上，遇見一個傳道人，就對他說，『我在巴黎的時候，聽見您所講的福音，我現今還記得。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c4750836e0f09b3a5e0368169dd6ebcde90a32f6843fa23ebc99bdbebf0f9faf",
+      "seconds": 4.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.718,
+          "text": "那時，我聽了，就悔改相信神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a21e7e929a2bbd9a98584bcf43993d998a1fd50c343ed73416449602fed33acd",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "』傳道人問他，從前傳講過什麼信息，使他得救了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "5727ecf520ee40657ffb628486f01ed48b28b673a43176a4a8d83419553520a8",
+      "seconds": 5.386,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.386,
+          "text": "那個人答說，『你說，「門閂在我們這邊。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "895506231586dec3977f47bf3f6562b4edd35f733ce9ecad7605d9c74e44b7a4",
+      "seconds": 7.247,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.247,
+          "text": "」我原本以為神是殘忍的神，所以我應當作好事，叫祂喜歡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "7c25d0cbc96faab07bf3d63afe4850ca1c74db216a1cdfb053d52cd30b59d9d2",
+      "seconds": 15.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.563,
+          "text": "等我聽了你所說的話，我才有了新的領悟，原來主耶穌正耐心等候我接受祂。如果我沒有打開心門，讓主耶穌進到我的心裡，那就是我的錯了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "2faf554501b3c6d4b8db39bc81ba548892c6078fbb0eb483e0c120835799078a",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "有一次，一個人在倫敦街上，遇見一個傳道人，就對他說，『我在巴黎的時候，聽見您所講的福音，我現今還記得。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c4750836e0f09b3a5e0368169dd6ebcde90a32f6843fa23ebc99bdbebf0f9faf",
+      "seconds": 4.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.718,
+          "text": "那時，我聽了，就悔改相信神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a21e7e929a2bbd9a98584bcf43993d998a1fd50c343ed73416449602fed33acd",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "』傳道人問他，從前傳講過什麼信息，使他得救了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "5727ecf520ee40657ffb628486f01ed48b28b673a43176a4a8d83419553520a8",
+      "seconds": 5.386,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.386,
+          "text": "那個人答說，『你說，「門閂在我們這邊。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "895506231586dec3977f47bf3f6562b4edd35f733ce9ecad7605d9c74e44b7a4",
+      "seconds": 7.247,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.247,
+          "text": "」我原本以為神是殘忍的神，所以我應當作好事，叫祂喜歡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "7c25d0cbc96faab07bf3d63afe4850ca1c74db216a1cdfb053d52cd30b59d9d2",
+      "seconds": 15.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.563,
+          "text": "等我聽了你所說的話，我才有了新的領悟，原來主耶穌正耐心等候我接受祂。如果我沒有打開心門，讓主耶穌進到我的心裡，那就是我的錯了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "2faf554501b3c6d4b8db39bc81ba548892c6078fbb0eb483e0c120835799078a",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "有一次，一個人在倫敦街上，遇見一個傳道人，就對他說，『我在巴黎的時候，聽見您所講的福音，我現今還記得。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c4750836e0f09b3a5e0368169dd6ebcde90a32f6843fa23ebc99bdbebf0f9faf",
+      "seconds": 4.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.718,
+          "text": "那時，我聽了，就悔改相信神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a21e7e929a2bbd9a98584bcf43993d998a1fd50c343ed73416449602fed33acd",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "』傳道人問他，從前傳講過什麼信息，使他得救了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "5727ecf520ee40657ffb628486f01ed48b28b673a43176a4a8d83419553520a8",
+      "seconds": 5.386,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.386,
+          "text": "那個人答說，『你說，「門閂在我們這邊。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "895506231586dec3977f47bf3f6562b4edd35f733ce9ecad7605d9c74e44b7a4",
+      "seconds": 7.247,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.247,
+          "text": "」我原本以為神是殘忍的神，所以我應當作好事，叫祂喜歡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "7c25d0cbc96faab07bf3d63afe4850ca1c74db216a1cdfb053d52cd30b59d9d2",
+      "seconds": 15.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.563,
+          "text": "等我聽了你所說的話，我才有了新的領悟，原來主耶穌正耐心等候我接受祂。如果我沒有打開心門，讓主耶穌進到我的心裡，那就是我的錯了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "643c786d61b6e538b824a42c1764202011c6bbe8349f99037c0a96d39d56368e",
+      "seconds": 16.884,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.884,
+          "text": "有一次，一個人在倫敦街上，遇見一個傳道人，就對他說，『我在巴黎的時候，聽見您所講的福音，我現今還記得。那時，我聽了，就悔改相信神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f94c07311cbf67fce2282d73bf7d20d8e86e0705c043876fe099ded8e0c2560f",
+      "seconds": 11.344,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.344,
+          "text": "』傳道人問他，從前傳講過什麼信息，使他得救了。那個人答說，『你說，「門閂在我們這邊。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "fb7e3f5e392a8ab7273e60b9e7d3af2c88732cc205d19984a99c2d453cfd7daf",
+      "seconds": 22.353,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.353,
+          "text": "」我原本以為神是殘忍的神，所以我應當作好事，叫祂喜歡。等我聽了你所說的話，我才有了新的領悟，原來主耶穌正耐心等候我接受祂。如果我沒有打開心門，讓主耶穌進到我的心裡，那就是我的錯了。』"
+        }
+      ]
+    }
+  ]
+}

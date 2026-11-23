@@ -1,0 +1,302 @@
+{
+  "slug": "enduring-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "3d79ba33a424b05d09a0ba6635cdd4ef9a6818559fc76fa8515343bc5c9609f9",
+      "seconds": 10.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.102,
+          "text": "清朝末期的時候，中國發生了可怕的庚子拳亂，那時，許多西教士和信徒都被殺害了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "f075727d34629c34acd4c84ee152daf45162666d4ccb51e99f853e6276be2596",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "據說最厲害地逼迫方法，就是擺路祭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "594218ed318f0e59c6f4d479750ae322499f0ae676fea62b637f156e0fe85e65",
+      "seconds": 7.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.957,
+          "text": "他們在十字街口，擺設祭拜鬼神偶像的桌子，凡經過的人都得跪拜；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "73ef6a460a62c22ad0da564fa1c3501182d2986ebba3f83ca39d2e7407402bf8",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "不跪拜的人，當場就被拖到路邊殺死。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2e29de337e6ee27ae805baa0841b57de44c74da24deeefa1ac3f517b8a090255",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "當時華北幾省的基督徒都受害，其中又以山西省逼迫得最厲害。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "d752189c8c8d362c6e8e4fb5cd3d539fdab96ab32087107a4bcacc1f324c197f",
+      "seconds": 15.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.329,
+          "text": "當時許多假信徒，或是軟弱的信徒，都在偶像面前倒了下去；然而，許多真信徒至死忠信，不跪拜偶像，為主站住，作了美好的見證。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "3d79ba33a424b05d09a0ba6635cdd4ef9a6818559fc76fa8515343bc5c9609f9",
+      "seconds": 10.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.102,
+          "text": "清朝末期的時候，中國發生了可怕的庚子拳亂，那時，許多西教士和信徒都被殺害了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "f075727d34629c34acd4c84ee152daf45162666d4ccb51e99f853e6276be2596",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "據說最厲害地逼迫方法，就是擺路祭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "594218ed318f0e59c6f4d479750ae322499f0ae676fea62b637f156e0fe85e65",
+      "seconds": 7.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.957,
+          "text": "他們在十字街口，擺設祭拜鬼神偶像的桌子，凡經過的人都得跪拜；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "73ef6a460a62c22ad0da564fa1c3501182d2986ebba3f83ca39d2e7407402bf8",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "不跪拜的人，當場就被拖到路邊殺死。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2e29de337e6ee27ae805baa0841b57de44c74da24deeefa1ac3f517b8a090255",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "當時華北幾省的基督徒都受害，其中又以山西省逼迫得最厲害。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "d752189c8c8d362c6e8e4fb5cd3d539fdab96ab32087107a4bcacc1f324c197f",
+      "seconds": 15.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.329,
+          "text": "當時許多假信徒，或是軟弱的信徒，都在偶像面前倒了下去；然而，許多真信徒至死忠信，不跪拜偶像，為主站住，作了美好的見證。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "3d79ba33a424b05d09a0ba6635cdd4ef9a6818559fc76fa8515343bc5c9609f9",
+      "seconds": 10.102,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.102,
+          "text": "清朝末期的時候，中國發生了可怕的庚子拳亂，那時，許多西教士和信徒都被殺害了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "f075727d34629c34acd4c84ee152daf45162666d4ccb51e99f853e6276be2596",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "據說最厲害地逼迫方法，就是擺路祭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "594218ed318f0e59c6f4d479750ae322499f0ae676fea62b637f156e0fe85e65",
+      "seconds": 7.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.957,
+          "text": "他們在十字街口，擺設祭拜鬼神偶像的桌子，凡經過的人都得跪拜；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "73ef6a460a62c22ad0da564fa1c3501182d2986ebba3f83ca39d2e7407402bf8",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "不跪拜的人，當場就被拖到路邊殺死。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2e29de337e6ee27ae805baa0841b57de44c74da24deeefa1ac3f517b8a090255",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "當時華北幾省的基督徒都受害，其中又以山西省逼迫得最厲害。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "d752189c8c8d362c6e8e4fb5cd3d539fdab96ab32087107a4bcacc1f324c197f",
+      "seconds": 15.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.329,
+          "text": "當時許多假信徒，或是軟弱的信徒，都在偶像面前倒了下去；然而，許多真信徒至死忠信，不跪拜偶像，為主站住，作了美好的見證。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ab5db65bda8fcd640c13bf773522c6b78c5661a5971b3b2108e0b572a44e5aae",
+      "seconds": 14.739,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.739,
+          "text": "清朝末期的時候，中國發生了可怕的庚子拳亂，那時，許多西教士和信徒都被殺害了。據說最厲害地逼迫方法，就是擺路祭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "20fd6641b32d941cea9e4e6353bbd8301beb47a224e1e9076512f6e859293fc3",
+      "seconds": 11.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.792,
+          "text": "他們在十字街口，擺設祭拜鬼神偶像的桌子，凡經過的人都得跪拜；不跪拜的人，當場就被拖到路邊殺死。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b247cdcc1aa7fee719fc303b59580af666ebf8ca9dc3897370aeda03948ada7d",
+      "seconds": 22.566,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.566,
+          "text": "當時華北幾省的基督徒都受害，其中又以山西省逼迫得最厲害。當時許多假信徒，或是軟弱的信徒，都在偶像面前倒了下去；然而，許多真信徒至死忠信，不跪拜偶像，為主站住，作了美好的見證。"
+        }
+      ]
+    }
+  ]
+}

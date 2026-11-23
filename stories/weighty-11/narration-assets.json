@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "be23455d8296f563c4b6a10281484d45eb70a7118517e38cc33da04e4adfc050",
+      "seconds": 11.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.444,
+          "text": "有一次，一個學生蒙恩得救了。一天晚上，神光照他，將他已往的罪，一件件擺在他面前。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "50a6708f75dfeda4115bcc9b1eb5a9e80690b8006c280bb6ba179a501bb63b2a",
+      "seconds": 8.163,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.163,
+          "text": "他就隨著神的引導，一一的認罪。那時他的父母都已經睡著了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "e46cc9b6f654fd82337b696f16c22f0a34cb72b7f14d136f91a2dc63a51b5fd8",
+      "seconds": 10.052,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.052,
+          "text": "他想起對父母的許多虧欠，不禁掉下眼淚。母親醒了過來，驚奇的問：『孩子！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c0a4a56882a7c7785e78d3fa6b86189dc580b70c74e7abab2a660a5f20aab218",
+      "seconds": 2.801,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.801,
+          "text": "你為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "4716a183966e2ccde3eb9603d3dfff4c786792fe87152be3aa9c443eecf03633",
+      "seconds": 12.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.659,
+          "text": "』他回答說，『媽媽，我對不起您，我從前常常偷您的錢，出去買糖吃，背著您作壞事，又常惹您和爸爸生氣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ac11d31eac60006bb6e120ab2589dedcd53a7dc840a8b0e5c537a0e579bc36a7",
+      "seconds": 21.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.003,
+          "text": "』母親饒恕了他，於是他擦著眼淚，回到自己的房間，又繼續寫了幾封信，對付他已往的不義和虧欠。因著他認真的對付罪，從那天起，以前纏累他的罪全都脫落了，他在屬靈上也有很大的長進。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "be23455d8296f563c4b6a10281484d45eb70a7118517e38cc33da04e4adfc050",
+      "seconds": 11.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.444,
+          "text": "有一次，一個學生蒙恩得救了。一天晚上，神光照他，將他已往的罪，一件件擺在他面前。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "50a6708f75dfeda4115bcc9b1eb5a9e80690b8006c280bb6ba179a501bb63b2a",
+      "seconds": 8.163,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.163,
+          "text": "他就隨著神的引導，一一的認罪。那時他的父母都已經睡著了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "e46cc9b6f654fd82337b696f16c22f0a34cb72b7f14d136f91a2dc63a51b5fd8",
+      "seconds": 10.052,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.052,
+          "text": "他想起對父母的許多虧欠，不禁掉下眼淚。母親醒了過來，驚奇的問：『孩子！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c0a4a56882a7c7785e78d3fa6b86189dc580b70c74e7abab2a660a5f20aab218",
+      "seconds": 2.801,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.801,
+          "text": "你為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "4716a183966e2ccde3eb9603d3dfff4c786792fe87152be3aa9c443eecf03633",
+      "seconds": 12.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.659,
+          "text": "』他回答說，『媽媽，我對不起您，我從前常常偷您的錢，出去買糖吃，背著您作壞事，又常惹您和爸爸生氣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ac11d31eac60006bb6e120ab2589dedcd53a7dc840a8b0e5c537a0e579bc36a7",
+      "seconds": 21.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.003,
+          "text": "』母親饒恕了他，於是他擦著眼淚，回到自己的房間，又繼續寫了幾封信，對付他已往的不義和虧欠。因著他認真的對付罪，從那天起，以前纏累他的罪全都脫落了，他在屬靈上也有很大的長進。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "be23455d8296f563c4b6a10281484d45eb70a7118517e38cc33da04e4adfc050",
+      "seconds": 11.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.444,
+          "text": "有一次，一個學生蒙恩得救了。一天晚上，神光照他，將他已往的罪，一件件擺在他面前。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "50a6708f75dfeda4115bcc9b1eb5a9e80690b8006c280bb6ba179a501bb63b2a",
+      "seconds": 8.163,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.163,
+          "text": "他就隨著神的引導，一一的認罪。那時他的父母都已經睡著了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "e46cc9b6f654fd82337b696f16c22f0a34cb72b7f14d136f91a2dc63a51b5fd8",
+      "seconds": 10.052,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.052,
+          "text": "他想起對父母的許多虧欠，不禁掉下眼淚。母親醒了過來，驚奇的問：『孩子！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c0a4a56882a7c7785e78d3fa6b86189dc580b70c74e7abab2a660a5f20aab218",
+      "seconds": 2.801,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.801,
+          "text": "你為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "4716a183966e2ccde3eb9603d3dfff4c786792fe87152be3aa9c443eecf03633",
+      "seconds": 12.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.659,
+          "text": "』他回答說，『媽媽，我對不起您，我從前常常偷您的錢，出去買糖吃，背著您作壞事，又常惹您和爸爸生氣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ac11d31eac60006bb6e120ab2589dedcd53a7dc840a8b0e5c537a0e579bc36a7",
+      "seconds": 21.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.003,
+          "text": "』母親饒恕了他，於是他擦著眼淚，回到自己的房間，又繼續寫了幾封信，對付他已往的不義和虧欠。因著他認真的對付罪，從那天起，以前纏累他的罪全都脫落了，他在屬靈上也有很大的長進。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "50bdb509e2b7013dda06158b34800b2090f712c94f08c1c8a1f3cc9de2d9e528",
+      "seconds": 19.199,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.199,
+          "text": "有一次，一個學生蒙恩得救了。一天晚上，神光照他，將他已往的罪，一件件擺在他面前。他就隨著神的引導，一一的認罪。那時他的父母都已經睡著了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "8bbda9418a34a02e45a61eafd7820ca53c5d3e9da04c2bd0e5328f0922ec558c",
+      "seconds": 12.395,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.395,
+          "text": "他想起對父母的許多虧欠，不禁掉下眼淚。母親醒了過來，驚奇的問：『孩子！你為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "d9af5baf1d8faf6b1bc02e5a92b093398a8884b26287390f45fbee9b2faf3f4e",
+      "seconds": 32.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 32.282,
+          "text": "』他回答說，『媽媽，我對不起您，我從前常常偷您的錢，出去買糖吃，背著您作壞事，又常惹您和爸爸生氣。』母親饒恕了他，於是他擦著眼淚，回到自己的房間，又繼續寫了幾封信，對付他已往的不義和虧欠。因著他認真的對付罪，從那天起，以前纏累他的罪全都脫落了，他在屬靈上也有很大的長進。"
+        }
+      ]
+    }
+  ]
+}

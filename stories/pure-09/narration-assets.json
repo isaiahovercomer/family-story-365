@@ -1,0 +1,302 @@
+{
+  "slug": "pure-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "28c6ca2154b7774956eb14c3a2f7805f7cbf235559d9beb45f2fd31dc90067fb",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "『小米，要不要吃點心？』小克拿了一盤蛋糕，呼喚著小妹妹。兩歲大的小米走過來，一手要拿蛋糕，一手抓著娃娃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ff2d94082061d39920e2632ae4bac2e730dd5d71d5065ab800f667c96b689b26",
+      "seconds": 11.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.898,
+          "text": "『你要用兩隻手端盤子喔！』小克叮嚀著。可是，小米還是抓緊洋娃娃，只伸出一隻手：『給我嘛！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d6a87456bd8a8e249eec4a8ffbf67a8f59c8d4c391b2ddf02d45a0496fad5cb8",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "』她哭叫著，想去拿蛋糕。小克向媽媽求救：『這很危險，我又不會把娃娃搶走，是我把那個娃娃給她的耶！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "9533ca4d6dd0b96dd664c267fafd10956eb3a52203e2282000c702e86a657189",
+      "seconds": 9.874,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.874,
+          "text": "』『我知道，我相信你絕對不會搶妹妹的東西。』媽媽說：『不過，小米還是怕會失去娃娃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "27b56b2acda201c6664b36419daccf0ee7fc9f89771be0e64a82c522cfb8eac2",
+      "seconds": 7.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.793,
+          "text": "』小克說：『這真是太傻了！』『其實，我們也和小米一樣喔！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "3aad031dbf69894705eabfaaf19cf6925be7bdcf71b5a8ed2f312fe122e590bb",
+      "seconds": 14.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.299,
+          "text": "我們的心也曾經被許多我們所寶貝的東西霸佔。』媽媽說：『有時候，我們堅持抱著我們小小的寶貝不放，卻忘了把這一切賜給我們的神。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "28c6ca2154b7774956eb14c3a2f7805f7cbf235559d9beb45f2fd31dc90067fb",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "『小米，要不要吃點心？』小克拿了一盤蛋糕，呼喚著小妹妹。兩歲大的小米走過來，一手要拿蛋糕，一手抓著娃娃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ff2d94082061d39920e2632ae4bac2e730dd5d71d5065ab800f667c96b689b26",
+      "seconds": 11.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.898,
+          "text": "『你要用兩隻手端盤子喔！』小克叮嚀著。可是，小米還是抓緊洋娃娃，只伸出一隻手：『給我嘛！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d6a87456bd8a8e249eec4a8ffbf67a8f59c8d4c391b2ddf02d45a0496fad5cb8",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "』她哭叫著，想去拿蛋糕。小克向媽媽求救：『這很危險，我又不會把娃娃搶走，是我把那個娃娃給她的耶！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "9533ca4d6dd0b96dd664c267fafd10956eb3a52203e2282000c702e86a657189",
+      "seconds": 9.874,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.874,
+          "text": "』『我知道，我相信你絕對不會搶妹妹的東西。』媽媽說：『不過，小米還是怕會失去娃娃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "27b56b2acda201c6664b36419daccf0ee7fc9f89771be0e64a82c522cfb8eac2",
+      "seconds": 7.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.793,
+          "text": "』小克說：『這真是太傻了！』『其實，我們也和小米一樣喔！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "3aad031dbf69894705eabfaaf19cf6925be7bdcf71b5a8ed2f312fe122e590bb",
+      "seconds": 14.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.299,
+          "text": "我們的心也曾經被許多我們所寶貝的東西霸佔。』媽媽說：『有時候，我們堅持抱著我們小小的寶貝不放，卻忘了把這一切賜給我們的神。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "28c6ca2154b7774956eb14c3a2f7805f7cbf235559d9beb45f2fd31dc90067fb",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "『小米，要不要吃點心？』小克拿了一盤蛋糕，呼喚著小妹妹。兩歲大的小米走過來，一手要拿蛋糕，一手抓著娃娃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ff2d94082061d39920e2632ae4bac2e730dd5d71d5065ab800f667c96b689b26",
+      "seconds": 11.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.898,
+          "text": "『你要用兩隻手端盤子喔！』小克叮嚀著。可是，小米還是抓緊洋娃娃，只伸出一隻手：『給我嘛！"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d6a87456bd8a8e249eec4a8ffbf67a8f59c8d4c391b2ddf02d45a0496fad5cb8",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "』她哭叫著，想去拿蛋糕。小克向媽媽求救：『這很危險，我又不會把娃娃搶走，是我把那個娃娃給她的耶！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "9533ca4d6dd0b96dd664c267fafd10956eb3a52203e2282000c702e86a657189",
+      "seconds": 9.874,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.874,
+          "text": "』『我知道，我相信你絕對不會搶妹妹的東西。』媽媽說：『不過，小米還是怕會失去娃娃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "27b56b2acda201c6664b36419daccf0ee7fc9f89771be0e64a82c522cfb8eac2",
+      "seconds": 7.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.793,
+          "text": "』小克說：『這真是太傻了！』『其實，我們也和小米一樣喔！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "3aad031dbf69894705eabfaaf19cf6925be7bdcf71b5a8ed2f312fe122e590bb",
+      "seconds": 14.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.299,
+          "text": "我們的心也曾經被許多我們所寶貝的東西霸佔。』媽媽說：『有時候，我們堅持抱著我們小小的寶貝不放，卻忘了把這一切賜給我們的神。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d550805a96f5c0e61953f667656ea7d7afe2467a46b7d0942414151babcedeb5",
+      "seconds": 24.952,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.952,
+          "text": "『小米，要不要吃點心？』小克拿了一盤蛋糕，呼喚著小妹妹。兩歲大的小米走過來，一手要拿蛋糕，一手抓著娃娃。『你要用兩隻手端盤子喔！』小克叮嚀著。可是，小米還是抓緊洋娃娃，只伸出一隻手：『給我嘛！"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a8eca0792832d6164550197872157ef4ffb15f7ea0a74de4b2fb81a398c51c25",
+      "seconds": 21.941,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.941,
+          "text": "』她哭叫著，想去拿蛋糕。小克向媽媽求救：『這很危險，我又不會把娃娃搶走，是我把那個娃娃給她的耶！』『我知道，我相信你絕對不會搶妹妹的東西。』媽媽說：『不過，小米還是怕會失去娃娃。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "23caf02bcaec3a6076f828aa87ca7e4706d41e2c67debe085b98ef98b158bc6b",
+      "seconds": 20.961,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.961,
+          "text": "』小克說：『這真是太傻了！』『其實，我們也和小米一樣喔！我們的心也曾經被許多我們所寶貝的東西霸佔。』媽媽說：『有時候，我們堅持抱著我們小小的寶貝不放，卻忘了把這一切賜給我們的神。』"
+        }
+      ]
+    }
+  ]
+}

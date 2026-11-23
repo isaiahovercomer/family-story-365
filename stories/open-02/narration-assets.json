@@ -1,0 +1,302 @@
+{
+  "slug": "open-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e84e315be851be0088bee8e7fb69920cf9f04e33f484855d8cad423dde20fab5",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "從前，俄國有一位大文學家名叫托爾斯泰，他是敬畏神的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "210ce15040d5a8152153eecd23ae058261147acffd77dcfa79700735546407f4",
+      "seconds": 15.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.826,
+          "text": "在他著名的作品《悔罪錄》裡說，他好像一個人要到遠方去作事，但當他走到半路時，發覺這一件事不該作，他需要悔改，他就當下馬上悔改。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "75643a5ce5f1a1d69fad237661314cf8b710104aa8f12cf3023139c95fb63906",
+      "seconds": 7.623,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.623,
+          "text": "怎樣悔改呢？他就轉身回頭，以前向前，現在向後；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "1d6faecf398474ec2297f465757d18dad1ae85b91d8ae467d38600a2ad0b20a6",
+      "seconds": 8.759,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.759,
+          "text": "以前愛好的事物，現在拒絕了。所以真正的悔改，就是轉身回頭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "c209454bf1e99b253c2fc2e6117ba6b81f3868954214f3e4234e566faf405cde",
+      "seconds": 4.945,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.945,
+          "text": "以前背對著神作對的事、作壞的事；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "f3ae6588d056bdfcc97a711b302c9b4f75dd8a164b79826a7100dafb9a83acf8",
+      "seconds": 7.588,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.588,
+          "text": "現在只面向著神作對的事；以前面向著罪惡，現在背對著罪惡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e84e315be851be0088bee8e7fb69920cf9f04e33f484855d8cad423dde20fab5",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "從前，俄國有一位大文學家名叫托爾斯泰，他是敬畏神的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "210ce15040d5a8152153eecd23ae058261147acffd77dcfa79700735546407f4",
+      "seconds": 15.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.826,
+          "text": "在他著名的作品《悔罪錄》裡說，他好像一個人要到遠方去作事，但當他走到半路時，發覺這一件事不該作，他需要悔改，他就當下馬上悔改。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "75643a5ce5f1a1d69fad237661314cf8b710104aa8f12cf3023139c95fb63906",
+      "seconds": 7.623,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.623,
+          "text": "怎樣悔改呢？他就轉身回頭，以前向前，現在向後；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "1d6faecf398474ec2297f465757d18dad1ae85b91d8ae467d38600a2ad0b20a6",
+      "seconds": 8.759,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.759,
+          "text": "以前愛好的事物，現在拒絕了。所以真正的悔改，就是轉身回頭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "c209454bf1e99b253c2fc2e6117ba6b81f3868954214f3e4234e566faf405cde",
+      "seconds": 4.945,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.945,
+          "text": "以前背對著神作對的事、作壞的事；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "f3ae6588d056bdfcc97a711b302c9b4f75dd8a164b79826a7100dafb9a83acf8",
+      "seconds": 7.588,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.588,
+          "text": "現在只面向著神作對的事；以前面向著罪惡，現在背對著罪惡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e84e315be851be0088bee8e7fb69920cf9f04e33f484855d8cad423dde20fab5",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "從前，俄國有一位大文學家名叫托爾斯泰，他是敬畏神的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "210ce15040d5a8152153eecd23ae058261147acffd77dcfa79700735546407f4",
+      "seconds": 15.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.826,
+          "text": "在他著名的作品《悔罪錄》裡說，他好像一個人要到遠方去作事，但當他走到半路時，發覺這一件事不該作，他需要悔改，他就當下馬上悔改。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "75643a5ce5f1a1d69fad237661314cf8b710104aa8f12cf3023139c95fb63906",
+      "seconds": 7.623,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.623,
+          "text": "怎樣悔改呢？他就轉身回頭，以前向前，現在向後；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "1d6faecf398474ec2297f465757d18dad1ae85b91d8ae467d38600a2ad0b20a6",
+      "seconds": 8.759,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.759,
+          "text": "以前愛好的事物，現在拒絕了。所以真正的悔改，就是轉身回頭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "c209454bf1e99b253c2fc2e6117ba6b81f3868954214f3e4234e566faf405cde",
+      "seconds": 4.945,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.945,
+          "text": "以前背對著神作對的事、作壞的事；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "f3ae6588d056bdfcc97a711b302c9b4f75dd8a164b79826a7100dafb9a83acf8",
+      "seconds": 7.588,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.588,
+          "text": "現在只面向著神作對的事；以前面向著罪惡，現在背對著罪惡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "82375950420abe5f75b50d28a3d43986a018fac35914b5b784d02c306a68304a",
+      "seconds": 22.751,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.751,
+          "text": "從前，俄國有一位大文學家名叫托爾斯泰，他是敬畏神的人。在他著名的作品《悔罪錄》裡說，他好像一個人要到遠方去作事，但當他走到半路時，發覺這一件事不該作，他需要悔改，他就當下馬上悔改。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "00a32eb1960ea185156a7954ab4678f287b0052c5a52ed741db03199fcbeadf8",
+      "seconds": 15.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.293,
+          "text": "怎樣悔改呢？他就轉身回頭，以前向前，現在向後；以前愛好的事物，現在拒絕了。所以真正的悔改，就是轉身回頭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c69b05e8db49dfc63606d37b627aadc48bdb3e6dfd10d39d52bf978b29ab82f4",
+      "seconds": 11.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.266,
+          "text": "以前背對著神作對的事、作壞的事；現在只面向著神作對的事；以前面向著罪惡，現在背對著罪惡。"
+        }
+      ]
+    }
+  ]
+}

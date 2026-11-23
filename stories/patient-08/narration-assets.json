@@ -1,0 +1,302 @@
+{
+  "slug": "patient-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "4bbd0283ad07b2660ea8685caf03a34c0fc809fa1aa55682e39d52091f5e44fc",
+      "seconds": 8.014,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.014,
+          "text": "貝多芬一生熱愛音樂，也不斷創作出新的樂曲，在樂壇上嶄露頭角。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "aabed1a67459fa361e069b81e421b042a5b5f39b15e53986eb8ae4ccfe8cddb2",
+      "seconds": 13.958,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.958,
+          "text": "但最讓他痛苦的，是他的聽覺開始發生障礙，從早到晚，耳朵總是發出轟隆的耳鳴聲。貝多芬陷入痛苦與疲憊的深淵中；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "9a9a060d69416356f28abbf1cb5debe10aff14bd55c09617c2c7fb7194d7620a",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "他聽不見自己所愛的音樂，也無法正常的與人交談，更無法專心創作曲子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d78bae9cfa543c4e1a522955370a8693cf7f28a73fa7e215b7b2231c30c12556",
+      "seconds": 11.863,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.863,
+          "text": "然而，貝多芬是一位信神也愛神的人，他向神禱告，求神賜他忍耐的力量，忍受一切痛苦，度過這個難關。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f3ba57817ec39b7f2690df97b83fea194b524571c556943ca9d2fbb184a24107",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "儘管他的耳朵已經聽不見聲音，卻仍然源源不斷的創作出新的樂曲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "fde771793db25806e37fdef6512d2af644e795bee341690d89e031afefdd670d",
+      "seconds": 23.489,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.489,
+          "text": "貝多芬特別喜愛在山上、森林裡、溪谷邊、河岸旁散步，在大自然中親近神，與神交談。這使他產生靈感，譜出感人肺腑的樂曲。在貝多芬最後一部交響曲結尾的大合唱中，表達了他對慈愛父神的頌讚。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "4bbd0283ad07b2660ea8685caf03a34c0fc809fa1aa55682e39d52091f5e44fc",
+      "seconds": 8.014,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.014,
+          "text": "貝多芬一生熱愛音樂，也不斷創作出新的樂曲，在樂壇上嶄露頭角。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "aabed1a67459fa361e069b81e421b042a5b5f39b15e53986eb8ae4ccfe8cddb2",
+      "seconds": 13.958,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.958,
+          "text": "但最讓他痛苦的，是他的聽覺開始發生障礙，從早到晚，耳朵總是發出轟隆的耳鳴聲。貝多芬陷入痛苦與疲憊的深淵中；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "9a9a060d69416356f28abbf1cb5debe10aff14bd55c09617c2c7fb7194d7620a",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "他聽不見自己所愛的音樂，也無法正常的與人交談，更無法專心創作曲子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d78bae9cfa543c4e1a522955370a8693cf7f28a73fa7e215b7b2231c30c12556",
+      "seconds": 11.863,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.863,
+          "text": "然而，貝多芬是一位信神也愛神的人，他向神禱告，求神賜他忍耐的力量，忍受一切痛苦，度過這個難關。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f3ba57817ec39b7f2690df97b83fea194b524571c556943ca9d2fbb184a24107",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "儘管他的耳朵已經聽不見聲音，卻仍然源源不斷的創作出新的樂曲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "fde771793db25806e37fdef6512d2af644e795bee341690d89e031afefdd670d",
+      "seconds": 23.489,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.489,
+          "text": "貝多芬特別喜愛在山上、森林裡、溪谷邊、河岸旁散步，在大自然中親近神，與神交談。這使他產生靈感，譜出感人肺腑的樂曲。在貝多芬最後一部交響曲結尾的大合唱中，表達了他對慈愛父神的頌讚。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "4bbd0283ad07b2660ea8685caf03a34c0fc809fa1aa55682e39d52091f5e44fc",
+      "seconds": 8.014,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.014,
+          "text": "貝多芬一生熱愛音樂，也不斷創作出新的樂曲，在樂壇上嶄露頭角。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "aabed1a67459fa361e069b81e421b042a5b5f39b15e53986eb8ae4ccfe8cddb2",
+      "seconds": 13.958,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.958,
+          "text": "但最讓他痛苦的，是他的聽覺開始發生障礙，從早到晚，耳朵總是發出轟隆的耳鳴聲。貝多芬陷入痛苦與疲憊的深淵中；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "9a9a060d69416356f28abbf1cb5debe10aff14bd55c09617c2c7fb7194d7620a",
+      "seconds": 8.667,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.667,
+          "text": "他聽不見自己所愛的音樂，也無法正常的與人交談，更無法專心創作曲子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d78bae9cfa543c4e1a522955370a8693cf7f28a73fa7e215b7b2231c30c12556",
+      "seconds": 11.863,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.863,
+          "text": "然而，貝多芬是一位信神也愛神的人，他向神禱告，求神賜他忍耐的力量，忍受一切痛苦，度過這個難關。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f3ba57817ec39b7f2690df97b83fea194b524571c556943ca9d2fbb184a24107",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "儘管他的耳朵已經聽不見聲音，卻仍然源源不斷的創作出新的樂曲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "fde771793db25806e37fdef6512d2af644e795bee341690d89e031afefdd670d",
+      "seconds": 23.489,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.489,
+          "text": "貝多芬特別喜愛在山上、森林裡、溪谷邊、河岸旁散步，在大自然中親近神，與神交談。這使他產生靈感，譜出感人肺腑的樂曲。在貝多芬最後一部交響曲結尾的大合唱中，表達了他對慈愛父神的頌讚。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8eb4bacaf4e2c1a0a094f62f05b75b16522f7dc0c6c3bf5a4ce287514f295c3e",
+      "seconds": 21.515,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.515,
+          "text": "貝多芬一生熱愛音樂，也不斷創作出新的樂曲，在樂壇上嶄露頭角。但最讓他痛苦的，是他的聽覺開始發生障礙，從早到晚，耳朵總是發出轟隆的耳鳴聲。貝多芬陷入痛苦與疲憊的深淵中；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "efea61b29a0b8fe18e3e562fd28d2e1db2d334257bf85b7cd258f6869db798ed",
+      "seconds": 20.023,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.023,
+          "text": "他聽不見自己所愛的音樂，也無法正常的與人交談，更無法專心創作曲子。然而，貝多芬是一位信神也愛神的人，他向神禱告，求神賜他忍耐的力量，忍受一切痛苦，度過這個難關。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "33cada5a780bb4e543a8aa4f74d1da517e3f2cf1b36660410dc62bb24084b8f2",
+      "seconds": 30.805,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.805,
+          "text": "儘管他的耳朵已經聽不見聲音，卻仍然源源不斷的創作出新的樂曲。貝多芬特別喜愛在山上、森林裡、溪谷邊、河岸旁散步，在大自然中親近神，與神交談。這使他產生靈感，譜出感人肺腑的樂曲。在貝多芬最後一部交響曲結尾的大合唱中，表達了他對慈愛父神的頌讚。"
+        }
+      ]
+    }
+  ]
+}

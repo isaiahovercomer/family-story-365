@@ -1,0 +1,302 @@
+{
+  "slug": "fine-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "ab9d240b92b541d6409060cf34a235ecf435afb8ddbe765a1e5aa3126c5aad5d",
+      "seconds": 6.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.281,
+          "text": "一位植物學家帶著一架顯微鏡，跑到山中研究植物。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "40c74afd6d12fe47ecc9a98d8fee900619b7d372cbae9f2aa676cc3f8163fb48",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "他在路旁採了一朵花，放在顯微鏡下，越看越驚奇花紋的精緻，讚歎造物主的智慧是何等奇妙。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "4b74e02ed45010e5daa975ddb2d330d6f40dcacfcad3d579797890cf5f30ef4f",
+      "seconds": 9.988,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.988,
+          "text": "正當他看得入神的時候，有位老牧人站在他的後面，詫異他竟然對著一朵野花看得那麼入神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "e95b83f147b3090fc7e3727cae96dd6c3771b978c2f63a3ecfd2e76aad291691",
+      "seconds": 13.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.106,
+          "text": "植物學家邀請老牧人也低下頭來看。牧人看完，不知不覺流下眼淚。植物學家驚訝的問：『為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3a0e25cec0092beec4fb740da96e980b823f3544eb375a74623247050fba16a9",
+      "seconds": 5.528,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.528,
+          "text": "』他回答：『我從沒有想到這些野花是那麼可愛。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "f40bb0fe5af3ef6500e3b2f2b642a6e65cb016cfc2b79543871f9e1a751323f7",
+      "seconds": 16.273,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.273,
+          "text": "每天在我腳下不知道踐踏了多少，我真是辜負造物主的心意。』我們若細細的察看、數算神在我們身上的恩典，就要因著祂的一切恩典，把頌讚歸給祂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "ab9d240b92b541d6409060cf34a235ecf435afb8ddbe765a1e5aa3126c5aad5d",
+      "seconds": 6.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.281,
+          "text": "一位植物學家帶著一架顯微鏡，跑到山中研究植物。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "40c74afd6d12fe47ecc9a98d8fee900619b7d372cbae9f2aa676cc3f8163fb48",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "他在路旁採了一朵花，放在顯微鏡下，越看越驚奇花紋的精緻，讚歎造物主的智慧是何等奇妙。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "4b74e02ed45010e5daa975ddb2d330d6f40dcacfcad3d579797890cf5f30ef4f",
+      "seconds": 9.988,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.988,
+          "text": "正當他看得入神的時候，有位老牧人站在他的後面，詫異他竟然對著一朵野花看得那麼入神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "e95b83f147b3090fc7e3727cae96dd6c3771b978c2f63a3ecfd2e76aad291691",
+      "seconds": 13.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.106,
+          "text": "植物學家邀請老牧人也低下頭來看。牧人看完，不知不覺流下眼淚。植物學家驚訝的問：『為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3a0e25cec0092beec4fb740da96e980b823f3544eb375a74623247050fba16a9",
+      "seconds": 5.528,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.528,
+          "text": "』他回答：『我從沒有想到這些野花是那麼可愛。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "f40bb0fe5af3ef6500e3b2f2b642a6e65cb016cfc2b79543871f9e1a751323f7",
+      "seconds": 16.273,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.273,
+          "text": "每天在我腳下不知道踐踏了多少，我真是辜負造物主的心意。』我們若細細的察看、數算神在我們身上的恩典，就要因著祂的一切恩典，把頌讚歸給祂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "ab9d240b92b541d6409060cf34a235ecf435afb8ddbe765a1e5aa3126c5aad5d",
+      "seconds": 6.281,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.281,
+          "text": "一位植物學家帶著一架顯微鏡，跑到山中研究植物。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "40c74afd6d12fe47ecc9a98d8fee900619b7d372cbae9f2aa676cc3f8163fb48",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "他在路旁採了一朵花，放在顯微鏡下，越看越驚奇花紋的精緻，讚歎造物主的智慧是何等奇妙。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "4b74e02ed45010e5daa975ddb2d330d6f40dcacfcad3d579797890cf5f30ef4f",
+      "seconds": 9.988,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.988,
+          "text": "正當他看得入神的時候，有位老牧人站在他的後面，詫異他竟然對著一朵野花看得那麼入神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "e95b83f147b3090fc7e3727cae96dd6c3771b978c2f63a3ecfd2e76aad291691",
+      "seconds": 13.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.106,
+          "text": "植物學家邀請老牧人也低下頭來看。牧人看完，不知不覺流下眼淚。植物學家驚訝的問：『為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3a0e25cec0092beec4fb740da96e980b823f3544eb375a74623247050fba16a9",
+      "seconds": 5.528,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.528,
+          "text": "』他回答：『我從沒有想到這些野花是那麼可愛。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "f40bb0fe5af3ef6500e3b2f2b642a6e65cb016cfc2b79543871f9e1a751323f7",
+      "seconds": 16.273,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.273,
+          "text": "每天在我腳下不知道踐踏了多少，我真是辜負造物主的心意。』我們若細細的察看、數算神在我們身上的恩典，就要因著祂的一切恩典，把頌讚歸給祂。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "fd3f5211502bf4ee9537798acf5b0cf204a14f629d8a2049a29f471cd9ee2c51",
+      "seconds": 16.515,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.515,
+          "text": "一位植物學家帶著一架顯微鏡，跑到山中研究植物。他在路旁採了一朵花，放在顯微鏡下，越看越驚奇花紋的精緻，讚歎造物主的智慧是何等奇妙。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a2774b50dc1ce16ab85bac46da07c51c448193fd3ef3091c342a492c303854af",
+      "seconds": 22.637,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.637,
+          "text": "正當他看得入神的時候，有位老牧人站在他的後面，詫異他竟然對著一朵野花看得那麼入神。植物學家邀請老牧人也低下頭來看。牧人看完，不知不覺流下眼淚。植物學家驚訝的問：『為什麼哭呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "7a1d30dae85765c87c0a047fc2a117e838b33486f95f4fe6c2aaf5625a4d36ad",
+      "seconds": 20.35,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.35,
+          "text": "』他回答：『我從沒有想到這些野花是那麼可愛。每天在我腳下不知道踐踏了多少，我真是辜負造物主的心意。』我們若細細的察看、數算神在我們身上的恩典，就要因著祂的一切恩典，把頌讚歸給祂。"
+        }
+      ]
+    }
+  ]
+}

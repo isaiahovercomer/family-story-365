@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e8fa8f104033bbe2483ae253cd8a4e081ba4c98974faa891b4b35e63cc70ed91",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "有一家店在報紙刊登廣告，要徵一位店員。應徵者有五十多人，每人都帶著推薦信前來報名。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "7f3b950c698e65af3e9df723a151e4abe9f5168da2457ed62c3b95cb45f7589e",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "最後，店主卻選了一個空手前來的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "1cbb2bb5ecca6eeba597468f24cec995ad7395913d66e214f14f15f72208d6e7",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "朋友都很驚訝，問他說，『為什麼有推薦信的人，你都不用，卻用了這個人呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "b3f3c7698b0fbefc4b2af9cf571f2fc998775848201371ef61d3aeea58ab4e0a",
+      "seconds": 7.694,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.694,
+          "text": "』店主說，『你們以為他沒有推薦信嗎？他的推薦信很多哩！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "de6ef2759165a46b2d6aeb5507b16b2ef76b291d89d24f901281a003e667ac04",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他進來時，先在門外把鞋子擦乾淨，一進門後，他就把帽子脫下來，這證明他懂禮貌。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "055abfd374bafa180fdf67b11c29dfe94aa2a8d197ce63b88a2cf70f388880f0",
+      "seconds": 28.219,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.219,
+          "text": "他看到年長的人進來，立刻讓座，這證明他顧到別人。當我問他們話時，他不和人爭先搶話，這證明他很謙卑。我和他說話時，看到他的衣服、頭髮都很整齊，牙齒潔白，指甲沒有汙垢，這證明他勤於整潔。這些豈不是他最好的推薦信嗎？』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e8fa8f104033bbe2483ae253cd8a4e081ba4c98974faa891b4b35e63cc70ed91",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "有一家店在報紙刊登廣告，要徵一位店員。應徵者有五十多人，每人都帶著推薦信前來報名。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "7f3b950c698e65af3e9df723a151e4abe9f5168da2457ed62c3b95cb45f7589e",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "最後，店主卻選了一個空手前來的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "1cbb2bb5ecca6eeba597468f24cec995ad7395913d66e214f14f15f72208d6e7",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "朋友都很驚訝，問他說，『為什麼有推薦信的人，你都不用，卻用了這個人呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "b3f3c7698b0fbefc4b2af9cf571f2fc998775848201371ef61d3aeea58ab4e0a",
+      "seconds": 7.694,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.694,
+          "text": "』店主說，『你們以為他沒有推薦信嗎？他的推薦信很多哩！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "de6ef2759165a46b2d6aeb5507b16b2ef76b291d89d24f901281a003e667ac04",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他進來時，先在門外把鞋子擦乾淨，一進門後，他就把帽子脫下來，這證明他懂禮貌。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "055abfd374bafa180fdf67b11c29dfe94aa2a8d197ce63b88a2cf70f388880f0",
+      "seconds": 28.219,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.219,
+          "text": "他看到年長的人進來，立刻讓座，這證明他顧到別人。當我問他們話時，他不和人爭先搶話，這證明他很謙卑。我和他說話時，看到他的衣服、頭髮都很整齊，牙齒潔白，指甲沒有汙垢，這證明他勤於整潔。這些豈不是他最好的推薦信嗎？』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e8fa8f104033bbe2483ae253cd8a4e081ba4c98974faa891b4b35e63cc70ed91",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "有一家店在報紙刊登廣告，要徵一位店員。應徵者有五十多人，每人都帶著推薦信前來報名。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "7f3b950c698e65af3e9df723a151e4abe9f5168da2457ed62c3b95cb45f7589e",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "最後，店主卻選了一個空手前來的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "1cbb2bb5ecca6eeba597468f24cec995ad7395913d66e214f14f15f72208d6e7",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "朋友都很驚訝，問他說，『為什麼有推薦信的人，你都不用，卻用了這個人呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "b3f3c7698b0fbefc4b2af9cf571f2fc998775848201371ef61d3aeea58ab4e0a",
+      "seconds": 7.694,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.694,
+          "text": "』店主說，『你們以為他沒有推薦信嗎？他的推薦信很多哩！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "de6ef2759165a46b2d6aeb5507b16b2ef76b291d89d24f901281a003e667ac04",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他進來時，先在門外把鞋子擦乾淨，一進門後，他就把帽子脫下來，這證明他懂禮貌。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "055abfd374bafa180fdf67b11c29dfe94aa2a8d197ce63b88a2cf70f388880f0",
+      "seconds": 28.219,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.219,
+          "text": "他看到年長的人進來，立刻讓座，這證明他顧到別人。當我問他們話時，他不和人爭先搶話，這證明他很謙卑。我和他說話時，看到他的衣服、頭髮都很整齊，牙齒潔白，指甲沒有汙垢，這證明他勤於整潔。這些豈不是他最好的推薦信嗎？』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3525992382b32c5980f2851dd65f4988a89756c809ee075989472ff0ba601bbf",
+      "seconds": 15.734,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.734,
+          "text": "有一家店在報紙刊登廣告，要徵一位店員。應徵者有五十多人，每人都帶著推薦信前來報名。最後，店主卻選了一個空手前來的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "73076bdc69761ffe8b374e301ef18b314278046971fb9f9d583d8a84cfb37ec9",
+      "seconds": 15.279,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.279,
+          "text": "朋友都很驚訝，問他說，『為什麼有推薦信的人，你都不用，卻用了這個人呢？』店主說，『你們以為他沒有推薦信嗎？他的推薦信很多哩！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3efafd402918cc1328e5001d806bafd783e1f860c1c59073149d9b433f4499d3",
+      "seconds": 38.02,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 38.02,
+          "text": "他進來時，先在門外把鞋子擦乾淨，一進門後，他就把帽子脫下來，這證明他懂禮貌。他看到年長的人進來，立刻讓座，這證明他顧到別人。當我問他們話時，他不和人爭先搶話，這證明他很謙卑。我和他說話時，看到他的衣服、頭髮都很整齊，牙齒潔白，指甲沒有汙垢，這證明他勤於整潔。這些豈不是他最好的推薦信嗎？』"
+        }
+      ]
+    }
+  ]
+}

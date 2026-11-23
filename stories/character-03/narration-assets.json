@@ -1,0 +1,302 @@
+{
+  "slug": "character-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "1b824fdbb9f2213456df3e9a9120b805f9fb3257b656ca958521f1e1122585c1",
+      "seconds": 13.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.305,
+          "text": "生活在南美洲的水獺竟然是自然界裡出名的捕魚能手。牠每次潛水，總會叼來一條肥大的魚，幾乎從沒有失手過。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "95023b066dcbab4987385dc4b0e9a0d9855c4bc0d54cdccff4fc0307f87bf623",
+      "seconds": 6.536,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.536,
+          "text": "而且，牠每次從潛水到浮上岸邊都不會超過四分鐘。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "95509e4dbf2d05780fdc1f5a1c686b5368353a30412f88bf95ef387d4831c502",
+      "seconds": 13.568,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.568,
+          "text": "專家發現：原來水獺能在短短的四分鐘裡捕食成功，並不是因為牠有什麼特殊的本領，而是牠的致命缺點，迫使牠獲得成功。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "11c57e77142174b49dca98d0ae9ab89e009d2c987cb2370a0fb3518aa55e621a",
+      "seconds": 9.619,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.619,
+          "text": "水獺每次屏息潛水的時間，都不能超過四分鐘，如果超過這個極限，就會窒息而死。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ef26510261d8b886ef3cacabc29fbe290db040b53ce302a396678e83cde28c08",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "所以對水獺來說，每一次捕食，都是在拿生命做賭博。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "767cafd33a1644f58a2a756989c0c4b6fd627d6b0ea3c32dd39362508d4ad677",
+      "seconds": 18.674,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.674,
+          "text": "每次潛入水中，水獺一秒都不敢耽誤，牠會緊緊地盯著目標，全力以赴，所以水獺才更容易成功捕獲食物。我們的人生也要以主作目標，竭力追求，好使我們贏得基督。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "1b824fdbb9f2213456df3e9a9120b805f9fb3257b656ca958521f1e1122585c1",
+      "seconds": 13.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.305,
+          "text": "生活在南美洲的水獺竟然是自然界裡出名的捕魚能手。牠每次潛水，總會叼來一條肥大的魚，幾乎從沒有失手過。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "95023b066dcbab4987385dc4b0e9a0d9855c4bc0d54cdccff4fc0307f87bf623",
+      "seconds": 6.536,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.536,
+          "text": "而且，牠每次從潛水到浮上岸邊都不會超過四分鐘。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "95509e4dbf2d05780fdc1f5a1c686b5368353a30412f88bf95ef387d4831c502",
+      "seconds": 13.568,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.568,
+          "text": "專家發現：原來水獺能在短短的四分鐘裡捕食成功，並不是因為牠有什麼特殊的本領，而是牠的致命缺點，迫使牠獲得成功。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "11c57e77142174b49dca98d0ae9ab89e009d2c987cb2370a0fb3518aa55e621a",
+      "seconds": 9.619,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.619,
+          "text": "水獺每次屏息潛水的時間，都不能超過四分鐘，如果超過這個極限，就會窒息而死。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ef26510261d8b886ef3cacabc29fbe290db040b53ce302a396678e83cde28c08",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "所以對水獺來說，每一次捕食，都是在拿生命做賭博。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "767cafd33a1644f58a2a756989c0c4b6fd627d6b0ea3c32dd39362508d4ad677",
+      "seconds": 18.674,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.674,
+          "text": "每次潛入水中，水獺一秒都不敢耽誤，牠會緊緊地盯著目標，全力以赴，所以水獺才更容易成功捕獲食物。我們的人生也要以主作目標，竭力追求，好使我們贏得基督。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "1b824fdbb9f2213456df3e9a9120b805f9fb3257b656ca958521f1e1122585c1",
+      "seconds": 13.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.305,
+          "text": "生活在南美洲的水獺竟然是自然界裡出名的捕魚能手。牠每次潛水，總會叼來一條肥大的魚，幾乎從沒有失手過。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "95023b066dcbab4987385dc4b0e9a0d9855c4bc0d54cdccff4fc0307f87bf623",
+      "seconds": 6.536,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.536,
+          "text": "而且，牠每次從潛水到浮上岸邊都不會超過四分鐘。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "95509e4dbf2d05780fdc1f5a1c686b5368353a30412f88bf95ef387d4831c502",
+      "seconds": 13.568,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.568,
+          "text": "專家發現：原來水獺能在短短的四分鐘裡捕食成功，並不是因為牠有什麼特殊的本領，而是牠的致命缺點，迫使牠獲得成功。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "11c57e77142174b49dca98d0ae9ab89e009d2c987cb2370a0fb3518aa55e621a",
+      "seconds": 9.619,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.619,
+          "text": "水獺每次屏息潛水的時間，都不能超過四分鐘，如果超過這個極限，就會窒息而死。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ef26510261d8b886ef3cacabc29fbe290db040b53ce302a396678e83cde28c08",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "所以對水獺來說，每一次捕食，都是在拿生命做賭博。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "767cafd33a1644f58a2a756989c0c4b6fd627d6b0ea3c32dd39362508d4ad677",
+      "seconds": 18.674,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.674,
+          "text": "每次潛入水中，水獺一秒都不敢耽誤，牠會緊緊地盯著目標，全力以赴，所以水獺才更容易成功捕獲食物。我們的人生也要以主作目標，竭力追求，好使我們贏得基督。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8e82fe84ade4f1522f7fd93dea5d7c5200a46edbd2e19ffcad6d1c08d7f65648",
+      "seconds": 19.384,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.384,
+          "text": "生活在南美洲的水獺竟然是自然界裡出名的捕魚能手。牠每次潛水，總會叼來一條肥大的魚，幾乎從沒有失手過。而且，牠每次從潛水到浮上岸邊都不會超過四分鐘。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f7bb75283a58beeb9dfe3babc2a27787c005a6a53a544d6d19f88afd88436d45",
+      "seconds": 22.68,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.68,
+          "text": "專家發現：原來水獺能在短短的四分鐘裡捕食成功，並不是因為牠有什麼特殊的本領，而是牠的致命缺點，迫使牠獲得成功。水獺每次屏息潛水的時間，都不能超過四分鐘，如果超過這個極限，就會窒息而死。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4e127641a14c12dff94e3f7e1f458ddefa9d727c77b4d3ec2f28e9ae54fd8d76",
+      "seconds": 25.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.094,
+          "text": "所以對水獺來說，每一次捕食，都是在拿生命做賭博。每次潛入水中，水獺一秒都不敢耽誤，牠會緊緊地盯著目標，全力以赴，所以水獺才更容易成功捕獲食物。我們的人生也要以主作目標，竭力追求，好使我們贏得基督。"
+        }
+      ]
+    }
+  ]
+}

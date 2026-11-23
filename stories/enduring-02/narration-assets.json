@@ -1,0 +1,302 @@
+{
+  "slug": "enduring-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b43a1c303eecf25e5335efeb88ae5fd89000ac78f2a7345b91a7ed3a20b73bc8",
+      "seconds": 9.562,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.562,
+          "text": "宣信的身體本來十分不好，很容易生病，但他讀了聖經，看見主是他生命的醫治，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e27b6d393b7dd506e1e22c7a9022affac1461d494938cbed65969e2f14598756",
+      "seconds": 12.154,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.154,
+          "text": "經歷主是他靈、魂、體的救主，身體健康就大有起色。三十五年之久，他經得起最辛勞的工作，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "e34f0256a4f4e69cfa2a479f8951279d684a1426e2fd2da2c71c5f62baa1743a",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "天天勞苦努力，並不疲倦，令許多人希奇。他說：『我身體的力量像一堆灰燼，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "814ed5f38e39a8274bb4d70d708497031a059730a9173410e045ff52b2454346",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "快燒完了；但感謝主，我還有一瓶油，就是神的聖靈，將神的豐富倒在我這精疲力竭的人身上，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e2aee4cf263fe2ff36f8512a9b825bd9cee83ae31a422ed2e38c18f6b3ae335e",
+      "seconds": 6.891,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.891,
+          "text": "神的生命和力量來了，我就不困倦、不疲乏地作起工來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c02c09a610ff6c33638e8bff255d66979a988aff034f28f852b15d386ce8e12f",
+      "seconds": 11.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.494,
+          "text": "我是這樣憑著主的力量與生命，天天馬不停蹄的作工，深深盼望繼續不斷的為祂而活，直到一生的工作完畢。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b43a1c303eecf25e5335efeb88ae5fd89000ac78f2a7345b91a7ed3a20b73bc8",
+      "seconds": 9.562,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.562,
+          "text": "宣信的身體本來十分不好，很容易生病，但他讀了聖經，看見主是他生命的醫治，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e27b6d393b7dd506e1e22c7a9022affac1461d494938cbed65969e2f14598756",
+      "seconds": 12.154,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.154,
+          "text": "經歷主是他靈、魂、體的救主，身體健康就大有起色。三十五年之久，他經得起最辛勞的工作，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "e34f0256a4f4e69cfa2a479f8951279d684a1426e2fd2da2c71c5f62baa1743a",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "天天勞苦努力，並不疲倦，令許多人希奇。他說：『我身體的力量像一堆灰燼，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "814ed5f38e39a8274bb4d70d708497031a059730a9173410e045ff52b2454346",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "快燒完了；但感謝主，我還有一瓶油，就是神的聖靈，將神的豐富倒在我這精疲力竭的人身上，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e2aee4cf263fe2ff36f8512a9b825bd9cee83ae31a422ed2e38c18f6b3ae335e",
+      "seconds": 6.891,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.891,
+          "text": "神的生命和力量來了，我就不困倦、不疲乏地作起工來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c02c09a610ff6c33638e8bff255d66979a988aff034f28f852b15d386ce8e12f",
+      "seconds": 11.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.494,
+          "text": "我是這樣憑著主的力量與生命，天天馬不停蹄的作工，深深盼望繼續不斷的為祂而活，直到一生的工作完畢。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b43a1c303eecf25e5335efeb88ae5fd89000ac78f2a7345b91a7ed3a20b73bc8",
+      "seconds": 9.562,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.562,
+          "text": "宣信的身體本來十分不好，很容易生病，但他讀了聖經，看見主是他生命的醫治，"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e27b6d393b7dd506e1e22c7a9022affac1461d494938cbed65969e2f14598756",
+      "seconds": 12.154,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.154,
+          "text": "經歷主是他靈、魂、體的救主，身體健康就大有起色。三十五年之久，他經得起最辛勞的工作，"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "e34f0256a4f4e69cfa2a479f8951279d684a1426e2fd2da2c71c5f62baa1743a",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "天天勞苦努力，並不疲倦，令許多人希奇。他說：『我身體的力量像一堆灰燼，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "814ed5f38e39a8274bb4d70d708497031a059730a9173410e045ff52b2454346",
+      "seconds": 10.741,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.741,
+          "text": "快燒完了；但感謝主，我還有一瓶油，就是神的聖靈，將神的豐富倒在我這精疲力竭的人身上，"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e2aee4cf263fe2ff36f8512a9b825bd9cee83ae31a422ed2e38c18f6b3ae335e",
+      "seconds": 6.891,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.891,
+          "text": "神的生命和力量來了，我就不困倦、不疲乏地作起工來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c02c09a610ff6c33638e8bff255d66979a988aff034f28f852b15d386ce8e12f",
+      "seconds": 11.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.494,
+          "text": "我是這樣憑著主的力量與生命，天天馬不停蹄的作工，深深盼望繼續不斷的為祂而活，直到一生的工作完畢。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7a925398a3dc6d9e9288cd758ee5eb65860f83415d9da3656f8d7e8f65c060a7",
+      "seconds": 20.393,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.393,
+          "text": "宣信的身體本來十分不好，很容易生病，但他讀了聖經，看見主是他生命的醫治，經歷主是他靈、魂、體的救主，身體健康就大有起色。三十五年之久，他經得起最辛勞的工作，"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "cc33d68835097ecc5f0a3c6fa887256ddc4a891c0a818d3763d0fbc6152c1006",
+      "seconds": 19.64,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.64,
+          "text": "天天勞苦努力，並不疲倦，令許多人希奇。他說：『我身體的力量像一堆灰燼，快燒完了；但感謝主，我還有一瓶油，就是神的聖靈，將神的豐富倒在我這精疲力竭的人身上，"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "21854f6d96eab60558092ddcabd3d0916e2239d87130d13f090b62497525b41f",
+      "seconds": 17.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.878,
+          "text": "神的生命和力量來了，我就不困倦、不疲乏地作起工來。我是這樣憑著主的力量與生命，天天馬不停蹄的作工，深深盼望繼續不斷的為祂而活，直到一生的工作完畢。"
+        }
+      ]
+    }
+  ]
+}

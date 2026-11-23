@@ -1,0 +1,302 @@
+{
+  "slug": "affectionate-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "eb8613f60828899cbdcff11a0450a3ce650dd3a6543c7a7cfb9e30499d3c774d",
+      "seconds": 13.745,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.745,
+          "text": "學校裡，有一個孩子經常破壞校規，校長決定要開除這個孩子。然而，有一位女老師竟然表示，願意盡力帶這個孩子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "9ad11f9bdb8c17ce4972c9e0dcb737084cb0b4cc8ec4bcdbfb4dce75269696af",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "老師為了與他親近，想出一個辦法：『如果你能在禮拜三到我家，我要給你一包東西。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a06ae7f25ff8945d6c891d5d5d76cecc0516923047bbcacf3e94d37fffffe9fb",
+      "seconds": 9.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.086,
+          "text": "』禮拜三到了，這孩子因著好奇心，就來到老師的家。他得到了一個小包包。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a4dca2e9db5e7aed1ec4c387916d120912695d5e45c5fbbbd5b970b58a8fecc9",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "打開一看，有一張字條：『親愛的約翰，自從你到我班上來，我每天早晚都為你禱告，盼望你作一個好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "dc3b0eccae9a2d258117c67aba38a6df7b067dd853bb1fdd49bf3cd6c5022bbb",
+      "seconds": 12.253,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.253,
+          "text": "我要你留在我的班級裡，不要離開。』隔天，女老師還沒起床，孩子就來找她哭泣，請求她的原諒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "7fc673c41f4863a2c3946adf30ebe0e4519ab6867206978f7a75e73e77bbe832",
+      "seconds": 16.501,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.501,
+          "text": "老師親切的握住孩子的手，跪下為他禱告。後來，這個男孩成為這所學校裡最優秀的學生。是老師那親切、關切的愛，征服了那男孩的心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "eb8613f60828899cbdcff11a0450a3ce650dd3a6543c7a7cfb9e30499d3c774d",
+      "seconds": 13.745,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.745,
+          "text": "學校裡，有一個孩子經常破壞校規，校長決定要開除這個孩子。然而，有一位女老師竟然表示，願意盡力帶這個孩子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "9ad11f9bdb8c17ce4972c9e0dcb737084cb0b4cc8ec4bcdbfb4dce75269696af",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "老師為了與他親近，想出一個辦法：『如果你能在禮拜三到我家，我要給你一包東西。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a06ae7f25ff8945d6c891d5d5d76cecc0516923047bbcacf3e94d37fffffe9fb",
+      "seconds": 9.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.086,
+          "text": "』禮拜三到了，這孩子因著好奇心，就來到老師的家。他得到了一個小包包。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a4dca2e9db5e7aed1ec4c387916d120912695d5e45c5fbbbd5b970b58a8fecc9",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "打開一看，有一張字條：『親愛的約翰，自從你到我班上來，我每天早晚都為你禱告，盼望你作一個好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "dc3b0eccae9a2d258117c67aba38a6df7b067dd853bb1fdd49bf3cd6c5022bbb",
+      "seconds": 12.253,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.253,
+          "text": "我要你留在我的班級裡，不要離開。』隔天，女老師還沒起床，孩子就來找她哭泣，請求她的原諒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "7fc673c41f4863a2c3946adf30ebe0e4519ab6867206978f7a75e73e77bbe832",
+      "seconds": 16.501,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.501,
+          "text": "老師親切的握住孩子的手，跪下為他禱告。後來，這個男孩成為這所學校裡最優秀的學生。是老師那親切、關切的愛，征服了那男孩的心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "eb8613f60828899cbdcff11a0450a3ce650dd3a6543c7a7cfb9e30499d3c774d",
+      "seconds": 13.745,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.745,
+          "text": "學校裡，有一個孩子經常破壞校規，校長決定要開除這個孩子。然而，有一位女老師竟然表示，願意盡力帶這個孩子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "9ad11f9bdb8c17ce4972c9e0dcb737084cb0b4cc8ec4bcdbfb4dce75269696af",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "老師為了與他親近，想出一個辦法：『如果你能在禮拜三到我家，我要給你一包東西。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a06ae7f25ff8945d6c891d5d5d76cecc0516923047bbcacf3e94d37fffffe9fb",
+      "seconds": 9.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.086,
+          "text": "』禮拜三到了，這孩子因著好奇心，就來到老師的家。他得到了一個小包包。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a4dca2e9db5e7aed1ec4c387916d120912695d5e45c5fbbbd5b970b58a8fecc9",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "打開一看，有一張字條：『親愛的約翰，自從你到我班上來，我每天早晚都為你禱告，盼望你作一個好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "dc3b0eccae9a2d258117c67aba38a6df7b067dd853bb1fdd49bf3cd6c5022bbb",
+      "seconds": 12.253,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.253,
+          "text": "我要你留在我的班級裡，不要離開。』隔天，女老師還沒起床，孩子就來找她哭泣，請求她的原諒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "7fc673c41f4863a2c3946adf30ebe0e4519ab6867206978f7a75e73e77bbe832",
+      "seconds": 16.501,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.501,
+          "text": "老師親切的握住孩子的手，跪下為他禱告。後來，這個男孩成為這所學校裡最優秀的學生。是老師那親切、關切的愛，征服了那男孩的心。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "29db1f6843a640e609262c8f9ee57cd2f6aafc05571128425a55caf15e04f9cd",
+      "seconds": 22.58,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.58,
+          "text": "學校裡，有一個孩子經常破壞校規，校長決定要開除這個孩子。然而，有一位女老師竟然表示，願意盡力帶這個孩子。老師為了與他親近，想出一個辦法：『如果你能在禮拜三到我家，我要給你一包東西。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "7932a4e75e1a46214f990d321d073c347487dcc525b96575910ca658c72c8744",
+      "seconds": 20.606,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.606,
+          "text": "』禮拜三到了，這孩子因著好奇心，就來到老師的家。他得到了一個小包包。打開一看，有一張字條：『親愛的約翰，自從你到我班上來，我每天早晚都為你禱告，盼望你作一個好孩子。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "9c64812ebd3f2743d7acf0f4bd9a512b4bc934dd25d4d192492a799e31fe35b6",
+      "seconds": 28.347,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.347,
+          "text": "我要你留在我的班級裡，不要離開。』隔天，女老師還沒起床，孩子就來找她哭泣，請求她的原諒。老師親切的握住孩子的手，跪下為他禱告。後來，這個男孩成為這所學校裡最優秀的學生。是老師那親切、關切的愛，征服了那男孩的心。"
+        }
+      ]
+    }
+  ]
+}

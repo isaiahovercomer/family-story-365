@@ -1,0 +1,302 @@
+{
+  "slug": "affectionate-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "5d391de4f31ebee5463e1be2e1450a391066f943d3a13489fef882c5e87bb712",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "廚師勞倫斯有一次被差到白甘地去買酒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "08a5585af7485dcce5e69141327e42f79d28c0e4959978f02bcc971150425fba",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "他非常不願意去作這件事，因為對他沒有好處，而且他的腳是跛的，要長途跋涉很不方便。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "1cb567b2f18aab019b8d4a6a46bf2753c8fa51e9293228deec9f1003cc8ae3d3",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他就對神說：『這件事是你交給我作的，求你加給我力量；若是你不給我力量，我就作不來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3933275d2945a746bf32257fb2ad9efd0e637eb505c4c3bfb71aeb1e1f1ee22e",
+      "seconds": 12.864,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.864,
+          "text": "』所以他就勝過了困難，將這事辦好。他在一個廚房裡作事。按著他本來的個性，他是最厭惡廚房的事。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "1d0c9e3b629a361206e508edb28b53855370fc2ecd20e77aa15fb84b38f27b99",
+      "seconds": 9.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.548,
+          "text": "但他無論作什麼事，都是因愛神而作，凡事藉著禱告，求神的恩典，使他作得好。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "29cdab3d6989289c1e4233ab012a261c967e97bb86f1ae803a1e5af6a2ff0bad",
+      "seconds": 18.93,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.93,
+          "text": "勞倫斯在禱告中，覺得樣樣都是容易的，沒有困難。他以現有的情形喜樂，他可以作，也可以不作，他在任何的情形中，都能找到快樂，因為他作這些事，是為愛神而作的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "5d391de4f31ebee5463e1be2e1450a391066f943d3a13489fef882c5e87bb712",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "廚師勞倫斯有一次被差到白甘地去買酒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "08a5585af7485dcce5e69141327e42f79d28c0e4959978f02bcc971150425fba",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "他非常不願意去作這件事，因為對他沒有好處，而且他的腳是跛的，要長途跋涉很不方便。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "1cb567b2f18aab019b8d4a6a46bf2753c8fa51e9293228deec9f1003cc8ae3d3",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他就對神說：『這件事是你交給我作的，求你加給我力量；若是你不給我力量，我就作不來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3933275d2945a746bf32257fb2ad9efd0e637eb505c4c3bfb71aeb1e1f1ee22e",
+      "seconds": 12.864,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.864,
+          "text": "』所以他就勝過了困難，將這事辦好。他在一個廚房裡作事。按著他本來的個性，他是最厭惡廚房的事。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "1d0c9e3b629a361206e508edb28b53855370fc2ecd20e77aa15fb84b38f27b99",
+      "seconds": 9.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.548,
+          "text": "但他無論作什麼事，都是因愛神而作，凡事藉著禱告，求神的恩典，使他作得好。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "29cdab3d6989289c1e4233ab012a261c967e97bb86f1ae803a1e5af6a2ff0bad",
+      "seconds": 18.93,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.93,
+          "text": "勞倫斯在禱告中，覺得樣樣都是容易的，沒有困難。他以現有的情形喜樂，他可以作，也可以不作，他在任何的情形中，都能找到快樂，因為他作這些事，是為愛神而作的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "5d391de4f31ebee5463e1be2e1450a391066f943d3a13489fef882c5e87bb712",
+      "seconds": 5.286,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.286,
+          "text": "廚師勞倫斯有一次被差到白甘地去買酒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "08a5585af7485dcce5e69141327e42f79d28c0e4959978f02bcc971150425fba",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "他非常不願意去作這件事，因為對他沒有好處，而且他的腳是跛的，要長途跋涉很不方便。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "1cb567b2f18aab019b8d4a6a46bf2753c8fa51e9293228deec9f1003cc8ae3d3",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他就對神說：『這件事是你交給我作的，求你加給我力量；若是你不給我力量，我就作不來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3933275d2945a746bf32257fb2ad9efd0e637eb505c4c3bfb71aeb1e1f1ee22e",
+      "seconds": 12.864,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.864,
+          "text": "』所以他就勝過了困難，將這事辦好。他在一個廚房裡作事。按著他本來的個性，他是最厭惡廚房的事。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "1d0c9e3b629a361206e508edb28b53855370fc2ecd20e77aa15fb84b38f27b99",
+      "seconds": 9.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.548,
+          "text": "但他無論作什麼事，都是因愛神而作，凡事藉著禱告，求神的恩典，使他作得好。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "29cdab3d6989289c1e4233ab012a261c967e97bb86f1ae803a1e5af6a2ff0bad",
+      "seconds": 18.93,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.93,
+          "text": "勞倫斯在禱告中，覺得樣樣都是容易的，沒有困難。他以現有的情形喜樂，他可以作，也可以不作，他在任何的情形中，都能找到快樂，因為他作這些事，是為愛神而作的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e236c74eb4af50494ebc967ac13b7a9f31dd60a00fdaccfad37e09cf92f77144",
+      "seconds": 15.023,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.023,
+          "text": "廚師勞倫斯有一次被差到白甘地去買酒。他非常不願意去作這件事，因為對他沒有好處，而且他的腳是跛的，要長途跋涉很不方便。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a115e977ecd1fe9159d3efeb8bc3c9c3b096380c7903ca139be939afd324e0d7",
+      "seconds": 21.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.572,
+          "text": "他就對神說：『這件事是你交給我作的，求你加給我力量；若是你不給我力量，我就作不來。』所以他就勝過了困難，將這事辦好。他在一個廚房裡作事。按著他本來的個性，他是最厭惡廚房的事。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "7443a2570cf80fbce713b1dc5907a2b518645d09b84114315fc2bbce3a22465b",
+      "seconds": 28.02,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.02,
+          "text": "但他無論作什麼事，都是因愛神而作，凡事藉著禱告，求神的恩典，使他作得好。勞倫斯在禱告中，覺得樣樣都是容易的，沒有困難。他以現有的情形喜樂，他可以作，也可以不作，他在任何的情形中，都能找到快樂，因為他作這些事，是為愛神而作的。"
+        }
+      ]
+    }
+  ]
+}

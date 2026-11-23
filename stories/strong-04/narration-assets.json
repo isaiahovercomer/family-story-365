@@ -1,0 +1,302 @@
+{
+  "slug": "strong-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "27532851f8948b4cbbf57228677408733d57b4040f2ace9ba903d52f94206614",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "亞歷山大年輕時，他的父親買了一匹難馴的馬，即使是很有經驗的馴馬師也無法將牠馴服。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ba8fc16ee5e91d15ed133b5da65bfba833dcaca35e53c6fdcaf4fe341f07a332",
+      "seconds": 7.019,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.019,
+          "text": "然而，年紀輕輕的亞歷山大卻能對付牠，並且應付自如。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d8b961c0809eeecbc8d4d71dea90f1171185ba0abe8b0794db208d5395abc74d",
+      "seconds": 4.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.86,
+          "text": "人問亞歷山大說：『你的祕訣是什麼？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "5001009782fad8bcf6db931a2ac0e0d48eb517a423ed5f596d14ce73930eb708",
+      "seconds": 8.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.838,
+          "text": "』他說，『我仔細觀察這匹馬為什麼很難馴服，最終發現牠怕看到自己的影子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "cd1c54a7631bb7fd34c5c1e63af6608a59c21baa50e029af24d84e0dee7ed74f",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "所以我先解除牠的懼怕，使牠面向太陽，就看不見自己的影子了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c4d68405fb9e3cb336b4a699b3cc5888bd69fe743ffe6889743c59dca53c8fa0",
+      "seconds": 14.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.128,
+          "text": "』許多人灰心、軟弱而懼怕，就是因為太看自己，太想自己。若是抬起頭來仰望主，單單注視主，就必剛強、放膽。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "27532851f8948b4cbbf57228677408733d57b4040f2ace9ba903d52f94206614",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "亞歷山大年輕時，他的父親買了一匹難馴的馬，即使是很有經驗的馴馬師也無法將牠馴服。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ba8fc16ee5e91d15ed133b5da65bfba833dcaca35e53c6fdcaf4fe341f07a332",
+      "seconds": 7.019,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.019,
+          "text": "然而，年紀輕輕的亞歷山大卻能對付牠，並且應付自如。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d8b961c0809eeecbc8d4d71dea90f1171185ba0abe8b0794db208d5395abc74d",
+      "seconds": 4.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.86,
+          "text": "人問亞歷山大說：『你的祕訣是什麼？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "5001009782fad8bcf6db931a2ac0e0d48eb517a423ed5f596d14ce73930eb708",
+      "seconds": 8.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.838,
+          "text": "』他說，『我仔細觀察這匹馬為什麼很難馴服，最終發現牠怕看到自己的影子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "cd1c54a7631bb7fd34c5c1e63af6608a59c21baa50e029af24d84e0dee7ed74f",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "所以我先解除牠的懼怕，使牠面向太陽，就看不見自己的影子了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c4d68405fb9e3cb336b4a699b3cc5888bd69fe743ffe6889743c59dca53c8fa0",
+      "seconds": 14.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.128,
+          "text": "』許多人灰心、軟弱而懼怕，就是因為太看自己，太想自己。若是抬起頭來仰望主，單單注視主，就必剛強、放膽。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "27532851f8948b4cbbf57228677408733d57b4040f2ace9ba903d52f94206614",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "亞歷山大年輕時，他的父親買了一匹難馴的馬，即使是很有經驗的馴馬師也無法將牠馴服。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ba8fc16ee5e91d15ed133b5da65bfba833dcaca35e53c6fdcaf4fe341f07a332",
+      "seconds": 7.019,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.019,
+          "text": "然而，年紀輕輕的亞歷山大卻能對付牠，並且應付自如。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d8b961c0809eeecbc8d4d71dea90f1171185ba0abe8b0794db208d5395abc74d",
+      "seconds": 4.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.86,
+          "text": "人問亞歷山大說：『你的祕訣是什麼？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "5001009782fad8bcf6db931a2ac0e0d48eb517a423ed5f596d14ce73930eb708",
+      "seconds": 8.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.838,
+          "text": "』他說，『我仔細觀察這匹馬為什麼很難馴服，最終發現牠怕看到自己的影子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "cd1c54a7631bb7fd34c5c1e63af6608a59c21baa50e029af24d84e0dee7ed74f",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "所以我先解除牠的懼怕，使牠面向太陽，就看不見自己的影子了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c4d68405fb9e3cb336b4a699b3cc5888bd69fe743ffe6889743c59dca53c8fa0",
+      "seconds": 14.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.128,
+          "text": "』許多人灰心、軟弱而懼怕，就是因為太看自己，太想自己。若是抬起頭來仰望主，單單注視主，就必剛強、放膽。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "edbca46e379417db83d513b20dec6cbde0436e00940a8ce292db5a9b4dd3bb89",
+      "seconds": 16.756,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.756,
+          "text": "亞歷山大年輕時，他的父親買了一匹難馴的馬，即使是很有經驗的馴馬師也無法將牠馴服。然而，年紀輕輕的亞歷山大卻能對付牠，並且應付自如。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "597d4ce3ab6bf74844f5f521da7db409bf72773b8163d03e77f26618c847beb6",
+      "seconds": 12.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.445,
+          "text": "人問亞歷山大說：『你的祕訣是什麼？』他說，『我仔細觀察這匹馬為什麼很難馴服，最終發現牠怕看到自己的影子。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "37ba71b9e1d8735d0044c593e4ce0ffbad00b7660c4b4cdaa18e670ab0214cd8",
+      "seconds": 21.273,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.273,
+          "text": "所以我先解除牠的懼怕，使牠面向太陽，就看不見自己的影子了。』許多人灰心、軟弱而懼怕，就是因為太看自己，太想自己。若是抬起頭來仰望主，單單注視主，就必剛強、放膽。"
+        }
+      ]
+    }
+  ]
+}

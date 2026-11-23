@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "18dffdd4f30734bcd8eb0f8948eccdd6262f75dbaeb5eadbebd196e29dab54cf",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "美國陸軍司令溫耐德在太平洋戰爭時被日軍俘擄，關在菲律賓的一個集中營裡，不僅失去自由，並且嚐盡了種種痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fb67ede609662e45199c2ec985cad5280d895c0cd812d19e03d1b950d4235265",
+      "seconds": 9.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.974,
+          "text": "日本兵常來譏笑、羞辱他，但他總是不還口，不出聲，仍然保持他的尊嚴與寧靜。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "4ad078cb9b2eda6349f517a522f5ba2f79bfe8fcea071d290416f7374c14cbf3",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "日本投降後，有一架美軍直昇機降在溫耐德所在的集中營空地上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "ecf9eb55db39c8e679f97ccd4f26c56839f5b6c609081ce6e5f526146f5e1770",
+      "seconds": 13.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.241,
+          "text": "一個美國兵從直昇機裡出來，跑到溫耐德跟前，向他報告，戰爭已經結束，日本已經投降，勝利在美國與聯軍的手裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "a5ba00bec6e682e4cbe863684dde1405fd58739d893f26a36804c5f2e69d6494",
+      "seconds": 7.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.659,
+          "text": "到了隔天，日本兵又來到溫耐德房間，照常要譏笑、淩辱他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "175427a29a4e61b1bdfca3a4d69b8edc7628961cde4dcd4f319e1246035b48ea",
+      "seconds": 14.27,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.27,
+          "text": "溫耐德站了起來，以威嚴的態度對他說，『退去吧！你是失敗的，今天掌權的是我。』話還沒有說完，日本兵已經嚇得不見蹤影。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "18dffdd4f30734bcd8eb0f8948eccdd6262f75dbaeb5eadbebd196e29dab54cf",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "美國陸軍司令溫耐德在太平洋戰爭時被日軍俘擄，關在菲律賓的一個集中營裡，不僅失去自由，並且嚐盡了種種痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fb67ede609662e45199c2ec985cad5280d895c0cd812d19e03d1b950d4235265",
+      "seconds": 9.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.974,
+          "text": "日本兵常來譏笑、羞辱他，但他總是不還口，不出聲，仍然保持他的尊嚴與寧靜。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "4ad078cb9b2eda6349f517a522f5ba2f79bfe8fcea071d290416f7374c14cbf3",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "日本投降後，有一架美軍直昇機降在溫耐德所在的集中營空地上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "ecf9eb55db39c8e679f97ccd4f26c56839f5b6c609081ce6e5f526146f5e1770",
+      "seconds": 13.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.241,
+          "text": "一個美國兵從直昇機裡出來，跑到溫耐德跟前，向他報告，戰爭已經結束，日本已經投降，勝利在美國與聯軍的手裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "a5ba00bec6e682e4cbe863684dde1405fd58739d893f26a36804c5f2e69d6494",
+      "seconds": 7.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.659,
+          "text": "到了隔天，日本兵又來到溫耐德房間，照常要譏笑、淩辱他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "175427a29a4e61b1bdfca3a4d69b8edc7628961cde4dcd4f319e1246035b48ea",
+      "seconds": 14.27,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.27,
+          "text": "溫耐德站了起來，以威嚴的態度對他說，『退去吧！你是失敗的，今天掌權的是我。』話還沒有說完，日本兵已經嚇得不見蹤影。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "18dffdd4f30734bcd8eb0f8948eccdd6262f75dbaeb5eadbebd196e29dab54cf",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "美國陸軍司令溫耐德在太平洋戰爭時被日軍俘擄，關在菲律賓的一個集中營裡，不僅失去自由，並且嚐盡了種種痛苦。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fb67ede609662e45199c2ec985cad5280d895c0cd812d19e03d1b950d4235265",
+      "seconds": 9.974,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.974,
+          "text": "日本兵常來譏笑、羞辱他，但他總是不還口，不出聲，仍然保持他的尊嚴與寧靜。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "4ad078cb9b2eda6349f517a522f5ba2f79bfe8fcea071d290416f7374c14cbf3",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "日本投降後，有一架美軍直昇機降在溫耐德所在的集中營空地上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "ecf9eb55db39c8e679f97ccd4f26c56839f5b6c609081ce6e5f526146f5e1770",
+      "seconds": 13.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.241,
+          "text": "一個美國兵從直昇機裡出來，跑到溫耐德跟前，向他報告，戰爭已經結束，日本已經投降，勝利在美國與聯軍的手裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "a5ba00bec6e682e4cbe863684dde1405fd58739d893f26a36804c5f2e69d6494",
+      "seconds": 7.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.659,
+          "text": "到了隔天，日本兵又來到溫耐德房間，照常要譏笑、淩辱他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "175427a29a4e61b1bdfca3a4d69b8edc7628961cde4dcd4f319e1246035b48ea",
+      "seconds": 14.27,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.27,
+          "text": "溫耐德站了起來，以威嚴的態度對他說，『退去吧！你是失敗的，今天掌權的是我。』話還沒有說完，日本兵已經嚇得不見蹤影。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "44a046c86233126ddcab882a8d6aee4a200ee86c4116c1a45bedbd90d4d6b4c6",
+      "seconds": 22.324,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.324,
+          "text": "美國陸軍司令溫耐德在太平洋戰爭時被日軍俘擄，關在菲律賓的一個集中營裡，不僅失去自由，並且嚐盡了種種痛苦。日本兵常來譏笑、羞辱他，但他總是不還口，不出聲，仍然保持他的尊嚴與寧靜。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c7208769c90aa5c2692e23ea67e2fce5292eee4389ce3026af5b45c6e0e96d36",
+      "seconds": 20.478,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.478,
+          "text": "日本投降後，有一架美軍直昇機降在溫耐德所在的集中營空地上。一個美國兵從直昇機裡出來，跑到溫耐德跟前，向他報告，戰爭已經結束，日本已經投降，勝利在美國與聯軍的手裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2eaf3a4a23019432bf5c939203e5cab8e810613a5a0561546230fa7de6981688",
+      "seconds": 21.472,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.472,
+          "text": "到了隔天，日本兵又來到溫耐德房間，照常要譏笑、淩辱他。溫耐德站了起來，以威嚴的態度對他說，『退去吧！你是失敗的，今天掌權的是我。』話還沒有說完，日本兵已經嚇得不見蹤影。"
+        }
+      ]
+    }
+  ]
+}

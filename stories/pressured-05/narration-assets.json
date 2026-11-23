@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a2c054b4744939adc2ebf5c5697f5a008e70e8a9f1ff6dd4bcd6d6b7532e7ed1",
+      "seconds": 9.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.718,
+          "text": "有些人種黃豆芽、綠豆芽，會發現有的豆芽長得肥肥大大的，有的卻長得瘦瘦長長的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ca08b860ccfccf9b81feb1909df1420fed81978cdc5564b8600f6249667e791f",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "造成這些差異的原因，是因為當黃豆、綠豆發芽的時候，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3421bb243ca8a3e4bfefe6471d854a3dca732b42384d5c79475a7e39fa06822a",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "如果把重的東西壓在上面，壓得越重，長出的芽越肥壯；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3e7b5125c39e69a8574786909ec124df01e85b016ffa51dc89efebddd9c187f9",
+      "seconds": 10.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.947,
+          "text": "壓得不夠重，長出的芽都是瘦瘦長長，一點也不好吃。豆芽在石頭的重壓之下是不好受的；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f2a6f2e6233614c2ae7bea1d73a42fea132b3325f4fea1f47493b422fe4f4e84",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "同樣，我們面臨環境的不順利，生活的不容易，家庭的纏累，疾病的捆綁，在這重重的壓迫下也是不好受的；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "85c9c91bb6ea69bbd5a7546705963a61061f212b6a09fa462731e3d59b35c52d",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "但是難處越多，壓得越重，神聖生命的嫩芽就越肥壯，屬靈的長進也就越快。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a2c054b4744939adc2ebf5c5697f5a008e70e8a9f1ff6dd4bcd6d6b7532e7ed1",
+      "seconds": 9.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.718,
+          "text": "有些人種黃豆芽、綠豆芽，會發現有的豆芽長得肥肥大大的，有的卻長得瘦瘦長長的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ca08b860ccfccf9b81feb1909df1420fed81978cdc5564b8600f6249667e791f",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "造成這些差異的原因，是因為當黃豆、綠豆發芽的時候，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3421bb243ca8a3e4bfefe6471d854a3dca732b42384d5c79475a7e39fa06822a",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "如果把重的東西壓在上面，壓得越重，長出的芽越肥壯；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3e7b5125c39e69a8574786909ec124df01e85b016ffa51dc89efebddd9c187f9",
+      "seconds": 10.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.947,
+          "text": "壓得不夠重，長出的芽都是瘦瘦長長，一點也不好吃。豆芽在石頭的重壓之下是不好受的；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f2a6f2e6233614c2ae7bea1d73a42fea132b3325f4fea1f47493b422fe4f4e84",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "同樣，我們面臨環境的不順利，生活的不容易，家庭的纏累，疾病的捆綁，在這重重的壓迫下也是不好受的；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "85c9c91bb6ea69bbd5a7546705963a61061f212b6a09fa462731e3d59b35c52d",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "但是難處越多，壓得越重，神聖生命的嫩芽就越肥壯，屬靈的長進也就越快。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a2c054b4744939adc2ebf5c5697f5a008e70e8a9f1ff6dd4bcd6d6b7532e7ed1",
+      "seconds": 9.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.718,
+          "text": "有些人種黃豆芽、綠豆芽，會發現有的豆芽長得肥肥大大的，有的卻長得瘦瘦長長的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ca08b860ccfccf9b81feb1909df1420fed81978cdc5564b8600f6249667e791f",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "造成這些差異的原因，是因為當黃豆、綠豆發芽的時候，"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3421bb243ca8a3e4bfefe6471d854a3dca732b42384d5c79475a7e39fa06822a",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "如果把重的東西壓在上面，壓得越重，長出的芽越肥壯；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3e7b5125c39e69a8574786909ec124df01e85b016ffa51dc89efebddd9c187f9",
+      "seconds": 10.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.947,
+          "text": "壓得不夠重，長出的芽都是瘦瘦長長，一點也不好吃。豆芽在石頭的重壓之下是不好受的；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f2a6f2e6233614c2ae7bea1d73a42fea132b3325f4fea1f47493b422fe4f4e84",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "同樣，我們面臨環境的不順利，生活的不容易，家庭的纏累，疾病的捆綁，在這重重的壓迫下也是不好受的；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "85c9c91bb6ea69bbd5a7546705963a61061f212b6a09fa462731e3d59b35c52d",
+      "seconds": 9.264,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.264,
+          "text": "但是難處越多，壓得越重，神聖生命的嫩芽就越肥壯，屬靈的長進也就越快。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e43c97154fe22b2e1c490f059c1c2c3d9af5c1ad2cbe97b2fd8071164807d8f9",
+      "seconds": 16.131,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.131,
+          "text": "有些人種黃豆芽、綠豆芽，會發現有的豆芽長得肥肥大大的，有的卻長得瘦瘦長長的。造成這些差異的原因，是因為當黃豆、綠豆發芽的時候，"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "56233a9a3d53ee27041143d65541ce3cca92cf727f60c6b4bde3c550b8c49214",
+      "seconds": 16.785,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.785,
+          "text": "如果把重的東西壓在上面，壓得越重，長出的芽越肥壯；壓得不夠重，長出的芽都是瘦瘦長長，一點也不好吃。豆芽在石頭的重壓之下是不好受的；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "07494fa04730f848e3d6e96490339ddf8bab0f56c3bb2eae57280ca53c9e979a",
+      "seconds": 20.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.215,
+          "text": "同樣，我們面臨環境的不順利，生活的不容易，家庭的纏累，疾病的捆綁，在這重重的壓迫下也是不好受的；但是難處越多，壓得越重，神聖生命的嫩芽就越肥壯，屬靈的長進也就越快。"
+        }
+      ]
+    }
+  ]
+}

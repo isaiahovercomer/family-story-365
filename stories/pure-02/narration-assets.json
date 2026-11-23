@@ -1,0 +1,302 @@
+{
+  "slug": "pure-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9f82a7229929ff88f6aa175324b653cc262ca88ef6e7cac585f13103c82a82ff",
+      "seconds": 12.012,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.012,
+          "text": "美國有一位青年人，他因為作生意，擁有許多財富。許多女子都愛慕並追求他，渴望嫁給他為妻。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "6adbc0fba4b5146e960fee7ff25124ed08d5dda114c6f4765184b5cb790d0c7e",
+      "seconds": 10.556,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.556,
+          "text": "有這麼多的追求者，那位青年人為了要知道誰才是真心愛他，就暫時關閉他的公司，不作生意；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "6174eb89bf89390d16a7ec5223957147018df67de1b37d4fdf8797e6000529b3",
+      "seconds": 8.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.241,
+          "text": "吩咐他的員工到處宣傳，他事業失敗，買賣破產，已經一毛不剩了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "51e98380070d14f2b74e95a73ad2bcb9bcdf351af557c2ac1c4769e2ed932a2c",
+      "seconds": 8.852,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.852,
+          "text": "於是，先前那些女友一個一個相繼離開了他；只剩下一個女子仍然留在他的身邊。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "24e4c752f5eeac7423fa919fdf83072da550690da36238fe1e0ea0c4927bd688",
+      "seconds": 9.676,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.676,
+          "text": "她說，『我愛他自己，不是愛他的錢財；雖然他已經破產了，我還是要跟他在一起。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "79aa9d5584f8a83aa167e5d3c9da089d947f5ce03c269d4b4b0a9863ed3e45aa",
+      "seconds": 12.04,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.04,
+          "text": "』最後，青年人就和這位女子結婚了。我們如果真心愛主，應該是單純愛祂的自己，而不是愛祂的祝福。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9f82a7229929ff88f6aa175324b653cc262ca88ef6e7cac585f13103c82a82ff",
+      "seconds": 12.012,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.012,
+          "text": "美國有一位青年人，他因為作生意，擁有許多財富。許多女子都愛慕並追求他，渴望嫁給他為妻。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "6adbc0fba4b5146e960fee7ff25124ed08d5dda114c6f4765184b5cb790d0c7e",
+      "seconds": 10.556,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.556,
+          "text": "有這麼多的追求者，那位青年人為了要知道誰才是真心愛他，就暫時關閉他的公司，不作生意；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "6174eb89bf89390d16a7ec5223957147018df67de1b37d4fdf8797e6000529b3",
+      "seconds": 8.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.241,
+          "text": "吩咐他的員工到處宣傳，他事業失敗，買賣破產，已經一毛不剩了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "51e98380070d14f2b74e95a73ad2bcb9bcdf351af557c2ac1c4769e2ed932a2c",
+      "seconds": 8.852,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.852,
+          "text": "於是，先前那些女友一個一個相繼離開了他；只剩下一個女子仍然留在他的身邊。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "24e4c752f5eeac7423fa919fdf83072da550690da36238fe1e0ea0c4927bd688",
+      "seconds": 9.676,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.676,
+          "text": "她說，『我愛他自己，不是愛他的錢財；雖然他已經破產了，我還是要跟他在一起。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "79aa9d5584f8a83aa167e5d3c9da089d947f5ce03c269d4b4b0a9863ed3e45aa",
+      "seconds": 12.04,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.04,
+          "text": "』最後，青年人就和這位女子結婚了。我們如果真心愛主，應該是單純愛祂的自己，而不是愛祂的祝福。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9f82a7229929ff88f6aa175324b653cc262ca88ef6e7cac585f13103c82a82ff",
+      "seconds": 12.012,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.012,
+          "text": "美國有一位青年人，他因為作生意，擁有許多財富。許多女子都愛慕並追求他，渴望嫁給他為妻。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "6adbc0fba4b5146e960fee7ff25124ed08d5dda114c6f4765184b5cb790d0c7e",
+      "seconds": 10.556,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.556,
+          "text": "有這麼多的追求者，那位青年人為了要知道誰才是真心愛他，就暫時關閉他的公司，不作生意；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "6174eb89bf89390d16a7ec5223957147018df67de1b37d4fdf8797e6000529b3",
+      "seconds": 8.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.241,
+          "text": "吩咐他的員工到處宣傳，他事業失敗，買賣破產，已經一毛不剩了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "51e98380070d14f2b74e95a73ad2bcb9bcdf351af557c2ac1c4769e2ed932a2c",
+      "seconds": 8.852,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.852,
+          "text": "於是，先前那些女友一個一個相繼離開了他；只剩下一個女子仍然留在他的身邊。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "24e4c752f5eeac7423fa919fdf83072da550690da36238fe1e0ea0c4927bd688",
+      "seconds": 9.676,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.676,
+          "text": "她說，『我愛他自己，不是愛他的錢財；雖然他已經破產了，我還是要跟他在一起。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "79aa9d5584f8a83aa167e5d3c9da089d947f5ce03c269d4b4b0a9863ed3e45aa",
+      "seconds": 12.04,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.04,
+          "text": "』最後，青年人就和這位女子結婚了。我們如果真心愛主，應該是單純愛祂的自己，而不是愛祂的祝福。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "2ddf7569acb43df095375a9c1fe7858a3ab27250bcb2e74fc6f544f9123bfe98",
+      "seconds": 22.111,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.111,
+          "text": "美國有一位青年人，他因為作生意，擁有許多財富。許多女子都愛慕並追求他，渴望嫁給他為妻。有這麼多的追求者，那位青年人為了要知道誰才是真心愛他，就暫時關閉他的公司，不作生意；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "dd4885188662f9d3fac002fecfa8679794b8e9e5a60d4b9876923480d1754ac4",
+      "seconds": 16.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.586,
+          "text": "吩咐他的員工到處宣傳，他事業失敗，買賣破產，已經一毛不剩了。於是，先前那些女友一個一個相繼離開了他；只剩下一個女子仍然留在他的身邊。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b4dfd23920a558c45b877d162810566ec33be7eede1daad687818a69620ed2b1",
+      "seconds": 20.137,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.137,
+          "text": "她說，『我愛他自己，不是愛他的錢財；雖然他已經破產了，我還是要跟他在一起。』最後，青年人就和這位女子結婚了。我們如果真心愛主，應該是單純愛祂的自己，而不是愛祂的祝福。"
+        }
+      ]
+    }
+  ]
+}

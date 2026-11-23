@@ -1,0 +1,302 @@
+{
+  "slug": "generous-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b60bd49fdb9174eff2693e3a4bfb62041b0c7b85cf5fed89559bb170910b0594",
+      "seconds": 12.573,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.573,
+          "text": "一位德國農夫晚上偶然進麥倉，正巧遇到一個工人在偷麥子，就命令工人將他所偷的麥子背在肩上，跟他走出麥倉。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3e52ee99d4331a24bbf30d9a7f39c02bfd080496cd92cb066961cab39bdc76e9",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "工人以為農夫要罰他，不料，農夫對妻子說，『我們的鄰居來拿我們作麵包的麥子，他的肚子一定餓了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "79f2d5fff92d8a14cd55627fa60ed20df04a9b4949866c23c0bbfa79fc176304",
+      "seconds": 5.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.514,
+          "text": "請你快拿麵包、牛油、牛奶和咖啡來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6f6344ac42d8de0bc621fa27f3817097fddc15a46b14b305bfb985a21dd53b7b",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "』妻子拿來放在桌上，農夫就對工人說，『請坐！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "38e0ed3990169cfe683dd94e592145e3ea33d249c5a7085e508f0d0a058751e0",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "』農夫和他一同禱告說，『求主耶穌祝福我的客人，祝福我們，並祝福這食物，阿們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "8f13ff8a7bf54c066a42c2fa639db58d76dd5e70074f03a47e22c463c9005ff9",
+      "seconds": 19.739,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.739,
+          "text": "』這時小偷心中又冷又熱，因為農夫這樣以善待他，使他心中非常難過。小偷吃完之後，農夫不但不提倉庫裡的事，反而和顏悅色的對他說，『我把這袋麥子送給你，願你平安回去。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b60bd49fdb9174eff2693e3a4bfb62041b0c7b85cf5fed89559bb170910b0594",
+      "seconds": 12.573,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.573,
+          "text": "一位德國農夫晚上偶然進麥倉，正巧遇到一個工人在偷麥子，就命令工人將他所偷的麥子背在肩上，跟他走出麥倉。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3e52ee99d4331a24bbf30d9a7f39c02bfd080496cd92cb066961cab39bdc76e9",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "工人以為農夫要罰他，不料，農夫對妻子說，『我們的鄰居來拿我們作麵包的麥子，他的肚子一定餓了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "79f2d5fff92d8a14cd55627fa60ed20df04a9b4949866c23c0bbfa79fc176304",
+      "seconds": 5.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.514,
+          "text": "請你快拿麵包、牛油、牛奶和咖啡來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6f6344ac42d8de0bc621fa27f3817097fddc15a46b14b305bfb985a21dd53b7b",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "』妻子拿來放在桌上，農夫就對工人說，『請坐！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "38e0ed3990169cfe683dd94e592145e3ea33d249c5a7085e508f0d0a058751e0",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "』農夫和他一同禱告說，『求主耶穌祝福我的客人，祝福我們，並祝福這食物，阿們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "8f13ff8a7bf54c066a42c2fa639db58d76dd5e70074f03a47e22c463c9005ff9",
+      "seconds": 19.739,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.739,
+          "text": "』這時小偷心中又冷又熱，因為農夫這樣以善待他，使他心中非常難過。小偷吃完之後，農夫不但不提倉庫裡的事，反而和顏悅色的對他說，『我把這袋麥子送給你，願你平安回去。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b60bd49fdb9174eff2693e3a4bfb62041b0c7b85cf5fed89559bb170910b0594",
+      "seconds": 12.573,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.573,
+          "text": "一位德國農夫晚上偶然進麥倉，正巧遇到一個工人在偷麥子，就命令工人將他所偷的麥子背在肩上，跟他走出麥倉。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3e52ee99d4331a24bbf30d9a7f39c02bfd080496cd92cb066961cab39bdc76e9",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "工人以為農夫要罰他，不料，農夫對妻子說，『我們的鄰居來拿我們作麵包的麥子，他的肚子一定餓了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "79f2d5fff92d8a14cd55627fa60ed20df04a9b4949866c23c0bbfa79fc176304",
+      "seconds": 5.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.514,
+          "text": "請你快拿麵包、牛油、牛奶和咖啡來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6f6344ac42d8de0bc621fa27f3817097fddc15a46b14b305bfb985a21dd53b7b",
+      "seconds": 6.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.068,
+          "text": "』妻子拿來放在桌上，農夫就對工人說，『請坐！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "38e0ed3990169cfe683dd94e592145e3ea33d249c5a7085e508f0d0a058751e0",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "』農夫和他一同禱告說，『求主耶穌祝福我的客人，祝福我們，並祝福這食物，阿們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "8f13ff8a7bf54c066a42c2fa639db58d76dd5e70074f03a47e22c463c9005ff9",
+      "seconds": 19.739,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.739,
+          "text": "』這時小偷心中又冷又熱，因為農夫這樣以善待他，使他心中非常難過。小偷吃完之後，農夫不但不提倉庫裡的事，反而和顏悅色的對他說，『我把這袋麥子送給你，願你平安回去。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "bf3c6a999fd2c057948f52982396887edcffbc5c3c93605d6cafb396d9783f8e",
+      "seconds": 23.091,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.091,
+          "text": "一位德國農夫晚上偶然進麥倉，正巧遇到一個工人在偷麥子，就命令工人將他所偷的麥子背在肩上，跟他走出麥倉。工人以為農夫要罰他，不料，農夫對妻子說，『我們的鄰居來拿我們作麵包的麥子，他的肚子一定餓了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "2cbacb83991847e3ac93cf20910eb75f336d022a5baa93c75f7eefdb9aef3580",
+      "seconds": 11.074,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.074,
+          "text": "請你快拿麵包、牛油、牛奶和咖啡來。』妻子拿來放在桌上，農夫就對工人說，『請坐！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4b8007767ad9a353a69499d618910d37f1ebc38f055c90b55081b5b04a0cc3b2",
+      "seconds": 27.978,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.978,
+          "text": "』農夫和他一同禱告說，『求主耶穌祝福我的客人，祝福我們，並祝福這食物，阿們。』這時小偷心中又冷又熱，因為農夫這樣以善待他，使他心中非常難過。小偷吃完之後，農夫不但不提倉庫裡的事，反而和顏悅色的對他說，『我把這袋麥子送給你，願你平安回去。』"
+        }
+      ]
+    }
+  ]
+}

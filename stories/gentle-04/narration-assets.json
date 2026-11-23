@@ -1,0 +1,302 @@
+{
+  "slug": "gentle-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "880f9b087bd5ff2c6a96fc2ac47c0695af3cbacac39bd65ee4d76e8d92056971",
+      "seconds": 7.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.09,
+          "text": "中國內地會的創辦人戴德生，有一次準備從石門灣回到上海。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "52dd9ac081c771a82b27a9fc721e6714293648a4a5800fd125700f3bc8b156de",
+      "seconds": 10.201,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.201,
+          "text": "不料，他的行李卻被自己的僕人岳西偷走了，這使他的行程大受影響，幾乎無法回到上海。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "2fd444132951d2f9cdaa3b29332615391b63d9053cba7faef31f95a6586a6c2e",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "幾經波折之後，戴德生才找到一艘輪船肯載他回去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "7c87899cb977a71c2f5b093fda2c71619bc108a6202df8d5f19679b3003fa9c3",
+      "seconds": 7.829,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.829,
+          "text": "然而，飽受為難的戴德生回到上海後，並沒有將他的僕人送官治罪。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e1efd233e5cb67631e882d4ec4ce2c0843c45cd4fc2b9136fba90ae2ddf20a18",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "因為他認為，一個人的靈魂，比價值四十英鎊的行李更為寶貴。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "cdad6ddb28b3448ac120d73eccb1874c03310448f4179ae8d60e30da476c7dbc",
+      "seconds": 17.495,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.495,
+          "text": "戴德生寫了一封信給岳西，信中題到，他想到主耶穌以善報惡的教訓，因此決定不傷害岳西。戴德生還溫柔的規勸岳西，盼望他悔改，以逃避將來的審判。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "880f9b087bd5ff2c6a96fc2ac47c0695af3cbacac39bd65ee4d76e8d92056971",
+      "seconds": 7.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.09,
+          "text": "中國內地會的創辦人戴德生，有一次準備從石門灣回到上海。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "52dd9ac081c771a82b27a9fc721e6714293648a4a5800fd125700f3bc8b156de",
+      "seconds": 10.201,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.201,
+          "text": "不料，他的行李卻被自己的僕人岳西偷走了，這使他的行程大受影響，幾乎無法回到上海。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "2fd444132951d2f9cdaa3b29332615391b63d9053cba7faef31f95a6586a6c2e",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "幾經波折之後，戴德生才找到一艘輪船肯載他回去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "7c87899cb977a71c2f5b093fda2c71619bc108a6202df8d5f19679b3003fa9c3",
+      "seconds": 7.829,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.829,
+          "text": "然而，飽受為難的戴德生回到上海後，並沒有將他的僕人送官治罪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e1efd233e5cb67631e882d4ec4ce2c0843c45cd4fc2b9136fba90ae2ddf20a18",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "因為他認為，一個人的靈魂，比價值四十英鎊的行李更為寶貴。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "cdad6ddb28b3448ac120d73eccb1874c03310448f4179ae8d60e30da476c7dbc",
+      "seconds": 17.495,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.495,
+          "text": "戴德生寫了一封信給岳西，信中題到，他想到主耶穌以善報惡的教訓，因此決定不傷害岳西。戴德生還溫柔的規勸岳西，盼望他悔改，以逃避將來的審判。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "880f9b087bd5ff2c6a96fc2ac47c0695af3cbacac39bd65ee4d76e8d92056971",
+      "seconds": 7.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.09,
+          "text": "中國內地會的創辦人戴德生，有一次準備從石門灣回到上海。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "52dd9ac081c771a82b27a9fc721e6714293648a4a5800fd125700f3bc8b156de",
+      "seconds": 10.201,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.201,
+          "text": "不料，他的行李卻被自己的僕人岳西偷走了，這使他的行程大受影響，幾乎無法回到上海。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "2fd444132951d2f9cdaa3b29332615391b63d9053cba7faef31f95a6586a6c2e",
+      "seconds": 6.465,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.465,
+          "text": "幾經波折之後，戴德生才找到一艘輪船肯載他回去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "7c87899cb977a71c2f5b093fda2c71619bc108a6202df8d5f19679b3003fa9c3",
+      "seconds": 7.829,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.829,
+          "text": "然而，飽受為難的戴德生回到上海後，並沒有將他的僕人送官治罪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e1efd233e5cb67631e882d4ec4ce2c0843c45cd4fc2b9136fba90ae2ddf20a18",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "因為他認為，一個人的靈魂，比價值四十英鎊的行李更為寶貴。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "cdad6ddb28b3448ac120d73eccb1874c03310448f4179ae8d60e30da476c7dbc",
+      "seconds": 17.495,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.495,
+          "text": "戴德生寫了一封信給岳西，信中題到，他想到主耶穌以善報惡的教訓，因此決定不傷害岳西。戴德生還溫柔的規勸岳西，盼望他悔改，以逃避將來的審判。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d37934f4c110913ff17bd03a440d602f5e00e50a2e3cc0c2106ee57b14b38b30",
+      "seconds": 16.785,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.785,
+          "text": "中國內地會的創辦人戴德生，有一次準備從石門灣回到上海。不料，他的行李卻被自己的僕人岳西偷走了，這使他的行程大受影響，幾乎無法回到上海。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "88f8db352775c7619591297dedbbdc1b44e45dd14ff268d206c8d2a358d64824",
+      "seconds": 13.788,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.788,
+          "text": "幾經波折之後，戴德生才找到一艘輪船肯載他回去。然而，飽受為難的戴德生回到上海後，並沒有將他的僕人送官治罪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "798a6298c4cc2330b01d986927b9520b68f0a6eb4cec83e33da19d2bdf09dcf3",
+      "seconds": 24.484,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.484,
+          "text": "因為他認為，一個人的靈魂，比價值四十英鎊的行李更為寶貴。戴德生寫了一封信給岳西，信中題到，他想到主耶穌以善報惡的教訓，因此決定不傷害岳西。戴德生還溫柔的規勸岳西，盼望他悔改，以逃避將來的審判。"
+        }
+      ]
+    }
+  ]
+}

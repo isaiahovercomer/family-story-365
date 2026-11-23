@@ -1,0 +1,302 @@
+{
+  "slug": "gentle-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "46a870e47f1acc6d7196a0e7905c1c43d59ed01c07a976375f6ccd51838ce340",
+      "seconds": 7.701,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.701,
+          "text": "有一個女人總是反對宣信所傳的道，不喜歡她的丈夫來聽宣信講道。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "32ddc43e74aa810376996463ed580924ce4a83ed336681d34cdd1add7a8356c3",
+      "seconds": 4.832,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.832,
+          "text": "但有一天她和先生一起來聚會聽道。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "2899cb6332ddf4337919a5e62fd5e8dcf8b15d277988de5b863b9e0011a2c4e5",
+      "seconds": 6.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.977,
+          "text": "恰巧那天宣信所搭的火車誤點，聚會快結束時宣信才到。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "ea80f26804e32163315457a44474ebae60e01672f4a02e12c944ca775c4c7500",
+      "seconds": 5.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.926,
+          "text": "宣信靜悄悄的坐在講臺後面，低頭默默禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "75cf6fd1acfaa7645e5bb62e86f50d8f9a22437fd0b1da35f5694182a88cd163",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "這位女士的丈夫低聲告訴她：『這位就是宣信。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "1866e699687d916374949bceb2a469a94e1061b062a747316c7e88520cde20ce",
+      "seconds": 21.245,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.245,
+          "text": "』當她注目看著宣信時，不由自主的掉下眼淚來，原來宣信是個柔和謙卑的人，像他的主—拿撒勒人耶穌一樣。宣信雖然沒有講一句話，但他身上所流露的基督，已經得著這位仇敵，化為朋友了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "46a870e47f1acc6d7196a0e7905c1c43d59ed01c07a976375f6ccd51838ce340",
+      "seconds": 7.701,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.701,
+          "text": "有一個女人總是反對宣信所傳的道，不喜歡她的丈夫來聽宣信講道。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "32ddc43e74aa810376996463ed580924ce4a83ed336681d34cdd1add7a8356c3",
+      "seconds": 4.832,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.832,
+          "text": "但有一天她和先生一起來聚會聽道。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "2899cb6332ddf4337919a5e62fd5e8dcf8b15d277988de5b863b9e0011a2c4e5",
+      "seconds": 6.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.977,
+          "text": "恰巧那天宣信所搭的火車誤點，聚會快結束時宣信才到。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "ea80f26804e32163315457a44474ebae60e01672f4a02e12c944ca775c4c7500",
+      "seconds": 5.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.926,
+          "text": "宣信靜悄悄的坐在講臺後面，低頭默默禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "75cf6fd1acfaa7645e5bb62e86f50d8f9a22437fd0b1da35f5694182a88cd163",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "這位女士的丈夫低聲告訴她：『這位就是宣信。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "1866e699687d916374949bceb2a469a94e1061b062a747316c7e88520cde20ce",
+      "seconds": 21.245,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.245,
+          "text": "』當她注目看著宣信時，不由自主的掉下眼淚來，原來宣信是個柔和謙卑的人，像他的主—拿撒勒人耶穌一樣。宣信雖然沒有講一句話，但他身上所流露的基督，已經得著這位仇敵，化為朋友了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "46a870e47f1acc6d7196a0e7905c1c43d59ed01c07a976375f6ccd51838ce340",
+      "seconds": 7.701,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.701,
+          "text": "有一個女人總是反對宣信所傳的道，不喜歡她的丈夫來聽宣信講道。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "32ddc43e74aa810376996463ed580924ce4a83ed336681d34cdd1add7a8356c3",
+      "seconds": 4.832,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.832,
+          "text": "但有一天她和先生一起來聚會聽道。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "2899cb6332ddf4337919a5e62fd5e8dcf8b15d277988de5b863b9e0011a2c4e5",
+      "seconds": 6.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.977,
+          "text": "恰巧那天宣信所搭的火車誤點，聚會快結束時宣信才到。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "ea80f26804e32163315457a44474ebae60e01672f4a02e12c944ca775c4c7500",
+      "seconds": 5.926,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.926,
+          "text": "宣信靜悄悄的坐在講臺後面，低頭默默禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "75cf6fd1acfaa7645e5bb62e86f50d8f9a22437fd0b1da35f5694182a88cd163",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "這位女士的丈夫低聲告訴她：『這位就是宣信。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "1866e699687d916374949bceb2a469a94e1061b062a747316c7e88520cde20ce",
+      "seconds": 21.245,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.245,
+          "text": "』當她注目看著宣信時，不由自主的掉下眼淚來，原來宣信是個柔和謙卑的人，像他的主—拿撒勒人耶穌一樣。宣信雖然沒有講一句話，但他身上所流露的基督，已經得著這位仇敵，化為朋友了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d05ff3a8fe43a943b576aadfbf8b2f89258ec866d946357400a2ff85ab8dc60d",
+      "seconds": 12.026,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.026,
+          "text": "有一個女人總是反對宣信所傳的道，不喜歡她的丈夫來聽宣信講道。但有一天她和先生一起來聚會聽道。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "588cdd1adccd5f146285b290ede36c47e6f1e528117548fac9d2ea8f834085d8",
+      "seconds": 12.395,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.395,
+          "text": "恰巧那天宣信所搭的火車誤點，聚會快結束時宣信才到。宣信靜悄悄的坐在講臺後面，低頭默默禱告。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "dc7448ed5b1ce635fdda352c13fd2714edb2cb21222d45c90f9418b69e8d2ef0",
+      "seconds": 25.464,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.464,
+          "text": "這位女士的丈夫低聲告訴她：『這位就是宣信。』當她注目看著宣信時，不由自主的掉下眼淚來，原來宣信是個柔和謙卑的人，像他的主—拿撒勒人耶穌一樣。宣信雖然沒有講一句話，但他身上所流露的基督，已經得著這位仇敵，化為朋友了。"
+        }
+      ]
+    }
+  ]
+}

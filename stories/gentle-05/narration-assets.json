@@ -1,0 +1,302 @@
+{
+  "slug": "gentle-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "0cec8517dfa24dfd98fd8ce18e1e8bf4e061cb7e17ee20065373fff92ccfa8c4",
+      "seconds": 14.633,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.633,
+          "text": "沈弟兄在得救前，喜歡喝酒，脾氣暴躁，家裡的貓狗、桌椅、碗盤，都可以成為他出氣的對象，家人整天都在痛苦中過生活。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "8e34ebd52470cd27e5b4b77415a0f2edde414cd57382f103e26a0d23ffdc87f1",
+      "seconds": 5.372,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.372,
+          "text": "一天，他隨手把女兒送他的聖經翻來看。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "5885d63ec03046b4cea8c932aeb07f8e90e0d318a5ef0c3c88fc925cc0fa43b0",
+      "seconds": 13.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.653,
+          "text": "沒想到，聖經就像大光一樣照著他，五十五年來生活的點點滴滴，都鮮活的浮現在他眼前，讓他看見自己是個暴怒醜陋的罪人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "cab4dbf596276586f8f2242bd841c85689375f1e9ac8c2eba758ec662dc2ea7d",
+      "seconds": 11.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.068,
+          "text": "他讀到：『好生氣的人，不可與他結交；暴怒的人，不可與他來往。』他心想，這不就是在說他嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "c48c2b148cf08ec6febe1d317fedc948eb20831aa751cf979dd149b5bb5b3585",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "又讀到愛的定義：『愛是恆久忍耐，又有恩慈；愛是不嫉妒；愛是不自誇，不張狂，不作不合宜的事…。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "cda1cd660a087bd0538210873fa033ea5aa7652e237ae8ca28dd2b8287a10e8b",
+      "seconds": 17.083,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.083,
+          "text": "』之後，又有基督徒們持續來看望他。他感受到這班人身上所散發出來的溫柔和喜樂，是他從來沒有經歷過的。所以，他欣然受浸成為基督徒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "0cec8517dfa24dfd98fd8ce18e1e8bf4e061cb7e17ee20065373fff92ccfa8c4",
+      "seconds": 14.633,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.633,
+          "text": "沈弟兄在得救前，喜歡喝酒，脾氣暴躁，家裡的貓狗、桌椅、碗盤，都可以成為他出氣的對象，家人整天都在痛苦中過生活。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "8e34ebd52470cd27e5b4b77415a0f2edde414cd57382f103e26a0d23ffdc87f1",
+      "seconds": 5.372,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.372,
+          "text": "一天，他隨手把女兒送他的聖經翻來看。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "5885d63ec03046b4cea8c932aeb07f8e90e0d318a5ef0c3c88fc925cc0fa43b0",
+      "seconds": 13.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.653,
+          "text": "沒想到，聖經就像大光一樣照著他，五十五年來生活的點點滴滴，都鮮活的浮現在他眼前，讓他看見自己是個暴怒醜陋的罪人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "cab4dbf596276586f8f2242bd841c85689375f1e9ac8c2eba758ec662dc2ea7d",
+      "seconds": 11.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.068,
+          "text": "他讀到：『好生氣的人，不可與他結交；暴怒的人，不可與他來往。』他心想，這不就是在說他嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "c48c2b148cf08ec6febe1d317fedc948eb20831aa751cf979dd149b5bb5b3585",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "又讀到愛的定義：『愛是恆久忍耐，又有恩慈；愛是不嫉妒；愛是不自誇，不張狂，不作不合宜的事…。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "cda1cd660a087bd0538210873fa033ea5aa7652e237ae8ca28dd2b8287a10e8b",
+      "seconds": 17.083,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.083,
+          "text": "』之後，又有基督徒們持續來看望他。他感受到這班人身上所散發出來的溫柔和喜樂，是他從來沒有經歷過的。所以，他欣然受浸成為基督徒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "0cec8517dfa24dfd98fd8ce18e1e8bf4e061cb7e17ee20065373fff92ccfa8c4",
+      "seconds": 14.633,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.633,
+          "text": "沈弟兄在得救前，喜歡喝酒，脾氣暴躁，家裡的貓狗、桌椅、碗盤，都可以成為他出氣的對象，家人整天都在痛苦中過生活。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "8e34ebd52470cd27e5b4b77415a0f2edde414cd57382f103e26a0d23ffdc87f1",
+      "seconds": 5.372,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.372,
+          "text": "一天，他隨手把女兒送他的聖經翻來看。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "5885d63ec03046b4cea8c932aeb07f8e90e0d318a5ef0c3c88fc925cc0fa43b0",
+      "seconds": 13.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.653,
+          "text": "沒想到，聖經就像大光一樣照著他，五十五年來生活的點點滴滴，都鮮活的浮現在他眼前，讓他看見自己是個暴怒醜陋的罪人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "cab4dbf596276586f8f2242bd841c85689375f1e9ac8c2eba758ec662dc2ea7d",
+      "seconds": 11.068,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.068,
+          "text": "他讀到：『好生氣的人，不可與他結交；暴怒的人，不可與他來往。』他心想，這不就是在說他嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "c48c2b148cf08ec6febe1d317fedc948eb20831aa751cf979dd149b5bb5b3585",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "又讀到愛的定義：『愛是恆久忍耐，又有恩慈；愛是不嫉妒；愛是不自誇，不張狂，不作不合宜的事…。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "cda1cd660a087bd0538210873fa033ea5aa7652e237ae8ca28dd2b8287a10e8b",
+      "seconds": 17.083,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.083,
+          "text": "』之後，又有基督徒們持續來看望他。他感受到這班人身上所散發出來的溫柔和喜樂，是他從來沒有經歷過的。所以，他欣然受浸成為基督徒。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "79029fb05dc4c7c9c0d60b9b799d429780b957b2bfd7006d2ea6c7225f51180d",
+      "seconds": 19.498,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.498,
+          "text": "沈弟兄在得救前，喜歡喝酒，脾氣暴躁，家裡的貓狗、桌椅、碗盤，都可以成為他出氣的對象，家人整天都在痛苦中過生活。一天，他隨手把女兒送他的聖經翻來看。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6f72dbc96c7d448f0ae392af89f9474e0d98b1bb57090ecb304b41708a5f5c71",
+      "seconds": 24.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.214,
+          "text": "沒想到，聖經就像大光一樣照著他，五十五年來生活的點點滴滴，都鮮活的浮現在他眼前，讓他看見自己是個暴怒醜陋的罪人。他讀到：『好生氣的人，不可與他結交；暴怒的人，不可與他來往。』他心想，這不就是在說他嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "27b9039b2e9d58d7010de693003fa59c957c17a6f8a3d155dafd4d45339551d5",
+      "seconds": 27.055,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.055,
+          "text": "又讀到愛的定義：『愛是恆久忍耐，又有恩慈；愛是不嫉妒；愛是不自誇，不張狂，不作不合宜的事…。』之後，又有基督徒們持續來看望他。他感受到這班人身上所散發出來的溫柔和喜樂，是他從來沒有經歷過的。所以，他欣然受浸成為基督徒。"
+        }
+      ]
+    }
+  ]
+}

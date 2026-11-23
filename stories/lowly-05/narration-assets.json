@@ -1,0 +1,302 @@
+{
+  "slug": "lowly-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "8167b14026901d6244fc685d7e1f1c021e89ad0b92297142d2280f2feaa968fd",
+      "seconds": 16.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.139,
+          "text": "美國鋼鐵大王卡內基安德魯，出生在貧窮的家庭，無法上學，因此他全靠自修，又由於他很勤儉，長大後不僅成為富豪，還成為一個博學的學者。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "cea0f600039887876d2fa7e58fbc4e57050a170a2c3223603b1539ff9955c10a",
+      "seconds": 13.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.156,
+          "text": "有一次，他到英國蘇格蘭遊玩，因為他曾捐了一大筆錢，在英國創立了圖書館，所以蘇格蘭的四個大學校長設筵款待他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "014ec72a9b034ae41cfa5701b0ab2bd4d5000ab586abbbc4ebd4dd1558a70046",
+      "seconds": 15.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.002,
+          "text": "飯後，大家圍在爐邊談天，卡內基說出了他的成功史，說得正高興時，就問來賓：『我現在樣樣都有，什麼也不缺，都是我一手造成的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "677bdb5b07d699a9179e8d85a2b0fe002687ea1cfbb84a70ca0d5c803130fe8c",
+      "seconds": 4.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.164,
+          "text": "請問你們，我還缺少什麼嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "64f0f260b88740dbcb2389a0314a185d9f2bba93ee7ca58a73ab0b20f1c51dce",
+      "seconds": 3.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.838,
+          "text": "哪一樣神還沒有賜給我呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "46a510adce7096615f697b8d4024dbe4105a7931ee4aad120d980e518e941b6a",
+      "seconds": 10.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.293,
+          "text": "』當時大家靜默無聲。忽然，一位老校長低聲的說，『恐怕還缺少一樣，就是謙卑。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "8167b14026901d6244fc685d7e1f1c021e89ad0b92297142d2280f2feaa968fd",
+      "seconds": 16.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.139,
+          "text": "美國鋼鐵大王卡內基安德魯，出生在貧窮的家庭，無法上學，因此他全靠自修，又由於他很勤儉，長大後不僅成為富豪，還成為一個博學的學者。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "cea0f600039887876d2fa7e58fbc4e57050a170a2c3223603b1539ff9955c10a",
+      "seconds": 13.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.156,
+          "text": "有一次，他到英國蘇格蘭遊玩，因為他曾捐了一大筆錢，在英國創立了圖書館，所以蘇格蘭的四個大學校長設筵款待他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "014ec72a9b034ae41cfa5701b0ab2bd4d5000ab586abbbc4ebd4dd1558a70046",
+      "seconds": 15.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.002,
+          "text": "飯後，大家圍在爐邊談天，卡內基說出了他的成功史，說得正高興時，就問來賓：『我現在樣樣都有，什麼也不缺，都是我一手造成的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "677bdb5b07d699a9179e8d85a2b0fe002687ea1cfbb84a70ca0d5c803130fe8c",
+      "seconds": 4.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.164,
+          "text": "請問你們，我還缺少什麼嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "64f0f260b88740dbcb2389a0314a185d9f2bba93ee7ca58a73ab0b20f1c51dce",
+      "seconds": 3.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.838,
+          "text": "哪一樣神還沒有賜給我呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "46a510adce7096615f697b8d4024dbe4105a7931ee4aad120d980e518e941b6a",
+      "seconds": 10.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.293,
+          "text": "』當時大家靜默無聲。忽然，一位老校長低聲的說，『恐怕還缺少一樣，就是謙卑。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "8167b14026901d6244fc685d7e1f1c021e89ad0b92297142d2280f2feaa968fd",
+      "seconds": 16.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.139,
+          "text": "美國鋼鐵大王卡內基安德魯，出生在貧窮的家庭，無法上學，因此他全靠自修，又由於他很勤儉，長大後不僅成為富豪，還成為一個博學的學者。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "cea0f600039887876d2fa7e58fbc4e57050a170a2c3223603b1539ff9955c10a",
+      "seconds": 13.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.156,
+          "text": "有一次，他到英國蘇格蘭遊玩，因為他曾捐了一大筆錢，在英國創立了圖書館，所以蘇格蘭的四個大學校長設筵款待他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "014ec72a9b034ae41cfa5701b0ab2bd4d5000ab586abbbc4ebd4dd1558a70046",
+      "seconds": 15.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.002,
+          "text": "飯後，大家圍在爐邊談天，卡內基說出了他的成功史，說得正高興時，就問來賓：『我現在樣樣都有，什麼也不缺，都是我一手造成的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "677bdb5b07d699a9179e8d85a2b0fe002687ea1cfbb84a70ca0d5c803130fe8c",
+      "seconds": 4.164,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.164,
+          "text": "請問你們，我還缺少什麼嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "64f0f260b88740dbcb2389a0314a185d9f2bba93ee7ca58a73ab0b20f1c51dce",
+      "seconds": 3.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.838,
+          "text": "哪一樣神還沒有賜給我呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "46a510adce7096615f697b8d4024dbe4105a7931ee4aad120d980e518e941b6a",
+      "seconds": 10.293,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.293,
+          "text": "』當時大家靜默無聲。忽然，一位老校長低聲的說，『恐怕還缺少一樣，就是謙卑。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d0c2774365906bf438072601560255f98e588c10d620ebf23cac996b4b4853c2",
+      "seconds": 28.788,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.788,
+          "text": "美國鋼鐵大王卡內基安德魯，出生在貧窮的家庭，無法上學，因此他全靠自修，又由於他很勤儉，長大後不僅成為富豪，還成為一個博學的學者。有一次，他到英國蘇格蘭遊玩，因為他曾捐了一大筆錢，在英國創立了圖書館，所以蘇格蘭的四個大學校長設筵款待他。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0f42a3572384502b80172ba11edbc1b6eaecf36c0019f272bad224c31e76874f",
+      "seconds": 18.66,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.66,
+          "text": "飯後，大家圍在爐邊談天，卡內基說出了他的成功史，說得正高興時，就問來賓：『我現在樣樣都有，什麼也不缺，都是我一手造成的。請問你們，我還缺少什麼嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "bc0cd7fa693202654a97843b5b912ea7b24149deb4cd29649a94a342a3ea128e",
+      "seconds": 13.674,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.674,
+          "text": "哪一樣神還沒有賜給我呢？』當時大家靜默無聲。忽然，一位老校長低聲的說，『恐怕還缺少一樣，就是謙卑。』"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "strict-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "905c33f57a1943e36e7ce621eb3a5f28ad2641806aa5524e120bfa18954a53d1",
+      "seconds": 7.588,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.588,
+          "text": "十八世紀末，有一艘大輪船『匈牙利』號從英國駛往加拿大。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "bf634f3da843b3d6608fb0d1f2585612541c5fb8f0370e9236fd06f3148b7af8",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "一天夜裡，忽然颳起了暴風，巨浪翻來覆去，非常危險。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "227377a4e84e31314b28169d6d8a27316f1b78bd36dd898e09a06cdfc9ed7fb9",
+      "seconds": 7.019,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.019,
+          "text": "船長環顧四周，想找到一個燈塔，可是卻看不到一點燈光。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "8caca690973624e37e015345771ec2ef214f6d537a0220573c61c5772ffb8639",
+      "seconds": 7.701,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.701,
+          "text": "船忽然撞上了礁石，不久就沉沒了，船上的人沒有一個人生還。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3749995d40aa0cd737780b6a68d9a5970e7f52c065a027baa158c5a848efaab2",
+      "seconds": 10.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.968,
+          "text": "原來，那個管理燈塔的人每天晚上都去點燈，就是那天晚上，他想風浪這麼大，不必費神去點燈。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "239bef8eb8ee536c2eaa65c5e524a0478abd9ffd6c55282f9ffc8f79de658c8f",
+      "seconds": 14.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.455,
+          "text": "結果，整艘船都沉沒了。基督徒的生活應當儆醒，像光照在人面前一樣，吸引人歸向主；否則，就會耽誤許多靈魂得救。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "905c33f57a1943e36e7ce621eb3a5f28ad2641806aa5524e120bfa18954a53d1",
+      "seconds": 7.588,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.588,
+          "text": "十八世紀末，有一艘大輪船『匈牙利』號從英國駛往加拿大。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "bf634f3da843b3d6608fb0d1f2585612541c5fb8f0370e9236fd06f3148b7af8",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "一天夜裡，忽然颳起了暴風，巨浪翻來覆去，非常危險。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "227377a4e84e31314b28169d6d8a27316f1b78bd36dd898e09a06cdfc9ed7fb9",
+      "seconds": 7.019,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.019,
+          "text": "船長環顧四周，想找到一個燈塔，可是卻看不到一點燈光。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "8caca690973624e37e015345771ec2ef214f6d537a0220573c61c5772ffb8639",
+      "seconds": 7.701,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.701,
+          "text": "船忽然撞上了礁石，不久就沉沒了，船上的人沒有一個人生還。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3749995d40aa0cd737780b6a68d9a5970e7f52c065a027baa158c5a848efaab2",
+      "seconds": 10.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.968,
+          "text": "原來，那個管理燈塔的人每天晚上都去點燈，就是那天晚上，他想風浪這麼大，不必費神去點燈。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "239bef8eb8ee536c2eaa65c5e524a0478abd9ffd6c55282f9ffc8f79de658c8f",
+      "seconds": 14.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.455,
+          "text": "結果，整艘船都沉沒了。基督徒的生活應當儆醒，像光照在人面前一樣，吸引人歸向主；否則，就會耽誤許多靈魂得救。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "905c33f57a1943e36e7ce621eb3a5f28ad2641806aa5524e120bfa18954a53d1",
+      "seconds": 7.588,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.588,
+          "text": "十八世紀末，有一艘大輪船『匈牙利』號從英國駛往加拿大。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "bf634f3da843b3d6608fb0d1f2585612541c5fb8f0370e9236fd06f3148b7af8",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "一天夜裡，忽然颳起了暴風，巨浪翻來覆去，非常危險。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "227377a4e84e31314b28169d6d8a27316f1b78bd36dd898e09a06cdfc9ed7fb9",
+      "seconds": 7.019,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.019,
+          "text": "船長環顧四周，想找到一個燈塔，可是卻看不到一點燈光。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "8caca690973624e37e015345771ec2ef214f6d537a0220573c61c5772ffb8639",
+      "seconds": 7.701,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.701,
+          "text": "船忽然撞上了礁石，不久就沉沒了，船上的人沒有一個人生還。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3749995d40aa0cd737780b6a68d9a5970e7f52c065a027baa158c5a848efaab2",
+      "seconds": 10.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.968,
+          "text": "原來，那個管理燈塔的人每天晚上都去點燈，就是那天晚上，他想風浪這麼大，不必費神去點燈。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "239bef8eb8ee536c2eaa65c5e524a0478abd9ffd6c55282f9ffc8f79de658c8f",
+      "seconds": 14.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.455,
+          "text": "結果，整艘船都沉沒了。基督徒的生活應當儆醒，像光照在人面前一樣，吸引人歸向主；否則，就會耽誤許多靈魂得救。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "9380c569dddf1eedd7a6ac88ff583be631fdb91b704de0840bba22c9e2fb16a2",
+      "seconds": 14.384,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.384,
+          "text": "十八世紀末，有一艘大輪船『匈牙利』號從英國駛往加拿大。一天夜裡，忽然颳起了暴風，巨浪翻來覆去，非常危險。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "2f01631d02befc7947c8bcdcdd289c19158b7721b7da03760625dadb3ab6a25f",
+      "seconds": 14.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.214,
+          "text": "船長環顧四周，想找到一個燈塔，可是卻看不到一點燈光。船忽然撞上了礁石，不久就沉沒了，船上的人沒有一個人生還。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "645f796534a7392757718143e8455aed75341111e6d5f9ce252e501fadac711f",
+      "seconds": 24.966,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.966,
+          "text": "原來，那個管理燈塔的人每天晚上都去點燈，就是那天晚上，他想風浪這麼大，不必費神去點燈。結果，整艘船都沉沒了。基督徒的生活應當儆醒，像光照在人面前一樣，吸引人歸向主；否則，就會耽誤許多靈魂得救。"
+        }
+      ]
+    }
+  ]
+}

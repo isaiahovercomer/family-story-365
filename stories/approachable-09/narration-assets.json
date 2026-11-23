@@ -1,0 +1,302 @@
+{
+  "slug": "approachable-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "91aae0c42b0bd4e5ce7108610b9793e360f9f655ca914f13d5d542816ec30aed",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "有個孩子在一天下午，買了一塊木頭，刻成一艘精緻的小船。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "532e415b5190e978e9364456000b1d50f35858cda282a7584b11112574c50077",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "他把那隻小船帶到海邊玩，不料，一陣風吹來，將它刮去，轉眼就不見了。他很難過的回家。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "cd256f480f50d89cd376c34ac09979cd62e552bd8fc61c6ad036d7b83ebda2a6",
+      "seconds": 12.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.048,
+          "text": "過了幾天，他路過一個童玩的攤子，竟然意外的看見他所作的小船，就對老闆說：『這是我的船，請還給我吧！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "9d7574d946016b616a8fb563ce9804ff84ed39dfa39b20a9bf13b69cb6ef46b2",
+      "seconds": 10.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.869,
+          "text": "』老闆說：『這是我用六元買下的，賣給我的人說是他在海邊撿到的，如果你一定要，就要付我六元。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b0e89bf371ba05170b472035f09a6bcb0bf0ce831ec69a8fca68ef51ab95748a",
+      "seconds": 13.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.34,
+          "text": "』他只好掏出六元買下那艘船，回到家對母親說：『這隻小船兩次都是我的，第一次是我親手作的，第二次是我買回來的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "6beeccb35c7908ec89fa3db831cbc40c3d4f1c5e0ebff1bdac00767c6fb94c3d",
+      "seconds": 13.773,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.773,
+          "text": "』我們原是神所造的，因為犯罪、墮落而失喪了。但是主耶穌為我們流血捨命，出了重價把我們買回來，使我們歸回神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "91aae0c42b0bd4e5ce7108610b9793e360f9f655ca914f13d5d542816ec30aed",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "有個孩子在一天下午，買了一塊木頭，刻成一艘精緻的小船。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "532e415b5190e978e9364456000b1d50f35858cda282a7584b11112574c50077",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "他把那隻小船帶到海邊玩，不料，一陣風吹來，將它刮去，轉眼就不見了。他很難過的回家。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "cd256f480f50d89cd376c34ac09979cd62e552bd8fc61c6ad036d7b83ebda2a6",
+      "seconds": 12.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.048,
+          "text": "過了幾天，他路過一個童玩的攤子，竟然意外的看見他所作的小船，就對老闆說：『這是我的船，請還給我吧！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "9d7574d946016b616a8fb563ce9804ff84ed39dfa39b20a9bf13b69cb6ef46b2",
+      "seconds": 10.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.869,
+          "text": "』老闆說：『這是我用六元買下的，賣給我的人說是他在海邊撿到的，如果你一定要，就要付我六元。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b0e89bf371ba05170b472035f09a6bcb0bf0ce831ec69a8fca68ef51ab95748a",
+      "seconds": 13.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.34,
+          "text": "』他只好掏出六元買下那艘船，回到家對母親說：『這隻小船兩次都是我的，第一次是我親手作的，第二次是我買回來的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "6beeccb35c7908ec89fa3db831cbc40c3d4f1c5e0ebff1bdac00767c6fb94c3d",
+      "seconds": 13.773,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.773,
+          "text": "』我們原是神所造的，因為犯罪、墮落而失喪了。但是主耶穌為我們流血捨命，出了重價把我們買回來，使我們歸回神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "91aae0c42b0bd4e5ce7108610b9793e360f9f655ca914f13d5d542816ec30aed",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "有個孩子在一天下午，買了一塊木頭，刻成一艘精緻的小船。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "532e415b5190e978e9364456000b1d50f35858cda282a7584b11112574c50077",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "他把那隻小船帶到海邊玩，不料，一陣風吹來，將它刮去，轉眼就不見了。他很難過的回家。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "cd256f480f50d89cd376c34ac09979cd62e552bd8fc61c6ad036d7b83ebda2a6",
+      "seconds": 12.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.048,
+          "text": "過了幾天，他路過一個童玩的攤子，竟然意外的看見他所作的小船，就對老闆說：『這是我的船，請還給我吧！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "9d7574d946016b616a8fb563ce9804ff84ed39dfa39b20a9bf13b69cb6ef46b2",
+      "seconds": 10.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.869,
+          "text": "』老闆說：『這是我用六元買下的，賣給我的人說是他在海邊撿到的，如果你一定要，就要付我六元。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b0e89bf371ba05170b472035f09a6bcb0bf0ce831ec69a8fca68ef51ab95748a",
+      "seconds": 13.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.34,
+          "text": "』他只好掏出六元買下那艘船，回到家對母親說：『這隻小船兩次都是我的，第一次是我親手作的，第二次是我買回來的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "6beeccb35c7908ec89fa3db831cbc40c3d4f1c5e0ebff1bdac00767c6fb94c3d",
+      "seconds": 13.773,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.773,
+          "text": "』我們原是神所造的，因為犯罪、墮落而失喪了。但是主耶穌為我們流血捨命，出了重價把我們買回來，使我們歸回神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ac6eb7fb0bc24cbc6596be5404285e1833bfab21ecf607ae98bf62e6a88781c9",
+      "seconds": 18.731,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.731,
+          "text": "有個孩子在一天下午，買了一塊木頭，刻成一艘精緻的小船。他把那隻小船帶到海邊玩，不料，一陣風吹來，將它刮去，轉眼就不見了。他很難過的回家。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0ea64d4fffe4cd54fdf30d97b3a8277cbb6cebb6825b6121933f0d52b3ff47f0",
+      "seconds": 21.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.721,
+          "text": "過了幾天，他路過一個童玩的攤子，竟然意外的看見他所作的小船，就對老闆說：『這是我的船，請還給我吧！』老闆說：『這是我用六元買下的，賣給我的人說是他在海邊撿到的，如果你一定要，就要付我六元。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1645606a30bf0d33c63b5b7927486c5c6076e39c1a1c307c60966a88e9ca442e",
+      "seconds": 25.577,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.577,
+          "text": "』他只好掏出六元買下那艘船，回到家對母親說：『這隻小船兩次都是我的，第一次是我親手作的，第二次是我買回來的。』我們原是神所造的，因為犯罪、墮落而失喪了。但是主耶穌為我們流血捨命，出了重價把我們買回來，使我們歸回神。"
+        }
+      ]
+    }
+  ]
+}

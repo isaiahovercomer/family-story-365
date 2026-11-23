@@ -1,0 +1,302 @@
+{
+  "slug": "broad-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "d4c4d398cea5cae01953d91627c4343a992f27b5cd39d0bd60d164b540f182c3",
+      "seconds": 8.383,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.383,
+          "text": "有一次，衛斯理約翰與一位將軍一同旅行，看見將軍向他的僕人發怒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3b94151aed5fd6842ade2d17e54336fc7dce88b03efed567d9f36cbbe059d365",
+      "seconds": 8.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.838,
+          "text": "雖然僕人立即向將軍懇求赦免，但將軍卻斬釘截鐵的說：『我從來不赦免人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "44ef4715e48cdb32292ec3818b893e5b706378fbd68f88df17226b5c179d28e2",
+      "seconds": 2.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.744,
+          "text": "拉下去懲罰！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6c978d8054ad3b8fa5736d19477a5d06e7094133bc1f87dd7b80f48527481a5b",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "』衛斯理約翰就對他說：『將軍，我盼望你從來都不犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d5118639331c454335c4806732edb71fd65debec403b13dc5bff009699cd9ba4",
+      "seconds": 4.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.093,
+          "text": "難道你都不需要別人的原諒嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "0d23c75e3832684ff996530d50ec75bdd1cfb9b5f43ba1e38dad772047fa464c",
+      "seconds": 13.333,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.333,
+          "text": "』同樣的，信徒之間也需要彼此饒恕，如同神在基督裡饒恕了我們一樣。只有我們免了人的債，才能向神求免我們的債。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "d4c4d398cea5cae01953d91627c4343a992f27b5cd39d0bd60d164b540f182c3",
+      "seconds": 8.383,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.383,
+          "text": "有一次，衛斯理約翰與一位將軍一同旅行，看見將軍向他的僕人發怒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3b94151aed5fd6842ade2d17e54336fc7dce88b03efed567d9f36cbbe059d365",
+      "seconds": 8.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.838,
+          "text": "雖然僕人立即向將軍懇求赦免，但將軍卻斬釘截鐵的說：『我從來不赦免人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "44ef4715e48cdb32292ec3818b893e5b706378fbd68f88df17226b5c179d28e2",
+      "seconds": 2.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.744,
+          "text": "拉下去懲罰！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6c978d8054ad3b8fa5736d19477a5d06e7094133bc1f87dd7b80f48527481a5b",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "』衛斯理約翰就對他說：『將軍，我盼望你從來都不犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d5118639331c454335c4806732edb71fd65debec403b13dc5bff009699cd9ba4",
+      "seconds": 4.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.093,
+          "text": "難道你都不需要別人的原諒嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "0d23c75e3832684ff996530d50ec75bdd1cfb9b5f43ba1e38dad772047fa464c",
+      "seconds": 13.333,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.333,
+          "text": "』同樣的，信徒之間也需要彼此饒恕，如同神在基督裡饒恕了我們一樣。只有我們免了人的債，才能向神求免我們的債。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "d4c4d398cea5cae01953d91627c4343a992f27b5cd39d0bd60d164b540f182c3",
+      "seconds": 8.383,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.383,
+          "text": "有一次，衛斯理約翰與一位將軍一同旅行，看見將軍向他的僕人發怒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3b94151aed5fd6842ade2d17e54336fc7dce88b03efed567d9f36cbbe059d365",
+      "seconds": 8.838,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.838,
+          "text": "雖然僕人立即向將軍懇求赦免，但將軍卻斬釘截鐵的說：『我從來不赦免人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "44ef4715e48cdb32292ec3818b893e5b706378fbd68f88df17226b5c179d28e2",
+      "seconds": 2.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.744,
+          "text": "拉下去懲罰！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6c978d8054ad3b8fa5736d19477a5d06e7094133bc1f87dd7b80f48527481a5b",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "』衛斯理約翰就對他說：『將軍，我盼望你從來都不犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d5118639331c454335c4806732edb71fd65debec403b13dc5bff009699cd9ba4",
+      "seconds": 4.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.093,
+          "text": "難道你都不需要別人的原諒嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "0d23c75e3832684ff996530d50ec75bdd1cfb9b5f43ba1e38dad772047fa464c",
+      "seconds": 13.333,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.333,
+          "text": "』同樣的，信徒之間也需要彼此饒恕，如同神在基督裡饒恕了我們一樣。只有我們免了人的債，才能向神求免我們的債。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5e4081423e0d450de170bfb7a5965c5b39684080f46cae4a85a12452d24f4019",
+      "seconds": 16.714,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.714,
+          "text": "有一次，衛斯理約翰與一位將軍一同旅行，看見將軍向他的僕人發怒。雖然僕人立即向將軍懇求赦免，但將軍卻斬釘截鐵的說：『我從來不赦免人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "fc83d938dbe17e140432ec30798a79c5fadace24aac7eb8640f12867a9282726",
+      "seconds": 9.185,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.185,
+          "text": "拉下去懲罰！』衛斯理約翰就對他說：『將軍，我盼望你從來都不犯罪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "82bb7c23ebe84bd4ed4e842697ffba2a506e74f5e031aee5bac06ea8a68b6390",
+      "seconds": 16.969,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.969,
+          "text": "難道你都不需要別人的原諒嗎？』同樣的，信徒之間也需要彼此饒恕，如同神在基督裡饒恕了我們一樣。只有我們免了人的債，才能向神求免我們的債。"
+        }
+      ]
+    }
+  ]
+}

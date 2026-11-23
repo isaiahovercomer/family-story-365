@@ -1,0 +1,302 @@
+{
+  "slug": "poor-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "941272aca450265fbbbe6c317c05bb4a1daae01ec88539cddea272754ee477b8",
+      "seconds": 14.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.818,
+          "text": "劍橋七傑之一的章必成，是家中的老三，父親是男爵，他從小就在基督教敬虔的氣氛中成長，但他卻不認識神，對神也沒有主觀的經歷。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "764d42f41f842e570ca5d77b36c844c6cd7826aafbb81b7f1b70cc5dba0b4adb",
+      "seconds": 12.31,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.31,
+          "text": "有一次，在一場佈道會中，他真正信了主。在那之後，他不只放下了世上的享受，更放棄了大筆財產。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "901c4cdb8fb6878464de7ab7666276ab10e15f4f35a7b904f990f55497ce1952",
+      "seconds": 10.755,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.755,
+          "text": "當他在中國傳福音的時候，他的大哥想給章必成大筆財產，但條件是要他放棄中國和福音的工作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "464da28bdf9699dc3703cd923e3ab0e435a6283f524aeccfc479e48a17201ae5",
+      "seconds": 3.44,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.44,
+          "text": "章必成毅然的拒絕了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6e3d36202d38a9822e4bf0179189e7ecda29a22b74c91e107af1f8b9e06eb809",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "他寧願一村一村、一鎮一鎮的旅行、傳福音，過窮苦的生活。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "99703df8edb2a690c7166b08a0349205c17bd67d293c45e10fb69782885d62f5",
+      "seconds": 13.404,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.404,
+          "text": "他對中國的熱愛，甚至感動他的兒子，後來他的兒子長大了，也接續他福音的工作。至終，他在中國過完他的一生。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "941272aca450265fbbbe6c317c05bb4a1daae01ec88539cddea272754ee477b8",
+      "seconds": 14.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.818,
+          "text": "劍橋七傑之一的章必成，是家中的老三，父親是男爵，他從小就在基督教敬虔的氣氛中成長，但他卻不認識神，對神也沒有主觀的經歷。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "764d42f41f842e570ca5d77b36c844c6cd7826aafbb81b7f1b70cc5dba0b4adb",
+      "seconds": 12.31,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.31,
+          "text": "有一次，在一場佈道會中，他真正信了主。在那之後，他不只放下了世上的享受，更放棄了大筆財產。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "901c4cdb8fb6878464de7ab7666276ab10e15f4f35a7b904f990f55497ce1952",
+      "seconds": 10.755,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.755,
+          "text": "當他在中國傳福音的時候，他的大哥想給章必成大筆財產，但條件是要他放棄中國和福音的工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "464da28bdf9699dc3703cd923e3ab0e435a6283f524aeccfc479e48a17201ae5",
+      "seconds": 3.44,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.44,
+          "text": "章必成毅然的拒絕了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6e3d36202d38a9822e4bf0179189e7ecda29a22b74c91e107af1f8b9e06eb809",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "他寧願一村一村、一鎮一鎮的旅行、傳福音，過窮苦的生活。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "99703df8edb2a690c7166b08a0349205c17bd67d293c45e10fb69782885d62f5",
+      "seconds": 13.404,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.404,
+          "text": "他對中國的熱愛，甚至感動他的兒子，後來他的兒子長大了，也接續他福音的工作。至終，他在中國過完他的一生。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "941272aca450265fbbbe6c317c05bb4a1daae01ec88539cddea272754ee477b8",
+      "seconds": 14.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.818,
+          "text": "劍橋七傑之一的章必成，是家中的老三，父親是男爵，他從小就在基督教敬虔的氣氛中成長，但他卻不認識神，對神也沒有主觀的經歷。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "764d42f41f842e570ca5d77b36c844c6cd7826aafbb81b7f1b70cc5dba0b4adb",
+      "seconds": 12.31,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.31,
+          "text": "有一次，在一場佈道會中，他真正信了主。在那之後，他不只放下了世上的享受，更放棄了大筆財產。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "901c4cdb8fb6878464de7ab7666276ab10e15f4f35a7b904f990f55497ce1952",
+      "seconds": 10.755,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.755,
+          "text": "當他在中國傳福音的時候，他的大哥想給章必成大筆財產，但條件是要他放棄中國和福音的工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "464da28bdf9699dc3703cd923e3ab0e435a6283f524aeccfc479e48a17201ae5",
+      "seconds": 3.44,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.44,
+          "text": "章必成毅然的拒絕了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6e3d36202d38a9822e4bf0179189e7ecda29a22b74c91e107af1f8b9e06eb809",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "他寧願一村一村、一鎮一鎮的旅行、傳福音，過窮苦的生活。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "99703df8edb2a690c7166b08a0349205c17bd67d293c45e10fb69782885d62f5",
+      "seconds": 13.404,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.404,
+          "text": "他對中國的熱愛，甚至感動他的兒子，後來他的兒子長大了，也接續他福音的工作。至終，他在中國過完他的一生。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "6678a983516af2c89849843e01765819454132c75665030051f983f95b363fc7",
+      "seconds": 26.671,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.671,
+          "text": "劍橋七傑之一的章必成，是家中的老三，父親是男爵，他從小就在基督教敬虔的氣氛中成長，但他卻不認識神，對神也沒有主觀的經歷。有一次，在一場佈道會中，他真正信了主。在那之後，他不只放下了世上的享受，更放棄了大筆財產。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "9456f88b65e4454dd54ea9d9ded700fac7abee8e3b6c25bd4ae00866f2d9d192",
+      "seconds": 13.688,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.688,
+          "text": "當他在中國傳福音的時候，他的大哥想給章必成大筆財產，但條件是要他放棄中國和福音的工作。章必成毅然的拒絕了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "d0562006daf84b9008f700df85231a1f6af79c867bb8bf6fe20c207d6268ff64",
+      "seconds": 20.677,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.677,
+          "text": "他寧願一村一村、一鎮一鎮的旅行、傳福音，過窮苦的生活。他對中國的熱愛，甚至感動他的兒子，後來他的兒子長大了，也接續他福音的工作。至終，他在中國過完他的一生。"
+        }
+      ]
+    }
+  ]
+}

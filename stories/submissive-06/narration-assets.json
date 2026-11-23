@@ -1,0 +1,302 @@
+{
+  "slug": "submissive-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "7887cd2314b04e8750a61fdf24d3e8f0ab1907e410110c5b1babc2fffd90081b",
+      "seconds": 5.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.982,
+          "text": "亞伯拉罕年老的時候，才得到一個獨生兒子以撒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fc57a1529ebacc5864a8bfd3f0970732f9be35610feb3b1fe3f1b7c1e18772fc",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "然而有一天，神卻吩咐亞伯拉罕將他所愛的以撒，獻給神作為燔祭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a3092ff64c2ba522bddb3c7be6130b9b61ef494c33cdd68e661d60092ba3b30d",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "這對亞伯拉罕實在是一件不容易的事，然而他沒有絲毫的疑惑或抗拒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "4556d7a178624edf250c79f655a61b705cf9dd1502b76e7a7edd53f88ca45f3a",
+      "seconds": 13.568,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.568,
+          "text": "他立刻順從神的指示，到了神所指示的地方，亞伯拉罕便在那裡築壇，把柴擺好，就捆綁他的兒子以撒，放在壇的柴上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ca902019fc267d1abef42225b32d3799575042c7b497f0eb31cfcc4753985d43",
+      "seconds": 10.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.613,
+          "text": "亞伯拉罕正伸手拿刀，要殺他的兒子時，耶和華的使者從天上呼叫他，叫他不可下手害以撒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "04475ed0c9f8d4c9244cd4a2cc71375b2b8dda9051c9b77decd77295fa01c452",
+      "seconds": 23.617,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.617,
+          "text": "此時，神知道亞伯拉罕是敬畏祂的，因為亞伯拉罕沒有將他獨生的兒子，留下不給神。亞伯拉罕所以能這樣作，是因為他有信心，算定神能叫他所要殺死的以撒復活。如果我們肯信而順從，就有長久的春天。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "7887cd2314b04e8750a61fdf24d3e8f0ab1907e410110c5b1babc2fffd90081b",
+      "seconds": 5.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.982,
+          "text": "亞伯拉罕年老的時候，才得到一個獨生兒子以撒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fc57a1529ebacc5864a8bfd3f0970732f9be35610feb3b1fe3f1b7c1e18772fc",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "然而有一天，神卻吩咐亞伯拉罕將他所愛的以撒，獻給神作為燔祭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a3092ff64c2ba522bddb3c7be6130b9b61ef494c33cdd68e661d60092ba3b30d",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "這對亞伯拉罕實在是一件不容易的事，然而他沒有絲毫的疑惑或抗拒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "4556d7a178624edf250c79f655a61b705cf9dd1502b76e7a7edd53f88ca45f3a",
+      "seconds": 13.568,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.568,
+          "text": "他立刻順從神的指示，到了神所指示的地方，亞伯拉罕便在那裡築壇，把柴擺好，就捆綁他的兒子以撒，放在壇的柴上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ca902019fc267d1abef42225b32d3799575042c7b497f0eb31cfcc4753985d43",
+      "seconds": 10.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.613,
+          "text": "亞伯拉罕正伸手拿刀，要殺他的兒子時，耶和華的使者從天上呼叫他，叫他不可下手害以撒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "04475ed0c9f8d4c9244cd4a2cc71375b2b8dda9051c9b77decd77295fa01c452",
+      "seconds": 23.617,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.617,
+          "text": "此時，神知道亞伯拉罕是敬畏祂的，因為亞伯拉罕沒有將他獨生的兒子，留下不給神。亞伯拉罕所以能這樣作，是因為他有信心，算定神能叫他所要殺死的以撒復活。如果我們肯信而順從，就有長久的春天。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "7887cd2314b04e8750a61fdf24d3e8f0ab1907e410110c5b1babc2fffd90081b",
+      "seconds": 5.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.982,
+          "text": "亞伯拉罕年老的時候，才得到一個獨生兒子以撒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fc57a1529ebacc5864a8bfd3f0970732f9be35610feb3b1fe3f1b7c1e18772fc",
+      "seconds": 8.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.113,
+          "text": "然而有一天，神卻吩咐亞伯拉罕將他所愛的以撒，獻給神作為燔祭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a3092ff64c2ba522bddb3c7be6130b9b61ef494c33cdd68e661d60092ba3b30d",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "這對亞伯拉罕實在是一件不容易的事，然而他沒有絲毫的疑惑或抗拒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "4556d7a178624edf250c79f655a61b705cf9dd1502b76e7a7edd53f88ca45f3a",
+      "seconds": 13.568,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.568,
+          "text": "他立刻順從神的指示，到了神所指示的地方，亞伯拉罕便在那裡築壇，把柴擺好，就捆綁他的兒子以撒，放在壇的柴上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ca902019fc267d1abef42225b32d3799575042c7b497f0eb31cfcc4753985d43",
+      "seconds": 10.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.613,
+          "text": "亞伯拉罕正伸手拿刀，要殺他的兒子時，耶和華的使者從天上呼叫他，叫他不可下手害以撒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "04475ed0c9f8d4c9244cd4a2cc71375b2b8dda9051c9b77decd77295fa01c452",
+      "seconds": 23.617,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.617,
+          "text": "此時，神知道亞伯拉罕是敬畏祂的，因為亞伯拉罕沒有將他獨生的兒子，留下不給神。亞伯拉罕所以能這樣作，是因為他有信心，算定神能叫他所要殺死的以撒復活。如果我們肯信而順從，就有長久的春天。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "65258bdf45fd32afbe50a98eb55871aff987b6e7396813e1b97df33544c4e8df",
+      "seconds": 13.589,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.589,
+          "text": "亞伯拉罕年老的時候，才得到一個獨生兒子以撒。然而有一天，神卻吩咐亞伯拉罕將他所愛的以撒，獻給神作為燔祭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c1eec8f323c334b4f1f21467ecc87d7992b36a2c78ad2c2bc9f2143d17cd127e",
+      "seconds": 20.833,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.833,
+          "text": "這對亞伯拉罕實在是一件不容易的事，然而他沒有絲毫的疑惑或抗拒。他立刻順從神的指示，到了神所指示的地方，亞伯拉罕便在那裡築壇，把柴擺好，就捆綁他的兒子以撒，放在壇的柴上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "39580bfd329650b84eef57f430d940678171b27a04a94c4658a5d28b4e615b9e",
+      "seconds": 33.773,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 33.773,
+          "text": "亞伯拉罕正伸手拿刀，要殺他的兒子時，耶和華的使者從天上呼叫他，叫他不可下手害以撒。此時，神知道亞伯拉罕是敬畏祂的，因為亞伯拉罕沒有將他獨生的兒子，留下不給神。亞伯拉罕所以能這樣作，是因為他有信心，算定神能叫他所要殺死的以撒復活。如果我們肯信而順從，就有長久的春天。"
+        }
+      ]
+    }
+  ]
+}

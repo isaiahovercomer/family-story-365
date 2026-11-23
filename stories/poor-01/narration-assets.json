@@ -1,0 +1,302 @@
+{
+  "slug": "poor-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "aab0e50edef0ce4c7e4fa29d1503d466418550a917fe033e85c8a958dd8308a2",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "劍橋七傑之一的施達德查理，出生於一個貴族的家庭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3adc6acae5b38b7b8914dcdce9b521a3dd9a1563926cc7f0591ab3bf7a3a9bf5",
+      "seconds": 13.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.127,
+          "text": "他也是劍橋板球隊的隊長，然而，就在他板球運動的成就如日中天的時候，他毅然放下了板球，決心往中國去傳揚主名。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "5e01c451509634739f594e59f1cf47895fa847377fa804df51eee0f4dfc39c47",
+      "seconds": 8.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.653,
+          "text": "在他離開英國以前，施達德知道根據他父親的遺囑，他將要繼承一筆財富。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c6b36a97655a337ac98e23b9d0361b0a4144d4fbc53937e8e33f8d3a314e1143",
+      "seconds": 12.616,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.616,
+          "text": "於是他在主面前思考如何處理這些錢財，神的話臨到他：『不要為自己積蓄財寶在地上，…只要為自己積蓄財寶在天上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3e085efb06f8d9f362c9122c88b39323cd6f1d1e7fdbc7ffd008233f57be4282",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "』於是他把一切財產都變賣掉，把所有的財物都分出去，好為著主的工作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "fe41046314c4cf9849f506e025777d413ad09567360ea0f7797ed42ef46522bc",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "施達德為基督撇棄了一切，因此神藉著他，把基督的名帶到從未聽見福音的地方，產生了許多祝福。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "aab0e50edef0ce4c7e4fa29d1503d466418550a917fe033e85c8a958dd8308a2",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "劍橋七傑之一的施達德查理，出生於一個貴族的家庭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3adc6acae5b38b7b8914dcdce9b521a3dd9a1563926cc7f0591ab3bf7a3a9bf5",
+      "seconds": 13.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.127,
+          "text": "他也是劍橋板球隊的隊長，然而，就在他板球運動的成就如日中天的時候，他毅然放下了板球，決心往中國去傳揚主名。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "5e01c451509634739f594e59f1cf47895fa847377fa804df51eee0f4dfc39c47",
+      "seconds": 8.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.653,
+          "text": "在他離開英國以前，施達德知道根據他父親的遺囑，他將要繼承一筆財富。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c6b36a97655a337ac98e23b9d0361b0a4144d4fbc53937e8e33f8d3a314e1143",
+      "seconds": 12.616,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.616,
+          "text": "於是他在主面前思考如何處理這些錢財，神的話臨到他：『不要為自己積蓄財寶在地上，…只要為自己積蓄財寶在天上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3e085efb06f8d9f362c9122c88b39323cd6f1d1e7fdbc7ffd008233f57be4282",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "』於是他把一切財產都變賣掉，把所有的財物都分出去，好為著主的工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "fe41046314c4cf9849f506e025777d413ad09567360ea0f7797ed42ef46522bc",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "施達德為基督撇棄了一切，因此神藉著他，把基督的名帶到從未聽見福音的地方，產生了許多祝福。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "aab0e50edef0ce4c7e4fa29d1503d466418550a917fe033e85c8a958dd8308a2",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "劍橋七傑之一的施達德查理，出生於一個貴族的家庭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3adc6acae5b38b7b8914dcdce9b521a3dd9a1563926cc7f0591ab3bf7a3a9bf5",
+      "seconds": 13.127,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.127,
+          "text": "他也是劍橋板球隊的隊長，然而，就在他板球運動的成就如日中天的時候，他毅然放下了板球，決心往中國去傳揚主名。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "5e01c451509634739f594e59f1cf47895fa847377fa804df51eee0f4dfc39c47",
+      "seconds": 8.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.653,
+          "text": "在他離開英國以前，施達德知道根據他父親的遺囑，他將要繼承一筆財富。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c6b36a97655a337ac98e23b9d0361b0a4144d4fbc53937e8e33f8d3a314e1143",
+      "seconds": 12.616,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.616,
+          "text": "於是他在主面前思考如何處理這些錢財，神的話臨到他：『不要為自己積蓄財寶在地上，…只要為自己積蓄財寶在天上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3e085efb06f8d9f362c9122c88b39323cd6f1d1e7fdbc7ffd008233f57be4282",
+      "seconds": 8.326,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.326,
+          "text": "』於是他把一切財產都變賣掉，把所有的財物都分出去，好為著主的工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "fe41046314c4cf9849f506e025777d413ad09567360ea0f7797ed42ef46522bc",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "施達德為基督撇棄了一切，因此神藉著他，把基督的名帶到從未聽見福音的地方，產生了許多祝福。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8cf227f016fbdcd3e9c21ace56fc1d30ab43cbf075640d0efde54c3debf128e4",
+      "seconds": 19.242,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.242,
+          "text": "劍橋七傑之一的施達德查理，出生於一個貴族的家庭。他也是劍橋板球隊的隊長，然而，就在他板球運動的成就如日中天的時候，他毅然放下了板球，決心往中國去傳揚主名。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "2c1b068a35140633c8054751ceeb8788095b3cc1b70d28711231453f2145b50f",
+      "seconds": 20.762,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.762,
+          "text": "在他離開英國以前，施達德知道根據他父親的遺囑，他將要繼承一筆財富。於是他在主面前思考如何處理這些錢財，神的話臨到他：『不要為自己積蓄財寶在地上，…只要為自己積蓄財寶在天上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b374a0dfbc5b8dc72ce21f95be1dfbd091fae8c5b9a0db7f4b9ed85ee73ca07d",
+      "seconds": 18.873,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.873,
+          "text": "』於是他把一切財產都變賣掉，把所有的財物都分出去，好為著主的工作。施達德為基督撇棄了一切，因此神藉著他，把基督的名帶到從未聽見福音的地方，產生了許多祝福。"
+        }
+      ]
+    }
+  ]
+}

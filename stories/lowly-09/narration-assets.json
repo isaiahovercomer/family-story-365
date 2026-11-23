@@ -1,0 +1,302 @@
+{
+  "slug": "lowly-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "3fc654139993beec8196d98cb8abb297ac1fcc202c7a82b3e7271c7559bc7861",
+      "seconds": 14.889,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.889,
+          "text": "有一隻鹿在池邊飲水，當牠從水中的倒影看見自己時，就自言自語的說，『啊，我原來是這樣的漂亮，尤其這一對美麗的角，更是值得驕傲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "59156466a1be6dbb59d036c3bb81a50d0e5925fdf6d038ee72a668faee0bb382",
+      "seconds": 7.573,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.573,
+          "text": "』不料，正在得意的時候，一個獵人發現了牠，就立刻追捕過來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d9f34b3acf35d6c2ec1d592fb0173e220ad5b7e70c5aba7cff661f59275cbf8a",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "牠趕緊逃命，一會兒就跑到很遠的樹林中躲藏起來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "08caacc82236851cbff9a103d6dd7dd0f5318ef5a5e6e4e89e32544539da0f45",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "可是牠那美麗的角，卻給樹枝纏住，雖然用力掙扎，也掙脫不了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "9d36db73d1c46bd1f5dde166c0bccf52e0b6a3a43b8929a13e28d93f4bfb9844",
+      "seconds": 4.803,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.803,
+          "text": "獵人追了上來，活活把牠抓走了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "32b755b8587728113537a719af3eb0be211718026b8678bbdb12cccfd2cd0c83",
+      "seconds": 7.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.46,
+          "text": "牠嘆息著說，『我這值得驕傲的美麗鹿角，竟然成了我的致命傷啊！』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "3fc654139993beec8196d98cb8abb297ac1fcc202c7a82b3e7271c7559bc7861",
+      "seconds": 14.889,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.889,
+          "text": "有一隻鹿在池邊飲水，當牠從水中的倒影看見自己時，就自言自語的說，『啊，我原來是這樣的漂亮，尤其這一對美麗的角，更是值得驕傲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "59156466a1be6dbb59d036c3bb81a50d0e5925fdf6d038ee72a668faee0bb382",
+      "seconds": 7.573,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.573,
+          "text": "』不料，正在得意的時候，一個獵人發現了牠，就立刻追捕過來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d9f34b3acf35d6c2ec1d592fb0173e220ad5b7e70c5aba7cff661f59275cbf8a",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "牠趕緊逃命，一會兒就跑到很遠的樹林中躲藏起來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "08caacc82236851cbff9a103d6dd7dd0f5318ef5a5e6e4e89e32544539da0f45",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "可是牠那美麗的角，卻給樹枝纏住，雖然用力掙扎，也掙脫不了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "9d36db73d1c46bd1f5dde166c0bccf52e0b6a3a43b8929a13e28d93f4bfb9844",
+      "seconds": 4.803,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.803,
+          "text": "獵人追了上來，活活把牠抓走了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "32b755b8587728113537a719af3eb0be211718026b8678bbdb12cccfd2cd0c83",
+      "seconds": 7.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.46,
+          "text": "牠嘆息著說，『我這值得驕傲的美麗鹿角，竟然成了我的致命傷啊！』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "3fc654139993beec8196d98cb8abb297ac1fcc202c7a82b3e7271c7559bc7861",
+      "seconds": 14.889,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.889,
+          "text": "有一隻鹿在池邊飲水，當牠從水中的倒影看見自己時，就自言自語的說，『啊，我原來是這樣的漂亮，尤其這一對美麗的角，更是值得驕傲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "59156466a1be6dbb59d036c3bb81a50d0e5925fdf6d038ee72a668faee0bb382",
+      "seconds": 7.573,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.573,
+          "text": "』不料，正在得意的時候，一個獵人發現了牠，就立刻追捕過來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d9f34b3acf35d6c2ec1d592fb0173e220ad5b7e70c5aba7cff661f59275cbf8a",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "牠趕緊逃命，一會兒就跑到很遠的樹林中躲藏起來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "08caacc82236851cbff9a103d6dd7dd0f5318ef5a5e6e4e89e32544539da0f45",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "可是牠那美麗的角，卻給樹枝纏住，雖然用力掙扎，也掙脫不了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "9d36db73d1c46bd1f5dde166c0bccf52e0b6a3a43b8929a13e28d93f4bfb9844",
+      "seconds": 4.803,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.803,
+          "text": "獵人追了上來，活活把牠抓走了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "32b755b8587728113537a719af3eb0be211718026b8678bbdb12cccfd2cd0c83",
+      "seconds": 7.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.46,
+          "text": "牠嘆息著說，『我這值得驕傲的美麗鹿角，竟然成了我的致命傷啊！』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "a9dfc47e8c00f7a029c896a7a1b4820cec21614bde0edc30fa287ee39bc369eb",
+      "seconds": 20.897,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.897,
+          "text": "有一隻鹿在池邊飲水，當牠從水中的倒影看見自己時，就自言自語的說，『啊，我原來是這樣的漂亮，尤其這一對美麗的角，更是值得驕傲。』不料，正在得意的時候，一個獵人發現了牠，就立刻追捕過來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "4d6c1b5c125e436519c3bf01906dde0f12a6167a37cb16843c741b8656886b6d",
+      "seconds": 14.043,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.043,
+          "text": "牠趕緊逃命，一會兒就跑到很遠的樹林中躲藏起來。可是牠那美麗的角，卻給樹枝纏住，雖然用力掙扎，也掙脫不了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "85d02114d7e68cac0778023cec9a8da7ac9f149229331eacc2b9784ccd11f7b5",
+      "seconds": 11.756,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.756,
+          "text": "獵人追了上來，活活把牠抓走了。牠嘆息著說，『我這值得驕傲的美麗鹿角，竟然成了我的致命傷啊！』"
+        }
+      ]
+    }
+  ]
+}

@@ -5,8 +5,9 @@ const searchInput = document.getElementById?.('catalog-search');
 const legacyHash = /^#(?:story(?:\/|$)|home$|library$)/;
 const modeLabels = {toddler: '繪本共讀', theatre: '故事劇場', comic: '彩色漫畫', reader: '自主閱讀'};
 
-// 30 品格單元對應英文單詞與「每三個一組」色系編號（1–10）
+// 00性格 + 30 品格單元對應英文單詞與「每三個一組」色系編號（1–10）
 const unitMeta = {
+  性格: {en: 'Character', group: 1, index: 0},
   真: {en: 'Genuine', group: 1, index: 1}, 準: {en: 'Exact', group: 1, index: 2}, 緊: {en: 'Strict', group: 1, index: 3},
   勤: {en: 'Diligent', group: 2, index: 4}, 大: {en: 'Broad', group: 2, index: 5}, 細: {en: 'Fine', group: 2, index: 6},
   穩: {en: 'Stable', group: 3, index: 7}, 忍: {en: 'Patient', group: 3, index: 8}, 深: {en: 'Deep', group: 3, index: 9},

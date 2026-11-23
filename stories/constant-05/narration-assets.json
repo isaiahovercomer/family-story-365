@@ -1,0 +1,302 @@
+{
+  "slug": "constant-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "af738280dfe7b7bf35c9d2d2b9643f0fd3a8b12ac797d91318b0751035da597f",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "在挪亞的世代，地上滿了強暴、搶劫、兇殺、淫亂和不法，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e1f195d4f5ebbfe5067e874c72fa775ca8d22368a9432610598485320e363088",
+      "seconds": 8.816,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.816,
+          "text": "只有挪亞與神、與人都是對的。神為了除滅地上所有敗壞的人事物，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ed1650c50d87f5886f0e99dc89b175093d0cf8867a34d271a41bf4561f965913",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "並使義人挪亞存留，就向挪亞說話，要他建造並預備方舟，以逃過洪水的審判。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "4c69312cd581c3dcdb744bb071b93175f80f475c1b33b4ee4e731ef87d468c45",
+      "seconds": 10.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.144,
+          "text": "他花了一百二十年來建造方舟，在那時的人來看，挪亞是一個很奇怪的人，因為天氣很好，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7daf2c5c4d5e044215516567d735309be8f7723517cb5d9cce65b9662831ac56",
+      "seconds": 10.045,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.045,
+          "text": "根本沒有要下大雨的跡象，也沒有造方舟的必要，所以除了他的家人之外，大家都在取笑挪亞。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "682805be07227ff50daa160b0d2e1d63099b69f7075fa0975da1820a9c1ac1ea",
+      "seconds": 11.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.693,
+          "text": "但挪亞不在意人的眼光，只照著神的吩咐，最終，只有挪亞一家逃過洪水的審判，從滅亡中被拯救出來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "af738280dfe7b7bf35c9d2d2b9643f0fd3a8b12ac797d91318b0751035da597f",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "在挪亞的世代，地上滿了強暴、搶劫、兇殺、淫亂和不法，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e1f195d4f5ebbfe5067e874c72fa775ca8d22368a9432610598485320e363088",
+      "seconds": 8.816,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.816,
+          "text": "只有挪亞與神、與人都是對的。神為了除滅地上所有敗壞的人事物，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ed1650c50d87f5886f0e99dc89b175093d0cf8867a34d271a41bf4561f965913",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "並使義人挪亞存留，就向挪亞說話，要他建造並預備方舟，以逃過洪水的審判。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "4c69312cd581c3dcdb744bb071b93175f80f475c1b33b4ee4e731ef87d468c45",
+      "seconds": 10.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.144,
+          "text": "他花了一百二十年來建造方舟，在那時的人來看，挪亞是一個很奇怪的人，因為天氣很好，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7daf2c5c4d5e044215516567d735309be8f7723517cb5d9cce65b9662831ac56",
+      "seconds": 10.045,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.045,
+          "text": "根本沒有要下大雨的跡象，也沒有造方舟的必要，所以除了他的家人之外，大家都在取笑挪亞。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "682805be07227ff50daa160b0d2e1d63099b69f7075fa0975da1820a9c1ac1ea",
+      "seconds": 11.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.693,
+          "text": "但挪亞不在意人的眼光，只照著神的吩咐，最終，只有挪亞一家逃過洪水的審判，從滅亡中被拯救出來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "af738280dfe7b7bf35c9d2d2b9643f0fd3a8b12ac797d91318b0751035da597f",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "在挪亞的世代，地上滿了強暴、搶劫、兇殺、淫亂和不法，"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e1f195d4f5ebbfe5067e874c72fa775ca8d22368a9432610598485320e363088",
+      "seconds": 8.816,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.816,
+          "text": "只有挪亞與神、與人都是對的。神為了除滅地上所有敗壞的人事物，"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ed1650c50d87f5886f0e99dc89b175093d0cf8867a34d271a41bf4561f965913",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "並使義人挪亞存留，就向挪亞說話，要他建造並預備方舟，以逃過洪水的審判。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "4c69312cd581c3dcdb744bb071b93175f80f475c1b33b4ee4e731ef87d468c45",
+      "seconds": 10.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.144,
+          "text": "他花了一百二十年來建造方舟，在那時的人來看，挪亞是一個很奇怪的人，因為天氣很好，"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7daf2c5c4d5e044215516567d735309be8f7723517cb5d9cce65b9662831ac56",
+      "seconds": 10.045,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.045,
+          "text": "根本沒有要下大雨的跡象，也沒有造方舟的必要，所以除了他的家人之外，大家都在取笑挪亞。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "682805be07227ff50daa160b0d2e1d63099b69f7075fa0975da1820a9c1ac1ea",
+      "seconds": 11.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.693,
+          "text": "但挪亞不在意人的眼光，只照著神的吩咐，最終，只有挪亞一家逃過洪水的審判，從滅亡中被拯救出來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "14e4271bed9a02101667f74e3e74c9370b42d63c285706ef40ce8b93572dfe65",
+      "seconds": 15.194,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.194,
+          "text": "在挪亞的世代，地上滿了強暴、搶劫、兇殺、淫亂和不法，只有挪亞與神、與人都是對的。神為了除滅地上所有敗壞的人事物，"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "e202a9c195e56c2374abf3ff4bcf6e5e9c764c473b8fc6d6521bad0267ed0464",
+      "seconds": 19.001,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.001,
+          "text": "並使義人挪亞存留，就向挪亞說話，要他建造並預備方舟，以逃過洪水的審判。他花了一百二十年來建造方舟，在那時的人來看，挪亞是一個很奇怪的人，因為天氣很好，"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3b3d4c2073863599f799e87166f2b968f40bcd591cf00b6bffb3e4c7535d219a",
+      "seconds": 21.231,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.231,
+          "text": "根本沒有要下大雨的跡象，也沒有造方舟的必要，所以除了他的家人之外，大家都在取笑挪亞。但挪亞不在意人的眼光，只照著神的吩咐，最終，只有挪亞一家逃過洪水的審判，從滅亡中被拯救出來。"
+        }
+      ]
+    }
+  ]
+}

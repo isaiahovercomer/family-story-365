@@ -495,7 +495,7 @@ test('首頁書架支援卡片閱讀進度標記與單元搜尋篩選', async ()
   assert.equal(nodes.catalog.children.length, catalog.length);
   const georgeCard = nodes.catalog.children.find(c => c.href.includes('george-and-father'));
   assert.ok(georgeCard.children[1].children.some(el => /上次讀到：彩色漫畫 第 3 頁/.test(el.textContent)));
-  nodes['catalog-search'].trigger('input', {target: {value: '綠豆'}});
+  nodes['catalog-search'].trigger('input', {target: {value: '無法發芽的綠豆'}});
   assert.equal(nodes.catalog.children.length, 1);
   assert.equal(nodes.catalog.children[0].href, './story.html?s=unsprouted-mung-beans');
 });

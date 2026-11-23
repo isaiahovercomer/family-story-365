@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "fe8206eaf5cd91f6c46da413b8b998611df58078f8974d52e5fd0e48b1a36577",
+      "seconds": 16.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.65,
+          "text": "從前有一位基督徒參觀造紙工廠後，寫下了他的心得：『破布在成為白紙之前，破布必須先被撕成碎片，磨成漿，然後用漂白粉漂白，直到污漬都消失。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4e47ea351fbf3eb426736a52654c37f2b3bf6d022818d7be6902176b10ef89a8",
+      "seconds": 5.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.499,
+          "text": "洗滌好幾次後，再用氯氣和明礬漂白。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "99840b6e0921a345f064ec09b8392d110f9b489b1c951c6f6f1cfda6b702ca03",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "漂白後又要仔細地洗滌，直到潔白像雪一樣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "2744ff7db16374cd1037f0649a0f0658264410998a37cbb4997b92c53cb85ba7",
+      "seconds": 6.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.494,
+          "text": "之後強烈震動紙漿，再用金屬圓筒將紙漿捲起來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "43584187f084582faf0250b57568ce2d6e8d20dc47431ed723d34c5722bef337",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "經過圓筒的碾壓之後，紙漿的組織便緊密的結合在一起。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "71e7d4e0e4c2a579808b444160deb5cfbcd4e9b921978872faca7c3fc9131cc7",
+      "seconds": 18.589,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.589,
+          "text": "最後還需要再被滾燙的器具壓製，才能變成平滑的紙張。』神的方法也是這樣，我們經過羔羊寶血的洗淨，還需要經過試煉、苦難與壓迫，才會長進，生命成熟。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "fe8206eaf5cd91f6c46da413b8b998611df58078f8974d52e5fd0e48b1a36577",
+      "seconds": 16.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.65,
+          "text": "從前有一位基督徒參觀造紙工廠後，寫下了他的心得：『破布在成為白紙之前，破布必須先被撕成碎片，磨成漿，然後用漂白粉漂白，直到污漬都消失。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4e47ea351fbf3eb426736a52654c37f2b3bf6d022818d7be6902176b10ef89a8",
+      "seconds": 5.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.499,
+          "text": "洗滌好幾次後，再用氯氣和明礬漂白。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "99840b6e0921a345f064ec09b8392d110f9b489b1c951c6f6f1cfda6b702ca03",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "漂白後又要仔細地洗滌，直到潔白像雪一樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "2744ff7db16374cd1037f0649a0f0658264410998a37cbb4997b92c53cb85ba7",
+      "seconds": 6.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.494,
+          "text": "之後強烈震動紙漿，再用金屬圓筒將紙漿捲起來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "43584187f084582faf0250b57568ce2d6e8d20dc47431ed723d34c5722bef337",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "經過圓筒的碾壓之後，紙漿的組織便緊密的結合在一起。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "71e7d4e0e4c2a579808b444160deb5cfbcd4e9b921978872faca7c3fc9131cc7",
+      "seconds": 18.589,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.589,
+          "text": "最後還需要再被滾燙的器具壓製，才能變成平滑的紙張。』神的方法也是這樣，我們經過羔羊寶血的洗淨，還需要經過試煉、苦難與壓迫，才會長進，生命成熟。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "fe8206eaf5cd91f6c46da413b8b998611df58078f8974d52e5fd0e48b1a36577",
+      "seconds": 16.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.65,
+          "text": "從前有一位基督徒參觀造紙工廠後，寫下了他的心得：『破布在成為白紙之前，破布必須先被撕成碎片，磨成漿，然後用漂白粉漂白，直到污漬都消失。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4e47ea351fbf3eb426736a52654c37f2b3bf6d022818d7be6902176b10ef89a8",
+      "seconds": 5.499,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.499,
+          "text": "洗滌好幾次後，再用氯氣和明礬漂白。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "99840b6e0921a345f064ec09b8392d110f9b489b1c951c6f6f1cfda6b702ca03",
+      "seconds": 5.713,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.713,
+          "text": "漂白後又要仔細地洗滌，直到潔白像雪一樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "2744ff7db16374cd1037f0649a0f0658264410998a37cbb4997b92c53cb85ba7",
+      "seconds": 6.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.494,
+          "text": "之後強烈震動紙漿，再用金屬圓筒將紙漿捲起來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "43584187f084582faf0250b57568ce2d6e8d20dc47431ed723d34c5722bef337",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "經過圓筒的碾壓之後，紙漿的組織便緊密的結合在一起。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "71e7d4e0e4c2a579808b444160deb5cfbcd4e9b921978872faca7c3fc9131cc7",
+      "seconds": 18.589,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.589,
+          "text": "最後還需要再被滾燙的器具壓製，才能變成平滑的紙張。』神的方法也是這樣，我們經過羔羊寶血的洗淨，還需要經過試煉、苦難與壓迫，才會長進，生命成熟。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "5af42b457696d1c3fc6af8d1584f0504c76ad9fdf59288cbc177cb57a7d5d9a0",
+      "seconds": 21.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.643,
+          "text": "從前有一位基督徒參觀造紙工廠後，寫下了他的心得：『破布在成為白紙之前，破布必須先被撕成碎片，磨成漿，然後用漂白粉漂白，直到污漬都消失。洗滌好幾次後，再用氯氣和明礬漂白。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "3c829c7cafd9e62a5ecf9abb6a530b135b82dcedc944672d8686a06dca02f478",
+      "seconds": 11.699,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.699,
+          "text": "漂白後又要仔細地洗滌，直到潔白像雪一樣。之後強烈震動紙漿，再用金屬圓筒將紙漿捲起來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3b82c514e160682ce50e5c8a5ca9f494edf0600d22e8f21847d2bc2c750a50aa",
+      "seconds": 24.753,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.753,
+          "text": "經過圓筒的碾壓之後，紙漿的組織便緊密的結合在一起。最後還需要再被滾燙的器具壓製，才能變成平滑的紙張。』神的方法也是這樣，我們經過羔羊寶血的洗淨，還需要經過試煉、苦難與壓迫，才會長進，生命成熟。"
+        }
+      ]
+    }
+  ]
+}

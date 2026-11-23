@@ -1,0 +1,302 @@
+{
+  "slug": "enduring-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "01bdcf596558cd7e32cb6ca619751053b7518327fb3e09a84181a22dc0e30932",
+      "seconds": 9.534,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.534,
+          "text": "有一位姊妹，因為生病躺在床上四十年，其中有三十五年耳朵發聾，聽不見聲音。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "36b6325ee9033cf1fbea2ef8e66ec8a4c7d70aa7daae9dd7dfd2d68a12fb6bbe",
+      "seconds": 12.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.772,
+          "text": "一位弟兄前去看她，她對那位弟兄說，『我以前很活潑，這裡跑，那裡跑，可是召會裡許多該禱告的工作我都沒有作。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ad773d38dd7c3764d20c13ee61b03e0bde9760578cd70bc0ba1fa9d134c1450a",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "今天我躺在這裡，已經有四十年這麼久了，我天天都在禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "79cea625fe46861f131a371fef1ef84e338e6c498ef960f176044599bff157fd",
+      "seconds": 6.749,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.749,
+          "text": "』這位姊妹並沒有因著她的病在那裡生氣、埋怨、急躁；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "bfbec33feb67007cfa87640f4e1a644339f709a3eee9d15d144c2687f08c5bcb",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "她反而作了很好的工作，為召會的需要天天向神禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "07645eccfa4f78c797ff9808b5d8cfa930cdda29863e8f6a334e4f2e67a16718",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "困苦叫她寬廣、豐富，並且她的豐富成了許多人的豐富。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "01bdcf596558cd7e32cb6ca619751053b7518327fb3e09a84181a22dc0e30932",
+      "seconds": 9.534,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.534,
+          "text": "有一位姊妹，因為生病躺在床上四十年，其中有三十五年耳朵發聾，聽不見聲音。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "36b6325ee9033cf1fbea2ef8e66ec8a4c7d70aa7daae9dd7dfd2d68a12fb6bbe",
+      "seconds": 12.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.772,
+          "text": "一位弟兄前去看她，她對那位弟兄說，『我以前很活潑，這裡跑，那裡跑，可是召會裡許多該禱告的工作我都沒有作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ad773d38dd7c3764d20c13ee61b03e0bde9760578cd70bc0ba1fa9d134c1450a",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "今天我躺在這裡，已經有四十年這麼久了，我天天都在禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "79cea625fe46861f131a371fef1ef84e338e6c498ef960f176044599bff157fd",
+      "seconds": 6.749,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.749,
+          "text": "』這位姊妹並沒有因著她的病在那裡生氣、埋怨、急躁；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "bfbec33feb67007cfa87640f4e1a644339f709a3eee9d15d144c2687f08c5bcb",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "她反而作了很好的工作，為召會的需要天天向神禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "07645eccfa4f78c797ff9808b5d8cfa930cdda29863e8f6a334e4f2e67a16718",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "困苦叫她寬廣、豐富，並且她的豐富成了許多人的豐富。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "01bdcf596558cd7e32cb6ca619751053b7518327fb3e09a84181a22dc0e30932",
+      "seconds": 9.534,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.534,
+          "text": "有一位姊妹，因為生病躺在床上四十年，其中有三十五年耳朵發聾，聽不見聲音。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "36b6325ee9033cf1fbea2ef8e66ec8a4c7d70aa7daae9dd7dfd2d68a12fb6bbe",
+      "seconds": 12.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.772,
+          "text": "一位弟兄前去看她，她對那位弟兄說，『我以前很活潑，這裡跑，那裡跑，可是召會裡許多該禱告的工作我都沒有作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ad773d38dd7c3764d20c13ee61b03e0bde9760578cd70bc0ba1fa9d134c1450a",
+      "seconds": 7.36,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "今天我躺在這裡，已經有四十年這麼久了，我天天都在禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "79cea625fe46861f131a371fef1ef84e338e6c498ef960f176044599bff157fd",
+      "seconds": 6.749,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.749,
+          "text": "』這位姊妹並沒有因著她的病在那裡生氣、埋怨、急躁；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "bfbec33feb67007cfa87640f4e1a644339f709a3eee9d15d144c2687f08c5bcb",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "她反而作了很好的工作，為召會的需要天天向神禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "07645eccfa4f78c797ff9808b5d8cfa930cdda29863e8f6a334e4f2e67a16718",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "困苦叫她寬廣、豐富，並且她的豐富成了許多人的豐富。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7132314591acbf43a4d0ddef2c5e949333689ca2744e4cf982aaece26955fcb8",
+      "seconds": 21.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.799,
+          "text": "有一位姊妹，因為生病躺在床上四十年，其中有三十五年耳朵發聾，聽不見聲音。一位弟兄前去看她，她對那位弟兄說，『我以前很活潑，這裡跑，那裡跑，可是召會裡許多該禱告的工作我都沒有作。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "1a97f3aa76271ccdafe4fe69e2f8aaa4e2ed5563708b218e3fbb35d7a0aaab9a",
+      "seconds": 13.603,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.603,
+          "text": "今天我躺在這裡，已經有四十年這麼久了，我天天都在禱告。』這位姊妹並沒有因著她的病在那裡生氣、埋怨、急躁；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "bc6b9b27e791aa7edc5fd8a4dfbae35234a8a5b036cf1a87a5fc04fff1abebb5",
+      "seconds": 12.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.921,
+          "text": "她反而作了很好的工作，為召會的需要天天向神禱告。困苦叫她寬廣、豐富，並且她的豐富成了許多人的豐富。"
+        }
+      ]
+    }
+  ]
+}

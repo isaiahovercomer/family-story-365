@@ -1,0 +1,302 @@
+{
+  "slug": "poor-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "0b74cbab17daf559f7fda31fc36fa24679f47b87d1ee14db3aaf2340370550be",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "方濟生在義大利中部一個富有的家庭裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "81b7812ed80d81a2c188292cceface0a0e466f7c9531d0ca1dc829e429e2a771",
+      "seconds": 13.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.198,
+          "text": "當方濟信主、悔改以後，他走進了一群窮人中，將自己的衣服與他們交換，也和他們一同到街上乞討，分享得到的食物。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d4f80e901b5e41df2cd50a3c181d7c422103d0436c07c8c762188bc10036bcfa",
+      "seconds": 14.349,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.349,
+          "text": "方濟決定要放棄作個富有的商人，因為他無法見到窮人受苦，自己卻在享受，他將自己穿的衣裳、享受的美食都與貧窮的人們共用。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "8712ec478d5e8f0cf7d901750cb9cc7e7cd3abaa9a293eb564610b6127e5c0f7",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "他不只關懷窮人，對人見人怕的痲瘋病人，也克服了恐懼，將錢財分給他們，並到痲瘋隔離區照顧他們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d572f5c1880657ddda33eb9e1e3aa6be0d9f7c8e9094a21cba889a39c788ce25",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "之後他成立了方濟會，鼓勵人幫助窮人、宣揚福音。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "639b473f4b22eeabc977af84b03464ab2fcce3066204daae6085299f252f5fd4",
+      "seconds": 12.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.957,
+          "text": "這位平凡、瘦小的青年，為中古西歐社會開啟了一扇『天窗』，讓一股馨香、屬天的空氣，流入了這個貧富差距的時代。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "0b74cbab17daf559f7fda31fc36fa24679f47b87d1ee14db3aaf2340370550be",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "方濟生在義大利中部一個富有的家庭裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "81b7812ed80d81a2c188292cceface0a0e466f7c9531d0ca1dc829e429e2a771",
+      "seconds": 13.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.198,
+          "text": "當方濟信主、悔改以後，他走進了一群窮人中，將自己的衣服與他們交換，也和他們一同到街上乞討，分享得到的食物。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d4f80e901b5e41df2cd50a3c181d7c422103d0436c07c8c762188bc10036bcfa",
+      "seconds": 14.349,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.349,
+          "text": "方濟決定要放棄作個富有的商人，因為他無法見到窮人受苦，自己卻在享受，他將自己穿的衣裳、享受的美食都與貧窮的人們共用。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "8712ec478d5e8f0cf7d901750cb9cc7e7cd3abaa9a293eb564610b6127e5c0f7",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "他不只關懷窮人，對人見人怕的痲瘋病人，也克服了恐懼，將錢財分給他們，並到痲瘋隔離區照顧他們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d572f5c1880657ddda33eb9e1e3aa6be0d9f7c8e9094a21cba889a39c788ce25",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "之後他成立了方濟會，鼓勵人幫助窮人、宣揚福音。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "639b473f4b22eeabc977af84b03464ab2fcce3066204daae6085299f252f5fd4",
+      "seconds": 12.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.957,
+          "text": "這位平凡、瘦小的青年，為中古西歐社會開啟了一扇『天窗』，讓一股馨香、屬天的空氣，流入了這個貧富差距的時代。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "0b74cbab17daf559f7fda31fc36fa24679f47b87d1ee14db3aaf2340370550be",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "方濟生在義大利中部一個富有的家庭裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "81b7812ed80d81a2c188292cceface0a0e466f7c9531d0ca1dc829e429e2a771",
+      "seconds": 13.198,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.198,
+          "text": "當方濟信主、悔改以後，他走進了一群窮人中，將自己的衣服與他們交換，也和他們一同到街上乞討，分享得到的食物。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d4f80e901b5e41df2cd50a3c181d7c422103d0436c07c8c762188bc10036bcfa",
+      "seconds": 14.349,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.349,
+          "text": "方濟決定要放棄作個富有的商人，因為他無法見到窮人受苦，自己卻在享受，他將自己穿的衣裳、享受的美食都與貧窮的人們共用。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "8712ec478d5e8f0cf7d901750cb9cc7e7cd3abaa9a293eb564610b6127e5c0f7",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "他不只關懷窮人，對人見人怕的痲瘋病人，也克服了恐懼，將錢財分給他們，並到痲瘋隔離區照顧他們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d572f5c1880657ddda33eb9e1e3aa6be0d9f7c8e9094a21cba889a39c788ce25",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "之後他成立了方濟會，鼓勵人幫助窮人、宣揚福音。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "639b473f4b22eeabc977af84b03464ab2fcce3066204daae6085299f252f5fd4",
+      "seconds": 12.957,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.957,
+          "text": "這位平凡、瘦小的青年，為中古西歐社會開啟了一扇『天窗』，讓一股馨香、屬天的空氣，流入了這個貧富差距的時代。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "adef34ef7a51d8a86d21d02764675fd017d6787e7bf97eb3c782a479b2d17498",
+      "seconds": 17.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.609,
+          "text": "方濟生在義大利中部一個富有的家庭裡。當方濟信主、悔改以後，他走進了一群窮人中，將自己的衣服與他們交換，也和他們一同到街上乞討，分享得到的食物。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "165072ce04ae5f3fa67af92a7430f70f84e0dac99a12b57ca7ea2b9cae1fb172",
+      "seconds": 25.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.563,
+          "text": "方濟決定要放棄作個富有的商人，因為他無法見到窮人受苦，自己卻在享受，他將自己穿的衣裳、享受的美食都與貧窮的人們共用。他不只關懷窮人，對人見人怕的痲瘋病人，也克服了恐懼，將錢財分給他們，並到痲瘋隔離區照顧他們。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "496154a9f9b55e479e20bb3761f2b2a1e647235f47e4250aa4c34c274f902a42",
+      "seconds": 19.37,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.37,
+          "text": "之後他成立了方濟會，鼓勵人幫助窮人、宣揚福音。這位平凡、瘦小的青年，為中古西歐社會開啟了一扇『天窗』，讓一股馨香、屬天的空氣，流入了這個貧富差距的時代。"
+        }
+      ]
+    }
+  ]
+}

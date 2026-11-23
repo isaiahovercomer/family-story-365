@@ -1,0 +1,302 @@
+{
+  "slug": "pure-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b4a7bc231d463c4aefdeeeb95ef891d2d6c844cc8817bb93c199ca8d943e52b4",
+      "seconds": 8.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.049,
+          "text": "一輛馬車停在一戶人家的門口。門打開了，是一個駝背的老人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "46737e4b7f7a1fb2eeee2e0687a8fa75e46ab4e9fa93a3517fdff2fe3ad2fbb0",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "馬伕說：『我家主人不忍心看窮苦人家受凍，所以給你們雪中送炭來了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b5c5cbec936ee390ab2e669af24d97b027ae336864d53587e399192a5603dfb1",
+      "seconds": 13.361,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.361,
+          "text": "』老人搖手說：『一定是送錯了，哪有這麼好運？這煤我不敢接受！』門關上了，馬伕很無奈，只好來到另一戶人家。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "58be1ba805b77ba6ab8fc7211d90f01199e057bb1f03fc2fe07a5aa00565e014",
+      "seconds": 13.347,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.347,
+          "text": "『叩叩！』『誰？』『送煤炭的！這裏有別人送你們的半噸煤！』門開了，一個孩子探出腦袋來，滿臉笑容。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "5fac3acdbdcfc26656e2e6d90d61155e6c475186489a4f045df559b0ba2c1a06",
+      "seconds": 9.384,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.384,
+          "text": "『太棒啦！這真是神送來的禮物！別人哪會知道我們家煤快要用完了呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "66af9a2f1ad455b9a099e7d9a3b9411b9a2144d060fc1ff35c1b6690e14a4858",
+      "seconds": 18.994,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.994,
+          "text": "』馬伕又掏出一個皮袋來，說：『主人有交代，如果這戶人家收煤了，就順便送給他這個袋子。』孩子連忙道謝，回到屋裡一打開，竟然是滿滿一袋的硬幣和鈔票，夠他們撐完這一整個冬天。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b4a7bc231d463c4aefdeeeb95ef891d2d6c844cc8817bb93c199ca8d943e52b4",
+      "seconds": 8.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.049,
+          "text": "一輛馬車停在一戶人家的門口。門打開了，是一個駝背的老人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "46737e4b7f7a1fb2eeee2e0687a8fa75e46ab4e9fa93a3517fdff2fe3ad2fbb0",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "馬伕說：『我家主人不忍心看窮苦人家受凍，所以給你們雪中送炭來了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b5c5cbec936ee390ab2e669af24d97b027ae336864d53587e399192a5603dfb1",
+      "seconds": 13.361,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.361,
+          "text": "』老人搖手說：『一定是送錯了，哪有這麼好運？這煤我不敢接受！』門關上了，馬伕很無奈，只好來到另一戶人家。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "58be1ba805b77ba6ab8fc7211d90f01199e057bb1f03fc2fe07a5aa00565e014",
+      "seconds": 13.347,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.347,
+          "text": "『叩叩！』『誰？』『送煤炭的！這裏有別人送你們的半噸煤！』門開了，一個孩子探出腦袋來，滿臉笑容。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "5fac3acdbdcfc26656e2e6d90d61155e6c475186489a4f045df559b0ba2c1a06",
+      "seconds": 9.384,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.384,
+          "text": "『太棒啦！這真是神送來的禮物！別人哪會知道我們家煤快要用完了呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "66af9a2f1ad455b9a099e7d9a3b9411b9a2144d060fc1ff35c1b6690e14a4858",
+      "seconds": 18.994,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.994,
+          "text": "』馬伕又掏出一個皮袋來，說：『主人有交代，如果這戶人家收煤了，就順便送給他這個袋子。』孩子連忙道謝，回到屋裡一打開，竟然是滿滿一袋的硬幣和鈔票，夠他們撐完這一整個冬天。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b4a7bc231d463c4aefdeeeb95ef891d2d6c844cc8817bb93c199ca8d943e52b4",
+      "seconds": 8.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.049,
+          "text": "一輛馬車停在一戶人家的門口。門打開了，是一個駝背的老人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "46737e4b7f7a1fb2eeee2e0687a8fa75e46ab4e9fa93a3517fdff2fe3ad2fbb0",
+      "seconds": 8.227,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.227,
+          "text": "馬伕說：『我家主人不忍心看窮苦人家受凍，所以給你們雪中送炭來了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b5c5cbec936ee390ab2e669af24d97b027ae336864d53587e399192a5603dfb1",
+      "seconds": 13.361,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.361,
+          "text": "』老人搖手說：『一定是送錯了，哪有這麼好運？這煤我不敢接受！』門關上了，馬伕很無奈，只好來到另一戶人家。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "58be1ba805b77ba6ab8fc7211d90f01199e057bb1f03fc2fe07a5aa00565e014",
+      "seconds": 13.347,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.347,
+          "text": "『叩叩！』『誰？』『送煤炭的！這裏有別人送你們的半噸煤！』門開了，一個孩子探出腦袋來，滿臉笑容。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "5fac3acdbdcfc26656e2e6d90d61155e6c475186489a4f045df559b0ba2c1a06",
+      "seconds": 9.384,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.384,
+          "text": "『太棒啦！這真是神送來的禮物！別人哪會知道我們家煤快要用完了呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "66af9a2f1ad455b9a099e7d9a3b9411b9a2144d060fc1ff35c1b6690e14a4858",
+      "seconds": 18.994,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.994,
+          "text": "』馬伕又掏出一個皮袋來，說：『主人有交代，如果這戶人家收煤了，就順便送給他這個袋子。』孩子連忙道謝，回到屋裡一打開，竟然是滿滿一袋的硬幣和鈔票，夠他們撐完這一整個冬天。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "829237721533a0f1032d58ff4a7ccec7f828dc7df4f800eb40c5a57ad40c9fba",
+      "seconds": 15.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.819,
+          "text": "一輛馬車停在一戶人家的門口。門打開了，是一個駝背的老人。馬伕說：『我家主人不忍心看窮苦人家受凍，所以給你們雪中送炭來了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c1ad98ee8f0179f791ce7fbfcda88115c7dabd11d16ac1de4a8f6bedc851b26b",
+      "seconds": 26.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.302,
+          "text": "』老人搖手說：『一定是送錯了，哪有這麼好運？這煤我不敢接受！』門關上了，馬伕很無奈，只好來到另一戶人家。『叩叩！』『誰？』『送煤炭的！這裏有別人送你們的半噸煤！』門開了，一個孩子探出腦袋來，滿臉笑容。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "56376262ae46509d543229c3bc4bfac5dd9a447e14fb9fcbf96b793dcde984a6",
+      "seconds": 26.984,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.984,
+          "text": "『太棒啦！這真是神送來的禮物！別人哪會知道我們家煤快要用完了呢？』馬伕又掏出一個皮袋來，說：『主人有交代，如果這戶人家收煤了，就順便送給他這個袋子。』孩子連忙道謝，回到屋裡一打開，竟然是滿滿一袋的硬幣和鈔票，夠他們撐完這一整個冬天。"
+        }
+      ]
+    }
+  ]
+}

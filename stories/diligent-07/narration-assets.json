@@ -1,0 +1,302 @@
+{
+  "slug": "diligent-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "2bd449c46943557f37e7f11cd0d39822a5b82f0f56da33c44f3e48ee137b517a",
+      "seconds": 9.278,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.278,
+          "text": "主耶穌是一個在禱告上殷勤的人，聖經中多次提到主耶穌上山或到隱密處去禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "f39386bf8cdaea848ed38a39ac25be0315ceeedcdef269e8e8f1fae5e56104a5",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "當祂行完五餅二魚食飽五千人的神蹟之後，祂解散了群眾，就獨自上山禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "e1db6355f7efb11df527339ea16d54378a7b2aca88b7c5070b91a4f8b00c0dac",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "清早天還未亮時，耶穌就起來到曠野地方去禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "557b9a5ab984835c84817e7db44dd302d74b9eb801e656ca33a92931eccd4824",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "又有一次，耶穌為要選立十二使徒，出去上山禱告，整夜禱告神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b36c8f4cc35f17bf0675a32aae20264f7adcaa21085127ee7e41aa47106fea87",
+      "seconds": 11.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.693,
+          "text": "甚至在祂被捉拿、受審問、並宣判釘十字架之前，祂帶著門徒到客西馬尼園，在那裡祂三次禱告神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "24c4115510f6b5e4bb4863815cba62a7ea5f441186f17a90877e279837b0a9d8",
+      "seconds": 17.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.609,
+          "text": "直至祂被釘在十字架上，祂也在十字架上三次禱告神。主耶穌是我們殷勤禱告的榜樣。祂這第一位神人是真正的人，但祂信靠神，直到祂人生的盡頭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "2bd449c46943557f37e7f11cd0d39822a5b82f0f56da33c44f3e48ee137b517a",
+      "seconds": 9.278,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.278,
+          "text": "主耶穌是一個在禱告上殷勤的人，聖經中多次提到主耶穌上山或到隱密處去禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "f39386bf8cdaea848ed38a39ac25be0315ceeedcdef269e8e8f1fae5e56104a5",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "當祂行完五餅二魚食飽五千人的神蹟之後，祂解散了群眾，就獨自上山禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "e1db6355f7efb11df527339ea16d54378a7b2aca88b7c5070b91a4f8b00c0dac",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "清早天還未亮時，耶穌就起來到曠野地方去禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "557b9a5ab984835c84817e7db44dd302d74b9eb801e656ca33a92931eccd4824",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "又有一次，耶穌為要選立十二使徒，出去上山禱告，整夜禱告神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b36c8f4cc35f17bf0675a32aae20264f7adcaa21085127ee7e41aa47106fea87",
+      "seconds": 11.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.693,
+          "text": "甚至在祂被捉拿、受審問、並宣判釘十字架之前，祂帶著門徒到客西馬尼園，在那裡祂三次禱告神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "24c4115510f6b5e4bb4863815cba62a7ea5f441186f17a90877e279837b0a9d8",
+      "seconds": 17.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.609,
+          "text": "直至祂被釘在十字架上，祂也在十字架上三次禱告神。主耶穌是我們殷勤禱告的榜樣。祂這第一位神人是真正的人，但祂信靠神，直到祂人生的盡頭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "2bd449c46943557f37e7f11cd0d39822a5b82f0f56da33c44f3e48ee137b517a",
+      "seconds": 9.278,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.278,
+          "text": "主耶穌是一個在禱告上殷勤的人，聖經中多次提到主耶穌上山或到隱密處去禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "f39386bf8cdaea848ed38a39ac25be0315ceeedcdef269e8e8f1fae5e56104a5",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "當祂行完五餅二魚食飽五千人的神蹟之後，祂解散了群眾，就獨自上山禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "e1db6355f7efb11df527339ea16d54378a7b2aca88b7c5070b91a4f8b00c0dac",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "清早天還未亮時，耶穌就起來到曠野地方去禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "557b9a5ab984835c84817e7db44dd302d74b9eb801e656ca33a92931eccd4824",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "又有一次，耶穌為要選立十二使徒，出去上山禱告，整夜禱告神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b36c8f4cc35f17bf0675a32aae20264f7adcaa21085127ee7e41aa47106fea87",
+      "seconds": 11.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.693,
+          "text": "甚至在祂被捉拿、受審問、並宣判釘十字架之前，祂帶著門徒到客西馬尼園，在那裡祂三次禱告神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "24c4115510f6b5e4bb4863815cba62a7ea5f441186f17a90877e279837b0a9d8",
+      "seconds": 17.609,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.609,
+          "text": "直至祂被釘在十字架上，祂也在十字架上三次禱告神。主耶穌是我們殷勤禱告的榜樣。祂這第一位神人是真正的人，但祂信靠神，直到祂人生的盡頭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "865765711944d3c5e6c38c889f14f0430bda7525b651eb0d2661bb299a50cb96",
+      "seconds": 17.807,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.807,
+          "text": "主耶穌是一個在禱告上殷勤的人，聖經中多次提到主耶穌上山或到隱密處去禱告。當祂行完五餅二魚食飽五千人的神蹟之後，祂解散了群眾，就獨自上山禱告。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "adc5f9015510e0357b36879381f589fb95cd838a8762f96df2da255112b778c0",
+      "seconds": 14.114,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.114,
+          "text": "清早天還未亮時，耶穌就起來到曠野地方去禱告。又有一次，耶穌為要選立十二使徒，出去上山禱告，整夜禱告神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ee6444a3b337970dd4f47677fdb5baa46069dd203a78b917db9cc78352f4bd2e",
+      "seconds": 28.844,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.844,
+          "text": "甚至在祂被捉拿、受審問、並宣判釘十字架之前，祂帶著門徒到客西馬尼園，在那裡祂三次禱告神。直至祂被釘在十字架上，祂也在十字架上三次禱告神。主耶穌是我們殷勤禱告的榜樣。祂這第一位神人是真正的人，但祂信靠神，直到祂人生的盡頭。"
+        }
+      ]
+    }
+  ]
+}

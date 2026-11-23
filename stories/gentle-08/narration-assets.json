@@ -1,0 +1,302 @@
+{
+  "slug": "gentle-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "61c4649f4be22ec37574b4ec83dc8b7bb5afd90e79c6a48016a06731b88ec044",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "從前有個工廠的工人，每月所賺的工資僅能維持一個小家庭的生活。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "09af48fe613c061c4ee87543129a327f40b5706f95a69fb8a2ae4b9af2b29050",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "不幸他染上賭博的嗜好，結果把錢都輸光了，夫妻間時常吵鬧打架。他灰心喪氣，甚至想要跳河自盡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f508d17ab6e9a127bead5d25f59b26df63543b0aab37909ca285283f343db855",
+      "seconds": 11.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.145,
+          "text": "就在這時，他恰巧聽見了福音，就悔改得救了。半個月後，他領到了工資，就回家去看看。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f923f30c92ad0e6ff690c15c25b72226f426ae8cd108439be19c8ea5f8771525",
+      "seconds": 5.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.542,
+          "text": "他的妻子聽見是丈夫的聲音，心裡很慌。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d2f44a794cdb67b7e7a1eaa13a84349246f222f1f9a4e3cb0e5957800d2b74ed",
+      "seconds": 10.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.002,
+          "text": "沒想到，他把買來的食物交給妻子，並柔和的對妻子說，『我們低下頭，閉起眼睛來禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ac2e6dce973c0f0fde5403030eecab23f04b058c305beedcc7e0dcea5dde57c7",
+      "seconds": 25.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.123,
+          "text": "』他的妻子不懂得禱告，也不敢把眼睛閉起來。可是看丈夫態度溫柔、恭敬的禱告，一點也不兇惡。她心裡真希奇，這樣一個賭徒，怎麼會變得像羊一樣溫順？後來，他向妻子認罪，並且傳福音給她；他的妻子也得救了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "61c4649f4be22ec37574b4ec83dc8b7bb5afd90e79c6a48016a06731b88ec044",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "從前有個工廠的工人，每月所賺的工資僅能維持一個小家庭的生活。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "09af48fe613c061c4ee87543129a327f40b5706f95a69fb8a2ae4b9af2b29050",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "不幸他染上賭博的嗜好，結果把錢都輸光了，夫妻間時常吵鬧打架。他灰心喪氣，甚至想要跳河自盡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f508d17ab6e9a127bead5d25f59b26df63543b0aab37909ca285283f343db855",
+      "seconds": 11.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.145,
+          "text": "就在這時，他恰巧聽見了福音，就悔改得救了。半個月後，他領到了工資，就回家去看看。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f923f30c92ad0e6ff690c15c25b72226f426ae8cd108439be19c8ea5f8771525",
+      "seconds": 5.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.542,
+          "text": "他的妻子聽見是丈夫的聲音，心裡很慌。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d2f44a794cdb67b7e7a1eaa13a84349246f222f1f9a4e3cb0e5957800d2b74ed",
+      "seconds": 10.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.002,
+          "text": "沒想到，他把買來的食物交給妻子，並柔和的對妻子說，『我們低下頭，閉起眼睛來禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ac2e6dce973c0f0fde5403030eecab23f04b058c305beedcc7e0dcea5dde57c7",
+      "seconds": 25.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.123,
+          "text": "』他的妻子不懂得禱告，也不敢把眼睛閉起來。可是看丈夫態度溫柔、恭敬的禱告，一點也不兇惡。她心裡真希奇，這樣一個賭徒，怎麼會變得像羊一樣溫順？後來，他向妻子認罪，並且傳福音給她；他的妻子也得救了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "61c4649f4be22ec37574b4ec83dc8b7bb5afd90e79c6a48016a06731b88ec044",
+      "seconds": 7.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.73,
+          "text": "從前有個工廠的工人，每月所賺的工資僅能維持一個小家庭的生活。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "09af48fe613c061c4ee87543129a327f40b5706f95a69fb8a2ae4b9af2b29050",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "不幸他染上賭博的嗜好，結果把錢都輸光了，夫妻間時常吵鬧打架。他灰心喪氣，甚至想要跳河自盡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f508d17ab6e9a127bead5d25f59b26df63543b0aab37909ca285283f343db855",
+      "seconds": 11.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.145,
+          "text": "就在這時，他恰巧聽見了福音，就悔改得救了。半個月後，他領到了工資，就回家去看看。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f923f30c92ad0e6ff690c15c25b72226f426ae8cd108439be19c8ea5f8771525",
+      "seconds": 5.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.542,
+          "text": "他的妻子聽見是丈夫的聲音，心裡很慌。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d2f44a794cdb67b7e7a1eaa13a84349246f222f1f9a4e3cb0e5957800d2b74ed",
+      "seconds": 10.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.002,
+          "text": "沒想到，他把買來的食物交給妻子，並柔和的對妻子說，『我們低下頭，閉起眼睛來禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ac2e6dce973c0f0fde5403030eecab23f04b058c305beedcc7e0dcea5dde57c7",
+      "seconds": 25.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.123,
+          "text": "』他的妻子不懂得禱告，也不敢把眼睛閉起來。可是看丈夫態度溫柔、恭敬的禱告，一點也不兇惡。她心裡真希奇，這樣一個賭徒，怎麼會變得像羊一樣溫順？後來，他向妻子認罪，並且傳福音給她；他的妻子也得救了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e507b394e39e4dba53c34e43e6ef757fb95eaca458ab24e9db2f264cd5dc468c",
+      "seconds": 19.796,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.796,
+          "text": "從前有個工廠的工人，每月所賺的工資僅能維持一個小家庭的生活。不幸他染上賭博的嗜好，結果把錢都輸光了，夫妻間時常吵鬧打架。他灰心喪氣，甚至想要跳河自盡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "25bacb98b719db3d6e45162d48f43da19a364b597fc142876592a2d5abb8a606",
+      "seconds": 16.231,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.231,
+          "text": "就在這時，他恰巧聽見了福音，就悔改得救了。半個月後，他領到了工資，就回家去看看。他的妻子聽見是丈夫的聲音，心裡很慌。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "543ca82827dfac7ab80536e5c546d6dfe2f3e06f021ddd6f18c4de5c482ab9ba",
+      "seconds": 33.816,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 33.816,
+          "text": "沒想到，他把買來的食物交給妻子，並柔和的對妻子說，『我們低下頭，閉起眼睛來禱告。』他的妻子不懂得禱告，也不敢把眼睛閉起來。可是看丈夫態度溫柔、恭敬的禱告，一點也不兇惡。她心裡真希奇，這樣一個賭徒，怎麼會變得像羊一樣溫順？後來，他向妻子認罪，並且傳福音給她；他的妻子也得救了。"
+        }
+      ]
+    }
+  ]
+}

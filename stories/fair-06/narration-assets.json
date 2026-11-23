@@ -1,0 +1,302 @@
+{
+  "slug": "fair-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "bd4d4a63bd83bd0556c4a18eadf584871006c13c9b05aba717dd4ffe939a6a9e",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "尼希米是信靠神並與神是一的人，所以神將重建城牆的負擔放在尼希米肩頭上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e6498e58178758d8ee23aed9106ed0b6af129567370a964928d0c18a7273bdaa",
+      "seconds": 8.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.653,
+          "text": "並且尼希米作猶大省長，代表波斯王時，他也從不為自己尋求什麼好處，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "eed58f550cbeb0f65d7c79bf87a91cab327ac8493aaf2d5f02ac368d3dddb5a4",
+      "seconds": 9.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.839,
+          "text": "他全然不自私，始終願意為百姓和國家，犧牲他所有的。雖然他貴為省長，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "481be6a0d7fef26a65cf1288d347d131a8eb25b1dcfa3efb66b5fb1588550a74",
+      "seconds": 7.978,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.978,
+          "text": "卻十二年之久沒有接受省長的薪水。他不願加重百姓的擔子，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ac8a8f4cd62a65c91627cf0947650c1ce03b803af2b918be7b12821779e99230",
+      "seconds": 4.676,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.676,
+          "text": "反而供給一百五十多人每日的需要。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "4b60f98200fbf63642527e5c79c2fe406cb94aa78cfba716ae16969e4970c8d1",
+      "seconds": 5.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.471,
+          "text": "尼希米是為著神子民，全然不自私的榜樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "bd4d4a63bd83bd0556c4a18eadf584871006c13c9b05aba717dd4ffe939a6a9e",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "尼希米是信靠神並與神是一的人，所以神將重建城牆的負擔放在尼希米肩頭上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e6498e58178758d8ee23aed9106ed0b6af129567370a964928d0c18a7273bdaa",
+      "seconds": 8.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.653,
+          "text": "並且尼希米作猶大省長，代表波斯王時，他也從不為自己尋求什麼好處，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "eed58f550cbeb0f65d7c79bf87a91cab327ac8493aaf2d5f02ac368d3dddb5a4",
+      "seconds": 9.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.839,
+          "text": "他全然不自私，始終願意為百姓和國家，犧牲他所有的。雖然他貴為省長，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "481be6a0d7fef26a65cf1288d347d131a8eb25b1dcfa3efb66b5fb1588550a74",
+      "seconds": 7.978,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.978,
+          "text": "卻十二年之久沒有接受省長的薪水。他不願加重百姓的擔子，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ac8a8f4cd62a65c91627cf0947650c1ce03b803af2b918be7b12821779e99230",
+      "seconds": 4.676,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.676,
+          "text": "反而供給一百五十多人每日的需要。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "4b60f98200fbf63642527e5c79c2fe406cb94aa78cfba716ae16969e4970c8d1",
+      "seconds": 5.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.471,
+          "text": "尼希米是為著神子民，全然不自私的榜樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "bd4d4a63bd83bd0556c4a18eadf584871006c13c9b05aba717dd4ffe939a6a9e",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "尼希米是信靠神並與神是一的人，所以神將重建城牆的負擔放在尼希米肩頭上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e6498e58178758d8ee23aed9106ed0b6af129567370a964928d0c18a7273bdaa",
+      "seconds": 8.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.653,
+          "text": "並且尼希米作猶大省長，代表波斯王時，他也從不為自己尋求什麼好處，"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "eed58f550cbeb0f65d7c79bf87a91cab327ac8493aaf2d5f02ac368d3dddb5a4",
+      "seconds": 9.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.839,
+          "text": "他全然不自私，始終願意為百姓和國家，犧牲他所有的。雖然他貴為省長，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "481be6a0d7fef26a65cf1288d347d131a8eb25b1dcfa3efb66b5fb1588550a74",
+      "seconds": 7.978,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.978,
+          "text": "卻十二年之久沒有接受省長的薪水。他不願加重百姓的擔子，"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ac8a8f4cd62a65c91627cf0947650c1ce03b803af2b918be7b12821779e99230",
+      "seconds": 4.676,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.676,
+          "text": "反而供給一百五十多人每日的需要。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "4b60f98200fbf63642527e5c79c2fe406cb94aa78cfba716ae16969e4970c8d1",
+      "seconds": 5.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.471,
+          "text": "尼希米是為著神子民，全然不自私的榜樣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "db6e086fb20b7ba8413d37a4f2786dd7cdf3eaf54fd47da3bfea6b72c200b856",
+      "seconds": 17.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.452,
+          "text": "尼希米是信靠神並與神是一的人，所以神將重建城牆的負擔放在尼希米肩頭上。並且尼希米作猶大省長，代表波斯王時，他也從不為自己尋求什麼好處，"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c500b3935e278f0f7ae6bccd2149a4db27c034a964bb3c3021bf544b6780a8a3",
+      "seconds": 16.6,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.6,
+          "text": "他全然不自私，始終願意為百姓和國家，犧牲他所有的。雖然他貴為省長，卻十二年之久沒有接受省長的薪水。他不願加重百姓的擔子，"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ba95b50d698b9fed9cf8a1156f4186373490b6faa824521fed92a4ea58736c89",
+      "seconds": 9.64,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.64,
+          "text": "反而供給一百五十多人每日的需要。尼希米是為著神子民，全然不自私的榜樣。"
+        }
+      ]
+    }
+  ]
+}

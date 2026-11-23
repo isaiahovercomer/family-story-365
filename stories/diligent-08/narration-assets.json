@@ -1,0 +1,302 @@
+{
+  "slug": "diligent-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e3ef77d0e4617acad9e8fe40fd5aea7424c2686fa69ae50297eace2247d8de78",
+      "seconds": 11.401,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.401,
+          "text": "大衛是一個殷勤享受神的人。在他所寫的詩篇五篇三節說到：『耶和華阿，早晨你必聽我的聲音；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4ade81e3cd91acb9aef0a829bbc8758a8f13acadfee05189ee983d18551bb124",
+      "seconds": 5.173,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.173,
+          "text": "早晨我必向你陳明我的心意，並要守望。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "219be8e78a0acf66163d92399694e4956e9bedafa511808870a9cdda3dbd9147",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "』還有一百一十九篇一百四十八節說：『我趁夜更未換，將眼睜開，為要默想你的話語。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "e1f4153ed0e470d06a23b96468575bdfa4ac15502f55850674c95f95dd051d8d",
+      "seconds": 12.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.73,
+          "text": "』二十七篇也說到大衛經常禱告求問神，向神獻祭、歌頌並尋求神：『有一件事，我曾求耶和華，我仍要尋求；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "27bedbab8f71a7f629409f6d902a8e0e3bb4688aa0cec7d4cb7de2de07a40e5b",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.657,
+          "text": "就是一生一世住在耶和華的殿中，瞻仰祂的榮美，在祂的殿裡求問。…我要在祂的帳幕裡獻歡呼的祭；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "5f375571e48605f5449843d7c67da629ed3ad64cd9a014dbe787a790f6270582",
+      "seconds": 20.535,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.535,
+          "text": "我要唱詩，歌頌耶和華。…那時我的心向你說，耶和華阿，你的面我正要尋求。』他甚至一天七次讚美耶和華，最終大衛成為合神心意的人，按著神的旨意，服事了那一世代的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e3ef77d0e4617acad9e8fe40fd5aea7424c2686fa69ae50297eace2247d8de78",
+      "seconds": 11.401,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.401,
+          "text": "大衛是一個殷勤享受神的人。在他所寫的詩篇五篇三節說到：『耶和華阿，早晨你必聽我的聲音；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4ade81e3cd91acb9aef0a829bbc8758a8f13acadfee05189ee983d18551bb124",
+      "seconds": 5.173,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.173,
+          "text": "早晨我必向你陳明我的心意，並要守望。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "219be8e78a0acf66163d92399694e4956e9bedafa511808870a9cdda3dbd9147",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "』還有一百一十九篇一百四十八節說：『我趁夜更未換，將眼睜開，為要默想你的話語。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "e1f4153ed0e470d06a23b96468575bdfa4ac15502f55850674c95f95dd051d8d",
+      "seconds": 12.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.73,
+          "text": "』二十七篇也說到大衛經常禱告求問神，向神獻祭、歌頌並尋求神：『有一件事，我曾求耶和華，我仍要尋求；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "27bedbab8f71a7f629409f6d902a8e0e3bb4688aa0cec7d4cb7de2de07a40e5b",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.657,
+          "text": "就是一生一世住在耶和華的殿中，瞻仰祂的榮美，在祂的殿裡求問。…我要在祂的帳幕裡獻歡呼的祭；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "5f375571e48605f5449843d7c67da629ed3ad64cd9a014dbe787a790f6270582",
+      "seconds": 20.535,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.535,
+          "text": "我要唱詩，歌頌耶和華。…那時我的心向你說，耶和華阿，你的面我正要尋求。』他甚至一天七次讚美耶和華，最終大衛成為合神心意的人，按著神的旨意，服事了那一世代的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e3ef77d0e4617acad9e8fe40fd5aea7424c2686fa69ae50297eace2247d8de78",
+      "seconds": 11.401,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.401,
+          "text": "大衛是一個殷勤享受神的人。在他所寫的詩篇五篇三節說到：『耶和華阿，早晨你必聽我的聲音；"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4ade81e3cd91acb9aef0a829bbc8758a8f13acadfee05189ee983d18551bb124",
+      "seconds": 5.173,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.173,
+          "text": "早晨我必向你陳明我的心意，並要守望。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "219be8e78a0acf66163d92399694e4956e9bedafa511808870a9cdda3dbd9147",
+      "seconds": 9.661,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.661,
+          "text": "』還有一百一十九篇一百四十八節說：『我趁夜更未換，將眼睜開，為要默想你的話語。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "e1f4153ed0e470d06a23b96468575bdfa4ac15502f55850674c95f95dd051d8d",
+      "seconds": 12.73,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.73,
+          "text": "』二十七篇也說到大衛經常禱告求問神，向神獻祭、歌頌並尋求神：『有一件事，我曾求耶和華，我仍要尋求；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "27bedbab8f71a7f629409f6d902a8e0e3bb4688aa0cec7d4cb7de2de07a40e5b",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.657,
+          "text": "就是一生一世住在耶和華的殿中，瞻仰祂的榮美，在祂的殿裡求問。…我要在祂的帳幕裡獻歡呼的祭；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "5f375571e48605f5449843d7c67da629ed3ad64cd9a014dbe787a790f6270582",
+      "seconds": 20.535,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.535,
+          "text": "我要唱詩，歌頌耶和華。…那時我的心向你說，耶和華阿，你的面我正要尋求。』他甚至一天七次讚美耶和華，最終大衛成為合神心意的人，按著神的旨意，服事了那一世代的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3731c68ec4708fe1100579cb0a4d5a95e997c61028624705a89639303f6883c4",
+      "seconds": 15.449,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.449,
+          "text": "大衛是一個殷勤享受神的人。在他所寫的詩篇五篇三節說到：『耶和華阿，早晨你必聽我的聲音；早晨我必向你陳明我的心意，並要守望。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "bb7a4e2849fb59f20506d1e0fe865a4fb6def3f9b6d041904ccb03671d718d22",
+      "seconds": 20.883,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.883,
+          "text": "』還有一百一十九篇一百四十八節說：『我趁夜更未換，將眼睜開，為要默想你的話語。』二十七篇也說到大衛經常禱告求問神，向神獻祭、歌頌並尋求神：『有一件事，我曾求耶和華，我仍要尋求；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c5dac7d887a1edebbd894f97ab56e6c54d4415b9be47f646cc9ad4c79c9d2d42",
+      "seconds": 31.003,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.003,
+          "text": "就是一生一世住在耶和華的殿中，瞻仰祂的榮美，在祂的殿裡求問。…我要在祂的帳幕裡獻歡呼的祭；我要唱詩，歌頌耶和華。…那時我的心向你說，耶和華阿，你的面我正要尋求。』他甚至一天七次讚美耶和華，最終大衛成為合神心意的人，按著神的旨意，服事了那一世代的人。"
+        }
+      ]
+    }
+  ]
+}

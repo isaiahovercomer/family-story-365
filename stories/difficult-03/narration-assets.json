@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "f24fc7ee1f62d4acee058a9534cb9906276d72ab647b898ecd4800167cae52d1",
+      "seconds": 8.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.355,
+          "text": "亞伯拉罕已經九十九歲，年紀老邁，妻子也到了年紀，無法再生育。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "9413a1b34b792944d927bc82cd80338124420a2f731faadd0cccc2f02215d754",
+      "seconds": 15.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.457,
+          "text": "神應許亞伯拉罕要生一個兒子，他的後裔也要像天上的星星那樣的多，但亞伯拉罕卻覺得神在跟他開玩笑，他和妻子已經年老了，怎麼能生孩子呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "139d4a6da254b0ef3e38894c145661dffe16f8c2a645109b4fb85f6cdf67a1e3",
+      "seconds": 5.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.613,
+          "text": "神對亞伯拉罕說：『耶和華豈有難成的事嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f04e19d64ae6415cedce9a712e3d0b421c9c6eecd01d4f6e93dca0031f92d6ad",
+      "seconds": 4.69,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.69,
+          "text": "...明年這時候，…撒拉必生一個兒子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "bb03be8a1c65b367d4942ac0d50e1257594680884c5faa30024912f236d82d19",
+      "seconds": 9.96,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.96,
+          "text": "』意思就是，這個兒子不是出自他們夫婦兩個人天然的生命和能力，而是憑著神的應許生的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "77dc1b9cf47ff46dc5c1c042f261b5eba2f3b2883d96ffa97f72f99e51b63478",
+      "seconds": 7.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.09,
+          "text": "年老生子，人看是一件不可能的事，但在神卻沒有難成的事。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "f24fc7ee1f62d4acee058a9534cb9906276d72ab647b898ecd4800167cae52d1",
+      "seconds": 8.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.355,
+          "text": "亞伯拉罕已經九十九歲，年紀老邁，妻子也到了年紀，無法再生育。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "9413a1b34b792944d927bc82cd80338124420a2f731faadd0cccc2f02215d754",
+      "seconds": 15.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.457,
+          "text": "神應許亞伯拉罕要生一個兒子，他的後裔也要像天上的星星那樣的多，但亞伯拉罕卻覺得神在跟他開玩笑，他和妻子已經年老了，怎麼能生孩子呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "139d4a6da254b0ef3e38894c145661dffe16f8c2a645109b4fb85f6cdf67a1e3",
+      "seconds": 5.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.613,
+          "text": "神對亞伯拉罕說：『耶和華豈有難成的事嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f04e19d64ae6415cedce9a712e3d0b421c9c6eecd01d4f6e93dca0031f92d6ad",
+      "seconds": 4.69,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.69,
+          "text": "...明年這時候，…撒拉必生一個兒子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "bb03be8a1c65b367d4942ac0d50e1257594680884c5faa30024912f236d82d19",
+      "seconds": 9.96,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.96,
+          "text": "』意思就是，這個兒子不是出自他們夫婦兩個人天然的生命和能力，而是憑著神的應許生的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "77dc1b9cf47ff46dc5c1c042f261b5eba2f3b2883d96ffa97f72f99e51b63478",
+      "seconds": 7.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.09,
+          "text": "年老生子，人看是一件不可能的事，但在神卻沒有難成的事。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "f24fc7ee1f62d4acee058a9534cb9906276d72ab647b898ecd4800167cae52d1",
+      "seconds": 8.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.355,
+          "text": "亞伯拉罕已經九十九歲，年紀老邁，妻子也到了年紀，無法再生育。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "9413a1b34b792944d927bc82cd80338124420a2f731faadd0cccc2f02215d754",
+      "seconds": 15.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.457,
+          "text": "神應許亞伯拉罕要生一個兒子，他的後裔也要像天上的星星那樣的多，但亞伯拉罕卻覺得神在跟他開玩笑，他和妻子已經年老了，怎麼能生孩子呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "139d4a6da254b0ef3e38894c145661dffe16f8c2a645109b4fb85f6cdf67a1e3",
+      "seconds": 5.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.613,
+          "text": "神對亞伯拉罕說：『耶和華豈有難成的事嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f04e19d64ae6415cedce9a712e3d0b421c9c6eecd01d4f6e93dca0031f92d6ad",
+      "seconds": 4.69,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.69,
+          "text": "...明年這時候，…撒拉必生一個兒子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "bb03be8a1c65b367d4942ac0d50e1257594680884c5faa30024912f236d82d19",
+      "seconds": 9.96,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.96,
+          "text": "』意思就是，這個兒子不是出自他們夫婦兩個人天然的生命和能力，而是憑著神的應許生的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "77dc1b9cf47ff46dc5c1c042f261b5eba2f3b2883d96ffa97f72f99e51b63478",
+      "seconds": 7.09,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.09,
+          "text": "年老生子，人看是一件不可能的事，但在神卻沒有難成的事。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "6feb37cc881a7d04976ab39c5bba4846c3dfb02c6c5480a41e25ecf7786a04d8",
+      "seconds": 23.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.305,
+          "text": "亞伯拉罕已經九十九歲，年紀老邁，妻子也到了年紀，無法再生育。神應許亞伯拉罕要生一個兒子，他的後裔也要像天上的星星那樣的多，但亞伯拉罕卻覺得神在跟他開玩笑，他和妻子已經年老了，怎麼能生孩子呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "722881cfd8ab84f014a38d856b5e0bd3d1dec2e6854f97ee0d06b0651e618d96",
+      "seconds": 9.796,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.796,
+          "text": "神對亞伯拉罕說：『耶和華豈有難成的事嗎？...明年這時候，…撒拉必生一個兒子。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "8cef69262890daa37e790eb0a5da205b68f0095859868957afe52700fd8fa7ce",
+      "seconds": 16.543,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.543,
+          "text": "』意思就是，這個兒子不是出自他們夫婦兩個人天然的生命和能力，而是憑著神的應許生的。年老生子，人看是一件不可能的事，但在神卻沒有難成的事。"
+        }
+      ]
+    }
+  ]
+}

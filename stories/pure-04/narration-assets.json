@@ -1,0 +1,302 @@
+{
+  "slug": "pure-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "1bd36bc312780a17a37e06defa71299dc17e661dde9ad38516cb50819cc8cb0d",
+      "seconds": 8.681,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.681,
+          "text": "一位姊妹告訴倪柝聲弟兄，她記性不好，讀完聖經之後，立刻就忘記了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "34424ae5667d436dd103399cfa5ed33adf2ce98e5b0cd056a518a98d3d0d27f6",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "她問倪弟兄，這樣一直讀聖經有什麼用處。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d59f8bec85cf08c4f5fd232cf2f55fddaef4010a55d23d82c2e641510a1be67d",
+      "seconds": 11.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.494,
+          "text": "倪弟兄說到中國婦女用竹籃子洗米的方式，她們把裝滿米的籃子浸到水裡，再提上來，上上下下許多次。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "cf5cacca92876d871008e145289f1bae6d715db8186e4dbd7c82d6df1c3b059d",
+      "seconds": 11.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.614,
+          "text": "每次她們把籃子提上來時，水都從籃子漏出去。雖然籃子沒有盛住水，但籃子和米都洗乾淨了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2e551a3cff5dc42d25e02c72ae0bf26adb5fd0edbfb5b5d74cf86a6ff09b03c4",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "倪弟兄接著把這個例子應用到讀主的話上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "5260096cb06ea4f0ea720c770e858d60b88bec467fbc105b6fc5ee9ea47563ef",
+      "seconds": 23.063,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.063,
+          "text": "他說，『我們所讀的也許一點也沒有留下，但我們被洗滌了，得潔淨了。』願我們都一再到主的話這裡來得洗淨。讓我們把自己像這竹籃子一樣，放在主話的水裡，一再被洗滌。雖然水從籃子漏出去，但我們要得潔淨。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "1bd36bc312780a17a37e06defa71299dc17e661dde9ad38516cb50819cc8cb0d",
+      "seconds": 8.681,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.681,
+          "text": "一位姊妹告訴倪柝聲弟兄，她記性不好，讀完聖經之後，立刻就忘記了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "34424ae5667d436dd103399cfa5ed33adf2ce98e5b0cd056a518a98d3d0d27f6",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "她問倪弟兄，這樣一直讀聖經有什麼用處。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d59f8bec85cf08c4f5fd232cf2f55fddaef4010a55d23d82c2e641510a1be67d",
+      "seconds": 11.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.494,
+          "text": "倪弟兄說到中國婦女用竹籃子洗米的方式，她們把裝滿米的籃子浸到水裡，再提上來，上上下下許多次。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "cf5cacca92876d871008e145289f1bae6d715db8186e4dbd7c82d6df1c3b059d",
+      "seconds": 11.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.614,
+          "text": "每次她們把籃子提上來時，水都從籃子漏出去。雖然籃子沒有盛住水，但籃子和米都洗乾淨了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2e551a3cff5dc42d25e02c72ae0bf26adb5fd0edbfb5b5d74cf86a6ff09b03c4",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "倪弟兄接著把這個例子應用到讀主的話上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "5260096cb06ea4f0ea720c770e858d60b88bec467fbc105b6fc5ee9ea47563ef",
+      "seconds": 23.063,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.063,
+          "text": "他說，『我們所讀的也許一點也沒有留下，但我們被洗滌了，得潔淨了。』願我們都一再到主的話這裡來得洗淨。讓我們把自己像這竹籃子一樣，放在主話的水裡，一再被洗滌。雖然水從籃子漏出去，但我們要得潔淨。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "1bd36bc312780a17a37e06defa71299dc17e661dde9ad38516cb50819cc8cb0d",
+      "seconds": 8.681,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.681,
+          "text": "一位姊妹告訴倪柝聲弟兄，她記性不好，讀完聖經之後，立刻就忘記了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "34424ae5667d436dd103399cfa5ed33adf2ce98e5b0cd056a518a98d3d0d27f6",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "她問倪弟兄，這樣一直讀聖經有什麼用處。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d59f8bec85cf08c4f5fd232cf2f55fddaef4010a55d23d82c2e641510a1be67d",
+      "seconds": 11.494,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.494,
+          "text": "倪弟兄說到中國婦女用竹籃子洗米的方式，她們把裝滿米的籃子浸到水裡，再提上來，上上下下許多次。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "cf5cacca92876d871008e145289f1bae6d715db8186e4dbd7c82d6df1c3b059d",
+      "seconds": 11.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.614,
+          "text": "每次她們把籃子提上來時，水都從籃子漏出去。雖然籃子沒有盛住水，但籃子和米都洗乾淨了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2e551a3cff5dc42d25e02c72ae0bf26adb5fd0edbfb5b5d74cf86a6ff09b03c4",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "倪弟兄接著把這個例子應用到讀主的話上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "5260096cb06ea4f0ea720c770e858d60b88bec467fbc105b6fc5ee9ea47563ef",
+      "seconds": 23.063,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.063,
+          "text": "他說，『我們所讀的也許一點也沒有留下，但我們被洗滌了，得潔淨了。』願我們都一再到主的話這裡來得洗淨。讓我們把自己像這竹籃子一樣，放在主話的水裡，一再被洗滌。雖然水從籃子漏出去，但我們要得潔淨。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "49f7b11c11e037c5a9becc89aeddf8aee66d6fc8ae68a02c4a50fc16f87853f8",
+      "seconds": 13.574,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.574,
+          "text": "一位姊妹告訴倪柝聲弟兄，她記性不好，讀完聖經之後，立刻就忘記了。她問倪弟兄，這樣一直讀聖經有什麼用處。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "354b817be132d26fb010cc42f316f934dc62a759a7199a67780e5f19731ead0e",
+      "seconds": 22.651,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.651,
+          "text": "倪弟兄說到中國婦女用竹籃子洗米的方式，她們把裝滿米的籃子浸到水裡，再提上來，上上下下許多次。每次她們把籃子提上來時，水都從籃子漏出去。雖然籃子沒有盛住水，但籃子和米都洗乾淨了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "67332951926b093070058f81c4363fe7c7c85584a95b95eceadaf5e1a91bf1af",
+      "seconds": 27.765,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.765,
+          "text": "倪弟兄接著把這個例子應用到讀主的話上。他說，『我們所讀的也許一點也沒有留下，但我們被洗滌了，得潔淨了。』願我們都一再到主的話這裡來得洗淨。讓我們把自己像這竹籃子一樣，放在主話的水裡，一再被洗滌。雖然水從籃子漏出去，但我們要得潔淨。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "strong-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "6de113eaa04a7adb94a25ddc0467c849f2eacd16cb16d48f4ab82f225bb5fee0",
+      "seconds": 11.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.103,
+          "text": "有一隻狼在溪的上游喝水，發現一隻小羊站在下游岸邊。狼就想找個理由騙牠，把牠吃掉。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fefb9750779cb96a82a43bea4f90df674d936b7b56827f72e07edc64ffa89263",
+      "seconds": 12.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.531,
+          "text": "於是狼對小羊說：『你怎敢弄髒我的水呢？』小羊回：『狼先生，你錯了，我是在你下游，怎麼會弄髒你的水呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3fb4edd19312be1c596c4a37a4bf634ffffdb4e7421f076e260bcc56f9f168ff",
+      "seconds": 12.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.19,
+          "text": "』狼又說：『不要狡辯，我認得你，你去年曾經說過我的壞話。』小羊聽了就說：『狼先生，去年我還沒出生呢！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "340c11852d78213636d5a6b666ba3c15981ebc5e5787bafe7aa95a48d623e442",
+      "seconds": 6.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.139,
+          "text": "』狼又大聲叫：『如果不是你，就一定是你爸爸說的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "84295f158c76a7b1c5ad9a1f9771e17b51dc130a065d6041195273be9a4e4ec0",
+      "seconds": 10.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.585,
+          "text": "』小羊沒有等牠說完，就接著說：『既然是我爸爸說的，我馬上去問我爸爸。』於是向著山邊喊叫。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "94c4c8506627580a824e7f21c3179bd69fc3377ee2f530144e9cc6dfb498ba3a",
+      "seconds": 18.83,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.83,
+          "text": "山邊的羊爸爸聽見馬上趕來；牧羊的人也跟著趕來。狼見詭計無法得逞，只好垂頭喪氣的逃跑了。我們必須受提醒，凡事先問問主，才能剛強抵擋仇敵的詭計。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "6de113eaa04a7adb94a25ddc0467c849f2eacd16cb16d48f4ab82f225bb5fee0",
+      "seconds": 11.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.103,
+          "text": "有一隻狼在溪的上游喝水，發現一隻小羊站在下游岸邊。狼就想找個理由騙牠，把牠吃掉。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fefb9750779cb96a82a43bea4f90df674d936b7b56827f72e07edc64ffa89263",
+      "seconds": 12.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.531,
+          "text": "於是狼對小羊說：『你怎敢弄髒我的水呢？』小羊回：『狼先生，你錯了，我是在你下游，怎麼會弄髒你的水呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3fb4edd19312be1c596c4a37a4bf634ffffdb4e7421f076e260bcc56f9f168ff",
+      "seconds": 12.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.19,
+          "text": "』狼又說：『不要狡辯，我認得你，你去年曾經說過我的壞話。』小羊聽了就說：『狼先生，去年我還沒出生呢！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "340c11852d78213636d5a6b666ba3c15981ebc5e5787bafe7aa95a48d623e442",
+      "seconds": 6.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.139,
+          "text": "』狼又大聲叫：『如果不是你，就一定是你爸爸說的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "84295f158c76a7b1c5ad9a1f9771e17b51dc130a065d6041195273be9a4e4ec0",
+      "seconds": 10.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.585,
+          "text": "』小羊沒有等牠說完，就接著說：『既然是我爸爸說的，我馬上去問我爸爸。』於是向著山邊喊叫。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "94c4c8506627580a824e7f21c3179bd69fc3377ee2f530144e9cc6dfb498ba3a",
+      "seconds": 18.83,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.83,
+          "text": "山邊的羊爸爸聽見馬上趕來；牧羊的人也跟著趕來。狼見詭計無法得逞，只好垂頭喪氣的逃跑了。我們必須受提醒，凡事先問問主，才能剛強抵擋仇敵的詭計。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "6de113eaa04a7adb94a25ddc0467c849f2eacd16cb16d48f4ab82f225bb5fee0",
+      "seconds": 11.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.103,
+          "text": "有一隻狼在溪的上游喝水，發現一隻小羊站在下游岸邊。狼就想找個理由騙牠，把牠吃掉。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fefb9750779cb96a82a43bea4f90df674d936b7b56827f72e07edc64ffa89263",
+      "seconds": 12.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.531,
+          "text": "於是狼對小羊說：『你怎敢弄髒我的水呢？』小羊回：『狼先生，你錯了，我是在你下游，怎麼會弄髒你的水呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3fb4edd19312be1c596c4a37a4bf634ffffdb4e7421f076e260bcc56f9f168ff",
+      "seconds": 12.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.19,
+          "text": "』狼又說：『不要狡辯，我認得你，你去年曾經說過我的壞話。』小羊聽了就說：『狼先生，去年我還沒出生呢！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "340c11852d78213636d5a6b666ba3c15981ebc5e5787bafe7aa95a48d623e442",
+      "seconds": 6.139,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.139,
+          "text": "』狼又大聲叫：『如果不是你，就一定是你爸爸說的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "84295f158c76a7b1c5ad9a1f9771e17b51dc130a065d6041195273be9a4e4ec0",
+      "seconds": 10.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.585,
+          "text": "』小羊沒有等牠說完，就接著說：『既然是我爸爸說的，我馬上去問我爸爸。』於是向著山邊喊叫。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "94c4c8506627580a824e7f21c3179bd69fc3377ee2f530144e9cc6dfb498ba3a",
+      "seconds": 18.83,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.83,
+          "text": "山邊的羊爸爸聽見馬上趕來；牧羊的人也跟著趕來。狼見詭計無法得逞，只好垂頭喪氣的逃跑了。我們必須受提醒，凡事先問問主，才能剛強抵擋仇敵的詭計。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ff0c469ab38e84cd41ce85826644174236fce7a51cc04d0be8b131d9fa751d1b",
+      "seconds": 23.177,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.177,
+          "text": "有一隻狼在溪的上游喝水，發現一隻小羊站在下游岸邊。狼就想找個理由騙牠，把牠吃掉。於是狼對小羊說：『你怎敢弄髒我的水呢？』小羊回：『狼先生，你錯了，我是在你下游，怎麼會弄髒你的水呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a217e2f175dc3feb9186d14d0082688676a290e14dfd50c7be0b006d3fb19d48",
+      "seconds": 17.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.289,
+          "text": "』狼又說：『不要狡辯，我認得你，你去年曾經說過我的壞話。』小羊聽了就說：『狼先生，去年我還沒出生呢！』狼又大聲叫：『如果不是你，就一定是你爸爸說的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4fdf7bb0e039585be226388baa6c0334ae4ea97fff488fdba41154af8822e634",
+      "seconds": 28.958,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.958,
+          "text": "』小羊沒有等牠說完，就接著說：『既然是我爸爸說的，我馬上去問我爸爸。』於是向著山邊喊叫。山邊的羊爸爸聽見馬上趕來；牧羊的人也跟著趕來。狼見詭計無法得逞，只好垂頭喪氣的逃跑了。我們必須受提醒，凡事先問問主，才能剛強抵擋仇敵的詭計。"
+        }
+      ]
+    }
+  ]
+}

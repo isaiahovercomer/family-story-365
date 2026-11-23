@@ -1,0 +1,302 @@
+{
+  "slug": "enduring-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c3bb7751771183801c512e9ec800f36f76e4a2aa1dbb229efdcc0fd363dfceea",
+      "seconds": 11.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.557,
+          "text": "在美國有一本聖經，是被放在麵包爐中和麵包一同烤過的。這本聖經是斯克博先生的祖母所遺留的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "906614b6daa7f5ba31fd4be321b6bdcb66f9a9049855898252521c6b49bbe517",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "當他祖母在歐洲時，羅馬教皇頒佈一條命令：『凡是平民擁有的聖經都必須交給神甫，一同燒毀；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d1e4c0a553f39e0dda2f51d31bb5234b384325a11ab3d42e170affc5baaff02f",
+      "seconds": 4.278,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.278,
+          "text": "如果不照辦，全家性命難保。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "24e26d2fed51780d0b74fec80297acaa91a08fdc7b15bf69c342c5d8cf9d20a6",
+      "seconds": 12.147,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.147,
+          "text": "』他的祖母愛慕主的話，天天讀聖經，享受神作她的恩典和力量，即使付上生命的代價，也要盡力保全聖經。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "fe5a96823d5704f8aefcd16fdfd62264b09bcf1f3c82718b4b10d7ede7c6e259",
+      "seconds": 8.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.724,
+          "text": "有一天，神甫挨家挨戶搜查，查到了祖母家，恰巧是烘烤麵包的時候。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "f64f7e918d8f7caf77ebfbcb9f3f882450308c451d96a1a4dfa98c0ce146427c",
+      "seconds": 26.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.145,
+          "text": "祖母一聽神甫來了，連忙把她寶貴的聖經用麵團包裹起來，和其它麵包一起放在爐中烘烤。神甫找得滿身大汗，都沒有找著。神甫走後，斯克博祖母把聖經從爐中取出，一點也沒有損壞。後來她到美國，便把這本聖經帶去了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c3bb7751771183801c512e9ec800f36f76e4a2aa1dbb229efdcc0fd363dfceea",
+      "seconds": 11.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.557,
+          "text": "在美國有一本聖經，是被放在麵包爐中和麵包一同烤過的。這本聖經是斯克博先生的祖母所遺留的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "906614b6daa7f5ba31fd4be321b6bdcb66f9a9049855898252521c6b49bbe517",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "當他祖母在歐洲時，羅馬教皇頒佈一條命令：『凡是平民擁有的聖經都必須交給神甫，一同燒毀；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d1e4c0a553f39e0dda2f51d31bb5234b384325a11ab3d42e170affc5baaff02f",
+      "seconds": 4.278,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.278,
+          "text": "如果不照辦，全家性命難保。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "24e26d2fed51780d0b74fec80297acaa91a08fdc7b15bf69c342c5d8cf9d20a6",
+      "seconds": 12.147,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.147,
+          "text": "』他的祖母愛慕主的話，天天讀聖經，享受神作她的恩典和力量，即使付上生命的代價，也要盡力保全聖經。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "fe5a96823d5704f8aefcd16fdfd62264b09bcf1f3c82718b4b10d7ede7c6e259",
+      "seconds": 8.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.724,
+          "text": "有一天，神甫挨家挨戶搜查，查到了祖母家，恰巧是烘烤麵包的時候。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "f64f7e918d8f7caf77ebfbcb9f3f882450308c451d96a1a4dfa98c0ce146427c",
+      "seconds": 26.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.145,
+          "text": "祖母一聽神甫來了，連忙把她寶貴的聖經用麵團包裹起來，和其它麵包一起放在爐中烘烤。神甫找得滿身大汗，都沒有找著。神甫走後，斯克博祖母把聖經從爐中取出，一點也沒有損壞。後來她到美國，便把這本聖經帶去了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c3bb7751771183801c512e9ec800f36f76e4a2aa1dbb229efdcc0fd363dfceea",
+      "seconds": 11.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.557,
+          "text": "在美國有一本聖經，是被放在麵包爐中和麵包一同烤過的。這本聖經是斯克博先生的祖母所遺留的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "906614b6daa7f5ba31fd4be321b6bdcb66f9a9049855898252521c6b49bbe517",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "當他祖母在歐洲時，羅馬教皇頒佈一條命令：『凡是平民擁有的聖經都必須交給神甫，一同燒毀；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d1e4c0a553f39e0dda2f51d31bb5234b384325a11ab3d42e170affc5baaff02f",
+      "seconds": 4.278,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.278,
+          "text": "如果不照辦，全家性命難保。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "24e26d2fed51780d0b74fec80297acaa91a08fdc7b15bf69c342c5d8cf9d20a6",
+      "seconds": 12.147,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.147,
+          "text": "』他的祖母愛慕主的話，天天讀聖經，享受神作她的恩典和力量，即使付上生命的代價，也要盡力保全聖經。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "fe5a96823d5704f8aefcd16fdfd62264b09bcf1f3c82718b4b10d7ede7c6e259",
+      "seconds": 8.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.724,
+          "text": "有一天，神甫挨家挨戶搜查，查到了祖母家，恰巧是烘烤麵包的時候。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "f64f7e918d8f7caf77ebfbcb9f3f882450308c451d96a1a4dfa98c0ce146427c",
+      "seconds": 26.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.145,
+          "text": "祖母一聽神甫來了，連忙把她寶貴的聖經用麵團包裹起來，和其它麵包一起放在爐中烘烤。神甫找得滿身大汗，都沒有找著。神甫走後，斯克博祖母把聖經從爐中取出，一點也沒有損壞。後來她到美國，便把這本聖經帶去了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "65a5e150c5f683153fc8890a6d69ad776f6e7e9c7b97d108dfacefebf8128564",
+      "seconds": 22.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.126,
+          "text": "在美國有一本聖經，是被放在麵包爐中和麵包一同烤過的。這本聖經是斯克博先生的祖母所遺留的。當他祖母在歐洲時，羅馬教皇頒佈一條命令：『凡是平民擁有的聖經都必須交給神甫，一同燒毀；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a1567b9d73dfd6b554a8b610557dc69547ac7aac8cab59826203338e0153d511",
+      "seconds": 15.918,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.918,
+          "text": "如果不照辦，全家性命難保。』他的祖母愛慕主的話，天天讀聖經，享受神作她的恩典和力量，即使付上生命的代價，也要盡力保全聖經。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2b97fbc6048ed69b8f646e191a09e8da0cb45b539ed0f67ebdbb21c5016cff28",
+      "seconds": 34.413,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 34.413,
+          "text": "有一天，神甫挨家挨戶搜查，查到了祖母家，恰巧是烘烤麵包的時候。祖母一聽神甫來了，連忙把她寶貴的聖經用麵團包裹起來，和其它麵包一起放在爐中烘烤。神甫找得滿身大汗，都沒有找著。神甫走後，斯克博祖母把聖經從爐中取出，一點也沒有損壞。後來她到美國，便把這本聖經帶去了。"
+        }
+      ]
+    }
+  ]
+}

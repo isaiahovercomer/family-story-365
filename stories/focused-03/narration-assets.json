@@ -1,0 +1,302 @@
+{
+  "slug": "focused-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9f8212d025b38726f56242438f58aa9bf59863dfc71946e06eafc3781f5a27cb",
+      "seconds": 11.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.437,
+          "text": "當亞伯拉罕在迦勒底的吾珥，神呼召亞伯拉罕離開吾珥時，神只告訴他要離開他的本地、親族和父家。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fc2f59f098f33f7d69d6ad133a80f3cefcbfb382b66d9266b9f416364aeebb10",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "神並沒有給他一張地圖，也沒有告訴他該往哪裡去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "262d2ba9836475fd77336d02a163f266dfb299ed69ded4953f075d68e0c3b422",
+      "seconds": 7.389,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.389,
+          "text": "神這樣作是要亞伯拉罕專一信靠祂，不斷的在祂面前生活行動。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "9bf5c75900820e05f4ab6416120bb4760606211698d829cd9993ef8da369fca6",
+      "seconds": 6.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.579,
+          "text": "神的同在就是亞伯拉罕的地圖、方向、帶領和指引。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d8aa0e30e100cd5bca2e3d1819be73c17eabf31938ddc043a79736543bcb928c",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "亞伯拉罕捨棄了一切，除了信靠神以外，無法往前。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "5750544d61256d3718c474bf4ea03b58da5de78f4f56db31743e60ba4b05f96b",
+      "seconds": 20.734,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.734,
+          "text": "他必須專一信靠神，因為他不知道要往哪裡去。亞伯拉罕也是照著神的顯現而行走。神的顯現若在某個方向，亞伯拉罕就往那方向行動。他的一生就是這樣專一的信靠神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9f8212d025b38726f56242438f58aa9bf59863dfc71946e06eafc3781f5a27cb",
+      "seconds": 11.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.437,
+          "text": "當亞伯拉罕在迦勒底的吾珥，神呼召亞伯拉罕離開吾珥時，神只告訴他要離開他的本地、親族和父家。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fc2f59f098f33f7d69d6ad133a80f3cefcbfb382b66d9266b9f416364aeebb10",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "神並沒有給他一張地圖，也沒有告訴他該往哪裡去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "262d2ba9836475fd77336d02a163f266dfb299ed69ded4953f075d68e0c3b422",
+      "seconds": 7.389,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.389,
+          "text": "神這樣作是要亞伯拉罕專一信靠祂，不斷的在祂面前生活行動。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "9bf5c75900820e05f4ab6416120bb4760606211698d829cd9993ef8da369fca6",
+      "seconds": 6.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.579,
+          "text": "神的同在就是亞伯拉罕的地圖、方向、帶領和指引。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d8aa0e30e100cd5bca2e3d1819be73c17eabf31938ddc043a79736543bcb928c",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "亞伯拉罕捨棄了一切，除了信靠神以外，無法往前。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "5750544d61256d3718c474bf4ea03b58da5de78f4f56db31743e60ba4b05f96b",
+      "seconds": 20.734,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.734,
+          "text": "他必須專一信靠神，因為他不知道要往哪裡去。亞伯拉罕也是照著神的顯現而行走。神的顯現若在某個方向，亞伯拉罕就往那方向行動。他的一生就是這樣專一的信靠神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9f8212d025b38726f56242438f58aa9bf59863dfc71946e06eafc3781f5a27cb",
+      "seconds": 11.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.437,
+          "text": "當亞伯拉罕在迦勒底的吾珥，神呼召亞伯拉罕離開吾珥時，神只告訴他要離開他的本地、親族和父家。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fc2f59f098f33f7d69d6ad133a80f3cefcbfb382b66d9266b9f416364aeebb10",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "神並沒有給他一張地圖，也沒有告訴他該往哪裡去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "262d2ba9836475fd77336d02a163f266dfb299ed69ded4953f075d68e0c3b422",
+      "seconds": 7.389,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.389,
+          "text": "神這樣作是要亞伯拉罕專一信靠祂，不斷的在祂面前生活行動。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "9bf5c75900820e05f4ab6416120bb4760606211698d829cd9993ef8da369fca6",
+      "seconds": 6.579,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.579,
+          "text": "神的同在就是亞伯拉罕的地圖、方向、帶領和指引。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d8aa0e30e100cd5bca2e3d1819be73c17eabf31938ddc043a79736543bcb928c",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "亞伯拉罕捨棄了一切，除了信靠神以外，無法往前。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "5750544d61256d3718c474bf4ea03b58da5de78f4f56db31743e60ba4b05f96b",
+      "seconds": 20.734,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.734,
+          "text": "他必須專一信靠神，因為他不知道要往哪裡去。亞伯拉罕也是照著神的顯現而行走。神的顯現若在某個方向，亞伯拉罕就往那方向行動。他的一生就是這樣專一的信靠神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8d792370e164e53e2c78ab9e59fbd1ed91d0f9e4a2c45315ee4312f0fd279e5c",
+      "seconds": 17.126,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.126,
+          "text": "當亞伯拉罕在迦勒底的吾珥，神呼召亞伯拉罕離開吾珥時，神只告訴他要離開他的本地、親族和父家。神並沒有給他一張地圖，也沒有告訴他該往哪裡去。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "4ece7f39405b77c996495505d373cb4ce0591db032068662061015cdb55942bc",
+      "seconds": 13.461,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.461,
+          "text": "神這樣作是要亞伯拉罕專一信靠祂，不斷的在祂面前生活行動。神的同在就是亞伯拉罕的地圖、方向、帶領和指引。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "e52e1426acc793213fcca8c36d924aecda356507a125abb064f136c2f014d91c",
+      "seconds": 26.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.898,
+          "text": "亞伯拉罕捨棄了一切，除了信靠神以外，無法往前。他必須專一信靠神，因為他不知道要往哪裡去。亞伯拉罕也是照著神的顯現而行走。神的顯現若在某個方向，亞伯拉罕就往那方向行動。他的一生就是這樣專一的信靠神。"
+        }
+      ]
+    }
+  ]
+}

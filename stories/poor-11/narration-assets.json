@@ -1,0 +1,302 @@
+{
+  "slug": "poor-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "f2ce4493df2b547c4053a2afc80831a29d1cdaa746193e901e51048e5e2ade34",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "道格拉斯因為失業太久，口袋中只剩一塊錢。主日聚會時，他把半塊（五角）投進奉獻箱。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "8fe8a31356842fd2dd50a69f9bba2b3742ba9200f90452bc66d1e66c8588af90",
+      "seconds": 10.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.514,
+          "text": "到了隔天，他忽然聽說有座城市在招募工人，他想前往應徵，但去那裡的火車費需要一元。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "fca2db4186de91479e5c099d6ef4f852fe373b0e2cb7bdf3fffb1444067d9bfd",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "他只好用剩下的五角錢，買了張半程車票，再以步行走完全程。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a53aaae1af7ec70f38a6e2346a7fc3535bc4ac14d3443231bf5318bba84de407",
+      "seconds": 6.38,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.38,
+          "text": "表面看來，好像他昨天不該把五角錢投進奉獻箱；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "21072eb0b8b0d4a83314ed3b84071cb2df66504ee660f791d8c4e1f9f0d395f0",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "但是當他走出車站，準備繼續趕路時，神給了他一個更好的機會。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "bf6a203da2618d87754cbaf0e1088fdc7a11d325ec4de3d5ecc7c715e9f81c5d",
+      "seconds": 19.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.668,
+          "text": "他還沒走出街口，就聽見消息：附近一間工廠正需要人手。三十分鐘之後，他就得到一分新工作，並且工資遠超過原先那座城市的待遇。後來他成為一位著名的商人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "f2ce4493df2b547c4053a2afc80831a29d1cdaa746193e901e51048e5e2ade34",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "道格拉斯因為失業太久，口袋中只剩一塊錢。主日聚會時，他把半塊（五角）投進奉獻箱。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "8fe8a31356842fd2dd50a69f9bba2b3742ba9200f90452bc66d1e66c8588af90",
+      "seconds": 10.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.514,
+          "text": "到了隔天，他忽然聽說有座城市在招募工人，他想前往應徵，但去那裡的火車費需要一元。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "fca2db4186de91479e5c099d6ef4f852fe373b0e2cb7bdf3fffb1444067d9bfd",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "他只好用剩下的五角錢，買了張半程車票，再以步行走完全程。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a53aaae1af7ec70f38a6e2346a7fc3535bc4ac14d3443231bf5318bba84de407",
+      "seconds": 6.38,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.38,
+          "text": "表面看來，好像他昨天不該把五角錢投進奉獻箱；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "21072eb0b8b0d4a83314ed3b84071cb2df66504ee660f791d8c4e1f9f0d395f0",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "但是當他走出車站，準備繼續趕路時，神給了他一個更好的機會。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "bf6a203da2618d87754cbaf0e1088fdc7a11d325ec4de3d5ecc7c715e9f81c5d",
+      "seconds": 19.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.668,
+          "text": "他還沒走出街口，就聽見消息：附近一間工廠正需要人手。三十分鐘之後，他就得到一分新工作，並且工資遠超過原先那座城市的待遇。後來他成為一位著名的商人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "f2ce4493df2b547c4053a2afc80831a29d1cdaa746193e901e51048e5e2ade34",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "道格拉斯因為失業太久，口袋中只剩一塊錢。主日聚會時，他把半塊（五角）投進奉獻箱。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "8fe8a31356842fd2dd50a69f9bba2b3742ba9200f90452bc66d1e66c8588af90",
+      "seconds": 10.514,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.514,
+          "text": "到了隔天，他忽然聽說有座城市在招募工人，他想前往應徵，但去那裡的火車費需要一元。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "fca2db4186de91479e5c099d6ef4f852fe373b0e2cb7bdf3fffb1444067d9bfd",
+      "seconds": 7.772,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.772,
+          "text": "他只好用剩下的五角錢，買了張半程車票，再以步行走完全程。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a53aaae1af7ec70f38a6e2346a7fc3535bc4ac14d3443231bf5318bba84de407",
+      "seconds": 6.38,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.38,
+          "text": "表面看來，好像他昨天不該把五角錢投進奉獻箱；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "21072eb0b8b0d4a83314ed3b84071cb2df66504ee660f791d8c4e1f9f0d395f0",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "但是當他走出車站，準備繼續趕路時，神給了他一個更好的機會。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "bf6a203da2618d87754cbaf0e1088fdc7a11d325ec4de3d5ecc7c715e9f81c5d",
+      "seconds": 19.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.668,
+          "text": "他還沒走出街口，就聽見消息：附近一間工廠正需要人手。三十分鐘之後，他就得到一分新工作，並且工資遠超過原先那座城市的待遇。後來他成為一位著名的商人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "d2248320f1498f63f308e43e79f820d63b7995514709366fd00f4e6ac757d1c5",
+      "seconds": 21.884,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.884,
+          "text": "道格拉斯因為失業太久，口袋中只剩一塊錢。主日聚會時，他把半塊（五角）投進奉獻箱。到了隔天，他忽然聽說有座城市在招募工人，他想前往應徵，但去那裡的火車費需要一元。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "bd016c4e30401406688b4180482a191612cf10639caf20521173b92168dbde69",
+      "seconds": 13.645,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.645,
+          "text": "他只好用剩下的五角錢，買了張半程車票，再以步行走完全程。表面看來，好像他昨天不該把五角錢投進奉獻箱；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c7720adf0104c359e36b4c91aa5969e9a3b88ef2874c31670e0a3230d34bc1c7",
+      "seconds": 27.14,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.14,
+          "text": "但是當他走出車站，準備繼續趕路時，神給了他一個更好的機會。他還沒走出街口，就聽見消息：附近一間工廠正需要人手。三十分鐘之後，他就得到一分新工作，並且工資遠超過原先那座城市的待遇。後來他成為一位著名的商人。"
+        }
+      ]
+    }
+  ]
+}

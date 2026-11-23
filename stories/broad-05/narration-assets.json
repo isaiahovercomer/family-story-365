@@ -1,0 +1,302 @@
+{
+  "slug": "broad-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "d9be49cc0effff6d5cda9f1c1d1670abc3e9cae05875706131a59805c8dc0c8a",
+      "seconds": 12.872,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.872,
+          "text": "英國著名的作家皮爾斯先生，一次在倫敦的一個教堂中與一位貧窮的女子談話，想要使她明白基督能夠供給她一切的需要。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "2fb498af50f758ccb9901545a8c076616429db5aa88a9bf0d78432497757ff1a",
+      "seconds": 12.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.552,
+          "text": "起初，她並不明白。皮爾斯便從口袋取出一個銀幣遞給她，說：『如果你得到這個銀幣，你將怎樣使用它？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f5fb589f55c509066b70fc2f902442e43d637ef66c0af886642ddc53cb968c77",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "』她說：『要買麵包，買煤…等等，直到把它用光。』皮爾斯就說：『你明白了吧！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d20065adfc4ddb35450eb68f542f67f4207cdf940c8c7ed1b1459bb35af69793",
+      "seconds": 12.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.069,
+          "text": "這個銀幣不再是一個銀幣，而是麵包、煤、糖等等。基督也是這樣。從一方面看，祂是基督；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "c1388831cae6bb7190a21dd00cc19bcfb82b800c42e00ab4dbf897aaad9d3aef",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "但從另一方面看，祂是你的平安、喜樂、救恩、應時的幫助與引導，供給你一切的需要。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c7aa84b0381b5e27496fb534d719dbf2f182ba69fe1536f556a706d1f7f35e35",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "基督是如此包羅萬有；神所賜給你的一切，都已經在基督裡了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "d9be49cc0effff6d5cda9f1c1d1670abc3e9cae05875706131a59805c8dc0c8a",
+      "seconds": 12.872,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.872,
+          "text": "英國著名的作家皮爾斯先生，一次在倫敦的一個教堂中與一位貧窮的女子談話，想要使她明白基督能夠供給她一切的需要。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "2fb498af50f758ccb9901545a8c076616429db5aa88a9bf0d78432497757ff1a",
+      "seconds": 12.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.552,
+          "text": "起初，她並不明白。皮爾斯便從口袋取出一個銀幣遞給她，說：『如果你得到這個銀幣，你將怎樣使用它？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f5fb589f55c509066b70fc2f902442e43d637ef66c0af886642ddc53cb968c77",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "』她說：『要買麵包，買煤…等等，直到把它用光。』皮爾斯就說：『你明白了吧！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d20065adfc4ddb35450eb68f542f67f4207cdf940c8c7ed1b1459bb35af69793",
+      "seconds": 12.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.069,
+          "text": "這個銀幣不再是一個銀幣，而是麵包、煤、糖等等。基督也是這樣。從一方面看，祂是基督；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "c1388831cae6bb7190a21dd00cc19bcfb82b800c42e00ab4dbf897aaad9d3aef",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "但從另一方面看，祂是你的平安、喜樂、救恩、應時的幫助與引導，供給你一切的需要。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c7aa84b0381b5e27496fb534d719dbf2f182ba69fe1536f556a706d1f7f35e35",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "基督是如此包羅萬有；神所賜給你的一切，都已經在基督裡了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "d9be49cc0effff6d5cda9f1c1d1670abc3e9cae05875706131a59805c8dc0c8a",
+      "seconds": 12.872,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.872,
+          "text": "英國著名的作家皮爾斯先生，一次在倫敦的一個教堂中與一位貧窮的女子談話，想要使她明白基督能夠供給她一切的需要。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "2fb498af50f758ccb9901545a8c076616429db5aa88a9bf0d78432497757ff1a",
+      "seconds": 12.552,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.552,
+          "text": "起初，她並不明白。皮爾斯便從口袋取出一個銀幣遞給她，說：『如果你得到這個銀幣，你將怎樣使用它？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f5fb589f55c509066b70fc2f902442e43d637ef66c0af886642ddc53cb968c77",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "』她說：『要買麵包，買煤…等等，直到把它用光。』皮爾斯就說：『你明白了吧！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d20065adfc4ddb35450eb68f542f67f4207cdf940c8c7ed1b1459bb35af69793",
+      "seconds": 12.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.069,
+          "text": "這個銀幣不再是一個銀幣，而是麵包、煤、糖等等。基督也是這樣。從一方面看，祂是基督；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "c1388831cae6bb7190a21dd00cc19bcfb82b800c42e00ab4dbf897aaad9d3aef",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "但從另一方面看，祂是你的平安、喜樂、救恩、應時的幫助與引導，供給你一切的需要。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c7aa84b0381b5e27496fb534d719dbf2f182ba69fe1536f556a706d1f7f35e35",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "基督是如此包羅萬有；神所賜給你的一切，都已經在基督裡了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3050798486535895af17d0cda039f11f9349cf8a85a89100daaa45b3fa22a00c",
+      "seconds": 24.966,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.966,
+          "text": "英國著名的作家皮爾斯先生，一次在倫敦的一個教堂中與一位貧窮的女子談話，想要使她明白基督能夠供給她一切的需要。起初，她並不明白。皮爾斯便從口袋取出一個銀幣遞給她，說：『如果你得到這個銀幣，你將怎樣使用它？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a13099e02e0f0abbacc7b1cd508b0c4e4269e7b38383fcc3cbb26fbc440deb14",
+      "seconds": 21.131,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.131,
+          "text": "』她說：『要買麵包，買煤…等等，直到把它用光。』皮爾斯就說：『你明白了吧！這個銀幣不再是一個銀幣，而是麵包、煤、糖等等。基督也是這樣。從一方面看，祂是基督；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "082a6c847789fce3807f46280600f844b8df0548e124bd01c3f67b27cacc395c",
+      "seconds": 17.182,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.182,
+          "text": "但從另一方面看，祂是你的平安、喜樂、救恩、應時的幫助與引導，供給你一切的需要。基督是如此包羅萬有；神所賜給你的一切，都已經在基督裡了。』"
+        }
+      ]
+    }
+  ]
+}

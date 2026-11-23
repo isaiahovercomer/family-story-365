@@ -1,0 +1,302 @@
+{
+  "slug": "approachable-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "bfd5905824fdf4e97be69a8acb438be25bffb73a8e2b84328788aadc942d6580",
+      "seconds": 10.449,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.449,
+          "text": "慕迪在回家的路上，見一人靠在路燈旁。他上前按手在那人肩上說：『你是基督徒嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e40abb0d21e4cbb1605c70b03b4faa1d6e5f175a9446d0d7007dad15f1145223",
+      "seconds": 12.736,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.736,
+          "text": "』那人立刻發怒，緊握拳頭要打慕迪。慕迪說：『假使得罪你，我很抱歉。我只是想問你這個問題。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "5d9709f4da3e1b2855f12b14fabcae6cf31ca8b1f43712915120ac35751d0120",
+      "seconds": 6.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.65,
+          "text": "』那人咆哮：『管你自己的事！』慕迪說：『這就是我的事。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "8853645966032da1ab22b361cad3035ca923fe000a95279dde205a723adb39ad",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "』三個月後，一個寒冷早晨，天剛發亮，有人敲慕迪的家門。他問：『是誰？有什麼事？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6903cdf7e4c580b8ca6798a81e2e1874e90ae80e9f5d8ff1c3533899bdcc64f9",
+      "seconds": 8.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.156,
+          "text": "』來人說：『我要作基督徒。』慕迪開門一看，是先前靠著路燈桿的那個人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "cacb25f3aa6c60e1f32ff5dfedf441cbcb048b8885978ff6bc4ac3b67e4deec3",
+      "seconds": 19.895,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.895,
+          "text": "他說：『我的心一直不平安，常想起你的話。昨晚我不能入睡，只想見你，請你為我禱告。』他即刻接受基督作救主。那天若是慕迪畏懼兇惡，不敢就近他，他就沒有機會得救。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "bfd5905824fdf4e97be69a8acb438be25bffb73a8e2b84328788aadc942d6580",
+      "seconds": 10.449,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.449,
+          "text": "慕迪在回家的路上，見一人靠在路燈旁。他上前按手在那人肩上說：『你是基督徒嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e40abb0d21e4cbb1605c70b03b4faa1d6e5f175a9446d0d7007dad15f1145223",
+      "seconds": 12.736,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.736,
+          "text": "』那人立刻發怒，緊握拳頭要打慕迪。慕迪說：『假使得罪你，我很抱歉。我只是想問你這個問題。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "5d9709f4da3e1b2855f12b14fabcae6cf31ca8b1f43712915120ac35751d0120",
+      "seconds": 6.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.65,
+          "text": "』那人咆哮：『管你自己的事！』慕迪說：『這就是我的事。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "8853645966032da1ab22b361cad3035ca923fe000a95279dde205a723adb39ad",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "』三個月後，一個寒冷早晨，天剛發亮，有人敲慕迪的家門。他問：『是誰？有什麼事？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6903cdf7e4c580b8ca6798a81e2e1874e90ae80e9f5d8ff1c3533899bdcc64f9",
+      "seconds": 8.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.156,
+          "text": "』來人說：『我要作基督徒。』慕迪開門一看，是先前靠著路燈桿的那個人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "cacb25f3aa6c60e1f32ff5dfedf441cbcb048b8885978ff6bc4ac3b67e4deec3",
+      "seconds": 19.895,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.895,
+          "text": "他說：『我的心一直不平安，常想起你的話。昨晚我不能入睡，只想見你，請你為我禱告。』他即刻接受基督作救主。那天若是慕迪畏懼兇惡，不敢就近他，他就沒有機會得救。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "bfd5905824fdf4e97be69a8acb438be25bffb73a8e2b84328788aadc942d6580",
+      "seconds": 10.449,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.449,
+          "text": "慕迪在回家的路上，見一人靠在路燈旁。他上前按手在那人肩上說：『你是基督徒嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e40abb0d21e4cbb1605c70b03b4faa1d6e5f175a9446d0d7007dad15f1145223",
+      "seconds": 12.736,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.736,
+          "text": "』那人立刻發怒，緊握拳頭要打慕迪。慕迪說：『假使得罪你，我很抱歉。我只是想問你這個問題。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "5d9709f4da3e1b2855f12b14fabcae6cf31ca8b1f43712915120ac35751d0120",
+      "seconds": 6.65,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.65,
+          "text": "』那人咆哮：『管你自己的事！』慕迪說：『這就是我的事。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "8853645966032da1ab22b361cad3035ca923fe000a95279dde205a723adb39ad",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "』三個月後，一個寒冷早晨，天剛發亮，有人敲慕迪的家門。他問：『是誰？有什麼事？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6903cdf7e4c580b8ca6798a81e2e1874e90ae80e9f5d8ff1c3533899bdcc64f9",
+      "seconds": 8.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.156,
+          "text": "』來人說：『我要作基督徒。』慕迪開門一看，是先前靠著路燈桿的那個人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "cacb25f3aa6c60e1f32ff5dfedf441cbcb048b8885978ff6bc4ac3b67e4deec3",
+      "seconds": 19.895,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.895,
+          "text": "他說：『我的心一直不平安，常想起你的話。昨晚我不能入睡，只想見你，請你為我禱告。』他即刻接受基督作救主。那天若是慕迪畏懼兇惡，不敢就近他，他就沒有機會得救。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "6a6701bc2206a5e16b934a33cbcaeef5a7f6f300c11f2a45d561c65263416ad4",
+      "seconds": 22.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.168,
+          "text": "慕迪在回家的路上，見一人靠在路燈旁。他上前按手在那人肩上說：『你是基督徒嗎？』那人立刻發怒，緊握拳頭要打慕迪。慕迪說：『假使得罪你，我很抱歉。我只是想問你這個問題。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0d96396625fc9466e61f4e4b296ba718cd5966996d65dfaa927434df19ba1420",
+      "seconds": 17.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.168,
+          "text": "』那人咆哮：『管你自己的事！』慕迪說：『這就是我的事。』三個月後，一個寒冷早晨，天剛發亮，有人敲慕迪的家門。他問：『是誰？有什麼事？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "fc7e05af73904043b512d2493a3443279aa806e794dcd158d5ac374ab117759e",
+      "seconds": 27.594,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.594,
+          "text": "』來人說：『我要作基督徒。』慕迪開門一看，是先前靠著路燈桿的那個人。他說：『我的心一直不平安，常想起你的話。昨晚我不能入睡，只想見你，請你為我禱告。』他即刻接受基督作救主。那天若是慕迪畏懼兇惡，不敢就近他，他就沒有機會得救。"
+        }
+      ]
+    }
+  ]
+}

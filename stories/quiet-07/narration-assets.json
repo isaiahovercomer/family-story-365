@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "55aba8b9ec07d0196f3f888c6d28c52cc6bfa284d055d40a70dfc235e19449be",
+      "seconds": 6.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.437,
+          "text": "有兩個畫家，相約各畫一幅圖畫，表達安息的意境。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a185ea611444bb02ffad3e96b0d639d583403bac03c08efa0910ad90f60aa32d",
+      "seconds": 6.394,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.394,
+          "text": "第一個畫家畫了一個大湖，風平浪靜，湖面如鏡；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c855c4f433a7d6c502daed32dcad4896359aa84d630d1e20f7d35a228ca84013",
+      "seconds": 4.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.193,
+          "text": "山上美景清楚的倒映在水中。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c2c5a5123e86bc71dd78e0a10d80caee9ace92422aa9b5d0ea5d43413cf0debc",
+      "seconds": 8.539,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.539,
+          "text": "第二個畫家畫了一片極大的瀑布，旁邊有棵小灌木的枝子，彎在瀑布的水中；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f67178a8a8ae5c7c7c663cf693b2807c3b78560fc263c0a4c0f55c6854c1113b",
+      "seconds": 8.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.596,
+          "text": "它頂端的分枝上架著一個鳥巢，幾乎被水花浸濕，中間睡著一隻知更鳥。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "26806f95794b583b0a3c38522dba44ba664f71643051bf91b246207a465c0116",
+      "seconds": 13.603,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.603,
+          "text": "第一幅畫僅是停滯；第二幅畫才是安息。我們若像知更鳥在驚濤駭浪的逆境中，仍能安睡，就是真正享受安息的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "55aba8b9ec07d0196f3f888c6d28c52cc6bfa284d055d40a70dfc235e19449be",
+      "seconds": 6.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.437,
+          "text": "有兩個畫家，相約各畫一幅圖畫，表達安息的意境。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a185ea611444bb02ffad3e96b0d639d583403bac03c08efa0910ad90f60aa32d",
+      "seconds": 6.394,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.394,
+          "text": "第一個畫家畫了一個大湖，風平浪靜，湖面如鏡；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c855c4f433a7d6c502daed32dcad4896359aa84d630d1e20f7d35a228ca84013",
+      "seconds": 4.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.193,
+          "text": "山上美景清楚的倒映在水中。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c2c5a5123e86bc71dd78e0a10d80caee9ace92422aa9b5d0ea5d43413cf0debc",
+      "seconds": 8.539,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.539,
+          "text": "第二個畫家畫了一片極大的瀑布，旁邊有棵小灌木的枝子，彎在瀑布的水中；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f67178a8a8ae5c7c7c663cf693b2807c3b78560fc263c0a4c0f55c6854c1113b",
+      "seconds": 8.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.596,
+          "text": "它頂端的分枝上架著一個鳥巢，幾乎被水花浸濕，中間睡著一隻知更鳥。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "26806f95794b583b0a3c38522dba44ba664f71643051bf91b246207a465c0116",
+      "seconds": 13.603,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.603,
+          "text": "第一幅畫僅是停滯；第二幅畫才是安息。我們若像知更鳥在驚濤駭浪的逆境中，仍能安睡，就是真正享受安息的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "55aba8b9ec07d0196f3f888c6d28c52cc6bfa284d055d40a70dfc235e19449be",
+      "seconds": 6.437,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.437,
+          "text": "有兩個畫家，相約各畫一幅圖畫，表達安息的意境。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a185ea611444bb02ffad3e96b0d639d583403bac03c08efa0910ad90f60aa32d",
+      "seconds": 6.394,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.394,
+          "text": "第一個畫家畫了一個大湖，風平浪靜，湖面如鏡；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c855c4f433a7d6c502daed32dcad4896359aa84d630d1e20f7d35a228ca84013",
+      "seconds": 4.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.193,
+          "text": "山上美景清楚的倒映在水中。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c2c5a5123e86bc71dd78e0a10d80caee9ace92422aa9b5d0ea5d43413cf0debc",
+      "seconds": 8.539,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.539,
+          "text": "第二個畫家畫了一片極大的瀑布，旁邊有棵小灌木的枝子，彎在瀑布的水中；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f67178a8a8ae5c7c7c663cf693b2807c3b78560fc263c0a4c0f55c6854c1113b",
+      "seconds": 8.596,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.596,
+          "text": "它頂端的分枝上架著一個鳥巢，幾乎被水花浸濕，中間睡著一隻知更鳥。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "26806f95794b583b0a3c38522dba44ba664f71643051bf91b246207a465c0116",
+      "seconds": 13.603,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.603,
+          "text": "第一幅畫僅是停滯；第二幅畫才是安息。我們若像知更鳥在驚濤駭浪的逆境中，仍能安睡，就是真正享受安息的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "794b0019734a25ff1a03c924c347f508e94e777776a170f44fd78dfd27a29747",
+      "seconds": 12.324,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.324,
+          "text": "有兩個畫家，相約各畫一幅圖畫，表達安息的意境。第一個畫家畫了一個大湖，風平浪靜，湖面如鏡；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "386deb6405f5718b36b527e8d27b749eb36d66d21a470ae3631c9f9eb7526c44",
+      "seconds": 12.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.225,
+          "text": "山上美景清楚的倒映在水中。第二個畫家畫了一片極大的瀑布，旁邊有棵小灌木的枝子，彎在瀑布的水中；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3ac427dcde7de15e296d011435f63e0bed66ac5e92c86fd2139264b4d7b91203",
+      "seconds": 21.742,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.742,
+          "text": "它頂端的分枝上架著一個鳥巢，幾乎被水花浸濕，中間睡著一隻知更鳥。第一幅畫僅是停滯；第二幅畫才是安息。我們若像知更鳥在驚濤駭浪的逆境中，仍能安睡，就是真正享受安息的人。"
+        }
+      ]
+    }
+  ]
+}

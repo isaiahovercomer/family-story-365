@@ -1,0 +1,302 @@
+{
+  "slug": "character-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "90a8e54add1f1d4dc4ff9c208c06dfafd09f168b47bb1c063fb8d8b54dd01222",
+      "seconds": 12.708,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.708,
+          "text": "有個小孩在他父親的葡萄酒廠，看守橡木桶。每天早上，他用抹布將一個個木桶擦拭乾凈，然後整齊擺放好。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e91de1690605fc277dd1288ea56d06e4d9ca3793bca82a79a219d04be5d79dd4",
+      "seconds": 8.93,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.93,
+          "text": "但是往往一夜之間，風就把木桶吹得東倒西歪。小男孩很委屈地哭了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c068cd517313c4bcc190fec25ae4f5e837bfe54d5733c8827a0ff0887023e93f",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "父親摸著他的頭說：『孩子，別傷心，我們可以想辦法。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "5e2921d5831475a0717c338dec5c8c87d3e1124d08dbbede454f28f916473f95",
+      "seconds": 10.301,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.301,
+          "text": "』於是，小男孩擦乾眼淚、想了半天，去井里挑來一桶一桶的清水，倒進空空的橡木桶裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "9d90b6e99a45e78ce0cc82138404143d52571fa1791451a03df01fe1c3b8a52f",
+      "seconds": 10.883,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.883,
+          "text": "第二天，小男孩跑到放桶的地方一看，那些木桶一個一個排放的整整齊齊，沒有一個被風吹倒或吹歪的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "786183e87bba13c113969be8a23c3af8ffa3c7889ffd978a6a8570ba170596b4",
+      "seconds": 16.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.522,
+          "text": "小男孩高興地對父親說：『木桶想要不被風吹倒，就需要加重木桶自己的重量。』面對艱困的環境，我們需要在主裡得加力，積極面對，這樣就不會被難處擊垮。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "90a8e54add1f1d4dc4ff9c208c06dfafd09f168b47bb1c063fb8d8b54dd01222",
+      "seconds": 12.708,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.708,
+          "text": "有個小孩在他父親的葡萄酒廠，看守橡木桶。每天早上，他用抹布將一個個木桶擦拭乾凈，然後整齊擺放好。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e91de1690605fc277dd1288ea56d06e4d9ca3793bca82a79a219d04be5d79dd4",
+      "seconds": 8.93,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.93,
+          "text": "但是往往一夜之間，風就把木桶吹得東倒西歪。小男孩很委屈地哭了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c068cd517313c4bcc190fec25ae4f5e837bfe54d5733c8827a0ff0887023e93f",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "父親摸著他的頭說：『孩子，別傷心，我們可以想辦法。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "5e2921d5831475a0717c338dec5c8c87d3e1124d08dbbede454f28f916473f95",
+      "seconds": 10.301,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.301,
+          "text": "』於是，小男孩擦乾眼淚、想了半天，去井里挑來一桶一桶的清水，倒進空空的橡木桶裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "9d90b6e99a45e78ce0cc82138404143d52571fa1791451a03df01fe1c3b8a52f",
+      "seconds": 10.883,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.883,
+          "text": "第二天，小男孩跑到放桶的地方一看，那些木桶一個一個排放的整整齊齊，沒有一個被風吹倒或吹歪的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "786183e87bba13c113969be8a23c3af8ffa3c7889ffd978a6a8570ba170596b4",
+      "seconds": 16.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.522,
+          "text": "小男孩高興地對父親說：『木桶想要不被風吹倒，就需要加重木桶自己的重量。』面對艱困的環境，我們需要在主裡得加力，積極面對，這樣就不會被難處擊垮。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "90a8e54add1f1d4dc4ff9c208c06dfafd09f168b47bb1c063fb8d8b54dd01222",
+      "seconds": 12.708,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.708,
+          "text": "有個小孩在他父親的葡萄酒廠，看守橡木桶。每天早上，他用抹布將一個個木桶擦拭乾凈，然後整齊擺放好。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e91de1690605fc277dd1288ea56d06e4d9ca3793bca82a79a219d04be5d79dd4",
+      "seconds": 8.93,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.93,
+          "text": "但是往往一夜之間，風就把木桶吹得東倒西歪。小男孩很委屈地哭了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c068cd517313c4bcc190fec25ae4f5e837bfe54d5733c8827a0ff0887023e93f",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "父親摸著他的頭說：『孩子，別傷心，我們可以想辦法。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "5e2921d5831475a0717c338dec5c8c87d3e1124d08dbbede454f28f916473f95",
+      "seconds": 10.301,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.301,
+          "text": "』於是，小男孩擦乾眼淚、想了半天，去井里挑來一桶一桶的清水，倒進空空的橡木桶裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "9d90b6e99a45e78ce0cc82138404143d52571fa1791451a03df01fe1c3b8a52f",
+      "seconds": 10.883,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.883,
+          "text": "第二天，小男孩跑到放桶的地方一看，那些木桶一個一個排放的整整齊齊，沒有一個被風吹倒或吹歪的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "786183e87bba13c113969be8a23c3af8ffa3c7889ffd978a6a8570ba170596b4",
+      "seconds": 16.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.522,
+          "text": "小男孩高興地對父親說：『木桶想要不被風吹倒，就需要加重木桶自己的重量。』面對艱困的環境，我們需要在主裡得加力，積極面對，這樣就不會被難處擊垮。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7c4ea94af4b0a7cad1a8e23219a5fbc7f544d732e160ba1ccb9fd4bd31215c24",
+      "seconds": 21.231,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.231,
+          "text": "有個小孩在他父親的葡萄酒廠，看守橡木桶。每天早上，他用抹布將一個個木桶擦拭乾凈，然後整齊擺放好。但是往往一夜之間，風就把木桶吹得東倒西歪。小男孩很委屈地哭了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "be18fc0068ca2130477c5a0c64fa631eb50bfed358026141c78e95d718b21c0d",
+      "seconds": 15.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.826,
+          "text": "父親摸著他的頭說：『孩子，別傷心，我們可以想辦法。』於是，小男孩擦乾眼淚、想了半天，去井里挑來一桶一桶的清水，倒進空空的橡木桶裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "57b0a295ee2df978d91cc01e8cada882fb854b375a3d35110472af5d2f1a0a56",
+      "seconds": 26.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.898,
+          "text": "第二天，小男孩跑到放桶的地方一看，那些木桶一個一個排放的整整齊齊，沒有一個被風吹倒或吹歪的。小男孩高興地對父親說：『木桶想要不被風吹倒，就需要加重木桶自己的重量。』面對艱困的環境，我們需要在主裡得加力，積極面對，這樣就不會被難處擊垮。"
+        }
+      ]
+    }
+  ]
+}

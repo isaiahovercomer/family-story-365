@@ -1,0 +1,302 @@
+{
+  "slug": "approachable-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e0753fdcb702edc703926ad2df59ac508d16ca29e8468f0aa5eca1c3c644d269",
+      "seconds": 13.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.653,
+          "text": "一天，有個孩子看到陽台上有些好同伴來了，原來是中午的剩飯掉在陽台上，一些小鳥飛到陽台吃剩飯，嘰嘰喳喳的唱起歌來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fe87b501fcc122269bcb0bad342fb16b83386968b8978edad886b3ca0aede545",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "他興奮的跑去看牠們，沒想到小鳥一下子都飛走了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "28229bb38943bd05a1ab4984a32c3fa02bb1e5a20c2fe65027d25c7d39ce4b79",
+      "seconds": 11.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.124,
+          "text": "孩子很想對小鳥說：『我沒有別的意思，只希望你們吃飯的時候，讓我坐在你們中間，大家作好朋友。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "9486d6d1110a518dfce1bbcf249d1f176c8f13539de365327b3bce9e04d6bf6e",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "』但是小鳥們就是不來，也不領會他的意思。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "504dd1de7c139e1994e1ac24f79d0c0364bc97bcf8ad970859e098b0f07a567e",
+      "seconds": 10.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.826,
+          "text": "孩子看著空中飛翔的小鳥，突然想到，如果他可以縮小，也變成一隻小鳥，牠們就會接納他了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "05cb7da0378b1f60c1d0a6a31a2077ffff9284e4e2bd65fe17edadc70b952b57",
+      "seconds": 15.173,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.173,
+          "text": "同樣的，這位神想要和我們往來，祂也將自己縮成你我一樣的身體，對我們說話，我們才能明白祂，並與祂有親密的往來，像人間的好朋友一樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e0753fdcb702edc703926ad2df59ac508d16ca29e8468f0aa5eca1c3c644d269",
+      "seconds": 13.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.653,
+          "text": "一天，有個孩子看到陽台上有些好同伴來了，原來是中午的剩飯掉在陽台上，一些小鳥飛到陽台吃剩飯，嘰嘰喳喳的唱起歌來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fe87b501fcc122269bcb0bad342fb16b83386968b8978edad886b3ca0aede545",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "他興奮的跑去看牠們，沒想到小鳥一下子都飛走了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "28229bb38943bd05a1ab4984a32c3fa02bb1e5a20c2fe65027d25c7d39ce4b79",
+      "seconds": 11.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.124,
+          "text": "孩子很想對小鳥說：『我沒有別的意思，只希望你們吃飯的時候，讓我坐在你們中間，大家作好朋友。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "9486d6d1110a518dfce1bbcf249d1f176c8f13539de365327b3bce9e04d6bf6e",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "』但是小鳥們就是不來，也不領會他的意思。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "504dd1de7c139e1994e1ac24f79d0c0364bc97bcf8ad970859e098b0f07a567e",
+      "seconds": 10.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.826,
+          "text": "孩子看著空中飛翔的小鳥，突然想到，如果他可以縮小，也變成一隻小鳥，牠們就會接納他了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "05cb7da0378b1f60c1d0a6a31a2077ffff9284e4e2bd65fe17edadc70b952b57",
+      "seconds": 15.173,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.173,
+          "text": "同樣的，這位神想要和我們往來，祂也將自己縮成你我一樣的身體，對我們說話，我們才能明白祂，並與祂有親密的往來，像人間的好朋友一樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e0753fdcb702edc703926ad2df59ac508d16ca29e8468f0aa5eca1c3c644d269",
+      "seconds": 13.653,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.653,
+          "text": "一天，有個孩子看到陽台上有些好同伴來了，原來是中午的剩飯掉在陽台上，一些小鳥飛到陽台吃剩飯，嘰嘰喳喳的唱起歌來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fe87b501fcc122269bcb0bad342fb16b83386968b8978edad886b3ca0aede545",
+      "seconds": 6.309,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.309,
+          "text": "他興奮的跑去看牠們，沒想到小鳥一下子都飛走了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "28229bb38943bd05a1ab4984a32c3fa02bb1e5a20c2fe65027d25c7d39ce4b79",
+      "seconds": 11.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.124,
+          "text": "孩子很想對小鳥說：『我沒有別的意思，只希望你們吃飯的時候，讓我坐在你們中間，大家作好朋友。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "9486d6d1110a518dfce1bbcf249d1f176c8f13539de365327b3bce9e04d6bf6e",
+      "seconds": 5.329,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.329,
+          "text": "』但是小鳥們就是不來，也不領會他的意思。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "504dd1de7c139e1994e1ac24f79d0c0364bc97bcf8ad970859e098b0f07a567e",
+      "seconds": 10.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.826,
+          "text": "孩子看著空中飛翔的小鳥，突然想到，如果他可以縮小，也變成一隻小鳥，牠們就會接納他了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "05cb7da0378b1f60c1d0a6a31a2077ffff9284e4e2bd65fe17edadc70b952b57",
+      "seconds": 15.173,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.173,
+          "text": "同樣的，這位神想要和我們往來，祂也將自己縮成你我一樣的身體，對我們說話，我們才能明白祂，並與祂有親密的往來，像人間的好朋友一樣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "b848e576ac5116ec8aa8c4802598b9959808dc3c2ef727a160f650845df22e6a",
+      "seconds": 19.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.455,
+          "text": "一天，有個孩子看到陽台上有些好同伴來了，原來是中午的剩飯掉在陽台上，一些小鳥飛到陽台吃剩飯，嘰嘰喳喳的唱起歌來。他興奮的跑去看牠們，沒想到小鳥一下子都飛走了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "62e31939f7419818686900bed9768e0824b4e7bd98b426de4cba4c74bd723750",
+      "seconds": 15.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.144,
+          "text": "孩子很想對小鳥說：『我沒有別的意思，只希望你們吃飯的時候，讓我坐在你們中間，大家作好朋友。』但是小鳥們就是不來，也不領會他的意思。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b575a0424e5a398b9675215aafe8001b9c4a52ab6ff9dbac33c3012c5bfcdd26",
+      "seconds": 25.492,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.492,
+          "text": "孩子看著空中飛翔的小鳥，突然想到，如果他可以縮小，也變成一隻小鳥，牠們就會接納他了。同樣的，這位神想要和我們往來，祂也將自己縮成你我一樣的身體，對我們說話，我們才能明白祂，並與祂有親密的往來，像人間的好朋友一樣。"
+        }
+      ]
+    }
+  ]
+}

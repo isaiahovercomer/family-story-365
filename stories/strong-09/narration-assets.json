@@ -1,0 +1,302 @@
+{
+  "slug": "strong-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "10dc3ed3d34192cb5f010e9112bc2da27d43c970e2e810e34007d684b0546461",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "在英國有一位傳道人，很常發脾氣，常流淚禱告神，卻還是常發脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "62fb2541050f00a58d49657904c3296baa0aec8bfc68942e13e2a772cccfa2d8",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "一次，他禱告認罪，以為可以不發脾氣了，沒想到過不久又發了脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b8d211fa8fb5019607572383118d858e14caf4af6e4e5aaf6e10f15df068e4f7",
+      "seconds": 13.056,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.056,
+          "text": "有一天在睡夢中，他看見主耶穌從外面向他的書房走來，但他看自己的書房佈滿灰塵，凌亂不堪，就極力打掃收拾。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c467f2befae26f37c7a9d37531df6f2d5590561ec77a23bc18eb20c6dc94b037",
+      "seconds": 12.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.878,
+          "text": "主在外面等了一陣子，他只好開門說：『我的主！我只能收拾到這個地步。你如果不嫌棄，就請進來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f31c73f8e50f2cff628f1ef11f4b09b90830739f9a261a1066c0d6f5a0cfeb15",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "』主一進來，很奇妙，塵土沒有了，凌亂的東西也不見了；屋子裡充滿了光明喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "316b24194efd0c3016d9afcc443bfbbb93214a1dc48117b2eaa0dc68775e99f2",
+      "seconds": 17.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.225,
+          "text": "他花許多時間不能辦到的事，主一來就辦成了。他高興的醒過來，才清楚靠自己的力量不能對付脾氣；而是要讓主進到我們裡面，靠主才能剛強勝過一切。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "10dc3ed3d34192cb5f010e9112bc2da27d43c970e2e810e34007d684b0546461",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "在英國有一位傳道人，很常發脾氣，常流淚禱告神，卻還是常發脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "62fb2541050f00a58d49657904c3296baa0aec8bfc68942e13e2a772cccfa2d8",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "一次，他禱告認罪，以為可以不發脾氣了，沒想到過不久又發了脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b8d211fa8fb5019607572383118d858e14caf4af6e4e5aaf6e10f15df068e4f7",
+      "seconds": 13.056,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.056,
+          "text": "有一天在睡夢中，他看見主耶穌從外面向他的書房走來，但他看自己的書房佈滿灰塵，凌亂不堪，就極力打掃收拾。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c467f2befae26f37c7a9d37531df6f2d5590561ec77a23bc18eb20c6dc94b037",
+      "seconds": 12.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.878,
+          "text": "主在外面等了一陣子，他只好開門說：『我的主！我只能收拾到這個地步。你如果不嫌棄，就請進來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f31c73f8e50f2cff628f1ef11f4b09b90830739f9a261a1066c0d6f5a0cfeb15",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "』主一進來，很奇妙，塵土沒有了，凌亂的東西也不見了；屋子裡充滿了光明喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "316b24194efd0c3016d9afcc443bfbbb93214a1dc48117b2eaa0dc68775e99f2",
+      "seconds": 17.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.225,
+          "text": "他花許多時間不能辦到的事，主一來就辦成了。他高興的醒過來，才清楚靠自己的力量不能對付脾氣；而是要讓主進到我們裡面，靠主才能剛強勝過一切。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "10dc3ed3d34192cb5f010e9112bc2da27d43c970e2e810e34007d684b0546461",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "在英國有一位傳道人，很常發脾氣，常流淚禱告神，卻還是常發脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "62fb2541050f00a58d49657904c3296baa0aec8bfc68942e13e2a772cccfa2d8",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "一次，他禱告認罪，以為可以不發脾氣了，沒想到過不久又發了脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b8d211fa8fb5019607572383118d858e14caf4af6e4e5aaf6e10f15df068e4f7",
+      "seconds": 13.056,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.056,
+          "text": "有一天在睡夢中，他看見主耶穌從外面向他的書房走來，但他看自己的書房佈滿灰塵，凌亂不堪，就極力打掃收拾。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c467f2befae26f37c7a9d37531df6f2d5590561ec77a23bc18eb20c6dc94b037",
+      "seconds": 12.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.878,
+          "text": "主在外面等了一陣子，他只好開門說：『我的主！我只能收拾到這個地步。你如果不嫌棄，就請進來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f31c73f8e50f2cff628f1ef11f4b09b90830739f9a261a1066c0d6f5a0cfeb15",
+      "seconds": 9.818,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.818,
+          "text": "』主一進來，很奇妙，塵土沒有了，凌亂的東西也不見了；屋子裡充滿了光明喜樂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "316b24194efd0c3016d9afcc443bfbbb93214a1dc48117b2eaa0dc68775e99f2",
+      "seconds": 17.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.225,
+          "text": "他花許多時間不能辦到的事，主一來就辦成了。他高興的醒過來，才清楚靠自己的力量不能對付脾氣；而是要讓主進到我們裡面，靠主才能剛強勝過一切。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "48769389afd3814cd326be36c5eba6c0c929be5d21a1f9d305d07389ee7a95cd",
+      "seconds": 16.472,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.472,
+          "text": "在英國有一位傳道人，很常發脾氣，常流淚禱告神，卻還是常發脾氣。一次，他禱告認罪，以為可以不發脾氣了，沒想到過不久又發了脾氣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "d21d71c1790ebfd219526ebe70bac3550ca4c2705064f1a4030f189247f8e6a8",
+      "seconds": 25.478,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.478,
+          "text": "有一天在睡夢中，他看見主耶穌從外面向他的書房走來，但他看自己的書房佈滿灰塵，凌亂不堪，就極力打掃收拾。主在外面等了一陣子，他只好開門說：『我的主！我只能收拾到這個地步。你如果不嫌棄，就請進來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "a8e455f3f6810309d020ee621e8eda4193fff7c4323e82fd08eff7ec745d501f",
+      "seconds": 26.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.586,
+          "text": "』主一進來，很奇妙，塵土沒有了，凌亂的東西也不見了；屋子裡充滿了光明喜樂。他花許多時間不能辦到的事，主一來就辦成了。他高興的醒過來，才清楚靠自己的力量不能對付脾氣；而是要讓主進到我們裡面，靠主才能剛強勝過一切。"
+        }
+      ]
+    }
+  ]
+}

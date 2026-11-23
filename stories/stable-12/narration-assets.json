@@ -1,0 +1,302 @@
+{
+  "slug": "stable-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "38f3469c4d7bf0e69e945857a4f9948663c72c94ef6f30e4397529794760b5b9",
+      "seconds": 7.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.176,
+          "text": "有一天，小約翰同他的姊姊徒步穿過一個長而狹窄的火車山洞。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "095ede918212a5b4d5b9f856cb220c809f4d7b7b276a6b4f472ac35054069760",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "山洞裡有一些鑿好的小洞穴，當火車經過時，這些小洞穴能作為行人躲避的地方。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "8be6eff681700878db59f62b415a6f560306561ebdbd50d3ce00d5d3ed6bce56",
+      "seconds": 14.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.022,
+          "text": "他們走在山洞中，不久聽見火車來了，非常害怕，但姊姊看見旁邊有小洞穴，立刻帶弟弟到小洞穴中，自己也躲在另一個洞穴裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "39208afdddff366bd9de163351f473a53b1d06be62a9c37580e3f601707e5f61",
+      "seconds": 6.835,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.835,
+          "text": "火車疾馳而過，姊姊急忙喊說，『約翰，抓緊石頭！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e09017228229feb400fa9736ba63fca25147bd5070edaa3cde20f2c1e280b6ed",
+      "seconds": 5.727,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.727,
+          "text": "』他們因為躲在小洞穴裡面，而安全、穩妥。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "acb54fbfcd5e419fcfedb89fbc9fb79be66ff60a06b03decc262220e19afdcbf",
+      "seconds": 13.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.582,
+          "text": "在漫長的人生路途上，不曉得會有多少風波和禍患突然襲擊我們，只有基督是我們穩固的避難處，可靠的磐石，永遠不動搖。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "38f3469c4d7bf0e69e945857a4f9948663c72c94ef6f30e4397529794760b5b9",
+      "seconds": 7.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.176,
+          "text": "有一天，小約翰同他的姊姊徒步穿過一個長而狹窄的火車山洞。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "095ede918212a5b4d5b9f856cb220c809f4d7b7b276a6b4f472ac35054069760",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "山洞裡有一些鑿好的小洞穴，當火車經過時，這些小洞穴能作為行人躲避的地方。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "8be6eff681700878db59f62b415a6f560306561ebdbd50d3ce00d5d3ed6bce56",
+      "seconds": 14.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.022,
+          "text": "他們走在山洞中，不久聽見火車來了，非常害怕，但姊姊看見旁邊有小洞穴，立刻帶弟弟到小洞穴中，自己也躲在另一個洞穴裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "39208afdddff366bd9de163351f473a53b1d06be62a9c37580e3f601707e5f61",
+      "seconds": 6.835,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.835,
+          "text": "火車疾馳而過，姊姊急忙喊說，『約翰，抓緊石頭！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e09017228229feb400fa9736ba63fca25147bd5070edaa3cde20f2c1e280b6ed",
+      "seconds": 5.727,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.727,
+          "text": "』他們因為躲在小洞穴裡面，而安全、穩妥。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "acb54fbfcd5e419fcfedb89fbc9fb79be66ff60a06b03decc262220e19afdcbf",
+      "seconds": 13.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.582,
+          "text": "在漫長的人生路途上，不曉得會有多少風波和禍患突然襲擊我們，只有基督是我們穩固的避難處，可靠的磐石，永遠不動搖。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "38f3469c4d7bf0e69e945857a4f9948663c72c94ef6f30e4397529794760b5b9",
+      "seconds": 7.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.176,
+          "text": "有一天，小約翰同他的姊姊徒步穿過一個長而狹窄的火車山洞。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "095ede918212a5b4d5b9f856cb220c809f4d7b7b276a6b4f472ac35054069760",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "山洞裡有一些鑿好的小洞穴，當火車經過時，這些小洞穴能作為行人躲避的地方。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "8be6eff681700878db59f62b415a6f560306561ebdbd50d3ce00d5d3ed6bce56",
+      "seconds": 14.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.022,
+          "text": "他們走在山洞中，不久聽見火車來了，非常害怕，但姊姊看見旁邊有小洞穴，立刻帶弟弟到小洞穴中，自己也躲在另一個洞穴裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "39208afdddff366bd9de163351f473a53b1d06be62a9c37580e3f601707e5f61",
+      "seconds": 6.835,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.835,
+          "text": "火車疾馳而過，姊姊急忙喊說，『約翰，抓緊石頭！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e09017228229feb400fa9736ba63fca25147bd5070edaa3cde20f2c1e280b6ed",
+      "seconds": 5.727,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.727,
+          "text": "』他們因為躲在小洞穴裡面，而安全、穩妥。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "acb54fbfcd5e419fcfedb89fbc9fb79be66ff60a06b03decc262220e19afdcbf",
+      "seconds": 13.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.582,
+          "text": "在漫長的人生路途上，不曉得會有多少風波和禍患突然襲擊我們，只有基督是我們穩固的避難處，可靠的磐石，永遠不動搖。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "eea2280010dda35d97c9f7a4b20f1e29c1cc65328ccea7447850d76b837ed1ad",
+      "seconds": 16.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.032,
+          "text": "有一天，小約翰同他的姊姊徒步穿過一個長而狹窄的火車山洞。山洞裡有一些鑿好的小洞穴，當火車經過時，這些小洞穴能作為行人躲避的地方。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "72588c3f7ed25774f04de8d5a4a83d6500d20542b8d1c696c05b4bebd7c64bc6",
+      "seconds": 20.35,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.35,
+          "text": "他們走在山洞中，不久聽見火車來了，非常害怕，但姊姊看見旁邊有小洞穴，立刻帶弟弟到小洞穴中，自己也躲在另一個洞穴裡。火車疾馳而過，姊姊急忙喊說，『約翰，抓緊石頭！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "0841338eeb06d3b88589d8cbd0e71f271a50e69b118a9eff65f2bd11185609d1",
+      "seconds": 18.802,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.802,
+          "text": "』他們因為躲在小洞穴裡面，而安全、穩妥。在漫長的人生路途上，不曉得會有多少風波和禍患突然襲擊我們，只有基督是我們穩固的避難處，可靠的磐石，永遠不動搖。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "051dc8173d246643989eb69f1bd965fed6c7ed34c0f5b2e47c2a16f35065a382",
+      "seconds": 7.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.289,
+          "text": "有一天，一位父親買了一個大西瓜回家，孩子們都非常興奮。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "369af4464e9e6df53effd4468b656b0e9d9b0a931e0ca6a7eadf19464e253c96",
+      "seconds": 11.969,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.969,
+          "text": "他問孩子怎樣才能使大西瓜進到他們裡面。孩子們答不上來，這位父親便把西瓜拿到廚房裡切成片。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7d9894652c6b61d9ef778238b8f93c0f54ed8a498c82dcc2928f775d4f20b1cb",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "幾分鐘後，大西瓜成片的回到孩子們面前，孩子們都開心的吃著西瓜。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d413136ad61a5151964a7c4999d513b452e2b0fa5bdb7b407cd57d752c98fc80",
+      "seconds": 8.07,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.07,
+          "text": "雖然孩子們享受切成薄片的西瓜，這位父親卻又把西瓜片榨成果汁。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e0d7351942c63b29a0543817f5c01714d06cd2547f70a410ffc1889c59ff6851",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "這樣，每個孩子就都能喝到西瓜汁。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "2bdbdc843a9b4f4f7ab5f8f6ef3a7803465fac88d989f640417b2f2da91536e0",
+      "seconds": 23.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.262,
+          "text": "這顆大西瓜經過這些過程，就進到孩子們的肚子裡，經過幾小時後被吸收，成為他們的一部分。主耶穌就像這個西瓜，經過了一些過程。祂上了十字架，經過死並成為那靈在復活裡回來，為要進到我們裡面。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "051dc8173d246643989eb69f1bd965fed6c7ed34c0f5b2e47c2a16f35065a382",
+      "seconds": 7.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.289,
+          "text": "有一天，一位父親買了一個大西瓜回家，孩子們都非常興奮。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "369af4464e9e6df53effd4468b656b0e9d9b0a931e0ca6a7eadf19464e253c96",
+      "seconds": 11.969,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.969,
+          "text": "他問孩子怎樣才能使大西瓜進到他們裡面。孩子們答不上來，這位父親便把西瓜拿到廚房裡切成片。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7d9894652c6b61d9ef778238b8f93c0f54ed8a498c82dcc2928f775d4f20b1cb",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "幾分鐘後，大西瓜成片的回到孩子們面前，孩子們都開心的吃著西瓜。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d413136ad61a5151964a7c4999d513b452e2b0fa5bdb7b407cd57d752c98fc80",
+      "seconds": 8.07,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.07,
+          "text": "雖然孩子們享受切成薄片的西瓜，這位父親卻又把西瓜片榨成果汁。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e0d7351942c63b29a0543817f5c01714d06cd2547f70a410ffc1889c59ff6851",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "這樣，每個孩子就都能喝到西瓜汁。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "2bdbdc843a9b4f4f7ab5f8f6ef3a7803465fac88d989f640417b2f2da91536e0",
+      "seconds": 23.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.262,
+          "text": "這顆大西瓜經過這些過程，就進到孩子們的肚子裡，經過幾小時後被吸收，成為他們的一部分。主耶穌就像這個西瓜，經過了一些過程。祂上了十字架，經過死並成為那靈在復活裡回來，為要進到我們裡面。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "051dc8173d246643989eb69f1bd965fed6c7ed34c0f5b2e47c2a16f35065a382",
+      "seconds": 7.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.289,
+          "text": "有一天，一位父親買了一個大西瓜回家，孩子們都非常興奮。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "369af4464e9e6df53effd4468b656b0e9d9b0a931e0ca6a7eadf19464e253c96",
+      "seconds": 11.969,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.969,
+          "text": "他問孩子怎樣才能使大西瓜進到他們裡面。孩子們答不上來，這位父親便把西瓜拿到廚房裡切成片。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7d9894652c6b61d9ef778238b8f93c0f54ed8a498c82dcc2928f775d4f20b1cb",
+      "seconds": 8.312,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.312,
+          "text": "幾分鐘後，大西瓜成片的回到孩子們面前，孩子們都開心的吃著西瓜。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d413136ad61a5151964a7c4999d513b452e2b0fa5bdb7b407cd57d752c98fc80",
+      "seconds": 8.07,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.07,
+          "text": "雖然孩子們享受切成薄片的西瓜，這位父親卻又把西瓜片榨成果汁。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e0d7351942c63b29a0543817f5c01714d06cd2547f70a410ffc1889c59ff6851",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "這樣，每個孩子就都能喝到西瓜汁。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "2bdbdc843a9b4f4f7ab5f8f6ef3a7803465fac88d989f640417b2f2da91536e0",
+      "seconds": 23.262,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.262,
+          "text": "這顆大西瓜經過這些過程，就進到孩子們的肚子裡，經過幾小時後被吸收，成為他們的一部分。主耶穌就像這個西瓜，經過了一些過程。祂上了十字架，經過死並成為那靈在復活裡回來，為要進到我們裡面。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "de87de6d41b1cb072c1aac70cc044e54fba69d0d2a2e08a90a1e3e2cd7a7de57",
+      "seconds": 18.802,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.802,
+          "text": "有一天，一位父親買了一個大西瓜回家，孩子們都非常興奮。他問孩子怎樣才能使大西瓜進到他們裡面。孩子們答不上來，這位父親便把西瓜拿到廚房裡切成片。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f5270d54654a569d023194b79f3dec7898762ddd2b79fc9f6083f87192a1ae00",
+      "seconds": 15.876,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.876,
+          "text": "幾分鐘後，大西瓜成片的回到孩子們面前，孩子們都開心的吃著西瓜。雖然孩子們享受切成薄片的西瓜，這位父親卻又把西瓜片榨成果汁。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "67168f9c1f18d900ae9893041423cd8f73756367a261dd8a009c077c9d576e1d",
+      "seconds": 27.722,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.722,
+          "text": "這樣，每個孩子就都能喝到西瓜汁。這顆大西瓜經過這些過程，就進到孩子們的肚子裡，經過幾小時後被吸收，成為他們的一部分。主耶穌就像這個西瓜，經過了一些過程。祂上了十字架，經過死並成為那靈在復活裡回來，為要進到我們裡面。"
+        }
+      ]
+    }
+  ]
+}

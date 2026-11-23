@@ -1,0 +1,302 @@
+{
+  "slug": "open-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b5aa624bb4b1c4bfc33959383cb81b14a03bf040ab770ccee0aecaf7d120f8fa",
+      "seconds": 5.656,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.656,
+          "text": "有一艘大郵船在橫渡大西洋時，遇見濃霧；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "7e0de73a47dd6ae1ea9a2ba69bd7b10a92b312e2bc0ce3c4a2cd177f44c29c71",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "但是船速仍然不減，照常猛速前進。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c9506bd6e7dfdeaa1c1c5caa4963761b00838397415de488b319a785f7fbc13f",
+      "seconds": 4.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.022,
+          "text": "船上的乘客多少有點憂心。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3a42c9ea193af102b3b3feed893c85bf007bac9055a727eaabaa4a618854fa49",
+      "seconds": 17.105,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.105,
+          "text": "經過一段時間後，他們便召集一個乘客大會，推派兩位代表去見船長，請求減緩船速，並在船頭和船尾加派船員值班，恐怕會因視線受霧阻礙，遭遇意外。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "4ccd75af1403328d89889916c8c8f45561b9c319ba5f09864e800027fee11fac",
+      "seconds": 16.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.48,
+          "text": "船長接見乘客的代表，就託他們轉告所有的乘客，不要擔心，因為在船的最高處，就是船長和船員站著的駕駛臺上，沒有雲霧，他們的視線並不受阻礙。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "e71ec05ff47fb5d6c64121cb4647ae83c112a6fb7b13640828df811dc9f3773a",
+      "seconds": 13.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.965,
+          "text": "我們遭遇患難、困苦時，往往非常擔心，但引領我們的主是無所不知、無所不見的；我們只管向祂敞開，將我們的憂慮卸給祂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b5aa624bb4b1c4bfc33959383cb81b14a03bf040ab770ccee0aecaf7d120f8fa",
+      "seconds": 5.656,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.656,
+          "text": "有一艘大郵船在橫渡大西洋時，遇見濃霧；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "7e0de73a47dd6ae1ea9a2ba69bd7b10a92b312e2bc0ce3c4a2cd177f44c29c71",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "但是船速仍然不減，照常猛速前進。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c9506bd6e7dfdeaa1c1c5caa4963761b00838397415de488b319a785f7fbc13f",
+      "seconds": 4.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.022,
+          "text": "船上的乘客多少有點憂心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3a42c9ea193af102b3b3feed893c85bf007bac9055a727eaabaa4a618854fa49",
+      "seconds": 17.105,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.105,
+          "text": "經過一段時間後，他們便召集一個乘客大會，推派兩位代表去見船長，請求減緩船速，並在船頭和船尾加派船員值班，恐怕會因視線受霧阻礙，遭遇意外。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "4ccd75af1403328d89889916c8c8f45561b9c319ba5f09864e800027fee11fac",
+      "seconds": 16.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.48,
+          "text": "船長接見乘客的代表，就託他們轉告所有的乘客，不要擔心，因為在船的最高處，就是船長和船員站著的駕駛臺上，沒有雲霧，他們的視線並不受阻礙。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "e71ec05ff47fb5d6c64121cb4647ae83c112a6fb7b13640828df811dc9f3773a",
+      "seconds": 13.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.965,
+          "text": "我們遭遇患難、困苦時，往往非常擔心，但引領我們的主是無所不知、無所不見的；我們只管向祂敞開，將我們的憂慮卸給祂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b5aa624bb4b1c4bfc33959383cb81b14a03bf040ab770ccee0aecaf7d120f8fa",
+      "seconds": 5.656,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.656,
+          "text": "有一艘大郵船在橫渡大西洋時，遇見濃霧；"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "7e0de73a47dd6ae1ea9a2ba69bd7b10a92b312e2bc0ce3c4a2cd177f44c29c71",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "但是船速仍然不減，照常猛速前進。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c9506bd6e7dfdeaa1c1c5caa4963761b00838397415de488b319a785f7fbc13f",
+      "seconds": 4.022,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.022,
+          "text": "船上的乘客多少有點憂心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3a42c9ea193af102b3b3feed893c85bf007bac9055a727eaabaa4a618854fa49",
+      "seconds": 17.105,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.105,
+          "text": "經過一段時間後，他們便召集一個乘客大會，推派兩位代表去見船長，請求減緩船速，並在船頭和船尾加派船員值班，恐怕會因視線受霧阻礙，遭遇意外。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "4ccd75af1403328d89889916c8c8f45561b9c319ba5f09864e800027fee11fac",
+      "seconds": 16.48,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.48,
+          "text": "船長接見乘客的代表，就託他們轉告所有的乘客，不要擔心，因為在船的最高處，就是船長和船員站著的駕駛臺上，沒有雲霧，他們的視線並不受阻礙。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "e71ec05ff47fb5d6c64121cb4647ae83c112a6fb7b13640828df811dc9f3773a",
+      "seconds": 13.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.965,
+          "text": "我們遭遇患難、困苦時，往往非常擔心，但引領我們的主是無所不知、無所不見的；我們只管向祂敞開，將我們的憂慮卸給祂。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3d0b88a2a56696973d571d49f38fb2c78ec1ff4ccc769382ea0a0189542fb5bf",
+      "seconds": 9.59,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.59,
+          "text": "有一艘大郵船在橫渡大西洋時，遇見濃霧；但是船速仍然不減，照常猛速前進。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "4edfca122c3afe0624e79f6f0353d5254a22c6657e82c974a13d18fa4c177c9b",
+      "seconds": 20.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.62,
+          "text": "船上的乘客多少有點憂心。經過一段時間後，他們便召集一個乘客大會，推派兩位代表去見船長，請求減緩船速，並在船頭和船尾加派船員值班，恐怕會因視線受霧阻礙，遭遇意外。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "e8d45332b388077fe780b3ac71a32aea0c67a658570f7f99e0291a69eee6ec1b",
+      "seconds": 29.938,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.938,
+          "text": "船長接見乘客的代表，就託他們轉告所有的乘客，不要擔心，因為在船的最高處，就是船長和船員站著的駕駛臺上，沒有雲霧，他們的視線並不受阻礙。我們遭遇患難、困苦時，往往非常擔心，但引領我們的主是無所不知、無所不見的；我們只管向祂敞開，將我們的憂慮卸給祂。"
+        }
+      ]
+    }
+  ]
+}

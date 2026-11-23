@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "1a30e9af0462893ced9abb376bb51b22f9fa04da7b3cd1923879585d3fb2f000",
+      "seconds": 8.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.894,
+          "text": "有個人到一家大規模的鋼鐵廠試驗室去參觀，那裡有許多一間一間分開的小房間。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "362abfb9df741058745a2d0813d9d440bababc8f706f1480da0963d4b7acc8ca",
+      "seconds": 10.336,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.336,
+          "text": "鋼受試驗之後，工程人員就會用數碼標明等級。有的一絞就斷；有的可以拉得很長；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7a2a809b583a9a8f59591022efdac8a4480dbd27754d170bf5a90642c9a5ece3",
+      "seconds": 3.014,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.014,
+          "text": "有的可以壓得很緊；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3f29c5b9908f01aba25bee017488ee67edc50bab3350992d4d02194379aba184",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "它們的扭力、拉力和所承受壓力大小都有數碼標在上面。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "46021ffe1e19aa10b91e34d5e861eb64b7a5b29254de57f86e2d7d69b731025e",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "廠主一看，便知道這塊鋼承受得住多少壓力，禁得起多少拉力。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "72c570c6c6e422bd2337bb861b9f1d9e8a36bd5dd96fff00b6989ea78e45d581",
+      "seconds": 17.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.793,
+          "text": "他知道這一塊鋼如果用來造大船，或是建築大廈，架橋樑，能夠承擔多少力量。我們能在神的家中作哪一種材料，在於我們的拉力、韌性、耐壓力到底如何。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "1a30e9af0462893ced9abb376bb51b22f9fa04da7b3cd1923879585d3fb2f000",
+      "seconds": 8.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.894,
+          "text": "有個人到一家大規模的鋼鐵廠試驗室去參觀，那裡有許多一間一間分開的小房間。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "362abfb9df741058745a2d0813d9d440bababc8f706f1480da0963d4b7acc8ca",
+      "seconds": 10.336,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.336,
+          "text": "鋼受試驗之後，工程人員就會用數碼標明等級。有的一絞就斷；有的可以拉得很長；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7a2a809b583a9a8f59591022efdac8a4480dbd27754d170bf5a90642c9a5ece3",
+      "seconds": 3.014,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.014,
+          "text": "有的可以壓得很緊；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3f29c5b9908f01aba25bee017488ee67edc50bab3350992d4d02194379aba184",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "它們的扭力、拉力和所承受壓力大小都有數碼標在上面。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "46021ffe1e19aa10b91e34d5e861eb64b7a5b29254de57f86e2d7d69b731025e",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "廠主一看，便知道這塊鋼承受得住多少壓力，禁得起多少拉力。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "72c570c6c6e422bd2337bb861b9f1d9e8a36bd5dd96fff00b6989ea78e45d581",
+      "seconds": 17.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.793,
+          "text": "他知道這一塊鋼如果用來造大船，或是建築大廈，架橋樑，能夠承擔多少力量。我們能在神的家中作哪一種材料，在於我們的拉力、韌性、耐壓力到底如何。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "1a30e9af0462893ced9abb376bb51b22f9fa04da7b3cd1923879585d3fb2f000",
+      "seconds": 8.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.894,
+          "text": "有個人到一家大規模的鋼鐵廠試驗室去參觀，那裡有許多一間一間分開的小房間。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "362abfb9df741058745a2d0813d9d440bababc8f706f1480da0963d4b7acc8ca",
+      "seconds": 10.336,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.336,
+          "text": "鋼受試驗之後，工程人員就會用數碼標明等級。有的一絞就斷；有的可以拉得很長；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7a2a809b583a9a8f59591022efdac8a4480dbd27754d170bf5a90642c9a5ece3",
+      "seconds": 3.014,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.014,
+          "text": "有的可以壓得很緊；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3f29c5b9908f01aba25bee017488ee67edc50bab3350992d4d02194379aba184",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "它們的扭力、拉力和所承受壓力大小都有數碼標在上面。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "46021ffe1e19aa10b91e34d5e861eb64b7a5b29254de57f86e2d7d69b731025e",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "廠主一看，便知道這塊鋼承受得住多少壓力，禁得起多少拉力。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "72c570c6c6e422bd2337bb861b9f1d9e8a36bd5dd96fff00b6989ea78e45d581",
+      "seconds": 17.793,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.793,
+          "text": "他知道這一塊鋼如果用來造大船，或是建築大廈，架橋樑，能夠承擔多少力量。我們能在神的家中作哪一種材料，在於我們的拉力、韌性、耐壓力到底如何。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "cdb39cf3a9a036ac7588d7fd5071524317e37847f9a6e2284b1fb8cb4ec6767e",
+      "seconds": 18.773,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.773,
+          "text": "有個人到一家大規模的鋼鐵廠試驗室去參觀，那裡有許多一間一間分開的小房間。鋼受試驗之後，工程人員就會用數碼標明等級。有的一絞就斷；有的可以拉得很長；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "b7346415a43b63b829c391a8bb6d1b03f075c4175add0f89361c7417c194f76e",
+      "seconds": 8.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.795,
+          "text": "有的可以壓得很緊；它們的扭力、拉力和所承受壓力大小都有數碼標在上面。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "48b671b04a2995aef130106f5eb0790db98f149dc6171d53c617481a1d7817e8",
+      "seconds": 25.009,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.009,
+          "text": "廠主一看，便知道這塊鋼承受得住多少壓力，禁得起多少拉力。他知道這一塊鋼如果用來造大船，或是建築大廈，架橋樑，能夠承擔多少力量。我們能在神的家中作哪一種材料，在於我們的拉力、韌性、耐壓力到底如何。"
+        }
+      ]
+    }
+  ]
+}

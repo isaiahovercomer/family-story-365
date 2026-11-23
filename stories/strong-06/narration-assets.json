@@ -1,0 +1,302 @@
+{
+  "slug": "strong-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "3b266de145e72c60410771ea50aeee69a84989093f7982abb83c920539958e4c",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "大衛是家中孩子裡最小的一個，被父親指派去曠野放羊。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "38c2527b52d660d9ac2d4ec313d87db9e8c475dacf1fe4e4237072e377d6ba27",
+      "seconds": 11.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.622,
+          "text": "那時，非利士人來與以色列人爭戰，從非利士營中出來一個戰士歌利亞，身材高大魁梧，善於戰鬥。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "acf7c6167faadf0024bcabfd3c41e0cde028922dfbc25527e126bf7ec1be2d09",
+      "seconds": 13.624,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.624,
+          "text": "王和以色列人都驚惶害怕，大衛卻不害怕，因大衛平時為父親放羊時，有耶和華施拯救保護他的經歷，所以對神滿有信心。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a715ccd2932fa9c3a7d0e82816463ec5faa65606bf3bac190eeb3ee7837ae36e",
+      "seconds": 7.332,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.332,
+          "text": "大衛手中拿杖，又在溪中挑選了五塊光滑的石子，放在袋裡；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7771c249487f0e9f9195c3ca479bcc0c1431326c0a3cf708bcbfc7f9f8d77f05",
+      "seconds": 6.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.721,
+          "text": "大衛用機弦甩石，打中歌利亞的額頭，擊敗了歌利亞。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "19f428d2f27e463a6b41694823f37e481b1d176a6b5b5739492b233c634a67eb",
+      "seconds": 15.464,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.464,
+          "text": "非利士人逃跑，以色列人便追殺他們，奪了他們的軍營。大衛所經歷的環境都是神主宰的安排，他因著信靠神而剛強，奮勇擊敗仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "3b266de145e72c60410771ea50aeee69a84989093f7982abb83c920539958e4c",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "大衛是家中孩子裡最小的一個，被父親指派去曠野放羊。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "38c2527b52d660d9ac2d4ec313d87db9e8c475dacf1fe4e4237072e377d6ba27",
+      "seconds": 11.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.622,
+          "text": "那時，非利士人來與以色列人爭戰，從非利士營中出來一個戰士歌利亞，身材高大魁梧，善於戰鬥。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "acf7c6167faadf0024bcabfd3c41e0cde028922dfbc25527e126bf7ec1be2d09",
+      "seconds": 13.624,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.624,
+          "text": "王和以色列人都驚惶害怕，大衛卻不害怕，因大衛平時為父親放羊時，有耶和華施拯救保護他的經歷，所以對神滿有信心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a715ccd2932fa9c3a7d0e82816463ec5faa65606bf3bac190eeb3ee7837ae36e",
+      "seconds": 7.332,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.332,
+          "text": "大衛手中拿杖，又在溪中挑選了五塊光滑的石子，放在袋裡；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7771c249487f0e9f9195c3ca479bcc0c1431326c0a3cf708bcbfc7f9f8d77f05",
+      "seconds": 6.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.721,
+          "text": "大衛用機弦甩石，打中歌利亞的額頭，擊敗了歌利亞。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "19f428d2f27e463a6b41694823f37e481b1d176a6b5b5739492b233c634a67eb",
+      "seconds": 15.464,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.464,
+          "text": "非利士人逃跑，以色列人便追殺他們，奪了他們的軍營。大衛所經歷的環境都是神主宰的安排，他因著信靠神而剛強，奮勇擊敗仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "3b266de145e72c60410771ea50aeee69a84989093f7982abb83c920539958e4c",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "大衛是家中孩子裡最小的一個，被父親指派去曠野放羊。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "38c2527b52d660d9ac2d4ec313d87db9e8c475dacf1fe4e4237072e377d6ba27",
+      "seconds": 11.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.622,
+          "text": "那時，非利士人來與以色列人爭戰，從非利士營中出來一個戰士歌利亞，身材高大魁梧，善於戰鬥。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "acf7c6167faadf0024bcabfd3c41e0cde028922dfbc25527e126bf7ec1be2d09",
+      "seconds": 13.624,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.624,
+          "text": "王和以色列人都驚惶害怕，大衛卻不害怕，因大衛平時為父親放羊時，有耶和華施拯救保護他的經歷，所以對神滿有信心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a715ccd2932fa9c3a7d0e82816463ec5faa65606bf3bac190eeb3ee7837ae36e",
+      "seconds": 7.332,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.332,
+          "text": "大衛手中拿杖，又在溪中挑選了五塊光滑的石子，放在袋裡；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7771c249487f0e9f9195c3ca479bcc0c1431326c0a3cf708bcbfc7f9f8d77f05",
+      "seconds": 6.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.721,
+          "text": "大衛用機弦甩石，打中歌利亞的額頭，擊敗了歌利亞。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "19f428d2f27e463a6b41694823f37e481b1d176a6b5b5739492b233c634a67eb",
+      "seconds": 15.464,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.464,
+          "text": "非利士人逃跑，以色列人便追殺他們，奪了他們的軍營。大衛所經歷的環境都是神主宰的安排，他因著信靠神而剛強，奮勇擊敗仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "f4dba6e00f532eb812f4ef226409ec6fc53e7d484ae67a7c29d9968caf5adda4",
+      "seconds": 17.921,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.921,
+          "text": "大衛是家中孩子裡最小的一個，被父親指派去曠野放羊。那時，非利士人來與以色列人爭戰，從非利士營中出來一個戰士歌利亞，身材高大魁梧，善於戰鬥。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "865e54f92c91caadbd571a8781edbb6c3717f8751ebc34bc17fcbedb73b10e62",
+      "seconds": 20.449,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.449,
+          "text": "王和以色列人都驚惶害怕，大衛卻不害怕，因大衛平時為父親放羊時，有耶和華施拯救保護他的經歷，所以對神滿有信心。大衛手中拿杖，又在溪中挑選了五塊光滑的石子，放在袋裡；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c55ebaf894979b5838e091f4917d3a1f3a80b4a549ad273e00deb9dba78c8317",
+      "seconds": 21.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.728,
+          "text": "大衛用機弦甩石，打中歌利亞的額頭，擊敗了歌利亞。非利士人逃跑，以色列人便追殺他們，奪了他們的軍營。大衛所經歷的環境都是神主宰的安排，他因著信靠神而剛強，奮勇擊敗仇敵。"
+        }
+      ]
+    }
+  ]
+}

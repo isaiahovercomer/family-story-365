@@ -1,0 +1,302 @@
+{
+  "slug": "submissive-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e2951af69a60ca33d9599f0a302e216c7d2f87d193a25bcc568a56effca70770",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "一八六一至一八六五年間，美國爆發了南北戰爭，是美國歷史上最大規模的內戰。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c0dbed400b3f6593e883161aefe5c5d905e80dc8f9acb4c808a48e6f148ad333",
+      "seconds": 10.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.506,
+          "text": "戰爭期間，一位虔誠的基督徒曾對當時的林肯總統說，『林肯先生！神與我們同在。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f9daf7d2964da17aff808310ca9466a4e0f7b04558495236139e7f021470b0d2",
+      "seconds": 9.356,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.356,
+          "text": "在這慘烈的爭戰中，神確實站在我們這一邊。』林肯總統回答說，『朋友阿！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "65c964eaab0acb3b03f54ae04919099f7788a9ae0790eb5c7c0c2ccc31f264f0",
+      "seconds": 8.738,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.738,
+          "text": "我不是很介意神是否站在我們這一邊；我乃是十分關心我們是否站在神那一邊。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "953597269aacb0774085f567e2c538056a649dfaa14028c5eec387e604e0538f",
+      "seconds": 5.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.585,
+          "text": "』基督徒應該順從神的旨意，站在神那一邊；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "7672a600600aff0a41966eaa4b9bbf52eccd2b594c91d26379b8ae8be6e2e106",
+      "seconds": 10.577,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.577,
+          "text": "不應該勉強神來照著我們的心意，站在我們這一邊。當我們站在神那一邊，祝福是更大的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e2951af69a60ca33d9599f0a302e216c7d2f87d193a25bcc568a56effca70770",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "一八六一至一八六五年間，美國爆發了南北戰爭，是美國歷史上最大規模的內戰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c0dbed400b3f6593e883161aefe5c5d905e80dc8f9acb4c808a48e6f148ad333",
+      "seconds": 10.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.506,
+          "text": "戰爭期間，一位虔誠的基督徒曾對當時的林肯總統說，『林肯先生！神與我們同在。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f9daf7d2964da17aff808310ca9466a4e0f7b04558495236139e7f021470b0d2",
+      "seconds": 9.356,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.356,
+          "text": "在這慘烈的爭戰中，神確實站在我們這一邊。』林肯總統回答說，『朋友阿！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "65c964eaab0acb3b03f54ae04919099f7788a9ae0790eb5c7c0c2ccc31f264f0",
+      "seconds": 8.738,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.738,
+          "text": "我不是很介意神是否站在我們這一邊；我乃是十分關心我們是否站在神那一邊。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "953597269aacb0774085f567e2c538056a649dfaa14028c5eec387e604e0538f",
+      "seconds": 5.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.585,
+          "text": "』基督徒應該順從神的旨意，站在神那一邊；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "7672a600600aff0a41966eaa4b9bbf52eccd2b594c91d26379b8ae8be6e2e106",
+      "seconds": 10.577,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.577,
+          "text": "不應該勉強神來照著我們的心意，站在我們這一邊。當我們站在神那一邊，祝福是更大的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e2951af69a60ca33d9599f0a302e216c7d2f87d193a25bcc568a56effca70770",
+      "seconds": 9.036,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.036,
+          "text": "一八六一至一八六五年間，美國爆發了南北戰爭，是美國歷史上最大規模的內戰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c0dbed400b3f6593e883161aefe5c5d905e80dc8f9acb4c808a48e6f148ad333",
+      "seconds": 10.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.506,
+          "text": "戰爭期間，一位虔誠的基督徒曾對當時的林肯總統說，『林肯先生！神與我們同在。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f9daf7d2964da17aff808310ca9466a4e0f7b04558495236139e7f021470b0d2",
+      "seconds": 9.356,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.356,
+          "text": "在這慘烈的爭戰中，神確實站在我們這一邊。』林肯總統回答說，『朋友阿！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "65c964eaab0acb3b03f54ae04919099f7788a9ae0790eb5c7c0c2ccc31f264f0",
+      "seconds": 8.738,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.738,
+          "text": "我不是很介意神是否站在我們這一邊；我乃是十分關心我們是否站在神那一邊。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "953597269aacb0774085f567e2c538056a649dfaa14028c5eec387e604e0538f",
+      "seconds": 5.585,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.585,
+          "text": "』基督徒應該順從神的旨意，站在神那一邊；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "7672a600600aff0a41966eaa4b9bbf52eccd2b594c91d26379b8ae8be6e2e106",
+      "seconds": 10.577,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.577,
+          "text": "不應該勉強神來照著我們的心意，站在我們這一邊。當我們站在神那一邊，祝福是更大的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "fcbd0579bb6e92817c3dd4af7b36c745d7eaa846f0ee49da879f23eca079cfb4",
+      "seconds": 19.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.086,
+          "text": "一八六一至一八六五年間，美國爆發了南北戰爭，是美國歷史上最大規模的內戰。戰爭期間，一位虔誠的基督徒曾對當時的林肯總統說，『林肯先生！神與我們同在。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "64d61d38d3eebce4b5d42381b7c6940bcec7ce0bf3f5b1a8ff28c50712a27307",
+      "seconds": 17.637,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.637,
+          "text": "在這慘烈的爭戰中，神確實站在我們這一邊。』林肯總統回答說，『朋友阿！我不是很介意神是否站在我們這一邊；我乃是十分關心我們是否站在神那一邊。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5e53d9c5c2f56470456539c795ba0e1b906e0cb5a0afb9c4995f464e546b3f74",
+      "seconds": 15.023,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.023,
+          "text": "』基督徒應該順從神的旨意，站在神那一邊；不應該勉強神來照著我們的心意，站在我們這一邊。當我們站在神那一邊，祝福是更大的。"
+        }
+      ]
+    }
+  ]
+}

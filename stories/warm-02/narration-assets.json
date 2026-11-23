@@ -1,0 +1,302 @@
+{
+  "slug": "warm-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "0dfce77da71eafa3dc5b22b606eb15a3b0f1a7d27b616e8557ce287f684537d3",
+      "seconds": 10.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.123,
+          "text": "多年前，有一位父親要離家遠行。他三歲的小孩拉著他的衣服，問他哪一天回來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "82f23c62ffced618e42385c4f57fb539ec77302b6d33e262a6e2cf057a82cbe2",
+      "seconds": 11.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.352,
+          "text": "他告訴孩子說，『你什麼時候看見樹上的葉子轉紅、變黃，落在地上，你就知道我回來的時候快到了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "279de1d1e5ea23ff345346637a2398d4fe5f3a3225b89ebbaafa77fbd6de3410",
+      "seconds": 9.136,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.136,
+          "text": "』時間漸漸過去，秋天來臨，樹上葉子已經變了顏色，但那小孩還沒有注意到。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c7420865a0bef1b72f9da6c2f5ed82f67254d388dc2c964296476e4cd94d7458",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "到了九月的一個夜晚，忽然狂風暴起，吹落了楓葉，千百的葉子落在地上、路上、水溝裡，處處都是落葉。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "65416ed0286e16b2a05abd6e785bc86b8eaffe63e9097359e67347704aad34a1",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "第二天清早，小孩從窗口往外一看，立刻看到這些葉子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "1171f598c12e194177373dfe414b53b07b626d71e7adb46f45c7a3e6a3ede320",
+      "seconds": 14.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.86,
+          "text": "他就不由自主的跑到外面，在葉子間奔跑，並將葉子踢到空中，口裡歡呼說，『爸爸要回來了！』照樣，今日神的兒女們也在等候主的再來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "0dfce77da71eafa3dc5b22b606eb15a3b0f1a7d27b616e8557ce287f684537d3",
+      "seconds": 10.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.123,
+          "text": "多年前，有一位父親要離家遠行。他三歲的小孩拉著他的衣服，問他哪一天回來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "82f23c62ffced618e42385c4f57fb539ec77302b6d33e262a6e2cf057a82cbe2",
+      "seconds": 11.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.352,
+          "text": "他告訴孩子說，『你什麼時候看見樹上的葉子轉紅、變黃，落在地上，你就知道我回來的時候快到了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "279de1d1e5ea23ff345346637a2398d4fe5f3a3225b89ebbaafa77fbd6de3410",
+      "seconds": 9.136,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.136,
+          "text": "』時間漸漸過去，秋天來臨，樹上葉子已經變了顏色，但那小孩還沒有注意到。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c7420865a0bef1b72f9da6c2f5ed82f67254d388dc2c964296476e4cd94d7458",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "到了九月的一個夜晚，忽然狂風暴起，吹落了楓葉，千百的葉子落在地上、路上、水溝裡，處處都是落葉。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "65416ed0286e16b2a05abd6e785bc86b8eaffe63e9097359e67347704aad34a1",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "第二天清早，小孩從窗口往外一看，立刻看到這些葉子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "1171f598c12e194177373dfe414b53b07b626d71e7adb46f45c7a3e6a3ede320",
+      "seconds": 14.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.86,
+          "text": "他就不由自主的跑到外面，在葉子間奔跑，並將葉子踢到空中，口裡歡呼說，『爸爸要回來了！』照樣，今日神的兒女們也在等候主的再來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "0dfce77da71eafa3dc5b22b606eb15a3b0f1a7d27b616e8557ce287f684537d3",
+      "seconds": 10.123,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.123,
+          "text": "多年前，有一位父親要離家遠行。他三歲的小孩拉著他的衣服，問他哪一天回來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "82f23c62ffced618e42385c4f57fb539ec77302b6d33e262a6e2cf057a82cbe2",
+      "seconds": 11.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.352,
+          "text": "他告訴孩子說，『你什麼時候看見樹上的葉子轉紅、變黃，落在地上，你就知道我回來的時候快到了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "279de1d1e5ea23ff345346637a2398d4fe5f3a3225b89ebbaafa77fbd6de3410",
+      "seconds": 9.136,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.136,
+          "text": "』時間漸漸過去，秋天來臨，樹上葉子已經變了顏色，但那小孩還沒有注意到。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c7420865a0bef1b72f9da6c2f5ed82f67254d388dc2c964296476e4cd94d7458",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "到了九月的一個夜晚，忽然狂風暴起，吹落了楓葉，千百的葉子落在地上、路上、水溝裡，處處都是落葉。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "65416ed0286e16b2a05abd6e785bc86b8eaffe63e9097359e67347704aad34a1",
+      "seconds": 7.062,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.062,
+          "text": "第二天清早，小孩從窗口往外一看，立刻看到這些葉子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "1171f598c12e194177373dfe414b53b07b626d71e7adb46f45c7a3e6a3ede320",
+      "seconds": 14.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.86,
+          "text": "他就不由自主的跑到外面，在葉子間奔跑，並將葉子踢到空中，口裡歡呼說，『爸爸要回來了！』照樣，今日神的兒女們也在等候主的再來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "76060ab3ce4ded994d31802951652c9a440271f5daf09efc183de318d2769aba",
+      "seconds": 21.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.018,
+          "text": "多年前，有一位父親要離家遠行。他三歲的小孩拉著他的衣服，問他哪一天回來。他告訴孩子說，『你什麼時候看見樹上的葉子轉紅、變黃，落在地上，你就知道我回來的時候快到了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "7ecd02ed65c60609addfe833cd27ec61d803a97d476246a7828e8c7920b975b8",
+      "seconds": 21.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.032,
+          "text": "』時間漸漸過去，秋天來臨，樹上葉子已經變了顏色，但那小孩還沒有注意到。到了九月的一個夜晚，忽然狂風暴起，吹落了楓葉，千百的葉子落在地上、路上、水溝裡，處處都是落葉。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1dbb54d4a0986b55af6e427460e14e2a552600b2a4a6e20dab47f75f95fad6c9",
+      "seconds": 21.415,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.415,
+          "text": "第二天清早，小孩從窗口往外一看，立刻看到這些葉子。他就不由自主的跑到外面，在葉子間奔跑，並將葉子踢到空中，口裡歡呼說，『爸爸要回來了！』照樣，今日神的兒女們也在等候主的再來。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "fine-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "d20b4a30b6cc293f1ff9067e21a0acc0c882ba308a277f62e47ac073a1f907cd",
+      "seconds": 5.528,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.528,
+          "text": "一位昆蟲學家和他的商人朋友在野地散步。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "70c9508a1d8bde1897e27120656fe8614589dded803fb15e47f7b9e8b26968de",
+      "seconds": 14.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.193,
+          "text": "突然，昆蟲學家止步，走向附近樹林裡去，找到一隻類似蟋蟀的小蟲，給他的朋友看並說他聽見那蟲的鳴聲，所以停下來去找。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "892c1b57b346cc11ff9c9474aa76c4610b2a9e13784cc2736af10e47d457a76a",
+      "seconds": 10.641,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.641,
+          "text": "他的朋友覺得十分希奇，那昆蟲的聲音太微弱，他根本聽不見，沒想到昆蟲學家竟然聽得見。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "8f0d3e803a3ee19d4266dacd94c45e694c9900c8a1e6b4c8245c2588aa583a76",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "不久，他們離開野地，走在熱鬧馬路旁的人行道上。那位商人也忽然止步，彎下腰撿起一個錢幣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "47e5efe10f266db283afd986430579e4d0d467566de796a9dd8be8dc32a9615b",
+      "seconds": 12.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.168,
+          "text": "昆蟲學家卻一直往前走，絲毫沒有聽見那錢幣掉落的聲音。由此可見，什麼樣的人就聽什麼樣的聲音；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "3f17c6d540df7cea1b1fed4db47cfd2b68ef9866681a7d293c5bfc2250eb7987",
+      "seconds": 14.924,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.924,
+          "text": "屬世界的人就聽世界的聲音，屬神的人就聽神的聲音。歷代以來，愛主的基督徒都會仔細的留意，並聽從神在他們裡面微小的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "d20b4a30b6cc293f1ff9067e21a0acc0c882ba308a277f62e47ac073a1f907cd",
+      "seconds": 5.528,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.528,
+          "text": "一位昆蟲學家和他的商人朋友在野地散步。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "70c9508a1d8bde1897e27120656fe8614589dded803fb15e47f7b9e8b26968de",
+      "seconds": 14.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.193,
+          "text": "突然，昆蟲學家止步，走向附近樹林裡去，找到一隻類似蟋蟀的小蟲，給他的朋友看並說他聽見那蟲的鳴聲，所以停下來去找。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "892c1b57b346cc11ff9c9474aa76c4610b2a9e13784cc2736af10e47d457a76a",
+      "seconds": 10.641,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.641,
+          "text": "他的朋友覺得十分希奇，那昆蟲的聲音太微弱，他根本聽不見，沒想到昆蟲學家竟然聽得見。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "8f0d3e803a3ee19d4266dacd94c45e694c9900c8a1e6b4c8245c2588aa583a76",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "不久，他們離開野地，走在熱鬧馬路旁的人行道上。那位商人也忽然止步，彎下腰撿起一個錢幣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "47e5efe10f266db283afd986430579e4d0d467566de796a9dd8be8dc32a9615b",
+      "seconds": 12.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.168,
+          "text": "昆蟲學家卻一直往前走，絲毫沒有聽見那錢幣掉落的聲音。由此可見，什麼樣的人就聽什麼樣的聲音；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "3f17c6d540df7cea1b1fed4db47cfd2b68ef9866681a7d293c5bfc2250eb7987",
+      "seconds": 14.924,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.924,
+          "text": "屬世界的人就聽世界的聲音，屬神的人就聽神的聲音。歷代以來，愛主的基督徒都會仔細的留意，並聽從神在他們裡面微小的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "d20b4a30b6cc293f1ff9067e21a0acc0c882ba308a277f62e47ac073a1f907cd",
+      "seconds": 5.528,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.528,
+          "text": "一位昆蟲學家和他的商人朋友在野地散步。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "70c9508a1d8bde1897e27120656fe8614589dded803fb15e47f7b9e8b26968de",
+      "seconds": 14.193,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.193,
+          "text": "突然，昆蟲學家止步，走向附近樹林裡去，找到一隻類似蟋蟀的小蟲，給他的朋友看並說他聽見那蟲的鳴聲，所以停下來去找。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "892c1b57b346cc11ff9c9474aa76c4610b2a9e13784cc2736af10e47d457a76a",
+      "seconds": 10.641,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.641,
+          "text": "他的朋友覺得十分希奇，那昆蟲的聲音太微弱，他根本聽不見，沒想到昆蟲學家竟然聽得見。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "8f0d3e803a3ee19d4266dacd94c45e694c9900c8a1e6b4c8245c2588aa583a76",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "不久，他們離開野地，走在熱鬧馬路旁的人行道上。那位商人也忽然止步，彎下腰撿起一個錢幣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "47e5efe10f266db283afd986430579e4d0d467566de796a9dd8be8dc32a9615b",
+      "seconds": 12.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.168,
+          "text": "昆蟲學家卻一直往前走，絲毫沒有聽見那錢幣掉落的聲音。由此可見，什麼樣的人就聽什麼樣的聲音；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "3f17c6d540df7cea1b1fed4db47cfd2b68ef9866681a7d293c5bfc2250eb7987",
+      "seconds": 14.924,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.924,
+          "text": "屬世界的人就聽世界的聲音，屬神的人就聽神的聲音。歷代以來，愛主的基督徒都會仔細的留意，並聽從神在他們裡面微小的聲音。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "f94609396246a39bcefc560c86fca8dcbf5830facc7318677f269749446c667e",
+      "seconds": 19.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.214,
+          "text": "一位昆蟲學家和他的商人朋友在野地散步。突然，昆蟲學家止步，走向附近樹林裡去，找到一隻類似蟋蟀的小蟲，給他的朋友看並說他聽見那蟲的鳴聲，所以停下來去找。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "03746b3fec696023a08beed97bdae8f59ef80d1b33f7395874a9933098688bdc",
+      "seconds": 21.756,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.756,
+          "text": "他的朋友覺得十分希奇，那昆蟲的聲音太微弱，他根本聽不見，沒想到昆蟲學家竟然聽得見。不久，他們離開野地，走在熱鬧馬路旁的人行道上。那位商人也忽然止步，彎下腰撿起一個錢幣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "8ad5429973998a07f2d5a37733de6afe49aadb33fac1b75e2678387ecc6eaf7d",
+      "seconds": 25.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.847,
+          "text": "昆蟲學家卻一直往前走，絲毫沒有聽見那錢幣掉落的聲音。由此可見，什麼樣的人就聽什麼樣的聲音；屬世界的人就聽世界的聲音，屬神的人就聽神的聲音。歷代以來，愛主的基督徒都會仔細的留意，並聽從神在他們裡面微小的聲音。"
+        }
+      ]
+    }
+  ]
+}

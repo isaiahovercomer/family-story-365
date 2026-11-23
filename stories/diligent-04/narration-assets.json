@@ -1,0 +1,302 @@
+{
+  "slug": "diligent-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "682db10f45e3f768124bf17c42456a926fc9a5bed796d4bd107ba92dcbef95a6",
+      "seconds": 15.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.599,
+          "text": "布萊納大衛於一七四三年開始在印第安人居住的地方傳福音，那裡荒涼落後，生活艱苦，但他為印第安人懇切禱告，並且持續傳福音達兩年之久。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "847208266532f0568a048bbff2fccfee674e9b379018d0315d83d4d1861aef30",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "剛開始一點果效也沒有，正當他失望打算放棄時，沒想到在紐澤西州的克羅斯衛森一帶，有許多印第安人悔改信主。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "fa22b7bb89b4708e0ed7c0404cad16abe64f2160bb52026d0ad71caf4f4c6365",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "大衛因此得到鼓勵，更加積極走遍印第安人居住的地方。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "b4461f3cbafc6afbf6537abf80cd00c7ce2a26ba25eff96bcbd4b9d27cbf03f8",
+      "seconds": 10.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.997,
+          "text": "為了向印第安人傳福音，他在九個月之間，騎馬跑了三千英里，平均每週有二十小時是坐在馬鞍上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "774860806bd6f474045d5d82128651549fadb0244890f923f1765a54555da1dc",
+      "seconds": 7.147,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.147,
+          "text": "他一直這樣竭力的傳福音，以致於他的身體無法負荷而病倒了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "89c12d6d2dd7f83e0446482833affdb399140a66ea55fb76f3992ec3d9cf050a",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "但即使在病中，他仍然殷勤不倦的為福音禱告，他是時時刻刻思念神，並且把一切的心思都放在神的身上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "682db10f45e3f768124bf17c42456a926fc9a5bed796d4bd107ba92dcbef95a6",
+      "seconds": 15.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.599,
+          "text": "布萊納大衛於一七四三年開始在印第安人居住的地方傳福音，那裡荒涼落後，生活艱苦，但他為印第安人懇切禱告，並且持續傳福音達兩年之久。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "847208266532f0568a048bbff2fccfee674e9b379018d0315d83d4d1861aef30",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "剛開始一點果效也沒有，正當他失望打算放棄時，沒想到在紐澤西州的克羅斯衛森一帶，有許多印第安人悔改信主。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "fa22b7bb89b4708e0ed7c0404cad16abe64f2160bb52026d0ad71caf4f4c6365",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "大衛因此得到鼓勵，更加積極走遍印第安人居住的地方。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "b4461f3cbafc6afbf6537abf80cd00c7ce2a26ba25eff96bcbd4b9d27cbf03f8",
+      "seconds": 10.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.997,
+          "text": "為了向印第安人傳福音，他在九個月之間，騎馬跑了三千英里，平均每週有二十小時是坐在馬鞍上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "774860806bd6f474045d5d82128651549fadb0244890f923f1765a54555da1dc",
+      "seconds": 7.147,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.147,
+          "text": "他一直這樣竭力的傳福音，以致於他的身體無法負荷而病倒了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "89c12d6d2dd7f83e0446482833affdb399140a66ea55fb76f3992ec3d9cf050a",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "但即使在病中，他仍然殷勤不倦的為福音禱告，他是時時刻刻思念神，並且把一切的心思都放在神的身上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "682db10f45e3f768124bf17c42456a926fc9a5bed796d4bd107ba92dcbef95a6",
+      "seconds": 15.599,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.599,
+          "text": "布萊納大衛於一七四三年開始在印第安人居住的地方傳福音，那裡荒涼落後，生活艱苦，但他為印第安人懇切禱告，並且持續傳福音達兩年之久。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "847208266532f0568a048bbff2fccfee674e9b379018d0315d83d4d1861aef30",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "剛開始一點果效也沒有，正當他失望打算放棄時，沒想到在紐澤西州的克羅斯衛森一帶，有許多印第安人悔改信主。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "fa22b7bb89b4708e0ed7c0404cad16abe64f2160bb52026d0ad71caf4f4c6365",
+      "seconds": 6.622,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.622,
+          "text": "大衛因此得到鼓勵，更加積極走遍印第安人居住的地方。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "b4461f3cbafc6afbf6537abf80cd00c7ce2a26ba25eff96bcbd4b9d27cbf03f8",
+      "seconds": 10.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.997,
+          "text": "為了向印第安人傳福音，他在九個月之間，騎馬跑了三千英里，平均每週有二十小時是坐在馬鞍上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "774860806bd6f474045d5d82128651549fadb0244890f923f1765a54555da1dc",
+      "seconds": 7.147,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.147,
+          "text": "他一直這樣竭力的傳福音，以致於他的身體無法負荷而病倒了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "89c12d6d2dd7f83e0446482833affdb399140a66ea55fb76f3992ec3d9cf050a",
+      "seconds": 11.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.721,
+          "text": "但即使在病中，他仍然殷勤不倦的為福音禱告，他是時時刻刻思念神，並且把一切的心思都放在神的身上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ded51fff747685d791708e01af581e9f0908ffcc840944db79aca8603023a7aa",
+      "seconds": 27.495,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.495,
+          "text": "布萊納大衛於一七四三年開始在印第安人居住的地方傳福音，那裡荒涼落後，生活艱苦，但他為印第安人懇切禱告，並且持續傳福音達兩年之久。剛開始一點果效也沒有，正當他失望打算放棄時，沒想到在紐澤西州的克羅斯衛森一帶，有許多印第安人悔改信主。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a2b961b771c2fcba484402487e5bc6a89e985765e8181b9e79ab35e198d3b451",
+      "seconds": 17.111,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.111,
+          "text": "大衛因此得到鼓勵，更加積極走遍印第安人居住的地方。為了向印第安人傳福音，他在九個月之間，騎馬跑了三千英里，平均每週有二十小時是坐在馬鞍上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "262547b7ff656afe864faafe7bb72bc586d4d2e8f97e676e0abe7903eda5848b",
+      "seconds": 18.361,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.361,
+          "text": "他一直這樣竭力的傳福音，以致於他的身體無法負荷而病倒了。但即使在病中，他仍然殷勤不倦的為福音禱告，他是時時刻刻思念神，並且把一切的心思都放在神的身上。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "pure-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c7cb78cf10940d54b85e54c5065f55ecec4e11dbd08f58396ef86241c8dff52b",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "在一個煤礦入口的通道旁，長了一株開著純潔白花的植物。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "b5b5841945c8a84bfda7aec14a2732904c7d95d3177df7259d12584a203048a4",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "每個來參觀礦坑的人都很希奇，為何在這個每天塵土飄揚、充滿煤灰的地方，這株植物仍然能保持它的純淨與潔白。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "0d504fbaadb69e474d0ed2426f476e9d93923f38e49bba6f6d79c715cfaaaacb",
+      "seconds": 6.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.053,
+          "text": "一個礦工有一天隨手抓了一把煤灰，撒在花上；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6a5ea7f5396daa0c9bd692b775ed035452a19f8adcbca9c371145d7e703ec6a9",
+      "seconds": 7.9,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.9,
+          "text": "卻沒有一點污垢能沾住花瓣，每粒灰塵都紛紛滾落，一點都不留下。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "503a245e0352cbc272127de25a295bf64212f374c75453f7f410c48edab9df82",
+      "seconds": 10.272,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.272,
+          "text": "原來，這株植物的花瓣生來表面就有一層蠟，能夠使黑色細塵滾落下來，不沾留在上面。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "b001d12585414ea127cc4189095da9425b238d1ba3dd03d10b7177e304d691b1",
+      "seconds": 9.178,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.178,
+          "text": "神既然能保守那花朵一塵不染，祂難道不也能照樣保守我們，不沾染世界的塵土嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c7cb78cf10940d54b85e54c5065f55ecec4e11dbd08f58396ef86241c8dff52b",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "在一個煤礦入口的通道旁，長了一株開著純潔白花的植物。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "b5b5841945c8a84bfda7aec14a2732904c7d95d3177df7259d12584a203048a4",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "每個來參觀礦坑的人都很希奇，為何在這個每天塵土飄揚、充滿煤灰的地方，這株植物仍然能保持它的純淨與潔白。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "0d504fbaadb69e474d0ed2426f476e9d93923f38e49bba6f6d79c715cfaaaacb",
+      "seconds": 6.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.053,
+          "text": "一個礦工有一天隨手抓了一把煤灰，撒在花上；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6a5ea7f5396daa0c9bd692b775ed035452a19f8adcbca9c371145d7e703ec6a9",
+      "seconds": 7.9,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.9,
+          "text": "卻沒有一點污垢能沾住花瓣，每粒灰塵都紛紛滾落，一點都不留下。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "503a245e0352cbc272127de25a295bf64212f374c75453f7f410c48edab9df82",
+      "seconds": 10.272,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.272,
+          "text": "原來，這株植物的花瓣生來表面就有一層蠟，能夠使黑色細塵滾落下來，不沾留在上面。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "b001d12585414ea127cc4189095da9425b238d1ba3dd03d10b7177e304d691b1",
+      "seconds": 9.178,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.178,
+          "text": "神既然能保守那花朵一塵不染，祂難道不也能照樣保守我們，不沾染世界的塵土嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c7cb78cf10940d54b85e54c5065f55ecec4e11dbd08f58396ef86241c8dff52b",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "在一個煤礦入口的通道旁，長了一株開著純潔白花的植物。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "b5b5841945c8a84bfda7aec14a2732904c7d95d3177df7259d12584a203048a4",
+      "seconds": 12.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.673,
+          "text": "每個來參觀礦坑的人都很希奇，為何在這個每天塵土飄揚、充滿煤灰的地方，這株植物仍然能保持它的純淨與潔白。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "0d504fbaadb69e474d0ed2426f476e9d93923f38e49bba6f6d79c715cfaaaacb",
+      "seconds": 6.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.053,
+          "text": "一個礦工有一天隨手抓了一把煤灰，撒在花上；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6a5ea7f5396daa0c9bd692b775ed035452a19f8adcbca9c371145d7e703ec6a9",
+      "seconds": 7.9,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.9,
+          "text": "卻沒有一點污垢能沾住花瓣，每粒灰塵都紛紛滾落，一點都不留下。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "503a245e0352cbc272127de25a295bf64212f374c75453f7f410c48edab9df82",
+      "seconds": 10.272,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.272,
+          "text": "原來，這株植物的花瓣生來表面就有一層蠟，能夠使黑色細塵滾落下來，不沾留在上面。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "b001d12585414ea127cc4189095da9425b238d1ba3dd03d10b7177e304d691b1",
+      "seconds": 9.178,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.178,
+          "text": "神既然能保守那花朵一塵不染，祂難道不也能照樣保守我們，不沾染世界的塵土嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "cddb35660f3d71071bb37cd7566dfbc0870b0135170e1f4777c80b060ba226ca",
+      "seconds": 18.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.986,
+          "text": "在一個煤礦入口的通道旁，長了一株開著純潔白花的植物。每個來參觀礦坑的人都很希奇，為何在這個每天塵土飄揚、充滿煤灰的地方，這株植物仍然能保持它的純淨與潔白。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c17e1da7b54a0c21cb425a225c61386117e6d926ece0db3a574cb8d9533a283e",
+      "seconds": 12.715,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.715,
+          "text": "一個礦工有一天隨手抓了一把煤灰，撒在花上；卻沒有一點污垢能沾住花瓣，每粒灰塵都紛紛滾落，一點都不留下。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "6538f992966acf0ff7e3384887a4f49bc0e6fb9775e8dda3b4b1f5d1d586a807",
+      "seconds": 18.944,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.944,
+          "text": "原來，這株植物的花瓣生來表面就有一層蠟，能夠使黑色細塵滾落下來，不沾留在上面。神既然能保守那花朵一塵不染，祂難道不也能照樣保守我們，不沾染世界的塵土嗎？"
+        }
+      ]
+    }
+  ]
+}

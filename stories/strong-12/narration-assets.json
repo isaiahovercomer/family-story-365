@@ -1,0 +1,302 @@
+{
+  "slug": "strong-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "58838b18c9bd05325fcbbe8b088e192cd74e027e23fd02f40cbf3c82fa17a1fb",
+      "seconds": 9.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.207,
+          "text": "以色列人做了許多耶和華神看為不好的事，耶和華就把他們交在米甸人手裡七年。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "facc6f66620a9fec4556d1711d929ddae5e21811a19e6f42f6e3bcb876a496f0",
+      "seconds": 7.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.644,
+          "text": "以色列人因此窮乏，就哀求耶和華，神就興起大能的勇士基甸。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "9d4ee4dffdf7913b7e9645b230661b19e0bde919f405cbe5ecc0422e40f1e405",
+      "seconds": 8.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.241,
+          "text": "耶和華對他說：『我必與你同在，你必擊打米甸人，如擊打一人一樣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "0fb28552e8b0d513937d20bbe1543438f6397c0c459dadbd90c0327bb36e3bb2",
+      "seconds": 12.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.282,
+          "text": "』耶和華又吩咐基甸所要做的事，他都照著神的話實行。基甸招聚百姓攻打米甸人，有三萬二千人響應。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "097fd015ba8b1145030863c401f6acf067a2452b834cfc054d61bb9c640f27e4",
+      "seconds": 11.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.508,
+          "text": "神用了一些方法試驗這些百姓，凡甘願犧牲自己，讓神使用的人，就蒙神揀選，可以與米甸人爭戰。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "8a5ea3bbfb4d2a50a1feba7f2b4c170561b3d223ce4105002d6428c062915344",
+      "seconds": 21.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.614,
+          "text": "神將米甸和全營都交在基甸的手中，基甸和三百勇士便輕易的擊敗了米甸人。基甸仔細聽神的話、順從神的話，照著神的話行事，神就使他剛強，成為大能的勇士，帶著三百人擊敗了米甸人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "58838b18c9bd05325fcbbe8b088e192cd74e027e23fd02f40cbf3c82fa17a1fb",
+      "seconds": 9.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.207,
+          "text": "以色列人做了許多耶和華神看為不好的事，耶和華就把他們交在米甸人手裡七年。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "facc6f66620a9fec4556d1711d929ddae5e21811a19e6f42f6e3bcb876a496f0",
+      "seconds": 7.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.644,
+          "text": "以色列人因此窮乏，就哀求耶和華，神就興起大能的勇士基甸。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "9d4ee4dffdf7913b7e9645b230661b19e0bde919f405cbe5ecc0422e40f1e405",
+      "seconds": 8.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.241,
+          "text": "耶和華對他說：『我必與你同在，你必擊打米甸人，如擊打一人一樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "0fb28552e8b0d513937d20bbe1543438f6397c0c459dadbd90c0327bb36e3bb2",
+      "seconds": 12.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.282,
+          "text": "』耶和華又吩咐基甸所要做的事，他都照著神的話實行。基甸招聚百姓攻打米甸人，有三萬二千人響應。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "097fd015ba8b1145030863c401f6acf067a2452b834cfc054d61bb9c640f27e4",
+      "seconds": 11.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.508,
+          "text": "神用了一些方法試驗這些百姓，凡甘願犧牲自己，讓神使用的人，就蒙神揀選，可以與米甸人爭戰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "8a5ea3bbfb4d2a50a1feba7f2b4c170561b3d223ce4105002d6428c062915344",
+      "seconds": 21.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.614,
+          "text": "神將米甸和全營都交在基甸的手中，基甸和三百勇士便輕易的擊敗了米甸人。基甸仔細聽神的話、順從神的話，照著神的話行事，神就使他剛強，成為大能的勇士，帶著三百人擊敗了米甸人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "58838b18c9bd05325fcbbe8b088e192cd74e027e23fd02f40cbf3c82fa17a1fb",
+      "seconds": 9.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.207,
+          "text": "以色列人做了許多耶和華神看為不好的事，耶和華就把他們交在米甸人手裡七年。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "facc6f66620a9fec4556d1711d929ddae5e21811a19e6f42f6e3bcb876a496f0",
+      "seconds": 7.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.644,
+          "text": "以色列人因此窮乏，就哀求耶和華，神就興起大能的勇士基甸。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "9d4ee4dffdf7913b7e9645b230661b19e0bde919f405cbe5ecc0422e40f1e405",
+      "seconds": 8.241,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.241,
+          "text": "耶和華對他說：『我必與你同在，你必擊打米甸人，如擊打一人一樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "0fb28552e8b0d513937d20bbe1543438f6397c0c459dadbd90c0327bb36e3bb2",
+      "seconds": 12.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.282,
+          "text": "』耶和華又吩咐基甸所要做的事，他都照著神的話實行。基甸招聚百姓攻打米甸人，有三萬二千人響應。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "097fd015ba8b1145030863c401f6acf067a2452b834cfc054d61bb9c640f27e4",
+      "seconds": 11.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.508,
+          "text": "神用了一些方法試驗這些百姓，凡甘願犧牲自己，讓神使用的人，就蒙神揀選，可以與米甸人爭戰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "8a5ea3bbfb4d2a50a1feba7f2b4c170561b3d223ce4105002d6428c062915344",
+      "seconds": 21.614,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.614,
+          "text": "神將米甸和全營都交在基甸的手中，基甸和三百勇士便輕易的擊敗了米甸人。基甸仔細聽神的話、順從神的話，照著神的話行事，神就使他剛強，成為大能的勇士，帶著三百人擊敗了米甸人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "75e49fbcc8ae1d27b77561224d728feadf488c07dd4c464877c644ac1ccae744",
+      "seconds": 16.344,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.344,
+          "text": "以色列人做了許多耶和華神看為不好的事，耶和華就把他們交在米甸人手裡七年。以色列人因此窮乏，就哀求耶和華，神就興起大能的勇士基甸。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "37f5a08c2a74b44da4dd12f4c4c11a416007e1c3c945201a314f0492479e03bc",
+      "seconds": 19.072,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.072,
+          "text": "耶和華對他說：『我必與你同在，你必擊打米甸人，如擊打一人一樣。』耶和華又吩咐基甸所要做的事，他都照著神的話實行。基甸招聚百姓攻打米甸人，有三萬二千人響應。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "e9aa114504f4f3b4ffaeef7dab46b650413e58409e65db03bff59112701be579",
+      "seconds": 32.665,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 32.665,
+          "text": "神用了一些方法試驗這些百姓，凡甘願犧牲自己，讓神使用的人，就蒙神揀選，可以與米甸人爭戰。神將米甸和全營都交在基甸的手中，基甸和三百勇士便輕易的擊敗了米甸人。基甸仔細聽神的話、順從神的話，照著神的話行事，神就使他剛強，成為大能的勇士，帶著三百人擊敗了米甸人。"
+        }
+      ]
+    }
+  ]
+}

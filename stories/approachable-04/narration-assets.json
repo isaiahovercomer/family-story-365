@@ -1,0 +1,302 @@
+{
+  "slug": "approachable-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e5e34b307be9cc4324211e5ef580230bbae629fd7ade88706caf6e30833dbec4",
+      "seconds": 13.191,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.191,
+          "text": "多年前，英國內地一個小村莊裡，一位窮寡婦有五個兒女。一天夜裡，她最小的兒子，忽然患病，很是危險。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c74d03fff13b98285e48daeb7c558fad03514b856d7c290ecde5680e57271640",
+      "seconds": 10.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.847,
+          "text": "她只得在黑夜中摸索到十五里外的一座小城，去請醫生來治病。途中偏偏又遇上了暴風雨。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ef73b064ca71ca3438c56bac537093de7b961de308393e4fcdb91c66bcc32ea0",
+      "seconds": 10.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.357,
+          "text": "那醫生看見眼前的窮寡婦，心中想：『冒這樣大風雨，老遠去醫治一個孩子，值得不值得？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "5dcc1df45132e9c2c7b3ee4e0a97e082abe3c75ecffbb129070188cfe3980947",
+      "seconds": 2.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.644,
+          "text": "』就猶豫不決。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "67b068cf9843e8b11b8676f83c0b5a417bd316c68385c79b6522219f5ebd18b6",
+      "seconds": 9.945,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.945,
+          "text": "但經不起那母親的苦求，他心裡同情起她，覺得該盡醫生的天職，終於冒著風雨去了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "1150e78ef6a1be1bdaf96bef174d28a1bb618a087e15bf5ab60addd0aca0f0d6",
+      "seconds": 19.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.853,
+          "text": "結果那孩子的病得了醫治後，長大成為英國首相勞合喬治，他在第一次歐戰中領導英國得到勝利。後來那醫生見證說：『我萬萬想不到，那天晚上救了一個窮孩子，是救了一個首相的性命。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e5e34b307be9cc4324211e5ef580230bbae629fd7ade88706caf6e30833dbec4",
+      "seconds": 13.191,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.191,
+          "text": "多年前，英國內地一個小村莊裡，一位窮寡婦有五個兒女。一天夜裡，她最小的兒子，忽然患病，很是危險。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c74d03fff13b98285e48daeb7c558fad03514b856d7c290ecde5680e57271640",
+      "seconds": 10.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.847,
+          "text": "她只得在黑夜中摸索到十五里外的一座小城，去請醫生來治病。途中偏偏又遇上了暴風雨。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ef73b064ca71ca3438c56bac537093de7b961de308393e4fcdb91c66bcc32ea0",
+      "seconds": 10.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.357,
+          "text": "那醫生看見眼前的窮寡婦，心中想：『冒這樣大風雨，老遠去醫治一個孩子，值得不值得？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "5dcc1df45132e9c2c7b3ee4e0a97e082abe3c75ecffbb129070188cfe3980947",
+      "seconds": 2.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.644,
+          "text": "』就猶豫不決。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "67b068cf9843e8b11b8676f83c0b5a417bd316c68385c79b6522219f5ebd18b6",
+      "seconds": 9.945,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.945,
+          "text": "但經不起那母親的苦求，他心裡同情起她，覺得該盡醫生的天職，終於冒著風雨去了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "1150e78ef6a1be1bdaf96bef174d28a1bb618a087e15bf5ab60addd0aca0f0d6",
+      "seconds": 19.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.853,
+          "text": "結果那孩子的病得了醫治後，長大成為英國首相勞合喬治，他在第一次歐戰中領導英國得到勝利。後來那醫生見證說：『我萬萬想不到，那天晚上救了一個窮孩子，是救了一個首相的性命。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e5e34b307be9cc4324211e5ef580230bbae629fd7ade88706caf6e30833dbec4",
+      "seconds": 13.191,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.191,
+          "text": "多年前，英國內地一個小村莊裡，一位窮寡婦有五個兒女。一天夜裡，她最小的兒子，忽然患病，很是危險。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c74d03fff13b98285e48daeb7c558fad03514b856d7c290ecde5680e57271640",
+      "seconds": 10.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.847,
+          "text": "她只得在黑夜中摸索到十五里外的一座小城，去請醫生來治病。途中偏偏又遇上了暴風雨。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ef73b064ca71ca3438c56bac537093de7b961de308393e4fcdb91c66bcc32ea0",
+      "seconds": 10.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.357,
+          "text": "那醫生看見眼前的窮寡婦，心中想：『冒這樣大風雨，老遠去醫治一個孩子，值得不值得？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "5dcc1df45132e9c2c7b3ee4e0a97e082abe3c75ecffbb129070188cfe3980947",
+      "seconds": 2.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.644,
+          "text": "』就猶豫不決。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "67b068cf9843e8b11b8676f83c0b5a417bd316c68385c79b6522219f5ebd18b6",
+      "seconds": 9.945,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.945,
+          "text": "但經不起那母親的苦求，他心裡同情起她，覺得該盡醫生的天職，終於冒著風雨去了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "1150e78ef6a1be1bdaf96bef174d28a1bb618a087e15bf5ab60addd0aca0f0d6",
+      "seconds": 19.853,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.853,
+          "text": "結果那孩子的病得了醫治後，長大成為英國首相勞合喬治，他在第一次歐戰中領導英國得到勝利。後來那醫生見證說：『我萬萬想不到，那天晚上救了一個窮孩子，是救了一個首相的性命。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "2d938e32e48aff67ee80cd11fa2850c9f70f73580aa2677340736bc3d8a1c8c6",
+      "seconds": 23.631,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.631,
+          "text": "多年前，英國內地一個小村莊裡，一位窮寡婦有五個兒女。一天夜裡，她最小的兒子，忽然患病，很是危險。她只得在黑夜中摸索到十五里外的一座小城，去請醫生來治病。途中偏偏又遇上了暴風雨。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f5bcfb17fd5f45a228822c9f27d245bfc33f2c8c1edb369fa37c30520d2880da",
+      "seconds": 11.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.764,
+          "text": "那醫生看見眼前的窮寡婦，心中想：『冒這樣大風雨，老遠去醫治一個孩子，值得不值得？』就猶豫不決。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ec3ae1be3a6db6de67ca68c43db5340aa41c58b5fce0ea0b51bac11189a860e9",
+      "seconds": 29.341,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.341,
+          "text": "但經不起那母親的苦求，他心裡同情起她，覺得該盡醫生的天職，終於冒著風雨去了。結果那孩子的病得了醫治後，長大成為英國首相勞合喬治，他在第一次歐戰中領導英國得到勝利。後來那醫生見證說：『我萬萬想不到，那天晚上救了一個窮孩子，是救了一個首相的性命。』"
+        }
+      ]
+    }
+  ]
+}

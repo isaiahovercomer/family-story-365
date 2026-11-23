@@ -1,0 +1,302 @@
+{
+  "slug": "pressured-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b4e29cd46e8cece66f3c92f0547ccfe408fbba7eefb506bedee094295f138686",
+      "seconds": 13.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.113,
+          "text": "保羅是一個經過神多次剝奪、壓榨、焚燒、打擊、折磨，以致破碎的人，在他身上滿了聖靈的組織和生命的成分。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "f727b90c406f3bbd13efd766f0bee673054f6657f3a838ec9709cd933510a4ab",
+      "seconds": 10.13,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.13,
+          "text": "當時，保羅在寫聖經哥林多前書的時候，人在亞西亞，他和一同作工的人都遭遇患難。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "187fdbfd0295c97133d23be62f9e6f73ba968a4f4d48db3178894898a085e2de",
+      "seconds": 10.784,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.784,
+          "text": "他們所遭遇的逼迫和攻擊過於沉重，他們憑著自己天然的能力不能忍受，甚至連活命的指望都沒了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "e1043827abd26ccdfd8befdbb75b1300041342b5052402d5d0b23c63e737411b",
+      "seconds": 8.255,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.255,
+          "text": "他們衡量當時的處境，確信自己是必死的，一定會被逼迫他們的人殺害。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "74a45076ae6f5cc1c8b526bd44a424b320aea30f36c7d819a2e7871a03e8bbe0",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "他們對自己的體認，使他們不信靠自己，只信靠那叫死人復活的神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "f281f5cb6aca4e78c947b4a0b99e1ad371c2c06aca8d358e9ce198a79c65716d",
+      "seconds": 13.525,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.525,
+          "text": "就如同穀粒擺在磨石之下被壓碎、磨碾，結果乃是叫復活的生命得著彰顯，就是主耶穌藉著十字架的工作，所活出並顯出的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b4e29cd46e8cece66f3c92f0547ccfe408fbba7eefb506bedee094295f138686",
+      "seconds": 13.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.113,
+          "text": "保羅是一個經過神多次剝奪、壓榨、焚燒、打擊、折磨，以致破碎的人，在他身上滿了聖靈的組織和生命的成分。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "f727b90c406f3bbd13efd766f0bee673054f6657f3a838ec9709cd933510a4ab",
+      "seconds": 10.13,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.13,
+          "text": "當時，保羅在寫聖經哥林多前書的時候，人在亞西亞，他和一同作工的人都遭遇患難。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "187fdbfd0295c97133d23be62f9e6f73ba968a4f4d48db3178894898a085e2de",
+      "seconds": 10.784,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.784,
+          "text": "他們所遭遇的逼迫和攻擊過於沉重，他們憑著自己天然的能力不能忍受，甚至連活命的指望都沒了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "e1043827abd26ccdfd8befdbb75b1300041342b5052402d5d0b23c63e737411b",
+      "seconds": 8.255,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.255,
+          "text": "他們衡量當時的處境，確信自己是必死的，一定會被逼迫他們的人殺害。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "74a45076ae6f5cc1c8b526bd44a424b320aea30f36c7d819a2e7871a03e8bbe0",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "他們對自己的體認，使他們不信靠自己，只信靠那叫死人復活的神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "f281f5cb6aca4e78c947b4a0b99e1ad371c2c06aca8d358e9ce198a79c65716d",
+      "seconds": 13.525,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.525,
+          "text": "就如同穀粒擺在磨石之下被壓碎、磨碾，結果乃是叫復活的生命得著彰顯，就是主耶穌藉著十字架的工作，所活出並顯出的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b4e29cd46e8cece66f3c92f0547ccfe408fbba7eefb506bedee094295f138686",
+      "seconds": 13.113,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.113,
+          "text": "保羅是一個經過神多次剝奪、壓榨、焚燒、打擊、折磨，以致破碎的人，在他身上滿了聖靈的組織和生命的成分。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "f727b90c406f3bbd13efd766f0bee673054f6657f3a838ec9709cd933510a4ab",
+      "seconds": 10.13,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.13,
+          "text": "當時，保羅在寫聖經哥林多前書的時候，人在亞西亞，他和一同作工的人都遭遇患難。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "187fdbfd0295c97133d23be62f9e6f73ba968a4f4d48db3178894898a085e2de",
+      "seconds": 10.784,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.784,
+          "text": "他們所遭遇的逼迫和攻擊過於沉重，他們憑著自己天然的能力不能忍受，甚至連活命的指望都沒了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "e1043827abd26ccdfd8befdbb75b1300041342b5052402d5d0b23c63e737411b",
+      "seconds": 8.255,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.255,
+          "text": "他們衡量當時的處境，確信自己是必死的，一定會被逼迫他們的人殺害。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "74a45076ae6f5cc1c8b526bd44a424b320aea30f36c7d819a2e7871a03e8bbe0",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "他們對自己的體認，使他們不信靠自己，只信靠那叫死人復活的神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "f281f5cb6aca4e78c947b4a0b99e1ad371c2c06aca8d358e9ce198a79c65716d",
+      "seconds": 13.525,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.525,
+          "text": "就如同穀粒擺在磨石之下被壓碎、磨碾，結果乃是叫復活的生命得著彰顯，就是主耶穌藉著十字架的工作，所活出並顯出的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "19ab419a0ded4fb94f0fa48998b4a39d43d7983a62ed04bcef7d5b14f919fdc6",
+      "seconds": 22.736,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.736,
+          "text": "保羅是一個經過神多次剝奪、壓榨、焚燒、打擊、折磨，以致破碎的人，在他身上滿了聖靈的組織和生命的成分。當時，保羅在寫聖經哥林多前書的時候，人在亞西亞，他和一同作工的人都遭遇患難。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "9ce18ce071d6ca75564d6bd00c4d09b54a378c3bb65368afa3e36c9b3f09144b",
+      "seconds": 18.532,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.532,
+          "text": "他們所遭遇的逼迫和攻擊過於沉重，他們憑著自己天然的能力不能忍受，甚至連活命的指望都沒了。他們衡量當時的處境，確信自己是必死的，一定會被逼迫他們的人殺害。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ec30234b14367ba1a9db46445bb6f85b9bcc708d0269a99448f213e120926d8a",
+      "seconds": 20.904,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.904,
+          "text": "他們對自己的體認，使他們不信靠自己，只信靠那叫死人復活的神。就如同穀粒擺在磨石之下被壓碎、磨碾，結果乃是叫復活的生命得著彰顯，就是主耶穌藉著十字架的工作，所活出並顯出的。"
+        }
+      ]
+    }
+  ]
+}

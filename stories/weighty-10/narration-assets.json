@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "5baf7bd545320786c927ef7c86b04eed8096eef77aeec718a9514cabfb22371b",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "有位老師正在跟學生們說耶穌的故事。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "3a2717e57edadb11e2ec6021806be4d76a8b959876c103cdcbccf5cbb47fdc4f",
+      "seconds": 15.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.485,
+          "text": "有位學生問說：『耶穌一個人，怎麼能替世界上所有的人死呢?』老師想了半天，帶著孩子們來到大樹底下，收集許多枯樹的葉子，回來倒在桌上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3a0230b8e0327c6be2ff91470660568cec92f7677e0ed5f233ba10913ff1168d",
+      "seconds": 12.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.559,
+          "text": "她又把自己手上的鑽石戒指拿下來，放在另外一邊，問學生：『給你們選的話，你們想要哪一堆?』學生都說要戒指。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "03dc483f8b9dc8ce7be5e770d8e4fbe057c9b40b5c2588b167d57d2a36f71dfd",
+      "seconds": 9.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.107,
+          "text": "老師說：『為什麼不要那麼多的樹葉呢？』學生們說：『樹葉雖然多，卻不值錢。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e77570e7c986b2ff84850303adf503282111bcaed390d21012f3efecc1ead43f",
+      "seconds": 6.21,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.21,
+          "text": "』老師說：『對了，耶穌一個人怎麼能替所有人死呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "36d141b074f6f4c4f38f9dfb9e618ef629fa0d5687ed07d7f882ae24fa0010a5",
+      "seconds": 17.466,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.466,
+          "text": "因為祂是神的兒子，祂比世上所有的人，都貴重千萬倍。我們成為罪人，是由於亞當一個人犯罪的緣故，但如今藉著耶穌一個人的死，使我們都在神面前成為義了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "5baf7bd545320786c927ef7c86b04eed8096eef77aeec718a9514cabfb22371b",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "有位老師正在跟學生們說耶穌的故事。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "3a2717e57edadb11e2ec6021806be4d76a8b959876c103cdcbccf5cbb47fdc4f",
+      "seconds": 15.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.485,
+          "text": "有位學生問說：『耶穌一個人，怎麼能替世界上所有的人死呢?』老師想了半天，帶著孩子們來到大樹底下，收集許多枯樹的葉子，回來倒在桌上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3a0230b8e0327c6be2ff91470660568cec92f7677e0ed5f233ba10913ff1168d",
+      "seconds": 12.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.559,
+          "text": "她又把自己手上的鑽石戒指拿下來，放在另外一邊，問學生：『給你們選的話，你們想要哪一堆?』學生都說要戒指。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "03dc483f8b9dc8ce7be5e770d8e4fbe057c9b40b5c2588b167d57d2a36f71dfd",
+      "seconds": 9.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.107,
+          "text": "老師說：『為什麼不要那麼多的樹葉呢？』學生們說：『樹葉雖然多，卻不值錢。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e77570e7c986b2ff84850303adf503282111bcaed390d21012f3efecc1ead43f",
+      "seconds": 6.21,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.21,
+          "text": "』老師說：『對了，耶穌一個人怎麼能替所有人死呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "36d141b074f6f4c4f38f9dfb9e618ef629fa0d5687ed07d7f882ae24fa0010a5",
+      "seconds": 17.466,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.466,
+          "text": "因為祂是神的兒子，祂比世上所有的人，都貴重千萬倍。我們成為罪人，是由於亞當一個人犯罪的緣故，但如今藉著耶穌一個人的死，使我們都在神面前成為義了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "5baf7bd545320786c927ef7c86b04eed8096eef77aeec718a9514cabfb22371b",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "有位老師正在跟學生們說耶穌的故事。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "3a2717e57edadb11e2ec6021806be4d76a8b959876c103cdcbccf5cbb47fdc4f",
+      "seconds": 15.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.485,
+          "text": "有位學生問說：『耶穌一個人，怎麼能替世界上所有的人死呢?』老師想了半天，帶著孩子們來到大樹底下，收集許多枯樹的葉子，回來倒在桌上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3a0230b8e0327c6be2ff91470660568cec92f7677e0ed5f233ba10913ff1168d",
+      "seconds": 12.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.559,
+          "text": "她又把自己手上的鑽石戒指拿下來，放在另外一邊，問學生：『給你們選的話，你們想要哪一堆?』學生都說要戒指。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "03dc483f8b9dc8ce7be5e770d8e4fbe057c9b40b5c2588b167d57d2a36f71dfd",
+      "seconds": 9.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.107,
+          "text": "老師說：『為什麼不要那麼多的樹葉呢？』學生們說：『樹葉雖然多，卻不值錢。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e77570e7c986b2ff84850303adf503282111bcaed390d21012f3efecc1ead43f",
+      "seconds": 6.21,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.21,
+          "text": "』老師說：『對了，耶穌一個人怎麼能替所有人死呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "36d141b074f6f4c4f38f9dfb9e618ef629fa0d5687ed07d7f882ae24fa0010a5",
+      "seconds": 17.466,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.466,
+          "text": "因為祂是神的兒子，祂比世上所有的人，都貴重千萬倍。我們成為罪人，是由於亞當一個人犯罪的緣故，但如今藉著耶穌一個人的死，使我們都在神面前成為義了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e1ab27bc8c6998e046aa70f9a2dbb45c5ca41da490a2a3e7a43d9a4b67064048",
+      "seconds": 20.208,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.208,
+          "text": "有位老師正在跟學生們說耶穌的故事。有位學生問說：『耶穌一個人，怎麼能替世界上所有的人死呢?』老師想了半天，帶著孩子們來到大樹底下，收集許多枯樹的葉子，回來倒在桌上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "cedabf6c339a91a599ca6c2a47a15a8bfdfd9d04a2e25e17fb917b9bd45bc85d",
+      "seconds": 21.16,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.16,
+          "text": "她又把自己手上的鑽石戒指拿下來，放在另外一邊，問學生：『給你們選的話，你們想要哪一堆?』學生都說要戒指。老師說：『為什麼不要那麼多的樹葉呢？』學生們說：『樹葉雖然多，卻不值錢。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "9957c3dbfc1a6f071ed8028bd37507e50b036e72622d10f88851cce6b09863c1",
+      "seconds": 23.219,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.219,
+          "text": "』老師說：『對了，耶穌一個人怎麼能替所有人死呢？因為祂是神的兒子，祂比世上所有的人，都貴重千萬倍。我們成為罪人，是由於亞當一個人犯罪的緣故，但如今藉著耶穌一個人的死，使我們都在神面前成為義了。』"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "7f60c81b789dc8fd21062e31ea83924bcc29def43b60cfddbd7d228c0bf8f124",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "勞倫斯是一個積極操練與神同在的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "64e2e2900005848e6d458a5699377932af72b80b1cb50b7021a8a3dee10e38d1",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "在剛開始的幾年中，他劃出一段時間，來禱告親近神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "182e8bcf596f455c34a95b7be3498c988107f7840f4b2032f3210d01221f23f7",
+      "seconds": 9.235,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.235,
+          "text": "這樣持續實行了幾年之後，就是在他工作的時候，他也很謹慎的將心放在神面前。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "046d5612a720874f90559150e6c0978285acebecaac93cc64e14e3704de55528",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "這樣，就叫他大有喜樂，大得安慰。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7e76c8e2907b80c267f810357e91d0c60b09e2cc304e5828baf12f8a0df60056",
+      "seconds": 12.943,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.943,
+          "text": "即使他在作事最忙的時候，還能維持與主的禱告，按部就班，不慌不忙，很安靜的去作，與在禱告的時候毫無分別。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "7e00c517627cd77a307bfeb48d93272aafd76541129074b03712ceb96d60ffbf",
+      "seconds": 10.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.4,
+          "text": "雖然在廚房裡很嘈雜，有時幾個人同時向他要幾件東西，但是他與神同在，有極大的平安。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "7f60c81b789dc8fd21062e31ea83924bcc29def43b60cfddbd7d228c0bf8f124",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "勞倫斯是一個積極操練與神同在的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "64e2e2900005848e6d458a5699377932af72b80b1cb50b7021a8a3dee10e38d1",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "在剛開始的幾年中，他劃出一段時間，來禱告親近神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "182e8bcf596f455c34a95b7be3498c988107f7840f4b2032f3210d01221f23f7",
+      "seconds": 9.235,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.235,
+          "text": "這樣持續實行了幾年之後，就是在他工作的時候，他也很謹慎的將心放在神面前。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "046d5612a720874f90559150e6c0978285acebecaac93cc64e14e3704de55528",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "這樣，就叫他大有喜樂，大得安慰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7e76c8e2907b80c267f810357e91d0c60b09e2cc304e5828baf12f8a0df60056",
+      "seconds": 12.943,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.943,
+          "text": "即使他在作事最忙的時候，還能維持與主的禱告，按部就班，不慌不忙，很安靜的去作，與在禱告的時候毫無分別。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "7e00c517627cd77a307bfeb48d93272aafd76541129074b03712ceb96d60ffbf",
+      "seconds": 10.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.4,
+          "text": "雖然在廚房裡很嘈雜，有時幾個人同時向他要幾件東西，但是他與神同在，有極大的平安。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "7f60c81b789dc8fd21062e31ea83924bcc29def43b60cfddbd7d228c0bf8f124",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "勞倫斯是一個積極操練與神同在的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "64e2e2900005848e6d458a5699377932af72b80b1cb50b7021a8a3dee10e38d1",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "在剛開始的幾年中，他劃出一段時間，來禱告親近神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "182e8bcf596f455c34a95b7be3498c988107f7840f4b2032f3210d01221f23f7",
+      "seconds": 9.235,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.235,
+          "text": "這樣持續實行了幾年之後，就是在他工作的時候，他也很謹慎的將心放在神面前。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "046d5612a720874f90559150e6c0978285acebecaac93cc64e14e3704de55528",
+      "seconds": 5.031,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.031,
+          "text": "這樣，就叫他大有喜樂，大得安慰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7e76c8e2907b80c267f810357e91d0c60b09e2cc304e5828baf12f8a0df60056",
+      "seconds": 12.943,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.943,
+          "text": "即使他在作事最忙的時候，還能維持與主的禱告，按部就班，不慌不忙，很安靜的去作，與在禱告的時候毫無分別。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "7e00c517627cd77a307bfeb48d93272aafd76541129074b03712ceb96d60ffbf",
+      "seconds": 10.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.4,
+          "text": "雖然在廚房裡很嘈雜，有時幾個人同時向他要幾件東西，但是他與神同在，有極大的平安。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "915e2606b45ae90b88a4d90fd360e7844553c6f8cb70888edb9a92ee7a34b418",
+      "seconds": 11.515,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.515,
+          "text": "勞倫斯是一個積極操練與神同在的人。在剛開始的幾年中，他劃出一段時間，來禱告親近神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "88c46fa454374e0dfdd9636224d4e46f7b0befb922344111c15d115ce76fbee9",
+      "seconds": 13.759,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.759,
+          "text": "這樣持續實行了幾年之後，就是在他工作的時候，他也很謹慎的將心放在神面前。這樣，就叫他大有喜樂，大得安慰。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "25251118dd83102b138827d5d87a78083d0b7d1c4c32692ecce478e6381e2d5c",
+      "seconds": 22.836,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.836,
+          "text": "即使他在作事最忙的時候，還能維持與主的禱告，按部就班，不慌不忙，很安靜的去作，與在禱告的時候毫無分別。雖然在廚房裡很嘈雜，有時幾個人同時向他要幾件東西，但是他與神同在，有極大的平安。"
+        }
+      ]
+    }
+  ]
+}

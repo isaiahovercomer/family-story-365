@@ -1,0 +1,302 @@
+{
+  "slug": "enduring-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "75e3f0decf661cd0268df6ec2823212c45d01d9207b6080d47613464d3b8659a",
+      "seconds": 7.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.971,
+          "text": "歐戰結束時，在英國倫敦有一個凱旋的遊行，歡迎那些回國的士兵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "6e11784feb381acdf4ab42e4e9395b9ce0a775ae70915f1133e1e6ebd7082c4e",
+      "seconds": 5.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.812,
+          "text": "當士兵經過的時候，人們熱烈的鼓掌和稱讚。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "8b150ec021c799d2f8f80c5f0adfc02a9d4a3491ad3a1fd2c7499c82e05c9d6f",
+      "seconds": 13.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.894,
+          "text": "到了一個時候，鼓掌、稱讚的聲浪格外大了，許多人流淚，連貴族都起立致敬，甚至英王也拿下王冠致敬，這是什麼緣故呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a0f609aafb70899cc7e3131d3b27eb2326f4bd202bc9514db99ce44d39121b70",
+      "seconds": 10.116,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.116,
+          "text": "是因為在後面有一車一車的士兵，是在爭戰時受了創傷的，他們有的傷了手，有的傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "75b828f90edb357b89a4f67605cfdca4f14d0c11a1e6a4d3eefe216b6b6adcae",
+      "seconds": 6.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.693,
+          "text": "當這些傷兵經過時，真是享受了極隆重的尊敬與讚美。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "335db5c1f2a57ff3fe6979cd28a2ed8b8c0d53bee792572e352c3a824e730b71",
+      "seconds": 21.6,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.6,
+          "text": "前面的那些士兵所得的榮耀，遠遠比不上後面那些受傷的士兵。我們如果曾為主受過苦，到了見主那天，要像那些受傷的士兵凱旋時所享受的，鼓掌的聲音大，讚美的聲音大，並且有冠冕加在我們頭上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "75e3f0decf661cd0268df6ec2823212c45d01d9207b6080d47613464d3b8659a",
+      "seconds": 7.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.971,
+          "text": "歐戰結束時，在英國倫敦有一個凱旋的遊行，歡迎那些回國的士兵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "6e11784feb381acdf4ab42e4e9395b9ce0a775ae70915f1133e1e6ebd7082c4e",
+      "seconds": 5.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.812,
+          "text": "當士兵經過的時候，人們熱烈的鼓掌和稱讚。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "8b150ec021c799d2f8f80c5f0adfc02a9d4a3491ad3a1fd2c7499c82e05c9d6f",
+      "seconds": 13.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.894,
+          "text": "到了一個時候，鼓掌、稱讚的聲浪格外大了，許多人流淚，連貴族都起立致敬，甚至英王也拿下王冠致敬，這是什麼緣故呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a0f609aafb70899cc7e3131d3b27eb2326f4bd202bc9514db99ce44d39121b70",
+      "seconds": 10.116,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.116,
+          "text": "是因為在後面有一車一車的士兵，是在爭戰時受了創傷的，他們有的傷了手，有的傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "75b828f90edb357b89a4f67605cfdca4f14d0c11a1e6a4d3eefe216b6b6adcae",
+      "seconds": 6.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.693,
+          "text": "當這些傷兵經過時，真是享受了極隆重的尊敬與讚美。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "335db5c1f2a57ff3fe6979cd28a2ed8b8c0d53bee792572e352c3a824e730b71",
+      "seconds": 21.6,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.6,
+          "text": "前面的那些士兵所得的榮耀，遠遠比不上後面那些受傷的士兵。我們如果曾為主受過苦，到了見主那天，要像那些受傷的士兵凱旋時所享受的，鼓掌的聲音大，讚美的聲音大，並且有冠冕加在我們頭上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "75e3f0decf661cd0268df6ec2823212c45d01d9207b6080d47613464d3b8659a",
+      "seconds": 7.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.971,
+          "text": "歐戰結束時，在英國倫敦有一個凱旋的遊行，歡迎那些回國的士兵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "6e11784feb381acdf4ab42e4e9395b9ce0a775ae70915f1133e1e6ebd7082c4e",
+      "seconds": 5.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.812,
+          "text": "當士兵經過的時候，人們熱烈的鼓掌和稱讚。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "8b150ec021c799d2f8f80c5f0adfc02a9d4a3491ad3a1fd2c7499c82e05c9d6f",
+      "seconds": 13.894,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.894,
+          "text": "到了一個時候，鼓掌、稱讚的聲浪格外大了，許多人流淚，連貴族都起立致敬，甚至英王也拿下王冠致敬，這是什麼緣故呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a0f609aafb70899cc7e3131d3b27eb2326f4bd202bc9514db99ce44d39121b70",
+      "seconds": 10.116,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.116,
+          "text": "是因為在後面有一車一車的士兵，是在爭戰時受了創傷的，他們有的傷了手，有的傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "75b828f90edb357b89a4f67605cfdca4f14d0c11a1e6a4d3eefe216b6b6adcae",
+      "seconds": 6.693,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.693,
+          "text": "當這些傷兵經過時，真是享受了極隆重的尊敬與讚美。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "335db5c1f2a57ff3fe6979cd28a2ed8b8c0d53bee792572e352c3a824e730b71",
+      "seconds": 21.6,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.6,
+          "text": "前面的那些士兵所得的榮耀，遠遠比不上後面那些受傷的士兵。我們如果曾為主受過苦，到了見主那天，要像那些受傷的士兵凱旋時所享受的，鼓掌的聲音大，讚美的聲音大，並且有冠冕加在我們頭上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "de6a4ade3f0a44bd9f8d169b5d0c8ae319455c8ee3ef946a2c99adb613a61487",
+      "seconds": 13.276,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.276,
+          "text": "歐戰結束時，在英國倫敦有一個凱旋的遊行，歡迎那些回國的士兵。當士兵經過的時候，人們熱烈的鼓掌和稱讚。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "23c17fcda98304baa72635a0be7400613105e4ce547570fbe1edf4e5e41177d1",
+      "seconds": 23.503,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.503,
+          "text": "到了一個時候，鼓掌、稱讚的聲浪格外大了，許多人流淚，連貴族都起立致敬，甚至英王也拿下王冠致敬，這是什麼緣故呢？是因為在後面有一車一車的士兵，是在爭戰時受了創傷的，他們有的傷了手，有的傷了腳。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "77c6c075954f5db5fb1a708db9427f59f1c93c393c771fcafebaca52be7020b3",
+      "seconds": 27.836,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.836,
+          "text": "當這些傷兵經過時，真是享受了極隆重的尊敬與讚美。前面的那些士兵所得的榮耀，遠遠比不上後面那些受傷的士兵。我們如果曾為主受過苦，到了見主那天，要像那些受傷的士兵凱旋時所享受的，鼓掌的聲音大，讚美的聲音大，並且有冠冕加在我們頭上。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "fine-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "6fbf5ce6891531a9187d7ff0f0cd07f82e346ca92d3a0dfc82f068d71eb655b1",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "雕刻名家米開朗基羅，他的作品精巧奇妙，舉世聞名。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "457026f58ac183f260d6b7f8eb7920d2f757d7a0896739fd99034af65c94222e",
+      "seconds": 12.161,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.161,
+          "text": "有位參觀者在他的雕刻室瀏覽作品時，對米開朗基羅說：『這個石像和我上次看到的一樣，你為什麼不再加工呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "2afa82125cc4a9abd496777e5923a6b1ea5163397500d8463796e11889a54189",
+      "seconds": 12.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.971,
+          "text": "』這位雕刻大師指著石像回答說：『這裏我修正過，這裏我將它磨光，它的神情比以前更溫柔，它的肌肉比以前更強韌。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f08c47bccfc99f903fbb0e165855672a3bbdbbd0d94d3cb91bd1eb4d9b1c1678",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "當我修飾過後，它的面容更生動，四肢也更有力了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "9ff4e3440a9a7c5d3fd55bd2e1bf9b2722eba9040ac10b3655ec9a87ceecf8ec",
+      "seconds": 6.38,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.38,
+          "text": "』參觀者驚訝的說：『但這些都是無關緊要的細微處阿！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "e7f1b4131538cf766f3fb6e070e60350a4d51069216cd7cf6248ec50bb05de6b",
+      "seconds": 16.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.877,
+          "text": "』米開朗基羅說：『雖然全都是細微的地方，但是「完全」卻是由細微累積成的。』許多時候，神在我們身上的工作也是細微的，要讓我們漸漸模成祂兒子的形像。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "6fbf5ce6891531a9187d7ff0f0cd07f82e346ca92d3a0dfc82f068d71eb655b1",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "雕刻名家米開朗基羅，他的作品精巧奇妙，舉世聞名。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "457026f58ac183f260d6b7f8eb7920d2f757d7a0896739fd99034af65c94222e",
+      "seconds": 12.161,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.161,
+          "text": "有位參觀者在他的雕刻室瀏覽作品時，對米開朗基羅說：『這個石像和我上次看到的一樣，你為什麼不再加工呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "2afa82125cc4a9abd496777e5923a6b1ea5163397500d8463796e11889a54189",
+      "seconds": 12.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.971,
+          "text": "』這位雕刻大師指著石像回答說：『這裏我修正過，這裏我將它磨光，它的神情比以前更溫柔，它的肌肉比以前更強韌。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f08c47bccfc99f903fbb0e165855672a3bbdbbd0d94d3cb91bd1eb4d9b1c1678",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "當我修飾過後，它的面容更生動，四肢也更有力了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "9ff4e3440a9a7c5d3fd55bd2e1bf9b2722eba9040ac10b3655ec9a87ceecf8ec",
+      "seconds": 6.38,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.38,
+          "text": "』參觀者驚訝的說：『但這些都是無關緊要的細微處阿！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "e7f1b4131538cf766f3fb6e070e60350a4d51069216cd7cf6248ec50bb05de6b",
+      "seconds": 16.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.877,
+          "text": "』米開朗基羅說：『雖然全都是細微的地方，但是「完全」卻是由細微累積成的。』許多時候，神在我們身上的工作也是細微的，要讓我們漸漸模成祂兒子的形像。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "6fbf5ce6891531a9187d7ff0f0cd07f82e346ca92d3a0dfc82f068d71eb655b1",
+      "seconds": 6.948,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.948,
+          "text": "雕刻名家米開朗基羅，他的作品精巧奇妙，舉世聞名。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "457026f58ac183f260d6b7f8eb7920d2f757d7a0896739fd99034af65c94222e",
+      "seconds": 12.161,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.161,
+          "text": "有位參觀者在他的雕刻室瀏覽作品時，對米開朗基羅說：『這個石像和我上次看到的一樣，你為什麼不再加工呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "2afa82125cc4a9abd496777e5923a6b1ea5163397500d8463796e11889a54189",
+      "seconds": 12.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.971,
+          "text": "』這位雕刻大師指著石像回答說：『這裏我修正過，這裏我將它磨光，它的神情比以前更溫柔，它的肌肉比以前更強韌。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f08c47bccfc99f903fbb0e165855672a3bbdbbd0d94d3cb91bd1eb4d9b1c1678",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "當我修飾過後，它的面容更生動，四肢也更有力了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "9ff4e3440a9a7c5d3fd55bd2e1bf9b2722eba9040ac10b3655ec9a87ceecf8ec",
+      "seconds": 6.38,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.38,
+          "text": "』參觀者驚訝的說：『但這些都是無關緊要的細微處阿！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "e7f1b4131538cf766f3fb6e070e60350a4d51069216cd7cf6248ec50bb05de6b",
+      "seconds": 16.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.877,
+          "text": "』米開朗基羅說：『雖然全都是細微的地方，但是「完全」卻是由細微累積成的。』許多時候，神在我們身上的工作也是細微的，要讓我們漸漸模成祂兒子的形像。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "51d5c72ba7dda20d1b61a56070958af8b00b20ac16407ddccac3eff04bff4f18",
+      "seconds": 18.603,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.603,
+          "text": "雕刻名家米開朗基羅，他的作品精巧奇妙，舉世聞名。有位參觀者在他的雕刻室瀏覽作品時，對米開朗基羅說：『這個石像和我上次看到的一樣，你為什麼不再加工呢？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "18daa0326e95f5d1b1c51fb46d2681d6fd203f6d4e992ac5dad25d2a5375d0ec",
+      "seconds": 19.015,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.015,
+          "text": "』這位雕刻大師指著石像回答說：『這裏我修正過，這裏我將它磨光，它的神情比以前更溫柔，它的肌肉比以前更強韌。當我修飾過後，它的面容更生動，四肢也更有力了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3987aee44afa081b388065225936f4d34da4733c0cd6b023b86cc2896a8289f2",
+      "seconds": 21.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.92,
+          "text": "』參觀者驚訝的說：『但這些都是無關緊要的細微處阿！』米開朗基羅說：『雖然全都是細微的地方，但是「完全」卻是由細微累積成的。』許多時候，神在我們身上的工作也是細微的，要讓我們漸漸模成祂兒子的形像。"
+        }
+      ]
+    }
+  ]
+}

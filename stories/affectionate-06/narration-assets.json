@@ -1,0 +1,302 @@
+{
+  "slug": "affectionate-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "1e4faa8f1f9bb19b2a18a082b1c1f167ffa7e5fc83c5db7b783a84168028b721",
+      "seconds": 9.903,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.903,
+          "text": "十九世紀美國南北戰爭時，有兄弟兩人，一個住北方，一個住南方，都被徵召去當兵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "2082bae3f6c0d68f1a2e70c685897468eaea3a71a715f055c2d8729ea4c362a7",
+      "seconds": 10.08,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.08,
+          "text": "結果南方打了敗仗，許多士兵都被北方擄去。看守被擄的人中，有一位正是哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d2ec31c40395b50f597bcb40262de0d69cbf071311e034bd00edb47435eb7cb1",
+      "seconds": 10.798,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.798,
+          "text": "他看見被擄的人中有一個是他的弟弟，到了晚上，就把自己的衣服脫下，給弟弟穿上，要他快逃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3f3dca066ddfb5f799ba30989609f89c0635d6f2bec346bbd50bf1ea2803496d",
+      "seconds": 9.341,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.341,
+          "text": "當時的俘虜是隔天要槍斃的。他穿上弟弟的衣服後，頂著弟弟的名字被槍斃了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7535a253a4acda01a112a9e27a64bf4138e4a89969a8be1bfdbac52ee7ac5400",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "事後，有人查出來被槍斃的不是本人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "954a3eb04319c15123cb46080f4e6e7635262edcbe4f6a194572e16117624a6b",
+      "seconds": 13.503,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.503,
+          "text": "然而根據法律，一個人不能死兩次，他哥哥已經替他死，所以只好釋放他。這位士兵哥哥替死的愛，是愛至極的表現。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "1e4faa8f1f9bb19b2a18a082b1c1f167ffa7e5fc83c5db7b783a84168028b721",
+      "seconds": 9.903,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.903,
+          "text": "十九世紀美國南北戰爭時，有兄弟兩人，一個住北方，一個住南方，都被徵召去當兵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "2082bae3f6c0d68f1a2e70c685897468eaea3a71a715f055c2d8729ea4c362a7",
+      "seconds": 10.08,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.08,
+          "text": "結果南方打了敗仗，許多士兵都被北方擄去。看守被擄的人中，有一位正是哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d2ec31c40395b50f597bcb40262de0d69cbf071311e034bd00edb47435eb7cb1",
+      "seconds": 10.798,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.798,
+          "text": "他看見被擄的人中有一個是他的弟弟，到了晚上，就把自己的衣服脫下，給弟弟穿上，要他快逃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3f3dca066ddfb5f799ba30989609f89c0635d6f2bec346bbd50bf1ea2803496d",
+      "seconds": 9.341,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.341,
+          "text": "當時的俘虜是隔天要槍斃的。他穿上弟弟的衣服後，頂著弟弟的名字被槍斃了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7535a253a4acda01a112a9e27a64bf4138e4a89969a8be1bfdbac52ee7ac5400",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "事後，有人查出來被槍斃的不是本人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "954a3eb04319c15123cb46080f4e6e7635262edcbe4f6a194572e16117624a6b",
+      "seconds": 13.503,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.503,
+          "text": "然而根據法律，一個人不能死兩次，他哥哥已經替他死，所以只好釋放他。這位士兵哥哥替死的愛，是愛至極的表現。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "1e4faa8f1f9bb19b2a18a082b1c1f167ffa7e5fc83c5db7b783a84168028b721",
+      "seconds": 9.903,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.903,
+          "text": "十九世紀美國南北戰爭時，有兄弟兩人，一個住北方，一個住南方，都被徵召去當兵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "2082bae3f6c0d68f1a2e70c685897468eaea3a71a715f055c2d8729ea4c362a7",
+      "seconds": 10.08,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.08,
+          "text": "結果南方打了敗仗，許多士兵都被北方擄去。看守被擄的人中，有一位正是哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d2ec31c40395b50f597bcb40262de0d69cbf071311e034bd00edb47435eb7cb1",
+      "seconds": 10.798,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.798,
+          "text": "他看見被擄的人中有一個是他的弟弟，到了晚上，就把自己的衣服脫下，給弟弟穿上，要他快逃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3f3dca066ddfb5f799ba30989609f89c0635d6f2bec346bbd50bf1ea2803496d",
+      "seconds": 9.341,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.341,
+          "text": "當時的俘虜是隔天要槍斃的。他穿上弟弟的衣服後，頂著弟弟的名字被槍斃了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7535a253a4acda01a112a9e27a64bf4138e4a89969a8be1bfdbac52ee7ac5400",
+      "seconds": 5.144,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.144,
+          "text": "事後，有人查出來被槍斃的不是本人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "954a3eb04319c15123cb46080f4e6e7635262edcbe4f6a194572e16117624a6b",
+      "seconds": 13.503,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.503,
+          "text": "然而根據法律，一個人不能死兩次，他哥哥已經替他死，所以只好釋放他。這位士兵哥哥替死的愛，是愛至極的表現。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "940215c9f5811919e1fefd0ae19bad73018bebc21ecbf4459d11be7c2195a3d7",
+      "seconds": 19.526,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.526,
+          "text": "十九世紀美國南北戰爭時，有兄弟兩人，一個住北方，一個住南方，都被徵召去當兵。結果南方打了敗仗，許多士兵都被北方擄去。看守被擄的人中，有一位正是哥哥。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "9c3adcc5ed23b9b9ea627d6d4492636338f457b5e043751854f5a2158d34de1b",
+      "seconds": 19.682,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.682,
+          "text": "他看見被擄的人中有一個是他的弟弟，到了晚上，就把自己的衣服脫下，給弟弟穿上，要他快逃。當時的俘虜是隔天要槍斃的。他穿上弟弟的衣服後，頂著弟弟的名字被槍斃了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "d1ad5a1fd012915ebcfc4657ce6cd911bdd4bfed38a16cac0188a6421cccbfe0",
+      "seconds": 18.191,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.191,
+          "text": "事後，有人查出來被槍斃的不是本人。然而根據法律，一個人不能死兩次，他哥哥已經替他死，所以只好釋放他。這位士兵哥哥替死的愛，是愛至極的表現。"
+        }
+      ]
+    }
+  ]
+}

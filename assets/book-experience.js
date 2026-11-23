@@ -8,6 +8,7 @@ const basePath = `./stories/${slug}/`;
 const storageKey = slug === 'ice-cream-money' ? 'family-story-365-progress-v1' : `family-story-365-progress-v1:${slug}`;
 
 const unitMap = {
+  性格: {en: 'Character', group: 1},
   真: {en: 'Genuine', group: 1}, 準: {en: 'Exact', group: 1}, 緊: {en: 'Strict', group: 1},
   勤: {en: 'Diligent', group: 2}, 大: {en: 'Broad', group: 2}, 細: {en: 'Fine', group: 2},
   穩: {en: 'Stable', group: 3}, 忍: {en: 'Patient', group: 3}, 深: {en: 'Deep', group: 3},

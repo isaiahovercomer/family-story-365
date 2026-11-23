@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "ff89297d5777dd69296c84876ad08327f38685073b6349a8af924256564aa298",
+      "seconds": 6.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.266,
+          "text": "有一次，有艘船載著三萬六千隻金絲雀開往對岸。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "5a9add12fc3fe7813d069dbf8ebc28a63c9889ea5957676ccef9d58dbecf371e",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "開船後，本來風平浪靜，金絲雀全都安靜無聲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "fa11b29dd3470fe0bfbb735142890d170463449206d3f343d75bcaa8848eb361",
+      "seconds": 10.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.94,
+          "text": "但是到了第三天，忽然遇見了大風暴，風雨交加，每個乘客都十分驚恐，孩子們也嚇得大哭起來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "53a291c650f98d82c6febebd9d2d0c973a8bd4f32eb76fa45af7086ad4dead83",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "在風暴越來越猛烈的時候，忽然有一隻金絲雀開始歌唱。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7285e5908ce029b394c37ccb9ad30119a3060c0350ba5e580d56498e531eaabd",
+      "seconds": 17.786,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.786,
+          "text": "不久，三萬六千隻金絲雀全都和聲唱了起來，大人們的心漸漸安穩下來，孩子們也被金絲雀美妙的歌聲吸引，大家都忘記了船外的狂風暴雨，陶醉在金絲雀美妙的歌聲中。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "29f6551892e823fb5a803d4b1e2555f4e14890917c094b42b65fc43feb9cffd8",
+      "seconds": 9.377,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.377,
+          "text": "當難處如同風雨臨到時，不要怕，主耶穌是我們的信心，我們只需要歌唱享受祂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "ff89297d5777dd69296c84876ad08327f38685073b6349a8af924256564aa298",
+      "seconds": 6.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.266,
+          "text": "有一次，有艘船載著三萬六千隻金絲雀開往對岸。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "5a9add12fc3fe7813d069dbf8ebc28a63c9889ea5957676ccef9d58dbecf371e",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "開船後，本來風平浪靜，金絲雀全都安靜無聲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "fa11b29dd3470fe0bfbb735142890d170463449206d3f343d75bcaa8848eb361",
+      "seconds": 10.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.94,
+          "text": "但是到了第三天，忽然遇見了大風暴，風雨交加，每個乘客都十分驚恐，孩子們也嚇得大哭起來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "53a291c650f98d82c6febebd9d2d0c973a8bd4f32eb76fa45af7086ad4dead83",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "在風暴越來越猛烈的時候，忽然有一隻金絲雀開始歌唱。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7285e5908ce029b394c37ccb9ad30119a3060c0350ba5e580d56498e531eaabd",
+      "seconds": 17.786,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.786,
+          "text": "不久，三萬六千隻金絲雀全都和聲唱了起來，大人們的心漸漸安穩下來，孩子們也被金絲雀美妙的歌聲吸引，大家都忘記了船外的狂風暴雨，陶醉在金絲雀美妙的歌聲中。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "29f6551892e823fb5a803d4b1e2555f4e14890917c094b42b65fc43feb9cffd8",
+      "seconds": 9.377,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.377,
+          "text": "當難處如同風雨臨到時，不要怕，主耶穌是我們的信心，我們只需要歌唱享受祂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "ff89297d5777dd69296c84876ad08327f38685073b6349a8af924256564aa298",
+      "seconds": 6.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.266,
+          "text": "有一次，有艘船載著三萬六千隻金絲雀開往對岸。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "5a9add12fc3fe7813d069dbf8ebc28a63c9889ea5957676ccef9d58dbecf371e",
+      "seconds": 6.352,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.352,
+          "text": "開船後，本來風平浪靜，金絲雀全都安靜無聲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "fa11b29dd3470fe0bfbb735142890d170463449206d3f343d75bcaa8848eb361",
+      "seconds": 10.94,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.94,
+          "text": "但是到了第三天，忽然遇見了大風暴，風雨交加，每個乘客都十分驚恐，孩子們也嚇得大哭起來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "53a291c650f98d82c6febebd9d2d0c973a8bd4f32eb76fa45af7086ad4dead83",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "在風暴越來越猛烈的時候，忽然有一隻金絲雀開始歌唱。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7285e5908ce029b394c37ccb9ad30119a3060c0350ba5e580d56498e531eaabd",
+      "seconds": 17.786,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.786,
+          "text": "不久，三萬六千隻金絲雀全都和聲唱了起來，大人們的心漸漸安穩下來，孩子們也被金絲雀美妙的歌聲吸引，大家都忘記了船外的狂風暴雨，陶醉在金絲雀美妙的歌聲中。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "29f6551892e823fb5a803d4b1e2555f4e14890917c094b42b65fc43feb9cffd8",
+      "seconds": 9.377,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.377,
+          "text": "當難處如同風雨臨到時，不要怕，主耶穌是我們的信心，我們只需要歌唱享受祂。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3e8a87ee369c0530759aa929931c34abdfcab9720798dbbf258afcf57b972b84",
+      "seconds": 12.111,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.111,
+          "text": "有一次，有艘船載著三萬六千隻金絲雀開往對岸。開船後，本來風平浪靜，金絲雀全都安靜無聲。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "904f48f00de6d7dadcb7039e248623e6d927ce4d29a5d1ac3db13b6363401e2c",
+      "seconds": 17.197,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.197,
+          "text": "但是到了第三天，忽然遇見了大風暴，風雨交加，每個乘客都十分驚恐，孩子們也嚇得大哭起來。在風暴越來越猛烈的時候，忽然有一隻金絲雀開始歌唱。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4910e7029eea0e0d1264635e1d94e1f7c94c87bab27f0bc3ffe9edd7a439c12c",
+      "seconds": 26.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.657,
+          "text": "不久，三萬六千隻金絲雀全都和聲唱了起來，大人們的心漸漸安穩下來，孩子們也被金絲雀美妙的歌聲吸引，大家都忘記了船外的狂風暴雨，陶醉在金絲雀美妙的歌聲中。當難處如同風雨臨到時，不要怕，主耶穌是我們的信心，我們只需要歌唱享受祂。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "warm-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "93829d24ed2d817f411f9471cc71cbeba30a5406b40220a0df944e668a0f325f",
+      "seconds": 4.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.292,
+          "text": "彼得和約翰是主耶穌的門徒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4baa35a22bd462f89eca11c822d8ec4c311923f61a171f4ab3853f7c0a3c41f2",
+      "seconds": 10.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.542,
+          "text": "有一天他們正要去聖殿禱告，看見一個生來瘸腿的人坐在聖殿門口，懇求路過的人給他一些錢。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a41a202a936fd4272d424ae0cab08d871a8927f3c95068ea2e00bb63da4486a7",
+      "seconds": 6.849,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.849,
+          "text": "彼得身上並沒有錢，但他有熱切的靈要把主耶穌給這人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "8ba784dd2a2c5f8412ba70b7ee85bcb9e72e7c55fad687c69b2fbe9bfc22f67b",
+      "seconds": 10.698,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.698,
+          "text": "就對他說，『金銀我都沒有，只把我所有的給你；我在拿撒勒人耶穌基督的名裡，叫你起來行走！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "cb6e45fe7572b7a4e13973c6737b2104574ff7411bb773d09313d6c6c2364813",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "』然後抓著那人的右手，把他扶了起來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "35f5a3c6192dca0e1c721208034989549a9fc3324591ae4486d0f4411325f839",
+      "seconds": 22.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.296,
+          "text": "說也奇怪，原來那人的雙腳一點兒力氣也沒有，現在卻健壯了，也站得直，可以走路了。他同他們進了聖殿，走著，跳著，又讚美神。願我們都像彼得一樣，將主耶穌的名字，告訴更多的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "93829d24ed2d817f411f9471cc71cbeba30a5406b40220a0df944e668a0f325f",
+      "seconds": 4.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.292,
+          "text": "彼得和約翰是主耶穌的門徒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4baa35a22bd462f89eca11c822d8ec4c311923f61a171f4ab3853f7c0a3c41f2",
+      "seconds": 10.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.542,
+          "text": "有一天他們正要去聖殿禱告，看見一個生來瘸腿的人坐在聖殿門口，懇求路過的人給他一些錢。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a41a202a936fd4272d424ae0cab08d871a8927f3c95068ea2e00bb63da4486a7",
+      "seconds": 6.849,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.849,
+          "text": "彼得身上並沒有錢，但他有熱切的靈要把主耶穌給這人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "8ba784dd2a2c5f8412ba70b7ee85bcb9e72e7c55fad687c69b2fbe9bfc22f67b",
+      "seconds": 10.698,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.698,
+          "text": "就對他說，『金銀我都沒有，只把我所有的給你；我在拿撒勒人耶穌基督的名裡，叫你起來行走！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "cb6e45fe7572b7a4e13973c6737b2104574ff7411bb773d09313d6c6c2364813",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "』然後抓著那人的右手，把他扶了起來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "35f5a3c6192dca0e1c721208034989549a9fc3324591ae4486d0f4411325f839",
+      "seconds": 22.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.296,
+          "text": "說也奇怪，原來那人的雙腳一點兒力氣也沒有，現在卻健壯了，也站得直，可以走路了。他同他們進了聖殿，走著，跳著，又讚美神。願我們都像彼得一樣，將主耶穌的名字，告訴更多的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "93829d24ed2d817f411f9471cc71cbeba30a5406b40220a0df944e668a0f325f",
+      "seconds": 4.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.292,
+          "text": "彼得和約翰是主耶穌的門徒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4baa35a22bd462f89eca11c822d8ec4c311923f61a171f4ab3853f7c0a3c41f2",
+      "seconds": 10.542,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.542,
+          "text": "有一天他們正要去聖殿禱告，看見一個生來瘸腿的人坐在聖殿門口，懇求路過的人給他一些錢。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a41a202a936fd4272d424ae0cab08d871a8927f3c95068ea2e00bb63da4486a7",
+      "seconds": 6.849,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.849,
+          "text": "彼得身上並沒有錢，但他有熱切的靈要把主耶穌給這人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "8ba784dd2a2c5f8412ba70b7ee85bcb9e72e7c55fad687c69b2fbe9bfc22f67b",
+      "seconds": 10.698,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.698,
+          "text": "就對他說，『金銀我都沒有，只把我所有的給你；我在拿撒勒人耶穌基督的名裡，叫你起來行走！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "cb6e45fe7572b7a4e13973c6737b2104574ff7411bb773d09313d6c6c2364813",
+      "seconds": 5.159,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.159,
+          "text": "』然後抓著那人的右手，把他扶了起來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "35f5a3c6192dca0e1c721208034989549a9fc3324591ae4486d0f4411325f839",
+      "seconds": 22.296,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.296,
+          "text": "說也奇怪，原來那人的雙腳一點兒力氣也沒有，現在卻健壯了，也站得直，可以走路了。他同他們進了聖殿，走著，跳著，又讚美神。願我們都像彼得一樣，將主耶穌的名字，告訴更多的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ff49e48f24af41db87ada39a5bbb14bda8d9abd7f8b85c944f5c335b685cfde4",
+      "seconds": 14.327,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.327,
+          "text": "彼得和約翰是主耶穌的門徒。有一天他們正要去聖殿禱告，看見一個生來瘸腿的人坐在聖殿門口，懇求路過的人給他一些錢。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "84ab0fdc7a00ab8fa7fa638c6c01fc83e38dd4de70fbc9f9f7c2f589ad6ca331",
+      "seconds": 17.04,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.04,
+          "text": "彼得身上並沒有錢，但他有熱切的靈要把主耶穌給這人。就對他說，『金銀我都沒有，只把我所有的給你；我在拿撒勒人耶穌基督的名裡，叫你起來行走！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5c1e45efdcc0572f68c92b95b29282b5fe7fdf4587a2b54283b277fecf6653c3",
+      "seconds": 26.998,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.998,
+          "text": "』然後抓著那人的右手，把他扶了起來。說也奇怪，原來那人的雙腳一點兒力氣也沒有，現在卻健壯了，也站得直，可以走路了。他同他們進了聖殿，走著，跳著，又讚美神。願我們都像彼得一樣，將主耶穌的名字，告訴更多的人。"
+        }
+      ]
+    }
+  ]
+}

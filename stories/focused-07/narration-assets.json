@@ -1,0 +1,302 @@
+{
+  "slug": "focused-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "72dbdda4cac4d9d9fbb0252db7ac4705ade985e7181a532b49eeb4d55ac48ef2",
+      "seconds": 9.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.455,
+          "text": "某次夜裡，明月皎潔高掛在空中。有一家兄弟五人一起跑到庭院玩捉迷藏。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ea5171605b0ec032226812d29f1d0efc0e22191aa2cbaa190c4447f71284a58d",
+      "seconds": 13.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.156,
+          "text": "最小的弟弟因為躲在井旁，無意間發現井底也有一個月亮，又亮又圓，他就向哥哥們說：『哥哥，井底下有個月亮好美啊！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "94380f91abadd9d3f3f08a317445b5713b447bc031a5c83af4dd8dc6b38c1dd9",
+      "seconds": 11.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.103,
+          "text": "』哥哥們一聽都圍過來看。老三平常比別人調皮，當他跑來的時候，就拿了一塊石頭投進井裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "136f426a0c3efa578eaf186b167d6e8f2c26440fad1963962c4636f329ffa55e",
+      "seconds": 11.529,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.529,
+          "text": "井水震動，井的月亮也就變得支離破碎。最小的弟弟哭著說：『哥哥，為什麼月亮變成這個樣子？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d86321dd9bfb09b9b0c55a1cceee713b7888732654dfbf79e222f214bc290732",
+      "seconds": 10.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.613,
+          "text": "』哥哥說：『別難過，你看天上的月亮還是那麼圓，那麼亮。』弟弟抬頭一看，立刻破涕為笑了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c652bd4b68884e9ae5851dff4a832f2f7b4b0257a79acefda81080679a239145",
+      "seconds": 14.1,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.1,
+          "text": "人間的盼望是脆弱的，突然來的戰爭、疾病、患難就能把我們的美夢打碎。讓我們將目光轉移，專一集中在主耶穌身上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "72dbdda4cac4d9d9fbb0252db7ac4705ade985e7181a532b49eeb4d55ac48ef2",
+      "seconds": 9.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.455,
+          "text": "某次夜裡，明月皎潔高掛在空中。有一家兄弟五人一起跑到庭院玩捉迷藏。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ea5171605b0ec032226812d29f1d0efc0e22191aa2cbaa190c4447f71284a58d",
+      "seconds": 13.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.156,
+          "text": "最小的弟弟因為躲在井旁，無意間發現井底也有一個月亮，又亮又圓，他就向哥哥們說：『哥哥，井底下有個月亮好美啊！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "94380f91abadd9d3f3f08a317445b5713b447bc031a5c83af4dd8dc6b38c1dd9",
+      "seconds": 11.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.103,
+          "text": "』哥哥們一聽都圍過來看。老三平常比別人調皮，當他跑來的時候，就拿了一塊石頭投進井裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "136f426a0c3efa578eaf186b167d6e8f2c26440fad1963962c4636f329ffa55e",
+      "seconds": 11.529,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.529,
+          "text": "井水震動，井的月亮也就變得支離破碎。最小的弟弟哭著說：『哥哥，為什麼月亮變成這個樣子？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d86321dd9bfb09b9b0c55a1cceee713b7888732654dfbf79e222f214bc290732",
+      "seconds": 10.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.613,
+          "text": "』哥哥說：『別難過，你看天上的月亮還是那麼圓，那麼亮。』弟弟抬頭一看，立刻破涕為笑了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c652bd4b68884e9ae5851dff4a832f2f7b4b0257a79acefda81080679a239145",
+      "seconds": 14.1,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.1,
+          "text": "人間的盼望是脆弱的，突然來的戰爭、疾病、患難就能把我們的美夢打碎。讓我們將目光轉移，專一集中在主耶穌身上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "72dbdda4cac4d9d9fbb0252db7ac4705ade985e7181a532b49eeb4d55ac48ef2",
+      "seconds": 9.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.455,
+          "text": "某次夜裡，明月皎潔高掛在空中。有一家兄弟五人一起跑到庭院玩捉迷藏。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ea5171605b0ec032226812d29f1d0efc0e22191aa2cbaa190c4447f71284a58d",
+      "seconds": 13.156,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.156,
+          "text": "最小的弟弟因為躲在井旁，無意間發現井底也有一個月亮，又亮又圓，他就向哥哥們說：『哥哥，井底下有個月亮好美啊！"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "94380f91abadd9d3f3f08a317445b5713b447bc031a5c83af4dd8dc6b38c1dd9",
+      "seconds": 11.103,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.103,
+          "text": "』哥哥們一聽都圍過來看。老三平常比別人調皮，當他跑來的時候，就拿了一塊石頭投進井裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "136f426a0c3efa578eaf186b167d6e8f2c26440fad1963962c4636f329ffa55e",
+      "seconds": 11.529,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.529,
+          "text": "井水震動，井的月亮也就變得支離破碎。最小的弟弟哭著說：『哥哥，為什麼月亮變成這個樣子？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d86321dd9bfb09b9b0c55a1cceee713b7888732654dfbf79e222f214bc290732",
+      "seconds": 10.613,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.613,
+          "text": "』哥哥說：『別難過，你看天上的月亮還是那麼圓，那麼亮。』弟弟抬頭一看，立刻破涕為笑了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c652bd4b68884e9ae5851dff4a832f2f7b4b0257a79acefda81080679a239145",
+      "seconds": 14.1,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.1,
+          "text": "人間的盼望是脆弱的，突然來的戰爭、疾病、患難就能把我們的美夢打碎。讓我們將目光轉移，專一集中在主耶穌身上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e0da96dfd529048cc23e6ec07f846e21a1831288ad676d88a75c65562ab2ec18",
+      "seconds": 22.154,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.154,
+          "text": "某次夜裡，明月皎潔高掛在空中。有一家兄弟五人一起跑到庭院玩捉迷藏。最小的弟弟因為躲在井旁，無意間發現井底也有一個月亮，又亮又圓，他就向哥哥們說：『哥哥，井底下有個月亮好美啊！"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "860973b198522565fede1df099eeb7ef65d0cecb2ae7df20a3ffc5a35fe59041",
+      "seconds": 22.225,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.225,
+          "text": "』哥哥們一聽都圍過來看。老三平常比別人調皮，當他跑來的時候，就拿了一塊石頭投進井裡。井水震動，井的月亮也就變得支離破碎。最小的弟弟哭著說：『哥哥，為什麼月亮變成這個樣子？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "75404cdc147abcab717ae961410abe0fb9fb5c1696bb1154f117b2e6174c28b5",
+      "seconds": 24.256,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.256,
+          "text": "』哥哥說：『別難過，你看天上的月亮還是那麼圓，那麼亮。』弟弟抬頭一看，立刻破涕為笑了。人間的盼望是脆弱的，突然來的戰爭、疾病、患難就能把我們的美夢打碎。讓我們將目光轉移，專一集中在主耶穌身上。"
+        }
+      ]
+    }
+  ]
+}

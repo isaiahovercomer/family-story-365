@@ -1,0 +1,302 @@
+{
+  "slug": "fair-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "42282f8bf978ace1ac8ac32ae1d7e235ed2b07c8d36fe450a0038a98b8bc0e5f",
+      "seconds": 12.389,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.389,
+          "text": "一七二二年四月，新生鐸夫買下一座古老的莊園，並接納一批遭逼迫而逃難的摩爾維亞弟兄們，讓他們在這裡生活；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "615a23c8dedefb31b0bffb89f2d9c5c7b8fd210a931222c1dcb9e0ac231d6696",
+      "seconds": 11.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.586,
+          "text": "他們因此將這個新的避難所取名為『主護村』。漸漸地，許多受逼迫的信徒，都到這裡來尋覓居所。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d749033378840f52ff234eda4f9e13537aab28b7a42237aa4907cbb8d6260c98",
+      "seconds": 5.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.982,
+          "text": "他們實行弟兄相愛，活出甜美、榮耀的見證。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "064728424df5dcf24638f47f93c6e8b46c899601e6a67561d5bd8483f3ecfd38",
+      "seconds": 10.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.471,
+          "text": "三百年後，召會在德國買下了美以琳相調中心，修建的工程才完成兩週，就發生了烏俄戰爭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "8bc2592c80b9963e49157122f3bad227c61c208de50a509f9a65cc39e50b88dd",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "許多烏克蘭的難民逃離到了歐洲，其中絕大多數是婦女和孩子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "2f46e8ae6a32982a6ae2dd4fcf26318c89cf6105e04d4107be52557c2c3d9eab",
+      "seconds": 13.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.866,
+          "text": "美以琳莊園適時的打開，接待這些遠離家園的聖徒和孩子們，使他們在異鄉得到溫暖的住處；並且仍然可以實行弟兄相愛的召會生活。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "42282f8bf978ace1ac8ac32ae1d7e235ed2b07c8d36fe450a0038a98b8bc0e5f",
+      "seconds": 12.389,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.389,
+          "text": "一七二二年四月，新生鐸夫買下一座古老的莊園，並接納一批遭逼迫而逃難的摩爾維亞弟兄們，讓他們在這裡生活；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "615a23c8dedefb31b0bffb89f2d9c5c7b8fd210a931222c1dcb9e0ac231d6696",
+      "seconds": 11.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.586,
+          "text": "他們因此將這個新的避難所取名為『主護村』。漸漸地，許多受逼迫的信徒，都到這裡來尋覓居所。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d749033378840f52ff234eda4f9e13537aab28b7a42237aa4907cbb8d6260c98",
+      "seconds": 5.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.982,
+          "text": "他們實行弟兄相愛，活出甜美、榮耀的見證。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "064728424df5dcf24638f47f93c6e8b46c899601e6a67561d5bd8483f3ecfd38",
+      "seconds": 10.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.471,
+          "text": "三百年後，召會在德國買下了美以琳相調中心，修建的工程才完成兩週，就發生了烏俄戰爭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "8bc2592c80b9963e49157122f3bad227c61c208de50a509f9a65cc39e50b88dd",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "許多烏克蘭的難民逃離到了歐洲，其中絕大多數是婦女和孩子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "2f46e8ae6a32982a6ae2dd4fcf26318c89cf6105e04d4107be52557c2c3d9eab",
+      "seconds": 13.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.866,
+          "text": "美以琳莊園適時的打開，接待這些遠離家園的聖徒和孩子們，使他們在異鄉得到溫暖的住處；並且仍然可以實行弟兄相愛的召會生活。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "42282f8bf978ace1ac8ac32ae1d7e235ed2b07c8d36fe450a0038a98b8bc0e5f",
+      "seconds": 12.389,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.389,
+          "text": "一七二二年四月，新生鐸夫買下一座古老的莊園，並接納一批遭逼迫而逃難的摩爾維亞弟兄們，讓他們在這裡生活；"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "615a23c8dedefb31b0bffb89f2d9c5c7b8fd210a931222c1dcb9e0ac231d6696",
+      "seconds": 11.586,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.586,
+          "text": "他們因此將這個新的避難所取名為『主護村』。漸漸地，許多受逼迫的信徒，都到這裡來尋覓居所。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d749033378840f52ff234eda4f9e13537aab28b7a42237aa4907cbb8d6260c98",
+      "seconds": 5.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.982,
+          "text": "他們實行弟兄相愛，活出甜美、榮耀的見證。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "064728424df5dcf24638f47f93c6e8b46c899601e6a67561d5bd8483f3ecfd38",
+      "seconds": 10.471,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.471,
+          "text": "三百年後，召會在德國買下了美以琳相調中心，修建的工程才完成兩週，就發生了烏俄戰爭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "8bc2592c80b9963e49157122f3bad227c61c208de50a509f9a65cc39e50b88dd",
+      "seconds": 7.531,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.531,
+          "text": "許多烏克蘭的難民逃離到了歐洲，其中絕大多數是婦女和孩子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "2f46e8ae6a32982a6ae2dd4fcf26318c89cf6105e04d4107be52557c2c3d9eab",
+      "seconds": 13.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.866,
+          "text": "美以琳莊園適時的打開，接待這些遠離家園的聖徒和孩子們，使他們在異鄉得到溫暖的住處；並且仍然可以實行弟兄相愛的召會生活。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "065140b92c3d1d3b93666ba207c4e934ae9389f301ae7318cbc3f0653bcc5690",
+      "seconds": 22.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.523,
+          "text": "一七二二年四月，新生鐸夫買下一座古老的莊園，並接納一批遭逼迫而逃難的摩爾維亞弟兄們，讓他們在這裡生活；他們因此將這個新的避難所取名為『主護村』。漸漸地，許多受逼迫的信徒，都到這裡來尋覓居所。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "54626b8cdfa08ca3c55fabce90371d7206d5a07dafd4a083bf1eef9496c3e869",
+      "seconds": 15.947,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.947,
+          "text": "他們實行弟兄相愛，活出甜美、榮耀的見證。三百年後，召會在德國買下了美以琳相調中心，修建的工程才完成兩週，就發生了烏俄戰爭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "371f5d0230da511388c8f0df3dc1d7a494da2c87fe0ce4f2d91818237f080936",
+      "seconds": 20.89,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.89,
+          "text": "許多烏克蘭的難民逃離到了歐洲，其中絕大多數是婦女和孩子。美以琳莊園適時的打開，接待這些遠離家園的聖徒和孩子們，使他們在異鄉得到溫暖的住處；並且仍然可以實行弟兄相愛的召會生活。"
+        }
+      ]
+    }
+  ]
+}

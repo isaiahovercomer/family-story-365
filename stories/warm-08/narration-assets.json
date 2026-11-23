@@ -1,0 +1,302 @@
+{
+  "slug": "warm-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "6faa707eb07504d5d44d8f7841f1d79206064c1a9716b1d05781c5a942adeeff",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "一九四二年，納粹在波蘭華沙建立了一個猶太人集中居住區。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "9535a7003c3cc6cb3e64d3ad8fc4a4423942b4f51e0e4b7f32dac96652fce59d",
+      "seconds": 12.353,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.353,
+          "text": "一個波蘭女子伊蕾娜看到那裡極差的生活條件，心靈受到極大的震撼。她下定決心要幫助這些無辜的猶太人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "de87f26b18d3151c0150982cc51ced57befc124b20b2cd1e15be40c0b93c3612",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "她主動向一些猶太家庭建議，把他們的孩子帶出集中區。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c58571a12ffce7bec5da48d8516ecebb4eba2b683f67a8d8f04f7d24c31bddb9",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "她把孩子們說成傷寒病人，用救護車運走；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "4a7cde38860827b5f75a3ab1f2ed081eb1e4cbdd1f007fbac6051b1117b47184",
+      "seconds": 9.463,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.463,
+          "text": "還使用垃圾袋、工具箱、商品包裝箱、裝土豆的袋子，將孩子們運出集中區。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "71a35ac24840c0e5303336575581babe452a7648dfb88a62df2ee5f9ea50f012",
+      "seconds": 27.012,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.012,
+          "text": "不幸的是，她的救援被納粹發現而被關在監牢裡，然而，她未曾說出任何一個孩子的名字。多年後她的事跡和照片被登在報紙上，許多當年得救的孩子打電話來給她：『我還記得你的模樣，我是這些孩子中的一個，多虧了你，我們才有今天的生命，我想來看望妳。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "6faa707eb07504d5d44d8f7841f1d79206064c1a9716b1d05781c5a942adeeff",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "一九四二年，納粹在波蘭華沙建立了一個猶太人集中居住區。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "9535a7003c3cc6cb3e64d3ad8fc4a4423942b4f51e0e4b7f32dac96652fce59d",
+      "seconds": 12.353,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.353,
+          "text": "一個波蘭女子伊蕾娜看到那裡極差的生活條件，心靈受到極大的震撼。她下定決心要幫助這些無辜的猶太人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "de87f26b18d3151c0150982cc51ced57befc124b20b2cd1e15be40c0b93c3612",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "她主動向一些猶太家庭建議，把他們的孩子帶出集中區。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c58571a12ffce7bec5da48d8516ecebb4eba2b683f67a8d8f04f7d24c31bddb9",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "她把孩子們說成傷寒病人，用救護車運走；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "4a7cde38860827b5f75a3ab1f2ed081eb1e4cbdd1f007fbac6051b1117b47184",
+      "seconds": 9.463,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.463,
+          "text": "還使用垃圾袋、工具箱、商品包裝箱、裝土豆的袋子，將孩子們運出集中區。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "71a35ac24840c0e5303336575581babe452a7648dfb88a62df2ee5f9ea50f012",
+      "seconds": 27.012,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.012,
+          "text": "不幸的是，她的救援被納粹發現而被關在監牢裡，然而，她未曾說出任何一個孩子的名字。多年後她的事跡和照片被登在報紙上，許多當年得救的孩子打電話來給她：『我還記得你的模樣，我是這些孩子中的一個，多虧了你，我們才有今天的生命，我想來看望妳。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "6faa707eb07504d5d44d8f7841f1d79206064c1a9716b1d05781c5a942adeeff",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "一九四二年，納粹在波蘭華沙建立了一個猶太人集中居住區。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "9535a7003c3cc6cb3e64d3ad8fc4a4423942b4f51e0e4b7f32dac96652fce59d",
+      "seconds": 12.353,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.353,
+          "text": "一個波蘭女子伊蕾娜看到那裡極差的生活條件，心靈受到極大的震撼。她下定決心要幫助這些無辜的猶太人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "de87f26b18d3151c0150982cc51ced57befc124b20b2cd1e15be40c0b93c3612",
+      "seconds": 6.778,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.778,
+          "text": "她主動向一些猶太家庭建議，把他們的孩子帶出集中區。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c58571a12ffce7bec5da48d8516ecebb4eba2b683f67a8d8f04f7d24c31bddb9",
+      "seconds": 5.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.684,
+          "text": "她把孩子們說成傷寒病人，用救護車運走；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "4a7cde38860827b5f75a3ab1f2ed081eb1e4cbdd1f007fbac6051b1117b47184",
+      "seconds": 9.463,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.463,
+          "text": "還使用垃圾袋、工具箱、商品包裝箱、裝土豆的袋子，將孩子們運出集中區。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "71a35ac24840c0e5303336575581babe452a7648dfb88a62df2ee5f9ea50f012",
+      "seconds": 27.012,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.012,
+          "text": "不幸的是，她的救援被納粹發現而被關在監牢裡，然而，她未曾說出任何一個孩子的名字。多年後她的事跡和照片被登在報紙上，許多當年得救的孩子打電話來給她：『我還記得你的模樣，我是這些孩子中的一個，多虧了你，我們才有今天的生命，我想來看望妳。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "3039ead4a2494da8c6120f8cd8c27c9103be438d280dd2ce348c985bf73bd71e",
+      "seconds": 19.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.128,
+          "text": "一九四二年，納粹在波蘭華沙建立了一個猶太人集中居住區。一個波蘭女子伊蕾娜看到那裡極差的生活條件，心靈受到極大的震撼。她下定決心要幫助這些無辜的猶太人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "dae2c8248ff1fe9608ec0ada70b54f8cc2440335ba4c49e270e2d2ae60c48105",
+      "seconds": 11.955,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.955,
+          "text": "她主動向一些猶太家庭建議，把他們的孩子帶出集中區。她把孩子們說成傷寒病人，用救護車運走；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c2b56c548a07bf27a7d045ade552a2ceb2f83dccfc93c92a6a3e7766d4bf8725",
+      "seconds": 36.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 36.018,
+          "text": "還使用垃圾袋、工具箱、商品包裝箱、裝土豆的袋子，將孩子們運出集中區。不幸的是，她的救援被納粹發現而被關在監牢裡，然而，她未曾說出任何一個孩子的名字。多年後她的事跡和照片被登在報紙上，許多當年得救的孩子打電話來給她：『我還記得你的模樣，我是這些孩子中的一個，多虧了你，我們才有今天的生命，我想來看望妳。』"
+        }
+      ]
+    }
+  ]
+}

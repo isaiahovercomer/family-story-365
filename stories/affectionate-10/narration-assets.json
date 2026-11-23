@@ -1,0 +1,302 @@
+{
+  "slug": "affectionate-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "4753d8b92d04e8d09f0c3adfed6e97bd2d3695198be2d324a34e00e657576c4f",
+      "seconds": 7.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.843,
+          "text": "有一個小孩坐在路旁，他的手中有一隻小鳥，小鳥的翅膀受傷了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c1d294e0e60658dec7fe6391a1ef25f78aa48de87d4b4741d3d70992a0ffa8ca",
+      "seconds": 8.298,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.298,
+          "text": "一位仁慈的老奶奶經過，就問小孩，是否願意將那隻可憐的小鳥交給她。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "6725d468c55dbed3d457535760b04ac45924a3306dddeebd2b6803e67c602eac",
+      "seconds": 9.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.207,
+          "text": "她帶回去醫治、看護，等到小鳥完全復原後，再放牠走，讓牠享受自由。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "2ffc73d2c8d7e779ebb193b96e01726ada5390f33584c3e4349e594150235d07",
+      "seconds": 7.999,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.999,
+          "text": "小孩思想了片刻，答道：『對不起，我想還是由我自己照顧牠好了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f7105e93a309aac59d806d3e680bf18303040b6b5cb24bdacdc2ad28aab11930",
+      "seconds": 10.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.23,
+          "text": "』接著又說，『因為我懂得牠的難處。』老奶奶不大明白小孩的意思，等他站了起來，她才明白；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "4fef866bf806a9df5406abe491d5270226ef6466a632516528c3a124129652b7",
+      "seconds": 16.685,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.685,
+          "text": "原來小孩的腳也受了傷，腿上有石膏綁著。因為他自己受過傷，所以懂得受傷小鳥的難處。自己經歷過難處的人，才能幫助有同樣難處的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "4753d8b92d04e8d09f0c3adfed6e97bd2d3695198be2d324a34e00e657576c4f",
+      "seconds": 7.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.843,
+          "text": "有一個小孩坐在路旁，他的手中有一隻小鳥，小鳥的翅膀受傷了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c1d294e0e60658dec7fe6391a1ef25f78aa48de87d4b4741d3d70992a0ffa8ca",
+      "seconds": 8.298,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.298,
+          "text": "一位仁慈的老奶奶經過，就問小孩，是否願意將那隻可憐的小鳥交給她。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "6725d468c55dbed3d457535760b04ac45924a3306dddeebd2b6803e67c602eac",
+      "seconds": 9.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.207,
+          "text": "她帶回去醫治、看護，等到小鳥完全復原後，再放牠走，讓牠享受自由。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "2ffc73d2c8d7e779ebb193b96e01726ada5390f33584c3e4349e594150235d07",
+      "seconds": 7.999,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.999,
+          "text": "小孩思想了片刻，答道：『對不起，我想還是由我自己照顧牠好了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f7105e93a309aac59d806d3e680bf18303040b6b5cb24bdacdc2ad28aab11930",
+      "seconds": 10.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.23,
+          "text": "』接著又說，『因為我懂得牠的難處。』老奶奶不大明白小孩的意思，等他站了起來，她才明白；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "4fef866bf806a9df5406abe491d5270226ef6466a632516528c3a124129652b7",
+      "seconds": 16.685,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.685,
+          "text": "原來小孩的腳也受了傷，腿上有石膏綁著。因為他自己受過傷，所以懂得受傷小鳥的難處。自己經歷過難處的人，才能幫助有同樣難處的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "4753d8b92d04e8d09f0c3adfed6e97bd2d3695198be2d324a34e00e657576c4f",
+      "seconds": 7.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.843,
+          "text": "有一個小孩坐在路旁，他的手中有一隻小鳥，小鳥的翅膀受傷了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c1d294e0e60658dec7fe6391a1ef25f78aa48de87d4b4741d3d70992a0ffa8ca",
+      "seconds": 8.298,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.298,
+          "text": "一位仁慈的老奶奶經過，就問小孩，是否願意將那隻可憐的小鳥交給她。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "6725d468c55dbed3d457535760b04ac45924a3306dddeebd2b6803e67c602eac",
+      "seconds": 9.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.207,
+          "text": "她帶回去醫治、看護，等到小鳥完全復原後，再放牠走，讓牠享受自由。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "2ffc73d2c8d7e779ebb193b96e01726ada5390f33584c3e4349e594150235d07",
+      "seconds": 7.999,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.999,
+          "text": "小孩思想了片刻，答道：『對不起，我想還是由我自己照顧牠好了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f7105e93a309aac59d806d3e680bf18303040b6b5cb24bdacdc2ad28aab11930",
+      "seconds": 10.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.23,
+          "text": "』接著又說，『因為我懂得牠的難處。』老奶奶不大明白小孩的意思，等他站了起來，她才明白；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "4fef866bf806a9df5406abe491d5270226ef6466a632516528c3a124129652b7",
+      "seconds": 16.685,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.685,
+          "text": "原來小孩的腳也受了傷，腿上有石膏綁著。因為他自己受過傷，所以懂得受傷小鳥的難處。自己經歷過難處的人，才能幫助有同樣難處的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "9e834291a78ab586fa9e55d2e4474fae0017b14e0d26843951e5d2be26b53604",
+      "seconds": 15.634,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.634,
+          "text": "有一個小孩坐在路旁，他的手中有一隻小鳥，小鳥的翅膀受傷了。一位仁慈的老奶奶經過，就問小孩，是否願意將那隻可憐的小鳥交給她。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "f21f208eb7ce85090fd84c507eacf1216671a33bf77a31819bb6107d97dbdd6a",
+      "seconds": 16.699,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.699,
+          "text": "她帶回去醫治、看護，等到小鳥完全復原後，再放牠走，讓牠享受自由。小孩思想了片刻，答道：『對不起，我想還是由我自己照顧牠好了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1fa6857792366ac95a3394d44f2e789b3bea65eac43f4125c6cc4da6449c875c",
+      "seconds": 25.634,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.634,
+          "text": "』接著又說，『因為我懂得牠的難處。』老奶奶不大明白小孩的意思，等他站了起來，她才明白；原來小孩的腳也受了傷，腿上有石膏綁著。因為他自己受過傷，所以懂得受傷小鳥的難處。自己經歷過難處的人，才能幫助有同樣難處的人。"
+        }
+      ]
+    }
+  ]
+}

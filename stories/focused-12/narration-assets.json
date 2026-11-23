@@ -1,0 +1,302 @@
+{
+  "slug": "focused-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "7a99153708cf82d19a6d2206ed0295578522d2940a5599583c4a1985a0e9971f",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "有一次，傳道人撒都坐在河岸上，看見一些魚張著嘴巴浮在水面，嘴巴一張一合，不知道在作什麼。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a1f7ef5caaa2f3af1e2f4f042f0b80e8d9395b1e230a4400db5152148d650232",
+      "seconds": 9.143,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.143,
+          "text": "起初他以為牠們在找小魚吃。後來他才知道，牠們是在那裡呼吸空氣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7203a81869b7cffac2e59da8e25a8acfed846c7edcda3582c335be3b65d2cf4f",
+      "seconds": 10.165,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.165,
+          "text": "雖然牠們在水底下也可以呼吸，然而有時必須上到水面。基督徒也和這些魚一樣；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "07e8c5eb2e6a6b3d2bfe2adc86a7aae13cee2639c38cc58b52b15eda9a366747",
+      "seconds": 5.13,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.13,
+          "text": "在工作的時候，雖然也可以和神親近；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ae862b81029eaf6b2daaff507e5fa398a50dea5a2b98e5fdebd1cb1a298afdb0",
+      "seconds": 4.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.207,
+          "text": "也可以隨時隨地禱告接觸神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ed8ddf5ca136c69cfa4d764870cd78ee49c6aeac94fb2f5c9c2208970d7c1365",
+      "seconds": 12.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.878,
+          "text": "但在一天之內，我們還是得劃出專特的時間，單獨來親近神。清晨這一段時間，就是單獨親近神最好的時間。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "7a99153708cf82d19a6d2206ed0295578522d2940a5599583c4a1985a0e9971f",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "有一次，傳道人撒都坐在河岸上，看見一些魚張著嘴巴浮在水面，嘴巴一張一合，不知道在作什麼。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a1f7ef5caaa2f3af1e2f4f042f0b80e8d9395b1e230a4400db5152148d650232",
+      "seconds": 9.143,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.143,
+          "text": "起初他以為牠們在找小魚吃。後來他才知道，牠們是在那裡呼吸空氣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7203a81869b7cffac2e59da8e25a8acfed846c7edcda3582c335be3b65d2cf4f",
+      "seconds": 10.165,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.165,
+          "text": "雖然牠們在水底下也可以呼吸，然而有時必須上到水面。基督徒也和這些魚一樣；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "07e8c5eb2e6a6b3d2bfe2adc86a7aae13cee2639c38cc58b52b15eda9a366747",
+      "seconds": 5.13,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.13,
+          "text": "在工作的時候，雖然也可以和神親近；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ae862b81029eaf6b2daaff507e5fa398a50dea5a2b98e5fdebd1cb1a298afdb0",
+      "seconds": 4.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.207,
+          "text": "也可以隨時隨地禱告接觸神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ed8ddf5ca136c69cfa4d764870cd78ee49c6aeac94fb2f5c9c2208970d7c1365",
+      "seconds": 12.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.878,
+          "text": "但在一天之內，我們還是得劃出專特的時間，單獨來親近神。清晨這一段時間，就是單獨親近神最好的時間。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "7a99153708cf82d19a6d2206ed0295578522d2940a5599583c4a1985a0e9971f",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "有一次，傳道人撒都坐在河岸上，看見一些魚張著嘴巴浮在水面，嘴巴一張一合，不知道在作什麼。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a1f7ef5caaa2f3af1e2f4f042f0b80e8d9395b1e230a4400db5152148d650232",
+      "seconds": 9.143,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.143,
+          "text": "起初他以為牠們在找小魚吃。後來他才知道，牠們是在那裡呼吸空氣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7203a81869b7cffac2e59da8e25a8acfed846c7edcda3582c335be3b65d2cf4f",
+      "seconds": 10.165,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.165,
+          "text": "雖然牠們在水底下也可以呼吸，然而有時必須上到水面。基督徒也和這些魚一樣；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "07e8c5eb2e6a6b3d2bfe2adc86a7aae13cee2639c38cc58b52b15eda9a366747",
+      "seconds": 5.13,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.13,
+          "text": "在工作的時候，雖然也可以和神親近；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ae862b81029eaf6b2daaff507e5fa398a50dea5a2b98e5fdebd1cb1a298afdb0",
+      "seconds": 4.207,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.207,
+          "text": "也可以隨時隨地禱告接觸神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ed8ddf5ca136c69cfa4d764870cd78ee49c6aeac94fb2f5c9c2208970d7c1365",
+      "seconds": 12.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.878,
+          "text": "但在一天之內，我們還是得劃出專特的時間，單獨來親近神。清晨這一段時間，就是單獨親近神最好的時間。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "f8393a14bac13a8c3de5f9a38f348dbd728c9acc3af5587488aedff4740a9cfc",
+      "seconds": 19.91,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.91,
+          "text": "有一次，傳道人撒都坐在河岸上，看見一些魚張著嘴巴浮在水面，嘴巴一張一合，不知道在作什麼。起初他以為牠們在找小魚吃。後來他才知道，牠們是在那裡呼吸空氣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "5dbc1418ae6ca8b4b45c37b77486b98e1f3e3987c68d88ca8742fa950ddbf3cd",
+      "seconds": 14.029,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.029,
+          "text": "雖然牠們在水底下也可以呼吸，然而有時必須上到水面。基督徒也和這些魚一樣；在工作的時候，雖然也可以和神親近；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "9f17e4cf1487678f235150209f5ff21a80ee37bbfc384c8343a096ff2631a07e",
+      "seconds": 16.628,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.628,
+          "text": "也可以隨時隨地禱告接觸神。但在一天之內，我們還是得劃出專特的時間，單獨來親近神。清晨這一段時間，就是單獨親近神最好的時間。"
+        }
+      ]
+    }
+  ]
+}

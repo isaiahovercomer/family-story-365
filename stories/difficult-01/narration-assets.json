@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9db9d0b6effa888671d96a3a2b063bd098e368e3cda9789297f5b428e098aea3",
+      "seconds": 8.923,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.923,
+          "text": "有一次，美國發生旱災，不管是人還是動植物，都因為缺水而快要死亡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "ed43f67da3207bb254903f527609893571671e2792d8eccfabd60938025d558a",
+      "seconds": 8.213,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.213,
+          "text": "在嚴重的乾旱下，斐尼向神禱告：『神阿，我們不是要命令你怎樣作；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "1a1e8ce8c688f888fab6774818d3b4d5ad9135e58c81cec6d98c1a9388995854",
+      "seconds": 10.762,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.762,
+          "text": "但你曾勉勵我們到你面前禱告，就像孩子到父親面前一樣。我們現在來，我們所要的是雨。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6200c932431867146faf76c52ba8b1b3c081a7036af3f0b0c015e24a43442252",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.663,
+          "text": "我們的草場已經枯乾了。你如果不給雨，牛羊就快要死光了，我們的田地也不會有收成。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3dcd3a4aec10285085fb62f0c3888a8f27cf0d7adfcdca8c747421df9b2e69b0",
+      "seconds": 9.711,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.711,
+          "text": "神阿，求你賜下雨來，現在就賜下。雖然我們現在沒有看到一點下雨的跡象；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "6595c76bf028b5dd0f133bab389b12bff958fc1b419e6c4c4f7b00a53d4291f0",
+      "seconds": 11.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.444,
+          "text": "但是在你沒有難成的事。奉主的名求，阿們。』神果然賜下大雨，眾人都同聲讚美神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9db9d0b6effa888671d96a3a2b063bd098e368e3cda9789297f5b428e098aea3",
+      "seconds": 8.923,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.923,
+          "text": "有一次，美國發生旱災，不管是人還是動植物，都因為缺水而快要死亡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "ed43f67da3207bb254903f527609893571671e2792d8eccfabd60938025d558a",
+      "seconds": 8.213,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.213,
+          "text": "在嚴重的乾旱下，斐尼向神禱告：『神阿，我們不是要命令你怎樣作；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "1a1e8ce8c688f888fab6774818d3b4d5ad9135e58c81cec6d98c1a9388995854",
+      "seconds": 10.762,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.762,
+          "text": "但你曾勉勵我們到你面前禱告，就像孩子到父親面前一樣。我們現在來，我們所要的是雨。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6200c932431867146faf76c52ba8b1b3c081a7036af3f0b0c015e24a43442252",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.663,
+          "text": "我們的草場已經枯乾了。你如果不給雨，牛羊就快要死光了，我們的田地也不會有收成。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3dcd3a4aec10285085fb62f0c3888a8f27cf0d7adfcdca8c747421df9b2e69b0",
+      "seconds": 9.711,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.711,
+          "text": "神阿，求你賜下雨來，現在就賜下。雖然我們現在沒有看到一點下雨的跡象；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "6595c76bf028b5dd0f133bab389b12bff958fc1b419e6c4c4f7b00a53d4291f0",
+      "seconds": 11.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.444,
+          "text": "但是在你沒有難成的事。奉主的名求，阿們。』神果然賜下大雨，眾人都同聲讚美神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9db9d0b6effa888671d96a3a2b063bd098e368e3cda9789297f5b428e098aea3",
+      "seconds": 8.923,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.923,
+          "text": "有一次，美國發生旱災，不管是人還是動植物，都因為缺水而快要死亡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "ed43f67da3207bb254903f527609893571671e2792d8eccfabd60938025d558a",
+      "seconds": 8.213,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.213,
+          "text": "在嚴重的乾旱下，斐尼向神禱告：『神阿，我們不是要命令你怎樣作；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "1a1e8ce8c688f888fab6774818d3b4d5ad9135e58c81cec6d98c1a9388995854",
+      "seconds": 10.762,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.762,
+          "text": "但你曾勉勵我們到你面前禱告，就像孩子到父親面前一樣。我們現在來，我們所要的是雨。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6200c932431867146faf76c52ba8b1b3c081a7036af3f0b0c015e24a43442252",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.663,
+          "text": "我們的草場已經枯乾了。你如果不給雨，牛羊就快要死光了，我們的田地也不會有收成。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3dcd3a4aec10285085fb62f0c3888a8f27cf0d7adfcdca8c747421df9b2e69b0",
+      "seconds": 9.711,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.711,
+          "text": "神阿，求你賜下雨來，現在就賜下。雖然我們現在沒有看到一點下雨的跡象；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "6595c76bf028b5dd0f133bab389b12bff958fc1b419e6c4c4f7b00a53d4291f0",
+      "seconds": 11.444,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.444,
+          "text": "但是在你沒有難成的事。奉主的名求，阿們。』神果然賜下大雨，眾人都同聲讚美神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "4e43894a2ecb2a6bc03b7a444855f4c8ecbd7342e2bcfef9d9b890cbf7b275cd",
+      "seconds": 16.628,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.628,
+          "text": "有一次，美國發生旱災，不管是人還是動植物，都因為缺水而快要死亡。在嚴重的乾旱下，斐尼向神禱告：『神阿，我們不是要命令你怎樣作；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "adb367dc07cb51b09b5b44d14e356a7ce21e1894b5752ea2f5f80b5da55fd71a",
+      "seconds": 21.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.018,
+          "text": "但你曾勉勵我們到你面前禱告，就像孩子到父親面前一樣。我們現在來，我們所要的是雨。我們的草場已經枯乾了。你如果不給雨，牛羊就快要死光了，我們的田地也不會有收成。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "52ed42c410e1cbf7438342cc618fe6678229c66c64863123d2600d6271b857ae",
+      "seconds": 19.91,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.91,
+          "text": "神阿，求你賜下雨來，現在就賜下。雖然我們現在沒有看到一點下雨的跡象；但是在你沒有難成的事。奉主的名求，阿們。』神果然賜下大雨，眾人都同聲讚美神。"
+        }
+      ]
+    }
+  ]
+}

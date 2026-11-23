@@ -1,0 +1,302 @@
+{
+  "slug": "patient-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "0dd9c2f977c5e25f21f55ed03d0c4c74568378d7402e5b0645a61f8b692fc26f",
+      "seconds": 11.43,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.43,
+          "text": "雅各的父母因為戰亂的關係，舉家坐船到了巴勒斯坦。他們剛抵達時，雅各還很小，什麼都不懂。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4eec5eb980e683ec4007871c1bfa0f1391b9cd66bd5df86bd76efe88e9a9135c",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "當時，那塊地上什麼都沒有，遍山長滿了荊棘和蒺藜。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "1f6500394b3ec5d40578f8625d997b1c8413ef18dee5ee1a6a480ba693606178",
+      "seconds": 14.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.363,
+          "text": "他們花了許多時間把枯樹挪去，拔去荊棘、蒺藜和野草，努力開墾土地，又撒下橘子和葡萄的種子，並且天天灌溉、施肥。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "e7d28b515bdd006e90151d1aeef3186007309cd5a0ee4617aede221b58a0340d",
+      "seconds": 3.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.823,
+          "text": "他們也自己蓋造房子居住。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ef35928e3e607ac4ff56436516c4dea363df8ff23c5429020abaa8784514461c",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "這樣辛苦了好幾年，終於有又甜又大的葡萄和橘子可以吃，並且還可以拿去市場賣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "0422327bbbe914d690cd2fc8ff2fea8f764da426d2c8c8646326909ab8191dd1",
+      "seconds": 16.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.557,
+          "text": "他們把所賺得的錢，用來買日用必需品。在他們經年累月的殷勤、恆忍和勞苦下，原本這塊荒蕪的地，現在每年都能結出纍纍下垂的橘子和葡萄了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "0dd9c2f977c5e25f21f55ed03d0c4c74568378d7402e5b0645a61f8b692fc26f",
+      "seconds": 11.43,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.43,
+          "text": "雅各的父母因為戰亂的關係，舉家坐船到了巴勒斯坦。他們剛抵達時，雅各還很小，什麼都不懂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4eec5eb980e683ec4007871c1bfa0f1391b9cd66bd5df86bd76efe88e9a9135c",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "當時，那塊地上什麼都沒有，遍山長滿了荊棘和蒺藜。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "1f6500394b3ec5d40578f8625d997b1c8413ef18dee5ee1a6a480ba693606178",
+      "seconds": 14.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.363,
+          "text": "他們花了許多時間把枯樹挪去，拔去荊棘、蒺藜和野草，努力開墾土地，又撒下橘子和葡萄的種子，並且天天灌溉、施肥。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "e7d28b515bdd006e90151d1aeef3186007309cd5a0ee4617aede221b58a0340d",
+      "seconds": 3.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.823,
+          "text": "他們也自己蓋造房子居住。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ef35928e3e607ac4ff56436516c4dea363df8ff23c5429020abaa8784514461c",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "這樣辛苦了好幾年，終於有又甜又大的葡萄和橘子可以吃，並且還可以拿去市場賣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "0422327bbbe914d690cd2fc8ff2fea8f764da426d2c8c8646326909ab8191dd1",
+      "seconds": 16.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.557,
+          "text": "他們把所賺得的錢，用來買日用必需品。在他們經年累月的殷勤、恆忍和勞苦下，原本這塊荒蕪的地，現在每年都能結出纍纍下垂的橘子和葡萄了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "0dd9c2f977c5e25f21f55ed03d0c4c74568378d7402e5b0645a61f8b692fc26f",
+      "seconds": 11.43,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.43,
+          "text": "雅各的父母因為戰亂的關係，舉家坐船到了巴勒斯坦。他們剛抵達時，雅各還很小，什麼都不懂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4eec5eb980e683ec4007871c1bfa0f1391b9cd66bd5df86bd76efe88e9a9135c",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "當時，那塊地上什麼都沒有，遍山長滿了荊棘和蒺藜。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "1f6500394b3ec5d40578f8625d997b1c8413ef18dee5ee1a6a480ba693606178",
+      "seconds": 14.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.363,
+          "text": "他們花了許多時間把枯樹挪去，拔去荊棘、蒺藜和野草，努力開墾土地，又撒下橘子和葡萄的種子，並且天天灌溉、施肥。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "e7d28b515bdd006e90151d1aeef3186007309cd5a0ee4617aede221b58a0340d",
+      "seconds": 3.823,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.823,
+          "text": "他們也自己蓋造房子居住。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ef35928e3e607ac4ff56436516c4dea363df8ff23c5429020abaa8784514461c",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "這樣辛苦了好幾年，終於有又甜又大的葡萄和橘子可以吃，並且還可以拿去市場賣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "0422327bbbe914d690cd2fc8ff2fea8f764da426d2c8c8646326909ab8191dd1",
+      "seconds": 16.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.557,
+          "text": "他們把所賺得的錢，用來買日用必需品。在他們經年累月的殷勤、恆忍和勞苦下，原本這塊荒蕪的地，現在每年都能結出纍纍下垂的橘子和葡萄了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ec947756e9f7a3751b9e9d5cfc2abb5989cc0fefbf2d32849c24c1cf7a97f909",
+      "seconds": 17.893,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.893,
+          "text": "雅各的父母因為戰亂的關係，舉家坐船到了巴勒斯坦。他們剛抵達時，雅各還很小，什麼都不懂。當時，那塊地上什麼都沒有，遍山長滿了荊棘和蒺藜。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "01e6775f0e3d032f4fc607e5c2f038318b61ca6de87f2d87cef355a73c0eba07",
+      "seconds": 17.68,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.68,
+          "text": "他們花了許多時間把枯樹挪去，拔去荊棘、蒺藜和野草，努力開墾土地，又撒下橘子和葡萄的種子，並且天天灌溉、施肥。他們也自己蓋造房子居住。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "517993c86201b5f92d7871b710a17aa19fb563ebc44a0ffc2f8b20608e801762",
+      "seconds": 25.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.62,
+          "text": "這樣辛苦了好幾年，終於有又甜又大的葡萄和橘子可以吃，並且還可以拿去市場賣。他們把所賺得的錢，用來買日用必需品。在他們經年累月的殷勤、恆忍和勞苦下，原本這塊荒蕪的地，現在每年都能結出纍纍下垂的橘子和葡萄了。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "fair-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "21e8a82e178cbd70cc0c27e6ded8635ae58d4c8926211f89d1f6257f0e642f31",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "從前有兩個旅行的人，經過一個地方，看見一個將要凍死的人倒在地上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4c5e9ad893c94a686a9c4ffce42e5695e8c02db9432a1b082c8ff2e952adb600",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "第一個人說：『我穿得很暖，足以抵禦外面寒氣，我仍要繼續前進。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "2fe35664cf2433b78dc2d2eadc427836004918a8290c84179a21ce200345a88a",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "』但是第二個人說：『這個人還有一口氣在，我不能撇下他獨自離去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "abdb54e7efaa8da017b20335a219462b5562227696631c586af2d74c39f9938d",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "』他就彎下身去，盡力搓揉那個人的身體，使那個人的身體溫暖起來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "c51ef762b4dbf4e434dbf652c3e93ee02e234340a141e7c8ff6d351c7a75a9c2",
+      "seconds": 10.805,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.805,
+          "text": "最後，這個可憐的人勉強張開他的眼睛，甦醒過來。於是，他和他的恩人並肩往前走。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "f2cac4836877870258e33fb530eb1b635f76ba4b237e871c6fa89819be51c44d",
+      "seconds": 19.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.214,
+          "text": "走到一半，他們看見那個自私自利的人已經凍死在路旁。這一個良善的人因為盡力拯救他人，在他努力救人的時候，血液開始活動，增加了自身的熱力，因而保全了自己的性命。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "21e8a82e178cbd70cc0c27e6ded8635ae58d4c8926211f89d1f6257f0e642f31",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "從前有兩個旅行的人，經過一個地方，看見一個將要凍死的人倒在地上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4c5e9ad893c94a686a9c4ffce42e5695e8c02db9432a1b082c8ff2e952adb600",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "第一個人說：『我穿得很暖，足以抵禦外面寒氣，我仍要繼續前進。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "2fe35664cf2433b78dc2d2eadc427836004918a8290c84179a21ce200345a88a",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "』但是第二個人說：『這個人還有一口氣在，我不能撇下他獨自離去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "abdb54e7efaa8da017b20335a219462b5562227696631c586af2d74c39f9938d",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "』他就彎下身去，盡力搓揉那個人的身體，使那個人的身體溫暖起來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "c51ef762b4dbf4e434dbf652c3e93ee02e234340a141e7c8ff6d351c7a75a9c2",
+      "seconds": 10.805,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.805,
+          "text": "最後，這個可憐的人勉強張開他的眼睛，甦醒過來。於是，他和他的恩人並肩往前走。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "f2cac4836877870258e33fb530eb1b635f76ba4b237e871c6fa89819be51c44d",
+      "seconds": 19.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.214,
+          "text": "走到一半，他們看見那個自私自利的人已經凍死在路旁。這一個良善的人因為盡力拯救他人，在他努力救人的時候，血液開始活動，增加了自身的熱力，因而保全了自己的性命。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "21e8a82e178cbd70cc0c27e6ded8635ae58d4c8926211f89d1f6257f0e642f31",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "從前有兩個旅行的人，經過一個地方，看見一個將要凍死的人倒在地上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4c5e9ad893c94a686a9c4ffce42e5695e8c02db9432a1b082c8ff2e952adb600",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "第一個人說：『我穿得很暖，足以抵禦外面寒氣，我仍要繼續前進。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "2fe35664cf2433b78dc2d2eadc427836004918a8290c84179a21ce200345a88a",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "』但是第二個人說：『這個人還有一口氣在，我不能撇下他獨自離去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "abdb54e7efaa8da017b20335a219462b5562227696631c586af2d74c39f9938d",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "』他就彎下身去，盡力搓揉那個人的身體，使那個人的身體溫暖起來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "c51ef762b4dbf4e434dbf652c3e93ee02e234340a141e7c8ff6d351c7a75a9c2",
+      "seconds": 10.805,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.805,
+          "text": "最後，這個可憐的人勉強張開他的眼睛，甦醒過來。於是，他和他的恩人並肩往前走。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "f2cac4836877870258e33fb530eb1b635f76ba4b237e871c6fa89819be51c44d",
+      "seconds": 19.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.214,
+          "text": "走到一半，他們看見那個自私自利的人已經凍死在路旁。這一個良善的人因為盡力拯救他人，在他努力救人的時候，血液開始活動，增加了自身的熱力，因而保全了自己的性命。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "1f840352355c758782318da98e6a5cabac0d2d1c15c805a85155bb6f9def862d",
+      "seconds": 15.563,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.563,
+          "text": "從前有兩個旅行的人，經過一個地方，看見一個將要凍死的人倒在地上。第一個人說：『我穿得很暖，足以抵禦外面寒氣，我仍要繼續前進。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "76a5144f109ddc1a4deede6724ce15deca843e5af36c776fe389e96873cec117",
+      "seconds": 14.605,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.605,
+          "text": "』但是第二個人說：『這個人還有一口氣在，我不能撇下他獨自離去。』他就彎下身去，盡力搓揉那個人的身體，使那個人的身體溫暖起來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4776619dbf57029acfcf247d0be14454cd8295bf765292979e6cdb64c241f3ac",
+      "seconds": 29.611,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.611,
+          "text": "最後，這個可憐的人勉強張開他的眼睛，甦醒過來。於是，他和他的恩人並肩往前走。走到一半，他們看見那個自私自利的人已經凍死在路旁。這一個良善的人因為盡力拯救他人，在他努力救人的時候，血液開始活動，增加了自身的熱力，因而保全了自己的性命。"
+        }
+      ]
+    }
+  ]
+}

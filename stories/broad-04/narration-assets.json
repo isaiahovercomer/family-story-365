@@ -1,0 +1,302 @@
+{
+  "slug": "broad-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e867da2cfbc9c527fa5e8b5ac9bccbbb82f265f87489a40df37cea6479644881",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "有一位父親因為家中書籍太多，正在樓上整理書房。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "925b2360fe0164b51e03027b4e59f2a199f3b6447ebd5184cca3e6197bd89d84",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他的孩子很愛父親，不願意自己去玩耍，也盡他所能的幫忙父親，想把書本都搬到樓上去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b7a0f6a6c0cc1255a2c00687a483397ff8b5b8e6e4a191c84ee54b7e7a55bc4c",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "忽然間，孩子卻嚎啕大哭，父親覺得奇怪，連忙走出房間去看。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "205a80c79b75fab699c3d0b221e8d72d9bf79a6191d74f4f53adb37a5bfa8285",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "原來他抱著一本大書，怎麼拖也拖不動，就坐在地上哭了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "270f5f5445b8574077ace11494ebe38578f11a250b8f9b51036a496843a6efb5",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "他的父親看見這情形，不慌不忙從樓上下來，來到孩子身邊，溫柔的把孩子連同大書一起抱上樓去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "2f5d16a6d205f7e5a686e894d5eaaf7618dd092350224b67f5b11644effbd64b",
+      "seconds": 14.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.81,
+          "text": "照樣，我們的神是大的，祂能夠背負我們和我們的重擔。因此我們不需要為我們的處境憂慮，只要將我們的重擔交託給神，讓祂來擔負。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e867da2cfbc9c527fa5e8b5ac9bccbbb82f265f87489a40df37cea6479644881",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "有一位父親因為家中書籍太多，正在樓上整理書房。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "925b2360fe0164b51e03027b4e59f2a199f3b6447ebd5184cca3e6197bd89d84",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他的孩子很愛父親，不願意自己去玩耍，也盡他所能的幫忙父親，想把書本都搬到樓上去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b7a0f6a6c0cc1255a2c00687a483397ff8b5b8e6e4a191c84ee54b7e7a55bc4c",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "忽然間，孩子卻嚎啕大哭，父親覺得奇怪，連忙走出房間去看。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "205a80c79b75fab699c3d0b221e8d72d9bf79a6191d74f4f53adb37a5bfa8285",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "原來他抱著一本大書，怎麼拖也拖不動，就坐在地上哭了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "270f5f5445b8574077ace11494ebe38578f11a250b8f9b51036a496843a6efb5",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "他的父親看見這情形，不慌不忙從樓上下來，來到孩子身邊，溫柔的把孩子連同大書一起抱上樓去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "2f5d16a6d205f7e5a686e894d5eaaf7618dd092350224b67f5b11644effbd64b",
+      "seconds": 14.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.81,
+          "text": "照樣，我們的神是大的，祂能夠背負我們和我們的重擔。因此我們不需要為我們的處境憂慮，只要將我們的重擔交託給神，讓祂來擔負。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e867da2cfbc9c527fa5e8b5ac9bccbbb82f265f87489a40df37cea6479644881",
+      "seconds": 6.551,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.551,
+          "text": "有一位父親因為家中書籍太多，正在樓上整理書房。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "925b2360fe0164b51e03027b4e59f2a199f3b6447ebd5184cca3e6197bd89d84",
+      "seconds": 10.258,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.258,
+          "text": "他的孩子很愛父親，不願意自己去玩耍，也盡他所能的幫忙父親，想把書本都搬到樓上去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b7a0f6a6c0cc1255a2c00687a483397ff8b5b8e6e4a191c84ee54b7e7a55bc4c",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "忽然間，孩子卻嚎啕大哭，父親覺得奇怪，連忙走出房間去看。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "205a80c79b75fab699c3d0b221e8d72d9bf79a6191d74f4f53adb37a5bfa8285",
+      "seconds": 6.934,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.934,
+          "text": "原來他抱著一本大書，怎麼拖也拖不動，就坐在地上哭了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "270f5f5445b8574077ace11494ebe38578f11a250b8f9b51036a496843a6efb5",
+      "seconds": 11.224,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.224,
+          "text": "他的父親看見這情形，不慌不忙從樓上下來，來到孩子身邊，溫柔的把孩子連同大書一起抱上樓去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "2f5d16a6d205f7e5a686e894d5eaaf7618dd092350224b67f5b11644effbd64b",
+      "seconds": 14.81,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.81,
+          "text": "照樣，我們的神是大的，祂能夠背負我們和我們的重擔。因此我們不需要為我們的處境憂慮，只要將我們的重擔交託給神，讓祂來擔負。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e44ffa5c9839c9ba722426fa222f20d5f186812a40a948ce78fa10ddfdeedb24",
+      "seconds": 16.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.302,
+          "text": "有一位父親因為家中書籍太多，正在樓上整理書房。他的孩子很愛父親，不願意自己去玩耍，也盡他所能的幫忙父親，想把書本都搬到樓上去。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "31713bddcb941da6f60650a299dcaf026f98eeb9c381ef0f29064b95c5918b38",
+      "seconds": 14.512,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.512,
+          "text": "忽然間，孩子卻嚎啕大哭，父親覺得奇怪，連忙走出房間去看。原來他抱著一本大書，怎麼拖也拖不動，就坐在地上哭了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c5aaed2b4a72a71794d1cfdbdfb9b4c51a63214b66a277fc46880f5ceb92b29a",
+      "seconds": 25.577,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.577,
+          "text": "他的父親看見這情形，不慌不忙從樓上下來，來到孩子身邊，溫柔的把孩子連同大書一起抱上樓去。照樣，我們的神是大的，祂能夠背負我們和我們的重擔。因此我們不需要為我們的處境憂慮，只要將我們的重擔交託給神，讓祂來擔負。"
+        }
+      ]
+    }
+  ]
+}

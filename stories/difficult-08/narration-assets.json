@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "eaeb8bdb673fd4f6ccf4956cf93e1984e89e94f515403a5a3acf6070bf98383e",
+      "seconds": 11.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.266,
+          "text": "一位神的僕人在旅行佈道時陷入低潮，因為他遇見許多難處，卻無法解決，感覺神好像沒有與他同在。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "37cf221ed20c6102dab077341226c24176494bc00cbe27daa6d8d971c017a46c",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "因此，他找了一個山洞進去禱告，一直在那裡向主傾心吐意。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "abcbe7037fd95fc78f11273feaabbe1545250b565d1d4b4dd9a2e90dda20d99e",
+      "seconds": 10.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.826,
+          "text": "時間過了很久，他的眼睛習慣了山洞裡的黑暗後，才發現離他很近的地方，躺著一隻母狼和小狼。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a795fba4cfc319f5fb20c4bba5b72b11e0fc10c979fff36faa203fb85f0eb0af",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "這隻母狼不但沒有過來吃他，甚至連動也不動。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "a4dd4669a4a4cff81c0990692bc0e7882c5d1eb0ada3140ea8c5ca01e32aeb4c",
+      "seconds": 10.784,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.784,
+          "text": "本來，正在乳養幼狼的母狼比一切的猛獸更兇暴，但在他以為被神撇棄的時候，神卻保守他平安。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "635332046890adb35c9c18e3b1b8e2129ecaf245a8062e322553086604aab7af",
+      "seconds": 13.028,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.028,
+          "text": "他立刻領悟了，一切的為難都是暫時的，所有的為難都有神的美意，是神用自己的手引領他的一生，使他沒有懼怕和憂慮。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "eaeb8bdb673fd4f6ccf4956cf93e1984e89e94f515403a5a3acf6070bf98383e",
+      "seconds": 11.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.266,
+          "text": "一位神的僕人在旅行佈道時陷入低潮，因為他遇見許多難處，卻無法解決，感覺神好像沒有與他同在。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "37cf221ed20c6102dab077341226c24176494bc00cbe27daa6d8d971c017a46c",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "因此，他找了一個山洞進去禱告，一直在那裡向主傾心吐意。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "abcbe7037fd95fc78f11273feaabbe1545250b565d1d4b4dd9a2e90dda20d99e",
+      "seconds": 10.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.826,
+          "text": "時間過了很久，他的眼睛習慣了山洞裡的黑暗後，才發現離他很近的地方，躺著一隻母狼和小狼。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a795fba4cfc319f5fb20c4bba5b72b11e0fc10c979fff36faa203fb85f0eb0af",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "這隻母狼不但沒有過來吃他，甚至連動也不動。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "a4dd4669a4a4cff81c0990692bc0e7882c5d1eb0ada3140ea8c5ca01e32aeb4c",
+      "seconds": 10.784,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.784,
+          "text": "本來，正在乳養幼狼的母狼比一切的猛獸更兇暴，但在他以為被神撇棄的時候，神卻保守他平安。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "635332046890adb35c9c18e3b1b8e2129ecaf245a8062e322553086604aab7af",
+      "seconds": 13.028,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.028,
+          "text": "他立刻領悟了，一切的為難都是暫時的，所有的為難都有神的美意，是神用自己的手引領他的一生，使他沒有懼怕和憂慮。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "eaeb8bdb673fd4f6ccf4956cf93e1984e89e94f515403a5a3acf6070bf98383e",
+      "seconds": 11.266,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.266,
+          "text": "一位神的僕人在旅行佈道時陷入低潮，因為他遇見許多難處，卻無法解決，感覺神好像沒有與他同在。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "37cf221ed20c6102dab077341226c24176494bc00cbe27daa6d8d971c017a46c",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "因此，他找了一個山洞進去禱告，一直在那裡向主傾心吐意。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "abcbe7037fd95fc78f11273feaabbe1545250b565d1d4b4dd9a2e90dda20d99e",
+      "seconds": 10.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.826,
+          "text": "時間過了很久，他的眼睛習慣了山洞裡的黑暗後，才發現離他很近的地方，躺著一隻母狼和小狼。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a795fba4cfc319f5fb20c4bba5b72b11e0fc10c979fff36faa203fb85f0eb0af",
+      "seconds": 5.826,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.826,
+          "text": "這隻母狼不但沒有過來吃他，甚至連動也不動。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "a4dd4669a4a4cff81c0990692bc0e7882c5d1eb0ada3140ea8c5ca01e32aeb4c",
+      "seconds": 10.784,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.784,
+          "text": "本來，正在乳養幼狼的母狼比一切的猛獸更兇暴，但在他以為被神撇棄的時候，神卻保守他平安。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "635332046890adb35c9c18e3b1b8e2129ecaf245a8062e322553086604aab7af",
+      "seconds": 13.028,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.028,
+          "text": "他立刻領悟了，一切的為難都是暫時的，所有的為難都有神的美意，是神用自己的手引領他的一生，使他沒有懼怕和憂慮。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "a8bc0d23f0612e2808b55511eb3d0a97ff02250bd6610280348fdd695deb02e6",
+      "seconds": 18.205,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.205,
+          "text": "一位神的僕人在旅行佈道時陷入低潮，因為他遇見許多難處，卻無法解決，感覺神好像沒有與他同在。因此，他找了一個山洞進去禱告，一直在那裡向主傾心吐意。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "40a48cca390fd51ffc30da799c87b4805755b36cac5a4ca3a45b7826871da735",
+      "seconds": 16.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.145,
+          "text": "時間過了很久，他的眼睛習慣了山洞裡的黑暗後，才發現離他很近的地方，躺著一隻母狼和小狼。這隻母狼不但沒有過來吃他，甚至連動也不動。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4eccf766f5931177430f7db4ee64669e6c1eb1bea81dc63419bbd9382dabd1f7",
+      "seconds": 23.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.305,
+          "text": "本來，正在乳養幼狼的母狼比一切的猛獸更兇暴，但在他以為被神撇棄的時候，神卻保守他平安。他立刻領悟了，一切的為難都是暫時的，所有的為難都有神的美意，是神用自己的手引領他的一生，使他沒有懼怕和憂慮。"
+        }
+      ]
+    }
+  ]
+}

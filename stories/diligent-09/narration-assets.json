@@ -1,0 +1,302 @@
+{
+  "slug": "diligent-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b9a7187880e0d0c26c27abd9c38b50bd5fbf098344ba155c1ea56e73f9d0adab",
+      "seconds": 13.887,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.887,
+          "text": "在南印度有一個窮人，負債太多，無力償還。他是一個懶惰的人，不肯殷勤作事。債主們想要把他關到監獄裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "f5d17e1f9938368dee55464f1d0ad594a046008046f7bef66164dc3e46ab302c",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "同村裡有一個慈善的財主，聽到他這困難的情形，就想幫助他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "700f27eca268663ac7bc4c9b3f1c9d0c02473a4c786d1c48175e6e5a49d9b8b9",
+      "seconds": 8.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.17,
+          "text": "但他不願叫人知道，就在夜間帶著足夠他還債的錢數，並購買一些食物。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "e8d0af2c8a20b9b77e548c3d608b0921442ee07f3d8da01acafba58d9c426dcd",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "財主到那人的門前敲門，但這窮人卻懶得起來開門。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f01d1732c05b949a288b6aee2cc643a22ff6b3555eeb472038e643391541e7db",
+      "seconds": 7.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.46,
+          "text": "財主敲了一會兒，心裡想這人不配受到這個幫助，就回家去了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "75cd99a2ce99748f5324274d9d4bcd78bebb4dc405ed551f9eeadadb330116cc",
+      "seconds": 25.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.407,
+          "text": "第二天早晨，窮人知道這件事，非常懊悔，可是還有什麼用呢？同樣，基督徒也不能懶惰，必須早起來享受神的話，領受神所賜的生命糧食；否則就會過貧窮的屬靈生活。問題不是神不給，而是人懶惰，不肯起來接受。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b9a7187880e0d0c26c27abd9c38b50bd5fbf098344ba155c1ea56e73f9d0adab",
+      "seconds": 13.887,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.887,
+          "text": "在南印度有一個窮人，負債太多，無力償還。他是一個懶惰的人，不肯殷勤作事。債主們想要把他關到監獄裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "f5d17e1f9938368dee55464f1d0ad594a046008046f7bef66164dc3e46ab302c",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "同村裡有一個慈善的財主，聽到他這困難的情形，就想幫助他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "700f27eca268663ac7bc4c9b3f1c9d0c02473a4c786d1c48175e6e5a49d9b8b9",
+      "seconds": 8.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.17,
+          "text": "但他不願叫人知道，就在夜間帶著足夠他還債的錢數，並購買一些食物。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "e8d0af2c8a20b9b77e548c3d608b0921442ee07f3d8da01acafba58d9c426dcd",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "財主到那人的門前敲門，但這窮人卻懶得起來開門。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f01d1732c05b949a288b6aee2cc643a22ff6b3555eeb472038e643391541e7db",
+      "seconds": 7.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.46,
+          "text": "財主敲了一會兒，心裡想這人不配受到這個幫助，就回家去了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "75cd99a2ce99748f5324274d9d4bcd78bebb4dc405ed551f9eeadadb330116cc",
+      "seconds": 25.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.407,
+          "text": "第二天早晨，窮人知道這件事，非常懊悔，可是還有什麼用呢？同樣，基督徒也不能懶惰，必須早起來享受神的話，領受神所賜的生命糧食；否則就會過貧窮的屬靈生活。問題不是神不給，而是人懶惰，不肯起來接受。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b9a7187880e0d0c26c27abd9c38b50bd5fbf098344ba155c1ea56e73f9d0adab",
+      "seconds": 13.887,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.887,
+          "text": "在南印度有一個窮人，負債太多，無力償還。他是一個懶惰的人，不肯殷勤作事。債主們想要把他關到監獄裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "f5d17e1f9938368dee55464f1d0ad594a046008046f7bef66164dc3e46ab302c",
+      "seconds": 7.602,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.602,
+          "text": "同村裡有一個慈善的財主，聽到他這困難的情形，就想幫助他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "700f27eca268663ac7bc4c9b3f1c9d0c02473a4c786d1c48175e6e5a49d9b8b9",
+      "seconds": 8.17,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.17,
+          "text": "但他不願叫人知道，就在夜間帶著足夠他還債的錢數，並購買一些食物。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "e8d0af2c8a20b9b77e548c3d608b0921442ee07f3d8da01acafba58d9c426dcd",
+      "seconds": 6.195,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.195,
+          "text": "財主到那人的門前敲門，但這窮人卻懶得起來開門。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f01d1732c05b949a288b6aee2cc643a22ff6b3555eeb472038e643391541e7db",
+      "seconds": 7.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.46,
+          "text": "財主敲了一會兒，心裡想這人不配受到這個幫助，就回家去了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "75cd99a2ce99748f5324274d9d4bcd78bebb4dc405ed551f9eeadadb330116cc",
+      "seconds": 25.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.407,
+          "text": "第二天早晨，窮人知道這件事，非常懊悔，可是還有什麼用呢？同樣，基督徒也不能懶惰，必須早起來享受神的話，領受神所賜的生命糧食；否則就會過貧窮的屬靈生活。問題不是神不給，而是人懶惰，不肯起來接受。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "138271bbd9e37fb7a5f36649a9ba99b730609b0bcc186605e26910f21b3223e5",
+      "seconds": 21.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.032,
+          "text": "在南印度有一個窮人，負債太多，無力償還。他是一個懶惰的人，不肯殷勤作事。債主們想要把他關到監獄裡。同村裡有一個慈善的財主，聽到他這困難的情形，就想幫助他。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "9f50e081675e45612b77da3bff90e35705061e8183a97ddd044f56f0f1c78fd9",
+      "seconds": 13.859,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.859,
+          "text": "但他不願叫人知道，就在夜間帶著足夠他還債的錢數，並購買一些食物。財主到那人的門前敲門，但這窮人卻懶得起來開門。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "f94320bb2920881eed46a5c00d25e7929eda5307bdeec9fa3eb6e485bdce5d37",
+      "seconds": 32.41,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 32.41,
+          "text": "財主敲了一會兒，心裡想這人不配受到這個幫助，就回家去了。第二天早晨，窮人知道這件事，非常懊悔，可是還有什麼用呢？同樣，基督徒也不能懶惰，必須早起來享受神的話，領受神所賜的生命糧食；否則就會過貧窮的屬靈生活。問題不是神不給，而是人懶惰，不肯起來接受。"
+        }
+      ]
+    }
+  ]
+}

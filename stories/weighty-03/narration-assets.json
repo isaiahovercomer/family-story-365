@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9a9a15579c70ab4b208c1eee4378acfefcc86c97385c733f52ab531ccd49a36c",
+      "seconds": 9.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.299,
+          "text": "有一個商人，本來不相信有神。有一天，他居然信了主耶穌，得救了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "0088af6e4fea4b265a9ee1b338580eb4a07cb4e72875f495103927a0c85d05d4",
+      "seconds": 8.276,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.276,
+          "text": "人們很驚訝，就問他是怎樣得救的？是什麼原因改變了他的想法？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "5ef0d8279e6ddc5e49dab79549aa31588f02904a4673fd8e0b030b7c83f8a05c",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "他說，『在我的店裡有個夥計，他是基督徒；我因為他的好榜樣信了主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c2b22b090ed8bbf59ee1825e57522a9b6e94946a4f3c343ff30f912c3010440d",
+      "seconds": 8.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.106,
+          "text": "他生命的見證，比話語更好。當我向他生氣時，他不生氣；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d3d0fca80aa02c2d3af39366761506209367087e72044c9505810986b33d8a39",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "因為我尊重他的這種態度，我的不良習慣也就漸漸脫離了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "392aa3771710b0097af5a96bc3f9c29a00347c0f1ab7930d7174636e1c86fbab",
+      "seconds": 14.654,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.654,
+          "text": "雖然他沒有勸我要信主，但是在他身上的主耶穌，影響我比任何人都厲害。現在我藉著主耶穌基督得著了永遠的生命，非常喜樂。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9a9a15579c70ab4b208c1eee4378acfefcc86c97385c733f52ab531ccd49a36c",
+      "seconds": 9.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.299,
+          "text": "有一個商人，本來不相信有神。有一天，他居然信了主耶穌，得救了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "0088af6e4fea4b265a9ee1b338580eb4a07cb4e72875f495103927a0c85d05d4",
+      "seconds": 8.276,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.276,
+          "text": "人們很驚訝，就問他是怎樣得救的？是什麼原因改變了他的想法？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "5ef0d8279e6ddc5e49dab79549aa31588f02904a4673fd8e0b030b7c83f8a05c",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "他說，『在我的店裡有個夥計，他是基督徒；我因為他的好榜樣信了主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c2b22b090ed8bbf59ee1825e57522a9b6e94946a4f3c343ff30f912c3010440d",
+      "seconds": 8.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.106,
+          "text": "他生命的見證，比話語更好。當我向他生氣時，他不生氣；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d3d0fca80aa02c2d3af39366761506209367087e72044c9505810986b33d8a39",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "因為我尊重他的這種態度，我的不良習慣也就漸漸脫離了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "392aa3771710b0097af5a96bc3f9c29a00347c0f1ab7930d7174636e1c86fbab",
+      "seconds": 14.654,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.654,
+          "text": "雖然他沒有勸我要信主，但是在他身上的主耶穌，影響我比任何人都厲害。現在我藉著主耶穌基督得著了永遠的生命，非常喜樂。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9a9a15579c70ab4b208c1eee4378acfefcc86c97385c733f52ab531ccd49a36c",
+      "seconds": 9.299,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.299,
+          "text": "有一個商人，本來不相信有神。有一天，他居然信了主耶穌，得救了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "0088af6e4fea4b265a9ee1b338580eb4a07cb4e72875f495103927a0c85d05d4",
+      "seconds": 8.276,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.276,
+          "text": "人們很驚訝，就問他是怎樣得救的？是什麼原因改變了他的想法？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "5ef0d8279e6ddc5e49dab79549aa31588f02904a4673fd8e0b030b7c83f8a05c",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "他說，『在我的店裡有個夥計，他是基督徒；我因為他的好榜樣信了主耶穌。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c2b22b090ed8bbf59ee1825e57522a9b6e94946a4f3c343ff30f912c3010440d",
+      "seconds": 8.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.106,
+          "text": "他生命的見證，比話語更好。當我向他生氣時，他不生氣；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d3d0fca80aa02c2d3af39366761506209367087e72044c9505810986b33d8a39",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "因為我尊重他的這種態度，我的不良習慣也就漸漸脫離了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "392aa3771710b0097af5a96bc3f9c29a00347c0f1ab7930d7174636e1c86fbab",
+      "seconds": 14.654,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.654,
+          "text": "雖然他沒有勸我要信主，但是在他身上的主耶穌，影響我比任何人都厲害。現在我藉著主耶穌基督得著了永遠的生命，非常喜樂。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "2317dd63ff7627d82ddbaddfc0b04690d82879e95415007e029444a486320ebf",
+      "seconds": 17.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.168,
+          "text": "有一個商人，本來不相信有神。有一天，他居然信了主耶穌，得救了。人們很驚訝，就問他是怎樣得救的？是什麼原因改變了他的想法？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6938edf17a05b317c95af3a014b7f999af6bfd56f0d02d0f87663290d68c6dc2",
+      "seconds": 16.344,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.344,
+          "text": "他說，『在我的店裡有個夥計，他是基督徒；我因為他的好榜樣信了主耶穌。他生命的見證，比話語更好。當我向他生氣時，他不生氣；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "7b389c10fb68c064159246034b6fb6c925ddedc63a0d7a6cd79e82ca15a495be",
+      "seconds": 20.989,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.989,
+          "text": "因為我尊重他的這種態度，我的不良習慣也就漸漸脫離了。雖然他沒有勸我要信主，但是在他身上的主耶穌，影響我比任何人都厲害。現在我藉著主耶穌基督得著了永遠的生命，非常喜樂。』"
+        }
+      ]
+    }
+  ]
+}

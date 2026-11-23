@@ -1,0 +1,302 @@
+{
+  "slug": "focused-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "abebde5a8868b090a4ca87e1d01fcc393add9bc1817b45277fd57fa96712f535",
+      "seconds": 7.105,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.105,
+          "text": "有一個小孩，他的母親給他六粒糖果，叫他留到隔天再吃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "5b193931582ec17b64b6dac35eaa13d6fc25b166c884cd1e03c5a431260ac26a",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "這小孩把糖擺在面前，想吃又不敢吃，不吃又捨不得。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ee9e213d177c94884a058883f5ceb1c16d5839c0089169fc4cd011d1905a3d39",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "後來，他禁不起糖果的誘惑，把每一粒都用舌頭舔一舔。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "dbb81ac6b5d31068002870dadf566b3c05a638101c8b412b9ddf9476ce3b578b",
+      "seconds": 13.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.34,
+          "text": "一直這樣舔了多次之後，六粒糖果一粒粒的變小，再後來，吃了一粒還剩五粒，吃了兩粒還剩四粒，最後全都吃光了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "9d090d362754fc0dee46fbf03c353683252019599cfa195460ab268afb7c19ea",
+      "seconds": 11.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.557,
+          "text": "如果我們喜歡屬世的快樂，我們的腳就必漸漸向世界走去。如果不能保守第一步，就不能保守第二步。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "75c420c6939abed7710ee4579d9dfdcdc7d9a8e8efd1e8e772e2f7d9915d3156",
+      "seconds": 17.026,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.026,
+          "text": "我們的心既然傾向世界，我們的眼睛既然注視世界，就不能保守我們的腳不走世界的路。如果一起頭，我們就專一的揀選主、要主，就要保守我們不傾向世界。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "abebde5a8868b090a4ca87e1d01fcc393add9bc1817b45277fd57fa96712f535",
+      "seconds": 7.105,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.105,
+          "text": "有一個小孩，他的母親給他六粒糖果，叫他留到隔天再吃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "5b193931582ec17b64b6dac35eaa13d6fc25b166c884cd1e03c5a431260ac26a",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "這小孩把糖擺在面前，想吃又不敢吃，不吃又捨不得。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ee9e213d177c94884a058883f5ceb1c16d5839c0089169fc4cd011d1905a3d39",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "後來，他禁不起糖果的誘惑，把每一粒都用舌頭舔一舔。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "dbb81ac6b5d31068002870dadf566b3c05a638101c8b412b9ddf9476ce3b578b",
+      "seconds": 13.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.34,
+          "text": "一直這樣舔了多次之後，六粒糖果一粒粒的變小，再後來，吃了一粒還剩五粒，吃了兩粒還剩四粒，最後全都吃光了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "9d090d362754fc0dee46fbf03c353683252019599cfa195460ab268afb7c19ea",
+      "seconds": 11.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.557,
+          "text": "如果我們喜歡屬世的快樂，我們的腳就必漸漸向世界走去。如果不能保守第一步，就不能保守第二步。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "75c420c6939abed7710ee4579d9dfdcdc7d9a8e8efd1e8e772e2f7d9915d3156",
+      "seconds": 17.026,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.026,
+          "text": "我們的心既然傾向世界，我們的眼睛既然注視世界，就不能保守我們的腳不走世界的路。如果一起頭，我們就專一的揀選主、要主，就要保守我們不傾向世界。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "abebde5a8868b090a4ca87e1d01fcc393add9bc1817b45277fd57fa96712f535",
+      "seconds": 7.105,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.105,
+          "text": "有一個小孩，他的母親給他六粒糖果，叫他留到隔天再吃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "5b193931582ec17b64b6dac35eaa13d6fc25b166c884cd1e03c5a431260ac26a",
+      "seconds": 6.764,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.764,
+          "text": "這小孩把糖擺在面前，想吃又不敢吃，不吃又捨不得。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ee9e213d177c94884a058883f5ceb1c16d5839c0089169fc4cd011d1905a3d39",
+      "seconds": 6.877,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.877,
+          "text": "後來，他禁不起糖果的誘惑，把每一粒都用舌頭舔一舔。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "dbb81ac6b5d31068002870dadf566b3c05a638101c8b412b9ddf9476ce3b578b",
+      "seconds": 13.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.34,
+          "text": "一直這樣舔了多次之後，六粒糖果一粒粒的變小，再後來，吃了一粒還剩五粒，吃了兩粒還剩四粒，最後全都吃光了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "9d090d362754fc0dee46fbf03c353683252019599cfa195460ab268afb7c19ea",
+      "seconds": 11.557,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.557,
+          "text": "如果我們喜歡屬世的快樂，我們的腳就必漸漸向世界走去。如果不能保守第一步，就不能保守第二步。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "75c420c6939abed7710ee4579d9dfdcdc7d9a8e8efd1e8e772e2f7d9915d3156",
+      "seconds": 17.026,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.026,
+          "text": "我們的心既然傾向世界，我們的眼睛既然注視世界，就不能保守我們的腳不走世界的路。如果一起頭，我們就專一的揀選主、要主，就要保守我們不傾向世界。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "29688ef208b4d5f3285c98778e0819dcb60ec915f9b09472b99e86389ed2b0aa",
+      "seconds": 13.361,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.361,
+          "text": "有一個小孩，他的母親給他六粒糖果，叫他留到隔天再吃。這小孩把糖擺在面前，想吃又不敢吃，不吃又捨不得。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "365787f696624648aab780d03c5863fe261985584ba14f6467f1f53c17210295",
+      "seconds": 19.711,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.711,
+          "text": "後來，他禁不起糖果的誘惑，把每一粒都用舌頭舔一舔。一直這樣舔了多次之後，六粒糖果一粒粒的變小，再後來，吃了一粒還剩五粒，吃了兩粒還剩四粒，最後全都吃光了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "75a92edf853b139088ea5f090f22020702b2ba33ca421dddc53cd974676d1e11",
+      "seconds": 28.177,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 28.177,
+          "text": "如果我們喜歡屬世的快樂，我們的腳就必漸漸向世界走去。如果不能保守第一步，就不能保守第二步。我們的心既然傾向世界，我們的眼睛既然注視世界，就不能保守我們的腳不走世界的路。如果一起頭，我們就專一的揀選主、要主，就要保守我們不傾向世界。"
+        }
+      ]
+    }
+  ]
+}

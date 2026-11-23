@@ -1,0 +1,302 @@
+{
+  "slug": "constant-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9364a6b806f9821aeced8aa31d1e31e3a9bfea5e71e179e7b4900bd39047bcac",
+      "seconds": 9.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.065,
+          "text": "在巴基斯坦有一個村莊，那裡沒有井水或泉水，所用的水要從三里以外取來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "678f59fbabf8d3298cc6af859c67f4c6bbb1219c8431c5ede7c7b754fab7ba85",
+      "seconds": 9.647,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.647,
+          "text": "有一個人，他有兩個兒子，他希望他們去挖一塊田，就對他們說：『有寶藏埋在那裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "23f58ef81cf30ec6ae3e15001c4d2c9b82b9ee50265a9e81f4eeda9d34c101f6",
+      "seconds": 7.218,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.218,
+          "text": "』他們想挖出寶藏，就從早到晚挖了三天，卻什麼也沒找著。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d8f91c03389c7ce1dc880a3719c043e6d3dc28e12e8fd0851fb3122bc7295c72",
+      "seconds": 13.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.795,
+          "text": "父親鼓勵他們繼續挖下去，到了第四天，兄弟倆實在又累又渴，就說：『就算挖到了寶藏，也不能喝，現在我們最需要的是水。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6ab0c2ae4c45df7370c861d711b89a5f92e7fb6f53f0644d11f47296668af33a",
+      "seconds": 12.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.538,
+          "text": "』忽然間，有水從地裡湧出來，他們喜出望外。父親說：『如果我告訴你們去挖出水來，你們一定不肯去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "a69d9f3e3464935bd1786f7708c4de598ac832dc1aaaab4127f445c34d8af3a7",
+      "seconds": 12.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.779,
+          "text": "所以我對你們說，那裡藏著寶藏，你們就去了。你們為了財寶，努力的挖土，結果得到了比財寶更寶貴的東西。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9364a6b806f9821aeced8aa31d1e31e3a9bfea5e71e179e7b4900bd39047bcac",
+      "seconds": 9.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.065,
+          "text": "在巴基斯坦有一個村莊，那裡沒有井水或泉水，所用的水要從三里以外取來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "678f59fbabf8d3298cc6af859c67f4c6bbb1219c8431c5ede7c7b754fab7ba85",
+      "seconds": 9.647,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.647,
+          "text": "有一個人，他有兩個兒子，他希望他們去挖一塊田，就對他們說：『有寶藏埋在那裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "23f58ef81cf30ec6ae3e15001c4d2c9b82b9ee50265a9e81f4eeda9d34c101f6",
+      "seconds": 7.218,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.218,
+          "text": "』他們想挖出寶藏，就從早到晚挖了三天，卻什麼也沒找著。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d8f91c03389c7ce1dc880a3719c043e6d3dc28e12e8fd0851fb3122bc7295c72",
+      "seconds": 13.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.795,
+          "text": "父親鼓勵他們繼續挖下去，到了第四天，兄弟倆實在又累又渴，就說：『就算挖到了寶藏，也不能喝，現在我們最需要的是水。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6ab0c2ae4c45df7370c861d711b89a5f92e7fb6f53f0644d11f47296668af33a",
+      "seconds": 12.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.538,
+          "text": "』忽然間，有水從地裡湧出來，他們喜出望外。父親說：『如果我告訴你們去挖出水來，你們一定不肯去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "a69d9f3e3464935bd1786f7708c4de598ac832dc1aaaab4127f445c34d8af3a7",
+      "seconds": 12.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.779,
+          "text": "所以我對你們說，那裡藏著寶藏，你們就去了。你們為了財寶，努力的挖土，結果得到了比財寶更寶貴的東西。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9364a6b806f9821aeced8aa31d1e31e3a9bfea5e71e179e7b4900bd39047bcac",
+      "seconds": 9.065,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.065,
+          "text": "在巴基斯坦有一個村莊，那裡沒有井水或泉水，所用的水要從三里以外取來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "678f59fbabf8d3298cc6af859c67f4c6bbb1219c8431c5ede7c7b754fab7ba85",
+      "seconds": 9.647,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.647,
+          "text": "有一個人，他有兩個兒子，他希望他們去挖一塊田，就對他們說：『有寶藏埋在那裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "23f58ef81cf30ec6ae3e15001c4d2c9b82b9ee50265a9e81f4eeda9d34c101f6",
+      "seconds": 7.218,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.218,
+          "text": "』他們想挖出寶藏，就從早到晚挖了三天，卻什麼也沒找著。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d8f91c03389c7ce1dc880a3719c043e6d3dc28e12e8fd0851fb3122bc7295c72",
+      "seconds": 13.795,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.795,
+          "text": "父親鼓勵他們繼續挖下去，到了第四天，兄弟倆實在又累又渴，就說：『就算挖到了寶藏，也不能喝，現在我們最需要的是水。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6ab0c2ae4c45df7370c861d711b89a5f92e7fb6f53f0644d11f47296668af33a",
+      "seconds": 12.538,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.538,
+          "text": "』忽然間，有水從地裡湧出來，他們喜出望外。父親說：『如果我告訴你們去挖出水來，你們一定不肯去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "a69d9f3e3464935bd1786f7708c4de598ac832dc1aaaab4127f445c34d8af3a7",
+      "seconds": 12.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.779,
+          "text": "所以我對你們說，那裡藏著寶藏，你們就去了。你們為了財寶，努力的挖土，結果得到了比財寶更寶貴的東西。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "aaf4c9591244d9a215a9943d9984be1bb1828c6fc1daae934ca87a3a18486dc9",
+      "seconds": 18.205,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.205,
+          "text": "在巴基斯坦有一個村莊，那裡沒有井水或泉水，所用的水要從三里以外取來。有一個人，他有兩個兒子，他希望他們去挖一塊田，就對他們說：『有寶藏埋在那裡。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c74a4717a4f00a5fa633018bf69db13a80425ca4321938c41f70b436a66380e9",
+      "seconds": 20.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.506,
+          "text": "』他們想挖出寶藏，就從早到晚挖了三天，卻什麼也沒找著。父親鼓勵他們繼續挖下去，到了第四天，兄弟倆實在又累又渴，就說：『就算挖到了寶藏，也不能喝，現在我們最需要的是水。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "7b4c9b0268d0bacaa7765fa7970f75d111e2b9ddae2b18575dd0ce4534a8c718",
+      "seconds": 24.91,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.91,
+          "text": "』忽然間，有水從地裡湧出來，他們喜出望外。父親說：『如果我告訴你們去挖出水來，你們一定不肯去。所以我對你們說，那裡藏著寶藏，你們就去了。你們為了財寶，努力的挖土，結果得到了比財寶更寶貴的東西。』"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "89173d9ae4822eb40a6cdee328351ada7152261e4ea88a5304c7103a15188cff",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "喀爾文因為倫敦發生大瘟疫，想要搬到鄉下去住。他收拾了行李，準備好馬車。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "42ec875c70b139584f15a6f40a2d0c09b3b9afaeeaf3c191dbe2a8352affd96d",
+      "seconds": 16.394,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.394,
+          "text": "正要上馬車啟程的時候，他無意中聽見他的僕人對另一個僕人說，『我猜我的主人離開倫敦，為了躲避瘟疫到鄉下去，是因為他的神住在鄉間，而不住在城市。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3f2a5ca44b588a76fb414bdaaa497b2980acd1279a9f1991673b6c8b30ccd9d5",
+      "seconds": 4.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.363,
+          "text": "』這句話厲害的打動了喀爾文的心。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "419fed623cf3b84982d700e473c9e6578f4047028bac81147e877a9eb43f12e2",
+      "seconds": 10.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.982,
+          "text": "他想一想之後，覺得：『我的神是無所不在的，祂在鄉間怎樣會保護我，祂在城市也照樣會保護我；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "fcfebffa479b8c41e875ad7e5c91d5e40fc173cc3ae31c750571af0bad633c64",
+      "seconds": 3.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.482,
+          "text": "我要住在我原有的地方。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "b78c4d00084708d05f7668be82e56ecb6b249f540b324b199be993ac6adad4a6",
+      "seconds": 11.202,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.202,
+          "text": "』他立刻決定不走了，仍然住在倫敦。神用他幫助、看望許多病人，他也從來沒有被傳染過。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "89173d9ae4822eb40a6cdee328351ada7152261e4ea88a5304c7103a15188cff",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "喀爾文因為倫敦發生大瘟疫，想要搬到鄉下去住。他收拾了行李，準備好馬車。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "42ec875c70b139584f15a6f40a2d0c09b3b9afaeeaf3c191dbe2a8352affd96d",
+      "seconds": 16.394,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.394,
+          "text": "正要上馬車啟程的時候，他無意中聽見他的僕人對另一個僕人說，『我猜我的主人離開倫敦，為了躲避瘟疫到鄉下去，是因為他的神住在鄉間，而不住在城市。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3f2a5ca44b588a76fb414bdaaa497b2980acd1279a9f1991673b6c8b30ccd9d5",
+      "seconds": 4.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.363,
+          "text": "』這句話厲害的打動了喀爾文的心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "419fed623cf3b84982d700e473c9e6578f4047028bac81147e877a9eb43f12e2",
+      "seconds": 10.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.982,
+          "text": "他想一想之後，覺得：『我的神是無所不在的，祂在鄉間怎樣會保護我，祂在城市也照樣會保護我；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "fcfebffa479b8c41e875ad7e5c91d5e40fc173cc3ae31c750571af0bad633c64",
+      "seconds": 3.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.482,
+          "text": "我要住在我原有的地方。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "b78c4d00084708d05f7668be82e56ecb6b249f540b324b199be993ac6adad4a6",
+      "seconds": 11.202,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.202,
+          "text": "』他立刻決定不走了，仍然住在倫敦。神用他幫助、看望許多病人，他也從來沒有被傳染過。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "89173d9ae4822eb40a6cdee328351ada7152261e4ea88a5304c7103a15188cff",
+      "seconds": 10.094,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.094,
+          "text": "喀爾文因為倫敦發生大瘟疫，想要搬到鄉下去住。他收拾了行李，準備好馬車。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "42ec875c70b139584f15a6f40a2d0c09b3b9afaeeaf3c191dbe2a8352affd96d",
+      "seconds": 16.394,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.394,
+          "text": "正要上馬車啟程的時候，他無意中聽見他的僕人對另一個僕人說，『我猜我的主人離開倫敦，為了躲避瘟疫到鄉下去，是因為他的神住在鄉間，而不住在城市。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3f2a5ca44b588a76fb414bdaaa497b2980acd1279a9f1991673b6c8b30ccd9d5",
+      "seconds": 4.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.363,
+          "text": "』這句話厲害的打動了喀爾文的心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "419fed623cf3b84982d700e473c9e6578f4047028bac81147e877a9eb43f12e2",
+      "seconds": 10.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.982,
+          "text": "他想一想之後，覺得：『我的神是無所不在的，祂在鄉間怎樣會保護我，祂在城市也照樣會保護我；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "fcfebffa479b8c41e875ad7e5c91d5e40fc173cc3ae31c750571af0bad633c64",
+      "seconds": 3.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.482,
+          "text": "我要住在我原有的地方。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "b78c4d00084708d05f7668be82e56ecb6b249f540b324b199be993ac6adad4a6",
+      "seconds": 11.202,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.202,
+          "text": "』他立刻決定不走了，仍然住在倫敦。神用他幫助、看望許多病人，他也從來沒有被傳染過。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7c8752e4b7e61a0943902b81f4571b5038a20ee7df86515d9e9071e8979522af",
+      "seconds": 26.032,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.032,
+          "text": "喀爾文因為倫敦發生大瘟疫，想要搬到鄉下去住。他收拾了行李，準備好馬車。正要上馬車啟程的時候，他無意中聽見他的僕人對另一個僕人說，『我猜我的主人離開倫敦，為了躲避瘟疫到鄉下去，是因為他的神住在鄉間，而不住在城市。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "7876044dee22988857bbb6c2626b004317cd49220b627f8cbae4d99695bdd229",
+      "seconds": 14.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.839,
+          "text": "』這句話厲害的打動了喀爾文的心。他想一想之後，覺得：『我的神是無所不在的，祂在鄉間怎樣會保護我，祂在城市也照樣會保護我；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "78295ccbd44d96bc04ddf2ad3f4470ccbb3d4aa209a9def8970fe760f19de399",
+      "seconds": 14.228,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.228,
+          "text": "我要住在我原有的地方。』他立刻決定不走了，仍然住在倫敦。神用他幫助、看望許多病人，他也從來沒有被傳染過。"
+        }
+      ]
+    }
+  ]
+}

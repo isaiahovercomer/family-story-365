@@ -1,0 +1,302 @@
+{
+  "slug": "stable-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a3d011f94ddc12a27fa53d71e95e7b3b98cc104904ee0603bc9add56949df55b",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "有一位年長的基督徒，住在海邊的山上。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "bf69c66feafaa8f2e3356503ee2e3fc9c46de643f64ff1318f6dd2bf22f60aec",
+      "seconds": 13.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.752,
+          "text": "當他病危的時候，他的朋友來看他，問他說，『你一生喜歡述說神的慈愛，現在你已經病得快要離世，你還能述說神的慈愛嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c247171fc00b43e9b8a23bbe963de17beda80e1e400947e739c8b69bc0d171c5",
+      "seconds": 7.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.843,
+          "text": "』這位年長基督徒說，『請你為我打開東邊窗戶，告訴我你看見什麼？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "1e7ce7f6d8e12115686906516b68c3e0c43fe40982c8a01b6f55466b552b59f6",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "』朋友就去打開窗戶，回答說，『看見一座大山。』『請你再去打開西邊窗戶看看，告訴我你看見什麼？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3a53ad700dfc454dfb2b06a3d9c07b8e7c651068c3ffd40d74ecc57984a85b19",
+      "seconds": 2.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.474,
+          "text": "』『一座小山。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "13eca25e6055b19c5ff85e24c72beabd26c716086a4cc2454200e66c23bc55db",
+      "seconds": 25.748,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.748,
+          "text": "』年長的基督徒說，『現在我背一節聖經給你聽：「大山可以移開，小山可以動搖，但我的慈愛必不從你移開，我平安的約也必不動搖；這是憐恤你的耶和華說的。」』他作完見證，就安然離世了。他臨終前仍見證神那永不遷移的愛，是何等的穩妥、不動搖。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a3d011f94ddc12a27fa53d71e95e7b3b98cc104904ee0603bc9add56949df55b",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "有一位年長的基督徒，住在海邊的山上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "bf69c66feafaa8f2e3356503ee2e3fc9c46de643f64ff1318f6dd2bf22f60aec",
+      "seconds": 13.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.752,
+          "text": "當他病危的時候，他的朋友來看他，問他說，『你一生喜歡述說神的慈愛，現在你已經病得快要離世，你還能述說神的慈愛嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c247171fc00b43e9b8a23bbe963de17beda80e1e400947e739c8b69bc0d171c5",
+      "seconds": 7.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.843,
+          "text": "』這位年長基督徒說，『請你為我打開東邊窗戶，告訴我你看見什麼？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "1e7ce7f6d8e12115686906516b68c3e0c43fe40982c8a01b6f55466b552b59f6",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "』朋友就去打開窗戶，回答說，『看見一座大山。』『請你再去打開西邊窗戶看看，告訴我你看見什麼？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3a53ad700dfc454dfb2b06a3d9c07b8e7c651068c3ffd40d74ecc57984a85b19",
+      "seconds": 2.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.474,
+          "text": "』『一座小山。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "13eca25e6055b19c5ff85e24c72beabd26c716086a4cc2454200e66c23bc55db",
+      "seconds": 25.748,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.748,
+          "text": "』年長的基督徒說，『現在我背一節聖經給你聽：「大山可以移開，小山可以動搖，但我的慈愛必不從你移開，我平安的約也必不動搖；這是憐恤你的耶和華說的。」』他作完見證，就安然離世了。他臨終前仍見證神那永不遷移的愛，是何等的穩妥、不動搖。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a3d011f94ddc12a27fa53d71e95e7b3b98cc104904ee0603bc9add56949df55b",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "有一位年長的基督徒，住在海邊的山上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "bf69c66feafaa8f2e3356503ee2e3fc9c46de643f64ff1318f6dd2bf22f60aec",
+      "seconds": 13.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.752,
+          "text": "當他病危的時候，他的朋友來看他，問他說，『你一生喜歡述說神的慈愛，現在你已經病得快要離世，你還能述說神的慈愛嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c247171fc00b43e9b8a23bbe963de17beda80e1e400947e739c8b69bc0d171c5",
+      "seconds": 7.843,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.843,
+          "text": "』這位年長基督徒說，『請你為我打開東邊窗戶，告訴我你看見什麼？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "1e7ce7f6d8e12115686906516b68c3e0c43fe40982c8a01b6f55466b552b59f6",
+      "seconds": 11.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.827,
+          "text": "』朋友就去打開窗戶，回答說，『看見一座大山。』『請你再去打開西邊窗戶看看，告訴我你看見什麼？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3a53ad700dfc454dfb2b06a3d9c07b8e7c651068c3ffd40d74ecc57984a85b19",
+      "seconds": 2.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.474,
+          "text": "』『一座小山。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "13eca25e6055b19c5ff85e24c72beabd26c716086a4cc2454200e66c23bc55db",
+      "seconds": 25.748,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.748,
+          "text": "』年長的基督徒說，『現在我背一節聖經給你聽：「大山可以移開，小山可以動搖，但我的慈愛必不從你移開，我平安的約也必不動搖；這是憐恤你的耶和華說的。」』他作完見證，就安然離世了。他臨終前仍見證神那永不遷移的愛，是何等的穩妥、不動搖。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "29b7991b4d1157cd9eb94d4462be0b19274009a65a795849197741765b931e30",
+      "seconds": 18.475,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.475,
+          "text": "有一位年長的基督徒，住在海邊的山上。當他病危的時候，他的朋友來看他，問他說，『你一生喜歡述說神的慈愛，現在你已經病得快要離世，你還能述說神的慈愛嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "b6cb332e57dfff11baa1ce2d5fc198166676037f1f851b796a08d9659e737f6b",
+      "seconds": 18.489,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.489,
+          "text": "』這位年長基督徒說，『請你為我打開東邊窗戶，告訴我你看見什麼？』朋友就去打開窗戶，回答說，『看見一座大山。』『請你再去打開西邊窗戶看看，告訴我你看見什麼？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5a11b91e0d5b46030e9a90a9884f4a522739b4818b09aa49f6f32f22b3b7bbb2",
+      "seconds": 27.069,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.069,
+          "text": "』『一座小山。』年長的基督徒說，『現在我背一節聖經給你聽：「大山可以移開，小山可以動搖，但我的慈愛必不從你移開，我平安的約也必不動搖；這是憐恤你的耶和華說的。」』他作完見證，就安然離世了。他臨終前仍見證神那永不遷移的愛，是何等的穩妥、不動搖。"
+        }
+      ]
+    }
+  ]
+}

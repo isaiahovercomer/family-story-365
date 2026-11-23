@@ -1,0 +1,302 @@
+{
+  "slug": "pure-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a63b86c354953618e4f674142577b5df53fc99a996eb92bfc3927f5afcd692e0",
+      "seconds": 8.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.582,
+          "text": "有一位作婆婆的，信主耶穌後，想起以前壓迫媳婦的事，心裡很不安。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "32071987ada855348219de11eb71598704e25f93e6948e01e09debf50c5f442c",
+      "seconds": 12.211,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.211,
+          "text": "她想向媳婦傳福音，又怕沒面子，因此來問李常受弟兄。李弟兄說，『你壓迫媳婦，她還能聽你嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f26e340d5a6e2304c1f64b766d3d6b72051730fa1e3e0a8f7812321a37895bf5",
+      "seconds": 8.503,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.503,
+          "text": "你必須向她認罪。』她回答說，『我是婆婆，怎麼能向媳婦認罪呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a7248b895520719a1714fa9906787218fb5439c276cc71e6c58d7bf395518ca5",
+      "seconds": 8.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.986,
+          "text": "』李弟兄問她是要主，還是要面子？要媳婦得救，還是要媳婦下火湖？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2f3feaa57e5216b2ebc6594564b1afdedec80103fb33ddf95b0dbbd9afba714f",
+      "seconds": 8.497,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.497,
+          "text": "她說，『我從前壓迫她，如果我向她認罪，以後她來壓迫我，怎麼辦？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "cbe280f76b350eca67e949830a5810c7ea4182aec88f86c42e0a4a3f998c039e",
+      "seconds": 17.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.779,
+          "text": "』李弟兄告訴她，應當相信主會在這件事上施恩。幾天之後，她來告訴李弟兄說，『我向媳婦認罪，媳婦哭了，我也哭了，我們兩個人就跪下禱告；她得救了。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a63b86c354953618e4f674142577b5df53fc99a996eb92bfc3927f5afcd692e0",
+      "seconds": 8.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.582,
+          "text": "有一位作婆婆的，信主耶穌後，想起以前壓迫媳婦的事，心裡很不安。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "32071987ada855348219de11eb71598704e25f93e6948e01e09debf50c5f442c",
+      "seconds": 12.211,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.211,
+          "text": "她想向媳婦傳福音，又怕沒面子，因此來問李常受弟兄。李弟兄說，『你壓迫媳婦，她還能聽你嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f26e340d5a6e2304c1f64b766d3d6b72051730fa1e3e0a8f7812321a37895bf5",
+      "seconds": 8.503,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.503,
+          "text": "你必須向她認罪。』她回答說，『我是婆婆，怎麼能向媳婦認罪呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a7248b895520719a1714fa9906787218fb5439c276cc71e6c58d7bf395518ca5",
+      "seconds": 8.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.986,
+          "text": "』李弟兄問她是要主，還是要面子？要媳婦得救，還是要媳婦下火湖？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2f3feaa57e5216b2ebc6594564b1afdedec80103fb33ddf95b0dbbd9afba714f",
+      "seconds": 8.497,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.497,
+          "text": "她說，『我從前壓迫她，如果我向她認罪，以後她來壓迫我，怎麼辦？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "cbe280f76b350eca67e949830a5810c7ea4182aec88f86c42e0a4a3f998c039e",
+      "seconds": 17.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.779,
+          "text": "』李弟兄告訴她，應當相信主會在這件事上施恩。幾天之後，她來告訴李弟兄說，『我向媳婦認罪，媳婦哭了，我也哭了，我們兩個人就跪下禱告；她得救了。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a63b86c354953618e4f674142577b5df53fc99a996eb92bfc3927f5afcd692e0",
+      "seconds": 8.582,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.582,
+          "text": "有一位作婆婆的，信主耶穌後，想起以前壓迫媳婦的事，心裡很不安。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "32071987ada855348219de11eb71598704e25f93e6948e01e09debf50c5f442c",
+      "seconds": 12.211,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.211,
+          "text": "她想向媳婦傳福音，又怕沒面子，因此來問李常受弟兄。李弟兄說，『你壓迫媳婦，她還能聽你嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f26e340d5a6e2304c1f64b766d3d6b72051730fa1e3e0a8f7812321a37895bf5",
+      "seconds": 8.503,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.503,
+          "text": "你必須向她認罪。』她回答說，『我是婆婆，怎麼能向媳婦認罪呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a7248b895520719a1714fa9906787218fb5439c276cc71e6c58d7bf395518ca5",
+      "seconds": 8.986,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.986,
+          "text": "』李弟兄問她是要主，還是要面子？要媳婦得救，還是要媳婦下火湖？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2f3feaa57e5216b2ebc6594564b1afdedec80103fb33ddf95b0dbbd9afba714f",
+      "seconds": 8.497,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.497,
+          "text": "她說，『我從前壓迫她，如果我向她認罪，以後她來壓迫我，怎麼辦？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "cbe280f76b350eca67e949830a5810c7ea4182aec88f86c42e0a4a3f998c039e",
+      "seconds": 17.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.779,
+          "text": "』李弟兄告訴她，應當相信主會在這件事上施恩。幾天之後，她來告訴李弟兄說，『我向媳婦認罪，媳婦哭了，我也哭了，我們兩個人就跪下禱告；她得救了。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "36235a38efdd28bbedc9a0e306e9e383dadf1aa8a2d89215a8180e9ca3022e9d",
+      "seconds": 20.336,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.336,
+          "text": "有一位作婆婆的，信主耶穌後，想起以前壓迫媳婦的事，心裡很不安。她想向媳婦傳福音，又怕沒面子，因此來問李常受弟兄。李弟兄說，『你壓迫媳婦，她還能聽你嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "2e31f87aa95a9008e35f8ae5c263359ca7328e1ceda77dbd18334f0a833a6ee2",
+      "seconds": 16.231,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.231,
+          "text": "你必須向她認罪。』她回答說，『我是婆婆，怎麼能向媳婦認罪呢？』李弟兄問她是要主，還是要面子？要媳婦得救，還是要媳婦下火湖？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1fb3df109f12388e42a712de4433ec38ec8fd1582ea342ef729535394800492f",
+      "seconds": 24.91,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.91,
+          "text": "她說，『我從前壓迫她，如果我向她認罪，以後她來壓迫我，怎麼辦？』李弟兄告訴她，應當相信主會在這件事上施恩。幾天之後，她來告訴李弟兄說，『我向媳婦認罪，媳婦哭了，我也哭了，我們兩個人就跪下禱告；她得救了。』"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "pure-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a7a1dbe07e99d2e4b0a1deee3d77464175a9fda0010fdf290fa123c7198ba781",
+      "seconds": 12.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.886,
+          "text": "放學時，同學小黑叫住了明明，說:『我有好玩的電動遊戲機，你要不要玩玩看？』明明說：『可是我必須趕快回家。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "d7b9a456a137140ff234ac4c98a54643900ba87818cda215eb2727173f3bc4db",
+      "seconds": 14.001,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.001,
+          "text": "』小黑說：『才一下子而已，有什麼關係！』明明禁不起誘惑，拿起遊戲機玩起來。之後，小黑常帶明明到網咖去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c3d5f509f73e4ef5935fb1d385df2c1e5edecca6e1c68907ee219cd8a2d15d37",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "明明漸漸不再像以前那麼單純，課業也退步了，常常和父母頂嘴。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "2c03fecafcc3260f35a370188e149799a7c803e22bdbe8cf7fcb8638cb2c9cb2",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "有一天，小黑告訴明明：『今天放學後，我們去向阿德討回公道，他害我被記一個小過。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "1282df616e79272515a74c6bc9085d70f6037f54eade2b2ed7a570a989c73160",
+      "seconds": 13.219,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.219,
+          "text": "』明明心裡不安極了，想起同學小恩曾經告訴他，遇到困難時，可以跟耶穌禱告。於是明明開始禱告：『主耶穌！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "2dae519947206b111710c97bbe2d5f0ad9eaa30b53a4e4718a25cef216a421ea",
+      "seconds": 17.481,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.481,
+          "text": "這件事請你幫幫忙！』在小恩的勸說下，明明決定不跟小黑去了。後來，小恩帶著明明一起讀聖經、禱告，明明發現自己比以前更喜樂、更充實。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a7a1dbe07e99d2e4b0a1deee3d77464175a9fda0010fdf290fa123c7198ba781",
+      "seconds": 12.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.886,
+          "text": "放學時，同學小黑叫住了明明，說:『我有好玩的電動遊戲機，你要不要玩玩看？』明明說：『可是我必須趕快回家。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "d7b9a456a137140ff234ac4c98a54643900ba87818cda215eb2727173f3bc4db",
+      "seconds": 14.001,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.001,
+          "text": "』小黑說：『才一下子而已，有什麼關係！』明明禁不起誘惑，拿起遊戲機玩起來。之後，小黑常帶明明到網咖去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c3d5f509f73e4ef5935fb1d385df2c1e5edecca6e1c68907ee219cd8a2d15d37",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "明明漸漸不再像以前那麼單純，課業也退步了，常常和父母頂嘴。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "2c03fecafcc3260f35a370188e149799a7c803e22bdbe8cf7fcb8638cb2c9cb2",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "有一天，小黑告訴明明：『今天放學後，我們去向阿德討回公道，他害我被記一個小過。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "1282df616e79272515a74c6bc9085d70f6037f54eade2b2ed7a570a989c73160",
+      "seconds": 13.219,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.219,
+          "text": "』明明心裡不安極了，想起同學小恩曾經告訴他，遇到困難時，可以跟耶穌禱告。於是明明開始禱告：『主耶穌！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "2dae519947206b111710c97bbe2d5f0ad9eaa30b53a4e4718a25cef216a421ea",
+      "seconds": 17.481,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.481,
+          "text": "這件事請你幫幫忙！』在小恩的勸說下，明明決定不跟小黑去了。後來，小恩帶著明明一起讀聖經、禱告，明明發現自己比以前更喜樂、更充實。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a7a1dbe07e99d2e4b0a1deee3d77464175a9fda0010fdf290fa123c7198ba781",
+      "seconds": 12.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.886,
+          "text": "放學時，同學小黑叫住了明明，說:『我有好玩的電動遊戲機，你要不要玩玩看？』明明說：『可是我必須趕快回家。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "d7b9a456a137140ff234ac4c98a54643900ba87818cda215eb2727173f3bc4db",
+      "seconds": 14.001,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.001,
+          "text": "』小黑說：『才一下子而已，有什麼關係！』明明禁不起誘惑，拿起遊戲機玩起來。之後，小黑常帶明明到網咖去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c3d5f509f73e4ef5935fb1d385df2c1e5edecca6e1c68907ee219cd8a2d15d37",
+      "seconds": 7.886,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.886,
+          "text": "明明漸漸不再像以前那麼單純，課業也退步了，常常和父母頂嘴。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "2c03fecafcc3260f35a370188e149799a7c803e22bdbe8cf7fcb8638cb2c9cb2",
+      "seconds": 10.016,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.016,
+          "text": "有一天，小黑告訴明明：『今天放學後，我們去向阿德討回公道，他害我被記一個小過。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "1282df616e79272515a74c6bc9085d70f6037f54eade2b2ed7a570a989c73160",
+      "seconds": 13.219,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.219,
+          "text": "』明明心裡不安極了，想起同學小恩曾經告訴他，遇到困難時，可以跟耶穌禱告。於是明明開始禱告：『主耶穌！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "2dae519947206b111710c97bbe2d5f0ad9eaa30b53a4e4718a25cef216a421ea",
+      "seconds": 17.481,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.481,
+          "text": "這件事請你幫幫忙！』在小恩的勸說下，明明決定不跟小黑去了。後來，小恩帶著明明一起讀聖經、禱告，明明發現自己比以前更喜樂、更充實。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e4cf9d652811a5e36d4d9ffbdfb8892dfee16ad2e77d219906ce488b5f17a3f4",
+      "seconds": 25.137,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.137,
+          "text": "放學時，同學小黑叫住了明明，說:『我有好玩的電動遊戲機，你要不要玩玩看？』明明說：『可是我必須趕快回家。』小黑說：『才一下子而已，有什麼關係！』明明禁不起誘惑，拿起遊戲機玩起來。之後，小黑常帶明明到網咖去。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "8fee66ae91f509496d62cf23c1bcfe019d5a4231342010ffcf9afd72dc73e5fd",
+      "seconds": 17.395,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.395,
+          "text": "明明漸漸不再像以前那麼單純，課業也退步了，常常和父母頂嘴。有一天，小黑告訴明明：『今天放學後，我們去向阿德討回公道，他害我被記一個小過。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "52dbb05fad7cdf5cf2bcaa84679dfa504f3e0ef671e50134088acde7fe9b720b",
+      "seconds": 29.583,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.583,
+          "text": "』明明心裡不安極了，想起同學小恩曾經告訴他，遇到困難時，可以跟耶穌禱告。於是明明開始禱告：『主耶穌！這件事請你幫幫忙！』在小恩的勸說下，明明決定不跟小黑去了。後來，小恩帶著明明一起讀聖經、禱告，明明發現自己比以前更喜樂、更充實。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "strict-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c5a7ec08ffae4c3deb9226938c4fca3cfc0bcbd8e79551ea891f939aa718d17e",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "戴德生從年輕的時候，就按著次序很有系統的讀聖經。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "7e261dd0be3289402bd6ee7e6126db3b46356150b200d421d4e594ec03854fee",
+      "seconds": 14.846,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.846,
+          "text": "他在六十八歲時，作見證說，他四十年之久，從創世記到啟示錄一共讀過四十遍，大約每天讀舊約三章，新約一章，詩篇一篇。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7b78c47bd6d400e199a4d27ade06174a5aaf5668fe0c2d5c3aef202cb63117e9",
+      "seconds": 10.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.819,
+          "text": "有時因思想貫串，讀得多些；有時因為默想多，讀得少些。但每年他總把聖經讀一遍。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6e2fbfc905d43ff8ecc1f400da1f456cb8220c03b8afeceee09ca2e257906172",
+      "seconds": 7.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.914,
+          "text": "在他看來，讀聖經不但培養屬靈的生命，而且作他生活工作的指導。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "afd5e6c9007bcaef1f7b20dfdc0536bc277dac83c854e18c504d48bf88c86303",
+      "seconds": 13.56,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.56,
+          "text": "聖經對於他，真是腳前的燈、路上的光。戴德生平日習慣早起，守晨更。無論環境如何，絕不稍改。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "52b4e0a9615f7cb6b7cebe5e21382edb799e9f2f39886295ae8ad9e475d41990",
+      "seconds": 12.935,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.935,
+          "text": "他說，『哪有先開音樂會，然後才調樂器的音呢？每天讀經、祈禱，先與神調和，然後再與人見面辦事。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c5a7ec08ffae4c3deb9226938c4fca3cfc0bcbd8e79551ea891f939aa718d17e",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "戴德生從年輕的時候，就按著次序很有系統的讀聖經。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "7e261dd0be3289402bd6ee7e6126db3b46356150b200d421d4e594ec03854fee",
+      "seconds": 14.846,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.846,
+          "text": "他在六十八歲時，作見證說，他四十年之久，從創世記到啟示錄一共讀過四十遍，大約每天讀舊約三章，新約一章，詩篇一篇。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7b78c47bd6d400e199a4d27ade06174a5aaf5668fe0c2d5c3aef202cb63117e9",
+      "seconds": 10.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.819,
+          "text": "有時因思想貫串，讀得多些；有時因為默想多，讀得少些。但每年他總把聖經讀一遍。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6e2fbfc905d43ff8ecc1f400da1f456cb8220c03b8afeceee09ca2e257906172",
+      "seconds": 7.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.914,
+          "text": "在他看來，讀聖經不但培養屬靈的生命，而且作他生活工作的指導。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "afd5e6c9007bcaef1f7b20dfdc0536bc277dac83c854e18c504d48bf88c86303",
+      "seconds": 13.56,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.56,
+          "text": "聖經對於他，真是腳前的燈、路上的光。戴德生平日習慣早起，守晨更。無論環境如何，絕不稍改。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "52b4e0a9615f7cb6b7cebe5e21382edb799e9f2f39886295ae8ad9e475d41990",
+      "seconds": 12.935,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.935,
+          "text": "他說，『哪有先開音樂會，然後才調樂器的音呢？每天讀經、祈禱，先與神調和，然後再與人見面辦事。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c5a7ec08ffae4c3deb9226938c4fca3cfc0bcbd8e79551ea891f939aa718d17e",
+      "seconds": 6.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.508,
+          "text": "戴德生從年輕的時候，就按著次序很有系統的讀聖經。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "7e261dd0be3289402bd6ee7e6126db3b46356150b200d421d4e594ec03854fee",
+      "seconds": 14.846,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.846,
+          "text": "他在六十八歲時，作見證說，他四十年之久，從創世記到啟示錄一共讀過四十遍，大約每天讀舊約三章，新約一章，詩篇一篇。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7b78c47bd6d400e199a4d27ade06174a5aaf5668fe0c2d5c3aef202cb63117e9",
+      "seconds": 10.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.819,
+          "text": "有時因思想貫串，讀得多些；有時因為默想多，讀得少些。但每年他總把聖經讀一遍。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6e2fbfc905d43ff8ecc1f400da1f456cb8220c03b8afeceee09ca2e257906172",
+      "seconds": 7.914,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.914,
+          "text": "在他看來，讀聖經不但培養屬靈的生命，而且作他生活工作的指導。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "afd5e6c9007bcaef1f7b20dfdc0536bc277dac83c854e18c504d48bf88c86303",
+      "seconds": 13.56,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.56,
+          "text": "聖經對於他，真是腳前的燈、路上的光。戴德生平日習慣早起，守晨更。無論環境如何，絕不稍改。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "52b4e0a9615f7cb6b7cebe5e21382edb799e9f2f39886295ae8ad9e475d41990",
+      "seconds": 12.935,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.935,
+          "text": "他說，『哪有先開音樂會，然後才調樂器的音呢？每天讀經、祈禱，先與神調和，然後再與人見面辦事。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "85dbd6983a072ea9516192ed834e403325a86dd696fb0c4533de5d3a25eddc98",
+      "seconds": 20.847,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.847,
+          "text": "戴德生從年輕的時候，就按著次序很有系統的讀聖經。他在六十八歲時，作見證說，他四十年之久，從創世記到啟示錄一共讀過四十遍，大約每天讀舊約三章，新約一章，詩篇一篇。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "8628d757a4412190eb18603dc31e572213cf2bd444119a12ff1bca51acc1681b",
+      "seconds": 18.276,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.276,
+          "text": "有時因思想貫串，讀得多些；有時因為默想多，讀得少些。但每年他總把聖經讀一遍。在他看來，讀聖經不但培養屬靈的生命，而且作他生活工作的指導。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "16e57d39f7c2bf5a830cd992e14b776cc69b9530d19652d34ca574e6cb9258b6",
+      "seconds": 26.089,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.089,
+          "text": "聖經對於他，真是腳前的燈、路上的光。戴德生平日習慣早起，守晨更。無論環境如何，絕不稍改。他說，『哪有先開音樂會，然後才調樂器的音呢？每天讀經、祈禱，先與神調和，然後再與人見面辦事。』"
+        }
+      ]
+    }
+  ]
+}

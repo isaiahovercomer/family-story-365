@@ -1,0 +1,302 @@
+{
+  "slug": "clear-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "d4b242e5c4b1e32d6c69b8b1ba422a2922dda479f0c064e565937a5ae7f55336",
+      "seconds": 12.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.176,
+          "text": "有一個基督徒每次回到故鄉探望家人的時候，他的父親常常喜歡和他一同外出，到森林、公園或人行道上散步。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "579fae21036dbaa314ae2b8aea5b62dc30f19eb0d17b36930524ad79ce7aeae4",
+      "seconds": 12.211,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.211,
+          "text": "每次出發之前，父親總是先到手杖室中，挑選合式的手杖，走起路才能穩當。他們家有一個小房間，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "689ecc97a0cd9e922c5f7b526b3ecf0da4556e71ecad03d18875258885b0885f",
+      "seconds": 9.498,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.498,
+          "text": "裡面藏著家族歷代所用各種不同的手杖。有爬山用的，有走平坦大道用的，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f7f2ebc2323ca5d9cb624fecd7ef7ed29a8685270ef699e03753816c55fdce80",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "有走泥濘之地用的，有雨後、雪後走路用的，每種手杖的樣式都不一樣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "bec2e167fa0f8d9662ed8beb539c376300b9b3207a68770e8edbe3acae043ac2",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "於是這位基督徒發現到：原來神的話就是我們生活中的手杖，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "d22010e18d9720f01a47e0f0245fae038987e7ebc4e04e7e2c23b6713d623fce",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "能在各種環境和各種需要中，作我們應時的幫助和安慰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "d4b242e5c4b1e32d6c69b8b1ba422a2922dda479f0c064e565937a5ae7f55336",
+      "seconds": 12.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.176,
+          "text": "有一個基督徒每次回到故鄉探望家人的時候，他的父親常常喜歡和他一同外出，到森林、公園或人行道上散步。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "579fae21036dbaa314ae2b8aea5b62dc30f19eb0d17b36930524ad79ce7aeae4",
+      "seconds": 12.211,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.211,
+          "text": "每次出發之前，父親總是先到手杖室中，挑選合式的手杖，走起路才能穩當。他們家有一個小房間，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "689ecc97a0cd9e922c5f7b526b3ecf0da4556e71ecad03d18875258885b0885f",
+      "seconds": 9.498,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.498,
+          "text": "裡面藏著家族歷代所用各種不同的手杖。有爬山用的，有走平坦大道用的，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f7f2ebc2323ca5d9cb624fecd7ef7ed29a8685270ef699e03753816c55fdce80",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "有走泥濘之地用的，有雨後、雪後走路用的，每種手杖的樣式都不一樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "bec2e167fa0f8d9662ed8beb539c376300b9b3207a68770e8edbe3acae043ac2",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "於是這位基督徒發現到：原來神的話就是我們生活中的手杖，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "d22010e18d9720f01a47e0f0245fae038987e7ebc4e04e7e2c23b6713d623fce",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "能在各種環境和各種需要中，作我們應時的幫助和安慰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "d4b242e5c4b1e32d6c69b8b1ba422a2922dda479f0c064e565937a5ae7f55336",
+      "seconds": 12.176,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.176,
+          "text": "有一個基督徒每次回到故鄉探望家人的時候，他的父親常常喜歡和他一同外出，到森林、公園或人行道上散步。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "579fae21036dbaa314ae2b8aea5b62dc30f19eb0d17b36930524ad79ce7aeae4",
+      "seconds": 12.211,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.211,
+          "text": "每次出發之前，父親總是先到手杖室中，挑選合式的手杖，走起路才能穩當。他們家有一個小房間，"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "689ecc97a0cd9e922c5f7b526b3ecf0da4556e71ecad03d18875258885b0885f",
+      "seconds": 9.498,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.498,
+          "text": "裡面藏著家族歷代所用各種不同的手杖。有爬山用的，有走平坦大道用的，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f7f2ebc2323ca5d9cb624fecd7ef7ed29a8685270ef699e03753816c55fdce80",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "有走泥濘之地用的，有雨後、雪後走路用的，每種手杖的樣式都不一樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "bec2e167fa0f8d9662ed8beb539c376300b9b3207a68770e8edbe3acae043ac2",
+      "seconds": 7.204,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.204,
+          "text": "於是這位基督徒發現到：原來神的話就是我們生活中的手杖，"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "d22010e18d9720f01a47e0f0245fae038987e7ebc4e04e7e2c23b6713d623fce",
+      "seconds": 6.806,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.806,
+          "text": "能在各種環境和各種需要中，作我們應時的幫助和安慰。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "a9fbbbbd13df96412f254d36cf3da3d5bdddeae167fdaf162531c27e701c2a40",
+      "seconds": 23.93,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.93,
+          "text": "有一個基督徒每次回到故鄉探望家人的時候，他的父親常常喜歡和他一同外出，到森林、公園或人行道上散步。每次出發之前，父親總是先到手杖室中，挑選合式的手杖，走起路才能穩當。他們家有一個小房間，"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "9066a2a7d530b9bd2c0f8b3bfc27c899d93d864f57e0436780752f8d335af28e",
+      "seconds": 16.756,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.756,
+          "text": "裡面藏著家族歷代所用各種不同的手杖。有爬山用的，有走平坦大道用的，有走泥濘之地用的，有雨後、雪後走路用的，每種手杖的樣式都不一樣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "158745dd363d3da4add66afbb45ec8127e7b2111df2ccb7c7e4015bb752c92dd",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "於是這位基督徒發現到：原來神的話就是我們生活中的手杖，能在各種環境和各種需要中，作我們應時的幫助和安慰。"
+        }
+      ]
+    }
+  ]
+}

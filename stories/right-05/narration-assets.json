@@ -1,0 +1,302 @@
+{
+  "slug": "right-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "83b9b183be545b272d55c7b49e036f37b318f6be1042f7b4e5f6ee94ae0722d3",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "有一個南極探險隊員，在寒冬的黑夜裡，走出營隊駐紮的小屋，想去不遠的冰海，修理一件在冰海裡的科學儀器。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e68dc9a1a7e037a701b9ab489aaf4169fec5e12ba7abece67dc25ed3e9bd7897",
+      "seconds": 7.346,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.346,
+          "text": "風雪很大，但他以為路程很短，所以自己一個人整裝出發了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c038ad19d54529e8ed4e257d45b0b987fb31ae911e93f98d101940db30bd9599",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "但他走了兩百碼之後，發現情形不對，便循著以為對的方向走了回去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "7ec8ed7d5aba0007335b34feb857efa4278b9683e63deb9f9b20c0c9d3638c23",
+      "seconds": 10.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.62,
+          "text": "走了不久，發現自己完全不在回程的路上。於是他又轉頭，朝著以為正確的方向走去；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "83c8f20035adfbe56936e920f8c3a3490b9c48f30e110694c5698d48a04991bb",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "他看不見前面的一切，因為風雪太大。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "3699e728cd84b67b908701cfe58d6e654eeb822714b55867c4d369c4d587a380",
+      "seconds": 24.682,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.682,
+          "text": "他在雪中走了幾個鐘頭，漸漸的，他的雙手被冰割破，雙腳幾乎凍僵，回營隊的希望越來越渺茫。最後，他看見遠處有點亮光，就朝著亮光走去，終於回到了營隊。只有神的亮光，才能引領我們正確的走在神的旨意中。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "83b9b183be545b272d55c7b49e036f37b318f6be1042f7b4e5f6ee94ae0722d3",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "有一個南極探險隊員，在寒冬的黑夜裡，走出營隊駐紮的小屋，想去不遠的冰海，修理一件在冰海裡的科學儀器。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e68dc9a1a7e037a701b9ab489aaf4169fec5e12ba7abece67dc25ed3e9bd7897",
+      "seconds": 7.346,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.346,
+          "text": "風雪很大，但他以為路程很短，所以自己一個人整裝出發了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c038ad19d54529e8ed4e257d45b0b987fb31ae911e93f98d101940db30bd9599",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "但他走了兩百碼之後，發現情形不對，便循著以為對的方向走了回去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "7ec8ed7d5aba0007335b34feb857efa4278b9683e63deb9f9b20c0c9d3638c23",
+      "seconds": 10.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.62,
+          "text": "走了不久，發現自己完全不在回程的路上。於是他又轉頭，朝著以為正確的方向走去；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "83c8f20035adfbe56936e920f8c3a3490b9c48f30e110694c5698d48a04991bb",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "他看不見前面的一切，因為風雪太大。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "3699e728cd84b67b908701cfe58d6e654eeb822714b55867c4d369c4d587a380",
+      "seconds": 24.682,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.682,
+          "text": "他在雪中走了幾個鐘頭，漸漸的，他的雙手被冰割破，雙腳幾乎凍僵，回營隊的希望越來越渺茫。最後，他看見遠處有點亮光，就朝著亮光走去，終於回到了營隊。只有神的亮光，才能引領我們正確的走在神的旨意中。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "83b9b183be545b272d55c7b49e036f37b318f6be1042f7b4e5f6ee94ae0722d3",
+      "seconds": 12.289,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.289,
+          "text": "有一個南極探險隊員，在寒冬的黑夜裡，走出營隊駐紮的小屋，想去不遠的冰海，修理一件在冰海裡的科學儀器。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e68dc9a1a7e037a701b9ab489aaf4169fec5e12ba7abece67dc25ed3e9bd7897",
+      "seconds": 7.346,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.346,
+          "text": "風雪很大，但他以為路程很短，所以自己一個人整裝出發了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c038ad19d54529e8ed4e257d45b0b987fb31ae911e93f98d101940db30bd9599",
+      "seconds": 8.184,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.184,
+          "text": "但他走了兩百碼之後，發現情形不對，便循著以為對的方向走了回去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "7ec8ed7d5aba0007335b34feb857efa4278b9683e63deb9f9b20c0c9d3638c23",
+      "seconds": 10.62,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.62,
+          "text": "走了不久，發現自己完全不在回程的路上。於是他又轉頭，朝著以為正確的方向走去；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "83c8f20035adfbe56936e920f8c3a3490b9c48f30e110694c5698d48a04991bb",
+      "seconds": 5.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.088,
+          "text": "他看不見前面的一切，因為風雪太大。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "3699e728cd84b67b908701cfe58d6e654eeb822714b55867c4d369c4d587a380",
+      "seconds": 24.682,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.682,
+          "text": "他在雪中走了幾個鐘頭，漸漸的，他的雙手被冰割破，雙腳幾乎凍僵，回營隊的希望越來越渺茫。最後，他看見遠處有點亮光，就朝著亮光走去，終於回到了營隊。只有神的亮光，才能引領我們正確的走在神的旨意中。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "2b89b47da275d736f2b1db3396ad54a1cb68ef0d6a3d9a3edcc033ce8d5b069b",
+      "seconds": 19.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.128,
+          "text": "有一個南極探險隊員，在寒冬的黑夜裡，走出營隊駐紮的小屋，想去不遠的冰海，修理一件在冰海裡的科學儀器。風雪很大，但他以為路程很短，所以自己一個人整裝出發了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "3373826aaf80754730718d926ec786d96fcc75f7eea2ceab080aad80c3d4eec9",
+      "seconds": 18.347,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.347,
+          "text": "但他走了兩百碼之後，發現情形不對，便循著以為對的方向走了回去。走了不久，發現自己完全不在回程的路上。於是他又轉頭，朝著以為正確的方向走去；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "4684e3a3c775aceb9a4a062ab0ad9b4996cee9a827995e8523b0978dc69ca827",
+      "seconds": 29.313,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.313,
+          "text": "他看不見前面的一切，因為風雪太大。他在雪中走了幾個鐘頭，漸漸的，他的雙手被冰割破，雙腳幾乎凍僵，回營隊的希望越來越渺茫。最後，他看見遠處有點亮光，就朝著亮光走去，終於回到了營隊。只有神的亮光，才能引領我們正確的走在神的旨意中。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "fine-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a990d9203a9a7fb170b5a6066f55ceac5df6e876755c6e298f8ff4459132948d",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "一天，在尼加拉瀑布上游有一艘船翻船了，有兩個人被急流沖走，情況危急。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "0c8e08d7557fe03140078e3a6a8bf52a9154178c4fae60629e116f6214b948ee",
+      "seconds": 9.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.093,
+          "text": "岸上的人拋下一條細繩子來搭救，這時剛好也有一塊大木頭，正從前面漂來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "4735bbffe49aaf638e5ea75ff1b49cfc83ea0a29758cae2a29367c7f1619baf9",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "其中一人抓住繩子，另外一個心想，我若抱住大木頭，要比抓住一條繩子穩當得多。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "17d8ad7ed0fc34f2942f20403411fa2cc17459be36c4907afae32ad90cf60f98",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "剛好那塊大木頭漂近他身邊，他就趕快抱住大木頭。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "f439bb128eb32e9bf7c2f6f3ffa970c5c7578c479561e4c1d06c5607eea79075",
+      "seconds": 8.525,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.525,
+          "text": "過了一會兒，拉住細繩子的人被救上岸，抱住大木頭的人卻被急流沖走了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "4c86497ad97c354db20f830871a82bf0114bbbfab874cd4e4203790f24a1183b",
+      "seconds": 21.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.827,
+          "text": "耶穌就像那條繩子，看來好像是細的，被人藐視；但祂卻是神的獨生子，是從天上來的，和宇宙的神聯繫在一起。你若抓住耶穌這條細繩子，祂能使你和宇宙的神聯繫，你就有可靠、滿足的人生。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a990d9203a9a7fb170b5a6066f55ceac5df6e876755c6e298f8ff4459132948d",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "一天，在尼加拉瀑布上游有一艘船翻船了，有兩個人被急流沖走，情況危急。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "0c8e08d7557fe03140078e3a6a8bf52a9154178c4fae60629e116f6214b948ee",
+      "seconds": 9.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.093,
+          "text": "岸上的人拋下一條細繩子來搭救，這時剛好也有一塊大木頭，正從前面漂來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "4735bbffe49aaf638e5ea75ff1b49cfc83ea0a29758cae2a29367c7f1619baf9",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "其中一人抓住繩子，另外一個心想，我若抱住大木頭，要比抓住一條繩子穩當得多。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "17d8ad7ed0fc34f2942f20403411fa2cc17459be36c4907afae32ad90cf60f98",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "剛好那塊大木頭漂近他身邊，他就趕快抱住大木頭。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "f439bb128eb32e9bf7c2f6f3ffa970c5c7578c479561e4c1d06c5607eea79075",
+      "seconds": 8.525,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.525,
+          "text": "過了一會兒，拉住細繩子的人被救上岸，抱住大木頭的人卻被急流沖走了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "4c86497ad97c354db20f830871a82bf0114bbbfab874cd4e4203790f24a1183b",
+      "seconds": 21.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.827,
+          "text": "耶穌就像那條繩子，看來好像是細的，被人藐視；但祂卻是神的獨生子，是從天上來的，和宇宙的神聯繫在一起。你若抓住耶穌這條細繩子，祂能使你和宇宙的神聯繫，你就有可靠、滿足的人生。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a990d9203a9a7fb170b5a6066f55ceac5df6e876755c6e298f8ff4459132948d",
+      "seconds": 9.292,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.292,
+          "text": "一天，在尼加拉瀑布上游有一艘船翻船了，有兩個人被急流沖走，情況危急。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "0c8e08d7557fe03140078e3a6a8bf52a9154178c4fae60629e116f6214b948ee",
+      "seconds": 9.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.093,
+          "text": "岸上的人拋下一條細繩子來搭救，這時剛好也有一塊大木頭，正從前面漂來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "4735bbffe49aaf638e5ea75ff1b49cfc83ea0a29758cae2a29367c7f1619baf9",
+      "seconds": 9.519,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.519,
+          "text": "其中一人抓住繩子，另外一個心想，我若抱住大木頭，要比抓住一條繩子穩當得多。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "17d8ad7ed0fc34f2942f20403411fa2cc17459be36c4907afae32ad90cf60f98",
+      "seconds": 6.565,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.565,
+          "text": "剛好那塊大木頭漂近他身邊，他就趕快抱住大木頭。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "f439bb128eb32e9bf7c2f6f3ffa970c5c7578c479561e4c1d06c5607eea79075",
+      "seconds": 8.525,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.525,
+          "text": "過了一會兒，拉住細繩子的人被救上岸，抱住大木頭的人卻被急流沖走了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "4c86497ad97c354db20f830871a82bf0114bbbfab874cd4e4203790f24a1183b",
+      "seconds": 21.827,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.827,
+          "text": "耶穌就像那條繩子，看來好像是細的，被人藐視；但祂卻是神的獨生子，是從天上來的，和宇宙的神聯繫在一起。你若抓住耶穌這條細繩子，祂能使你和宇宙的神聯繫，你就有可靠、滿足的人生。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "421505d97c69a742cb1aaadc5d508c2c123478de936470b2dd5783bfd8193a03",
+      "seconds": 17.878,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.878,
+          "text": "一天，在尼加拉瀑布上游有一艘船翻船了，有兩個人被急流沖走，情況危急。岸上的人拋下一條細繩子來搭救，這時剛好也有一塊大木頭，正從前面漂來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "636522d179b191b2654889bfe093dabba7b3e13fb5c8fedd13624fd595ae7ec1",
+      "seconds": 15.577,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.577,
+          "text": "其中一人抓住繩子，另外一個心想，我若抱住大木頭，要比抓住一條繩子穩當得多。剛好那塊大木頭漂近他身邊，他就趕快抱住大木頭。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "6b890bf0e1c56b23dbd9de93300205ae8616f12db38832c70bd3dbfd893862d5",
+      "seconds": 29.895,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.895,
+          "text": "過了一會兒，拉住細繩子的人被救上岸，抱住大木頭的人卻被急流沖走了。耶穌就像那條繩子，看來好像是細的，被人藐視；但祂卻是神的獨生子，是從天上來的，和宇宙的神聯繫在一起。你若抓住耶穌這條細繩子，祂能使你和宇宙的神聯繫，你就有可靠、滿足的人生。"
+        }
+      ]
+    }
+  ]
+}

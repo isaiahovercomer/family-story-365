@@ -1,0 +1,302 @@
+{
+  "slug": "generous-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b3ace584f436dcf9902a83500a57d0753c457adaedf24e4d27fbe64f8fc48ca3",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "有兩個國家彼此交戰，炮火十分猛烈，雙方的軍兵都在戰場上死傷慘重。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "2684db071ddeaacd9fedfb80596d1eee6c185d77459c67a7d9ac020fd32ba85f",
+      "seconds": 12.133,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.133,
+          "text": "有一個少年鼓手，平常在軍營裡作為樂隊的隊員，他拿著一個水壺，跑到休兵的戰場上，尋找那些受傷的士兵，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "769503358f23c2bbfedc1f83a07c99d907061dbf30117e60e23ae5c9e2b1dd86",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "給他們一些清水喝，使他們暫時解渴。有一個敵方的士兵，流血過多，倒在地上，口非常的渴，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "73506017e2b859533beb28520b8b9ce91755f8191f82ca1b063a52bfb277462a",
+      "seconds": 8.766,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.766,
+          "text": "當他看見少年手裡拿著水壺，便抬起了下垂的頭，張開口，向他求救。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "fdbaefc47ebf999a885e91ef4425ed2c7c707ab6d1b91b407ce91820a88fb2cb",
+      "seconds": 10.52,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.52,
+          "text": "少年趕緊帶著水壺向他跑過去，將壺口對著他的嘴巴，餵他喝水。士兵喝了之後，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "fcb82c11285d79a537e641802fab10882367bc369f8e48b3bf80cc064b0a7c55",
+      "seconds": 9.136,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.136,
+          "text": "由衷感謝的說，『你身上穿的制服，是敵人的制服，但你的心，卻是基督的心。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b3ace584f436dcf9902a83500a57d0753c457adaedf24e4d27fbe64f8fc48ca3",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "有兩個國家彼此交戰，炮火十分猛烈，雙方的軍兵都在戰場上死傷慘重。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "2684db071ddeaacd9fedfb80596d1eee6c185d77459c67a7d9ac020fd32ba85f",
+      "seconds": 12.133,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.133,
+          "text": "有一個少年鼓手，平常在軍營裡作為樂隊的隊員，他拿著一個水壺，跑到休兵的戰場上，尋找那些受傷的士兵，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "769503358f23c2bbfedc1f83a07c99d907061dbf30117e60e23ae5c9e2b1dd86",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "給他們一些清水喝，使他們暫時解渴。有一個敵方的士兵，流血過多，倒在地上，口非常的渴，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "73506017e2b859533beb28520b8b9ce91755f8191f82ca1b063a52bfb277462a",
+      "seconds": 8.766,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.766,
+          "text": "當他看見少年手裡拿著水壺，便抬起了下垂的頭，張開口，向他求救。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "fdbaefc47ebf999a885e91ef4425ed2c7c707ab6d1b91b407ce91820a88fb2cb",
+      "seconds": 10.52,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.52,
+          "text": "少年趕緊帶著水壺向他跑過去，將壺口對著他的嘴巴，餵他喝水。士兵喝了之後，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "fcb82c11285d79a537e641802fab10882367bc369f8e48b3bf80cc064b0a7c55",
+      "seconds": 9.136,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.136,
+          "text": "由衷感謝的說，『你身上穿的制服，是敵人的制服，但你的心，卻是基督的心。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b3ace584f436dcf9902a83500a57d0753c457adaedf24e4d27fbe64f8fc48ca3",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "有兩個國家彼此交戰，炮火十分猛烈，雙方的軍兵都在戰場上死傷慘重。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "2684db071ddeaacd9fedfb80596d1eee6c185d77459c67a7d9ac020fd32ba85f",
+      "seconds": 12.133,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.133,
+          "text": "有一個少年鼓手，平常在軍營裡作為樂隊的隊員，他拿著一個水壺，跑到休兵的戰場上，尋找那些受傷的士兵，"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "769503358f23c2bbfedc1f83a07c99d907061dbf30117e60e23ae5c9e2b1dd86",
+      "seconds": 11.572,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.572,
+          "text": "給他們一些清水喝，使他們暫時解渴。有一個敵方的士兵，流血過多，倒在地上，口非常的渴，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "73506017e2b859533beb28520b8b9ce91755f8191f82ca1b063a52bfb277462a",
+      "seconds": 8.766,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.766,
+          "text": "當他看見少年手裡拿著水壺，便抬起了下垂的頭，張開口，向他求救。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "fdbaefc47ebf999a885e91ef4425ed2c7c707ab6d1b91b407ce91820a88fb2cb",
+      "seconds": 10.52,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.52,
+          "text": "少年趕緊帶著水壺向他跑過去，將壺口對著他的嘴巴，餵他喝水。士兵喝了之後，"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "fcb82c11285d79a537e641802fab10882367bc369f8e48b3bf80cc064b0a7c55",
+      "seconds": 9.136,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.136,
+          "text": "由衷感謝的說，『你身上穿的制服，是敵人的制服，但你的心，卻是基督的心。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ffb887d947ac0e3b8be6c4f6044238c1ec5338fedf554da5cc3073292f2b30ff",
+      "seconds": 20.378,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.378,
+          "text": "有兩個國家彼此交戰，炮火十分猛烈，雙方的軍兵都在戰場上死傷慘重。有一個少年鼓手，平常在軍營裡作為樂隊的隊員，他拿著一個水壺，跑到休兵的戰場上，尋找那些受傷的士兵，"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "079a70fb9f51d7217365fbfbfa32561852bec0924fb16539ae73604423263064",
+      "seconds": 18.901,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.901,
+          "text": "給他們一些清水喝，使他們暫時解渴。有一個敵方的士兵，流血過多，倒在地上，口非常的渴，當他看見少年手裡拿著水壺，便抬起了下垂的頭，張開口，向他求救。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b2736917a5358fa51401c9f151df5cb3007ef38a73e5f503eef2c5cdf8b421f5",
+      "seconds": 18.319,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.319,
+          "text": "少年趕緊帶著水壺向他跑過去，將壺口對著他的嘴巴，餵他喝水。士兵喝了之後，由衷感謝的說，『你身上穿的制服，是敵人的制服，但你的心，卻是基督的心。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "patient-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "afe48317efa7d6d907ac18aa90869f1e4f0dea098fa36f2f3b56df0a0c500e19",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "一條數十元的鋼鐵，作成一塊馬蹄鐵，或許可以賣到一、兩百元；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "6e5dde77e8a283bfc400dd826d55dc6516669930e69d21aaacd0522f7e72401a",
+      "seconds": 7.318,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.318,
+          "text": "如果作成細針，可以磨成上千根細針，價值就能超過千元；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b800c6c6ac7466fd1e69998deee3389edf53adcb3fd71383a4ac06a50e446ca0",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "如果作成鐘錶上的發條，不僅可以放在幾十隻鐘錶上，發條精密的價值和功用，更使它的價值超過萬倍。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "7bdb16954675d9bbccc8a4055f70c2ca25e46d083eb83e3ca363899b8a17aa43",
+      "seconds": 12.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.779,
+          "text": "但是一塊鋼鐵能夠值這麼多錢，必須經過許多鍛鍊。鋼鐵越經過鍛鍊、錘打、火燒、磨作，越是值錢。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d59e318d69941fa115810b19c3a6d93883fa0e335b8039800c28c7057e13367b",
+      "seconds": 7.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.403,
+          "text": "神為要使我們成為貴重的器皿，就叫我們經過更多的鍛鍊與錘打。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "fb305664d02be0d55450db9aff1a708e3d21f21b3fcb07fe83aab85d5ad04274",
+      "seconds": 15.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.819,
+          "text": "因此，我們對於神所許可臨到我們身上的事，不只不要怨嘆，反倒要喜樂的接受。因為知道「患難生忍耐，忍耐生老練，老練生盼望」。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "afe48317efa7d6d907ac18aa90869f1e4f0dea098fa36f2f3b56df0a0c500e19",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "一條數十元的鋼鐵，作成一塊馬蹄鐵，或許可以賣到一、兩百元；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "6e5dde77e8a283bfc400dd826d55dc6516669930e69d21aaacd0522f7e72401a",
+      "seconds": 7.318,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.318,
+          "text": "如果作成細針，可以磨成上千根細針，價值就能超過千元；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b800c6c6ac7466fd1e69998deee3389edf53adcb3fd71383a4ac06a50e446ca0",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "如果作成鐘錶上的發條，不僅可以放在幾十隻鐘錶上，發條精密的價值和功用，更使它的價值超過萬倍。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "7bdb16954675d9bbccc8a4055f70c2ca25e46d083eb83e3ca363899b8a17aa43",
+      "seconds": 12.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.779,
+          "text": "但是一塊鋼鐵能夠值這麼多錢，必須經過許多鍛鍊。鋼鐵越經過鍛鍊、錘打、火燒、磨作，越是值錢。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d59e318d69941fa115810b19c3a6d93883fa0e335b8039800c28c7057e13367b",
+      "seconds": 7.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.403,
+          "text": "神為要使我們成為貴重的器皿，就叫我們經過更多的鍛鍊與錘打。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "fb305664d02be0d55450db9aff1a708e3d21f21b3fcb07fe83aab85d5ad04274",
+      "seconds": 15.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.819,
+          "text": "因此，我們對於神所許可臨到我們身上的事，不只不要怨嘆，反倒要喜樂的接受。因為知道「患難生忍耐，忍耐生老練，老練生盼望」。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "afe48317efa7d6d907ac18aa90869f1e4f0dea098fa36f2f3b56df0a0c500e19",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "一條數十元的鋼鐵，作成一塊馬蹄鐵，或許可以賣到一、兩百元；"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "6e5dde77e8a283bfc400dd826d55dc6516669930e69d21aaacd0522f7e72401a",
+      "seconds": 7.318,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.318,
+          "text": "如果作成細針，可以磨成上千根細針，價值就能超過千元；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b800c6c6ac7466fd1e69998deee3389edf53adcb3fd71383a4ac06a50e446ca0",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "如果作成鐘錶上的發條，不僅可以放在幾十隻鐘錶上，發條精密的價值和功用，更使它的價值超過萬倍。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "7bdb16954675d9bbccc8a4055f70c2ca25e46d083eb83e3ca363899b8a17aa43",
+      "seconds": 12.779,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.779,
+          "text": "但是一塊鋼鐵能夠值這麼多錢，必須經過許多鍛鍊。鋼鐵越經過鍛鍊、錘打、火燒、磨作，越是值錢。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d59e318d69941fa115810b19c3a6d93883fa0e335b8039800c28c7057e13367b",
+      "seconds": 7.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.403,
+          "text": "神為要使我們成為貴重的器皿，就叫我們經過更多的鍛鍊與錘打。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "fb305664d02be0d55450db9aff1a708e3d21f21b3fcb07fe83aab85d5ad04274",
+      "seconds": 15.819,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.819,
+          "text": "因此，我們對於神所許可臨到我們身上的事，不只不要怨嘆，反倒要喜樂的接受。因為知道「患難生忍耐，忍耐生老練，老練生盼望」。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "28a20e7fefb34c56592fe779d871345e1e302e1cee8a0bf33c5689a29345eb1d",
+      "seconds": 14.093,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.093,
+          "text": "一條數十元的鋼鐵，作成一塊馬蹄鐵，或許可以賣到一、兩百元；如果作成細針，可以磨成上千根細針，價值就能超過千元；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "e38bf49af6b3c0add24483efd839b9b2f6c7c31a7208443c8986b9f437236e4f",
+      "seconds": 23.773,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.773,
+          "text": "如果作成鐘錶上的發條，不僅可以放在幾十隻鐘錶上，發條精密的價值和功用，更使它的價值超過萬倍。但是一塊鋼鐵能夠值這麼多錢，必須經過許多鍛鍊。鋼鐵越經過鍛鍊、錘打、火燒、磨作，越是值錢。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "ecbb16a7eb50f9e7d6d906cd4d9015cc1bdcfdb507a7f24e620e9bb2cdd6f31e",
+      "seconds": 22.765,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.765,
+          "text": "神為要使我們成為貴重的器皿，就叫我們經過更多的鍛鍊與錘打。因此，我們對於神所許可臨到我們身上的事，不只不要怨嘆，反倒要喜樂的接受。因為知道「患難生忍耐，忍耐生老練，老練生盼望」。"
+        }
+      ]
+    }
+  ]
+}

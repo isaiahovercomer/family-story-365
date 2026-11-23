@@ -1,0 +1,302 @@
+{
+  "slug": "open-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b251b6d148764493941c47c34b4e0f477ca871a9b077206f5a8651a4854d85ac",
+      "seconds": 4.775,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.775,
+          "text": "有兄弟二人，想要留名於後世。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e6b735806e808eae27bf4493fce7eb0102b5ead3a3a6111fbaf681ef48e3feb8",
+      "seconds": 10.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.215,
+          "text": "其中一人在公路旁築了一座紀念碑，上面刻著自己的名字和事蹟，以為這樣便可流芳百世。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c4191cab9784baaf6db27e83833eab6a4f1aa0da0dfcc0d68f2b723586fcc749",
+      "seconds": 4.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.718,
+          "text": "另一個則在沙漠中的路旁挖了一口井。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "a1ff130f3248e0caba883a95fc1cc47163609a3c861d50161e7d8802f6fbbcfe",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "疲乏的旅客經過那井，就能停下取水喝，解渴並重振精神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ebef93c440de29ce61e161bda50244f09784bc53df04b83ff2c4848b300ac08d",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "那裡雖然沒有記述他事蹟的紀念碑，但因為這口井而得到供應的人，都感激並且記念他的名字。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "209d6d6e3311e87488ea510057b64577c2cb3c9cef36eb7bd1637f323753858e",
+      "seconds": 20.734,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.734,
+          "text": "我們若向主敞開，接受豐盛生命的供應，並向人敞開，作活水的運河，必有許多人也從我們得到生命的供應，從我們解決人生的飢渴。人們一定會記念我們，因我們感謝神，且將榮耀歸給神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b251b6d148764493941c47c34b4e0f477ca871a9b077206f5a8651a4854d85ac",
+      "seconds": 4.775,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.775,
+          "text": "有兄弟二人，想要留名於後世。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e6b735806e808eae27bf4493fce7eb0102b5ead3a3a6111fbaf681ef48e3feb8",
+      "seconds": 10.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.215,
+          "text": "其中一人在公路旁築了一座紀念碑，上面刻著自己的名字和事蹟，以為這樣便可流芳百世。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c4191cab9784baaf6db27e83833eab6a4f1aa0da0dfcc0d68f2b723586fcc749",
+      "seconds": 4.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.718,
+          "text": "另一個則在沙漠中的路旁挖了一口井。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "a1ff130f3248e0caba883a95fc1cc47163609a3c861d50161e7d8802f6fbbcfe",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "疲乏的旅客經過那井，就能停下取水喝，解渴並重振精神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ebef93c440de29ce61e161bda50244f09784bc53df04b83ff2c4848b300ac08d",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "那裡雖然沒有記述他事蹟的紀念碑，但因為這口井而得到供應的人，都感激並且記念他的名字。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "209d6d6e3311e87488ea510057b64577c2cb3c9cef36eb7bd1637f323753858e",
+      "seconds": 20.734,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.734,
+          "text": "我們若向主敞開，接受豐盛生命的供應，並向人敞開，作活水的運河，必有許多人也從我們得到生命的供應，從我們解決人生的飢渴。人們一定會記念我們，因我們感謝神，且將榮耀歸給神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b251b6d148764493941c47c34b4e0f477ca871a9b077206f5a8651a4854d85ac",
+      "seconds": 4.775,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.775,
+          "text": "有兄弟二人，想要留名於後世。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e6b735806e808eae27bf4493fce7eb0102b5ead3a3a6111fbaf681ef48e3feb8",
+      "seconds": 10.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.215,
+          "text": "其中一人在公路旁築了一座紀念碑，上面刻著自己的名字和事蹟，以為這樣便可流芳百世。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c4191cab9784baaf6db27e83833eab6a4f1aa0da0dfcc0d68f2b723586fcc749",
+      "seconds": 4.718,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.718,
+          "text": "另一個則在沙漠中的路旁挖了一口井。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "a1ff130f3248e0caba883a95fc1cc47163609a3c861d50161e7d8802f6fbbcfe",
+      "seconds": 7.445,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.445,
+          "text": "疲乏的旅客經過那井，就能停下取水喝，解渴並重振精神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ebef93c440de29ce61e161bda50244f09784bc53df04b83ff2c4848b300ac08d",
+      "seconds": 10.244,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.244,
+          "text": "那裡雖然沒有記述他事蹟的紀念碑，但因為這口井而得到供應的人，都感激並且記念他的名字。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "209d6d6e3311e87488ea510057b64577c2cb3c9cef36eb7bd1637f323753858e",
+      "seconds": 20.734,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.734,
+          "text": "我們若向主敞開，接受豐盛生命的供應，並向人敞開，作活水的運河，必有許多人也從我們得到生命的供應，從我們解決人生的飢渴。人們一定會記念我們，因我們感謝神，且將榮耀歸給神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "a631cf8a655a1d0845ba9a0d4d3195306d6ef8677cdd07293ab771e853ed68d1",
+      "seconds": 14.484,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.484,
+          "text": "有兄弟二人，想要留名於後世。其中一人在公路旁築了一座紀念碑，上面刻著自己的名字和事蹟，以為這樣便可流芳百世。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "62500939fd467bb83f34630ff8f50e8e1e158aca617fdbacda5988e10510c5fe",
+      "seconds": 11.657,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.657,
+          "text": "另一個則在沙漠中的路旁挖了一口井。疲乏的旅客經過那井，就能停下取水喝，解渴並重振精神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "282e7481f68cc0e4e19b02e4d88fdb71538658a503c19e0136f3a1f784b587bc",
+      "seconds": 30.52,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.52,
+          "text": "那裡雖然沒有記述他事蹟的紀念碑，但因為這口井而得到供應的人，都感激並且記念他的名字。我們若向主敞開，接受豐盛生命的供應，並向人敞開，作活水的運河，必有許多人也從我們得到生命的供應，從我們解決人生的飢渴。人們一定會記念我們，因我們感謝神，且將榮耀歸給神。"
+        }
+      ]
+    }
+  ]
+}

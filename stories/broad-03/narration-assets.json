@@ -1,0 +1,302 @@
+{
+  "slug": "broad-03",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "1db4f752c2dfc7b13b207c2d59aab9f22bd76344bddb6368e2a1e2a8d0044daf",
+      "seconds": 10.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.407,
+          "text": "一八五五年，紐西蘭發生了一次戰役。克滿浪將軍和他的士兵紮營在衛爾撒托河旁。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4ef8a938d4805f89e079303b979345e9d0c5804a8770aab6f3c5fcbc3eec000d",
+      "seconds": 12.367,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.367,
+          "text": "這時他們正缺乏糧草，只好等著被他們的仇敵默烈司人攻擊。後來，他們看見有幾艘大船沿著河灣而來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "17d14b5086aa4f0602b4904785c99b2fe2740233eb6a18ec76aca1b61f9b9055",
+      "seconds": 12.495,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.495,
+          "text": "上面所載的並不是許多兇猛的勇士，而是好些山羊和蕃薯。那些默烈司人對他們說：『我們聽見你們在挨餓。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6a7fe004feb3476f7d59ad26e21a928db31d80901b5cadb373bafac2dcc0b0d5",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "一本傳教士給我們的聖經說：「你的仇敵若餓了，就給他吃。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "594e69b988f60e86d3c3e58d18ef609fc6b77f67b91483cd1bab5447c6424a6f",
+      "seconds": 8.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.34,
+          "text": "」你們是我們的仇敵，但你們正挨餓，所以我們就給你們吃的，不過這樣而已！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c1bb8db4dc51ad0dd3c59f7774bcc4bd798908a0c0b7da1b8f360cf4678f532a",
+      "seconds": 14.981,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.981,
+          "text": "』之後，這些船離開他們而去，好像從未發生過什麼事一樣。默烈司人不僅讀聖經，也照聖經所說的去作，寬大的對待他們的仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "1db4f752c2dfc7b13b207c2d59aab9f22bd76344bddb6368e2a1e2a8d0044daf",
+      "seconds": 10.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.407,
+          "text": "一八五五年，紐西蘭發生了一次戰役。克滿浪將軍和他的士兵紮營在衛爾撒托河旁。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4ef8a938d4805f89e079303b979345e9d0c5804a8770aab6f3c5fcbc3eec000d",
+      "seconds": 12.367,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.367,
+          "text": "這時他們正缺乏糧草，只好等著被他們的仇敵默烈司人攻擊。後來，他們看見有幾艘大船沿著河灣而來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "17d14b5086aa4f0602b4904785c99b2fe2740233eb6a18ec76aca1b61f9b9055",
+      "seconds": 12.495,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.495,
+          "text": "上面所載的並不是許多兇猛的勇士，而是好些山羊和蕃薯。那些默烈司人對他們說：『我們聽見你們在挨餓。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6a7fe004feb3476f7d59ad26e21a928db31d80901b5cadb373bafac2dcc0b0d5",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "一本傳教士給我們的聖經說：「你的仇敵若餓了，就給他吃。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "594e69b988f60e86d3c3e58d18ef609fc6b77f67b91483cd1bab5447c6424a6f",
+      "seconds": 8.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.34,
+          "text": "」你們是我們的仇敵，但你們正挨餓，所以我們就給你們吃的，不過這樣而已！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c1bb8db4dc51ad0dd3c59f7774bcc4bd798908a0c0b7da1b8f360cf4678f532a",
+      "seconds": 14.981,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.981,
+          "text": "』之後，這些船離開他們而去，好像從未發生過什麼事一樣。默烈司人不僅讀聖經，也照聖經所說的去作，寬大的對待他們的仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "1db4f752c2dfc7b13b207c2d59aab9f22bd76344bddb6368e2a1e2a8d0044daf",
+      "seconds": 10.407,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.407,
+          "text": "一八五五年，紐西蘭發生了一次戰役。克滿浪將軍和他的士兵紮營在衛爾撒托河旁。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4ef8a938d4805f89e079303b979345e9d0c5804a8770aab6f3c5fcbc3eec000d",
+      "seconds": 12.367,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.367,
+          "text": "這時他們正缺乏糧草，只好等著被他們的仇敵默烈司人攻擊。後來，他們看見有幾艘大船沿著河灣而來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "17d14b5086aa4f0602b4904785c99b2fe2740233eb6a18ec76aca1b61f9b9055",
+      "seconds": 12.495,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.495,
+          "text": "上面所載的並不是許多兇猛的勇士，而是好些山羊和蕃薯。那些默烈司人對他們說：『我們聽見你們在挨餓。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6a7fe004feb3476f7d59ad26e21a928db31d80901b5cadb373bafac2dcc0b0d5",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "一本傳教士給我們的聖經說：「你的仇敵若餓了，就給他吃。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "594e69b988f60e86d3c3e58d18ef609fc6b77f67b91483cd1bab5447c6424a6f",
+      "seconds": 8.34,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.34,
+          "text": "」你們是我們的仇敵，但你們正挨餓，所以我們就給你們吃的，不過這樣而已！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c1bb8db4dc51ad0dd3c59f7774bcc4bd798908a0c0b7da1b8f360cf4678f532a",
+      "seconds": 14.981,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.981,
+          "text": "』之後，這些船離開他們而去，好像從未發生過什麼事一樣。默烈司人不僅讀聖經，也照聖經所說的去作，寬大的對待他們的仇敵。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "0a7f667db460ecf264e7bfb7d04ba44be86b693a50ef536b448490ada27a6ab8",
+      "seconds": 22.367,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.367,
+          "text": "一八五五年，紐西蘭發生了一次戰役。克滿浪將軍和他的士兵紮營在衛爾撒托河旁。這時他們正缺乏糧草，只好等著被他們的仇敵默烈司人攻擊。後來，他們看見有幾艘大船沿著河灣而來。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c05d9122d2977cb8f87f122725595ef9350757fac27bff9e40230eae59ae6def",
+      "seconds": 19.072,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.072,
+          "text": "上面所載的並不是許多兇猛的勇士，而是好些山羊和蕃薯。那些默烈司人對他們說：『我們聽見你們在挨餓。一本傳教士給我們的聖經說：「你的仇敵若餓了，就給他吃。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "90909b3e0a8b9662c8103bc7ebcc014f778779c927011f2201124ce49ecbad43",
+      "seconds": 22.864,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.864,
+          "text": "」你們是我們的仇敵，但你們正挨餓，所以我們就給你們吃的，不過這樣而已！』之後，這些船離開他們而去，好像從未發生過什麼事一樣。默烈司人不僅讀聖經，也照聖經所說的去作，寬大的對待他們的仇敵。"
+        }
+      ]
+    }
+  ]
+}

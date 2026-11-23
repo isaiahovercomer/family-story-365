@@ -1,0 +1,302 @@
+{
+  "slug": "enduring-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e45d33ac08ae9c74c3a32e9699c31503d43847773f95644b349a6157895aad3f",
+      "seconds": 8.951,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.951,
+          "text": "非洲馬達加斯加島女王拉拿瓦羅拿，極力迫害基督徒，不僅燒毀基督教書籍，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "b9f59e4783f44006eff21bab12bbab65a3b88098354d9720a2209bddaf6b6cac",
+      "seconds": 12.637,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.637,
+          "text": "也搜捕本國的基督徒施以酷刑。有一天，女王的兒子黎各多看見了基督徒，就說：『他們雖然被綁著到了刑場，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "40a35fd5f5c874a728e48fbff5c091981034281118bc1d5f93e3e5ab5e132370",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "還是喜樂歌唱。』黎各多就想要明白原因，經由僕從的介紹，他參加了一處基督徒祕密的聚會，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "7b57eebb6a58e7c9f17e1504c8cc58bca167f05710eaa43a4122b177ba53651f",
+      "seconds": 6.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.799,
+          "text": "並在聚會中大受感動，流淚跪下禱告。之後，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "64b430d7bb66b6bd7a604a264048a6c9f028c6cc6e38cc9d9f639e18fd873ca5",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "女王發現兒子大有改變，卻尋不出原因。在女王死後，王子黎各多繼位，立即宣佈信仰自由，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "85d8eebe4c404ab922f7633a9aa41ce521ce11226fca31c01a68e7a8f757ff85",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "釋放被囚禁的基督徒，基督徒人數頓時快速增加到上千人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e45d33ac08ae9c74c3a32e9699c31503d43847773f95644b349a6157895aad3f",
+      "seconds": 8.951,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.951,
+          "text": "非洲馬達加斯加島女王拉拿瓦羅拿，極力迫害基督徒，不僅燒毀基督教書籍，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "b9f59e4783f44006eff21bab12bbab65a3b88098354d9720a2209bddaf6b6cac",
+      "seconds": 12.637,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.637,
+          "text": "也搜捕本國的基督徒施以酷刑。有一天，女王的兒子黎各多看見了基督徒，就說：『他們雖然被綁著到了刑場，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "40a35fd5f5c874a728e48fbff5c091981034281118bc1d5f93e3e5ab5e132370",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "還是喜樂歌唱。』黎各多就想要明白原因，經由僕從的介紹，他參加了一處基督徒祕密的聚會，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "7b57eebb6a58e7c9f17e1504c8cc58bca167f05710eaa43a4122b177ba53651f",
+      "seconds": 6.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.799,
+          "text": "並在聚會中大受感動，流淚跪下禱告。之後，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "64b430d7bb66b6bd7a604a264048a6c9f028c6cc6e38cc9d9f639e18fd873ca5",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "女王發現兒子大有改變，卻尋不出原因。在女王死後，王子黎各多繼位，立即宣佈信仰自由，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "85d8eebe4c404ab922f7633a9aa41ce521ce11226fca31c01a68e7a8f757ff85",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "釋放被囚禁的基督徒，基督徒人數頓時快速增加到上千人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e45d33ac08ae9c74c3a32e9699c31503d43847773f95644b349a6157895aad3f",
+      "seconds": 8.951,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.951,
+          "text": "非洲馬達加斯加島女王拉拿瓦羅拿，極力迫害基督徒，不僅燒毀基督教書籍，"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "b9f59e4783f44006eff21bab12bbab65a3b88098354d9720a2209bddaf6b6cac",
+      "seconds": 12.637,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.637,
+          "text": "也搜捕本國的基督徒施以酷刑。有一天，女王的兒子黎各多看見了基督徒，就說：『他們雖然被綁著到了刑場，"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "40a35fd5f5c874a728e48fbff5c091981034281118bc1d5f93e3e5ab5e132370",
+      "seconds": 11.117,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.117,
+          "text": "還是喜樂歌唱。』黎各多就想要明白原因，經由僕從的介紹，他參加了一處基督徒祕密的聚會，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "7b57eebb6a58e7c9f17e1504c8cc58bca167f05710eaa43a4122b177ba53651f",
+      "seconds": 6.799,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.799,
+          "text": "並在聚會中大受感動，流淚跪下禱告。之後，"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "64b430d7bb66b6bd7a604a264048a6c9f028c6cc6e38cc9d9f639e18fd873ca5",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "女王發現兒子大有改變，卻尋不出原因。在女王死後，王子黎各多繼位，立即宣佈信仰自由，"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "85d8eebe4c404ab922f7633a9aa41ce521ce11226fca31c01a68e7a8f757ff85",
+      "seconds": 7.232,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.232,
+          "text": "釋放被囚禁的基督徒，基督徒人數頓時快速增加到上千人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "881ea76f332fd8b15c70e6036ea77fcffd298a4f1c7e29edceeadbb6bc3bea63",
+      "seconds": 20.18,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.18,
+          "text": "非洲馬達加斯加島女王拉拿瓦羅拿，極力迫害基督徒，不僅燒毀基督教書籍，也搜捕本國的基督徒施以酷刑。有一天，女王的兒子黎各多看見了基督徒，就說：『他們雖然被綁著到了刑場，"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6142f5e5cc56ca80c4fdb3cc78557acba83562051e6ff81f6f6a135e467a0a2b",
+      "seconds": 16.699,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.699,
+          "text": "還是喜樂歌唱。』黎各多就想要明白原因，經由僕從的介紹，他參加了一處基督徒祕密的聚會，並在聚會中大受感動，流淚跪下禱告。之後，"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "e8df44ce55ffb5d465b4f0ff723127475e67a93c60f8eba9d39da61f611c99c1",
+      "seconds": 17.452,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.452,
+          "text": "女王發現兒子大有改變，卻尋不出原因。在女王死後，王子黎各多繼位，立即宣佈信仰自由，釋放被囚禁的基督徒，基督徒人數頓時快速增加到上千人。"
+        }
+      ]
+    }
+  ]
+}

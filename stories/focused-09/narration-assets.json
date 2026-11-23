@@ -1,0 +1,302 @@
+{
+  "slug": "focused-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "b1a0dbaceff6e4101545e703754e43b376d8e6b73205bb7482f4974ccf3125f2",
+      "seconds": 9.995,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.995,
+          "text": "有一位基督徒搭乘火車旅行。他的車廂裡有三個人不是基督徒，想打紙牌消遣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fd088dfa416fe74995ce82a13cc9d91bef701949a71df960105a3a92e2662d10",
+      "seconds": 4.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.747,
+          "text": "因為還少一個人，他們便邀他參加。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "4886e3d35bb5622bc400eb2e3145835e6bcd38231b1779cc04ac616b23e2b457",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "他說：『我很不願意使你們失望，但是我不能參加，因為我沒有把我的手帶來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "2d643caa1160d06a03bc1b99de9ebf1d340438e38b181f68f91043912a0e238e",
+      "seconds": 9.079,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.079,
+          "text": "』他們聽了非常驚訝，問他說：『你這是什麼意思？』他說：『這一雙手不屬於我。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "a97d0fa2ea2278abf343b6cb5c04b840ce6b9c8f7fdee64e5d8501c1d41f51e6",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "』接著他就向他們解釋，他相信了主耶穌，他的主權已經給主了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "5ed01458ff7368e455067896f753a7655a6f046b1a17f34c980f834cc27d4a72",
+      "seconds": 15.719,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.719,
+          "text": "這位基督徒認為他身體上所有的肢體，完全是屬於主的；這是真正的奉獻。惟有這樣的奉獻，才能專一向神活著，才能真正討主的喜悅。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "b1a0dbaceff6e4101545e703754e43b376d8e6b73205bb7482f4974ccf3125f2",
+      "seconds": 9.995,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.995,
+          "text": "有一位基督徒搭乘火車旅行。他的車廂裡有三個人不是基督徒，想打紙牌消遣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fd088dfa416fe74995ce82a13cc9d91bef701949a71df960105a3a92e2662d10",
+      "seconds": 4.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.747,
+          "text": "因為還少一個人，他們便邀他參加。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "4886e3d35bb5622bc400eb2e3145835e6bcd38231b1779cc04ac616b23e2b457",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "他說：『我很不願意使你們失望，但是我不能參加，因為我沒有把我的手帶來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "2d643caa1160d06a03bc1b99de9ebf1d340438e38b181f68f91043912a0e238e",
+      "seconds": 9.079,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.079,
+          "text": "』他們聽了非常驚訝，問他說：『你這是什麼意思？』他說：『這一雙手不屬於我。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "a97d0fa2ea2278abf343b6cb5c04b840ce6b9c8f7fdee64e5d8501c1d41f51e6",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "』接著他就向他們解釋，他相信了主耶穌，他的主權已經給主了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "5ed01458ff7368e455067896f753a7655a6f046b1a17f34c980f834cc27d4a72",
+      "seconds": 15.719,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.719,
+          "text": "這位基督徒認為他身體上所有的肢體，完全是屬於主的；這是真正的奉獻。惟有這樣的奉獻，才能專一向神活著，才能真正討主的喜悅。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "b1a0dbaceff6e4101545e703754e43b376d8e6b73205bb7482f4974ccf3125f2",
+      "seconds": 9.995,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.995,
+          "text": "有一位基督徒搭乘火車旅行。他的車廂裡有三個人不是基督徒，想打紙牌消遣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fd088dfa416fe74995ce82a13cc9d91bef701949a71df960105a3a92e2662d10",
+      "seconds": 4.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.747,
+          "text": "因為還少一個人，他們便邀他參加。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "4886e3d35bb5622bc400eb2e3145835e6bcd38231b1779cc04ac616b23e2b457",
+      "seconds": 8.482,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.482,
+          "text": "他說：『我很不願意使你們失望，但是我不能參加，因為我沒有把我的手帶來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "2d643caa1160d06a03bc1b99de9ebf1d340438e38b181f68f91043912a0e238e",
+      "seconds": 9.079,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.079,
+          "text": "』他們聽了非常驚訝，問他說：『你這是什麼意思？』他說：『這一雙手不屬於我。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "a97d0fa2ea2278abf343b6cb5c04b840ce6b9c8f7fdee64e5d8501c1d41f51e6",
+      "seconds": 7.673,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.673,
+          "text": "』接著他就向他們解釋，他相信了主耶穌，他的主權已經給主了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "5ed01458ff7368e455067896f753a7655a6f046b1a17f34c980f834cc27d4a72",
+      "seconds": 15.719,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.719,
+          "text": "這位基督徒認為他身體上所有的肢體，完全是屬於主的；這是真正的奉獻。惟有這樣的奉獻，才能專一向神活著，才能真正討主的喜悅。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "75214296e9bbc47154c4ca77dc2e29b8dcf917e8d560d4298e6a930493af5214",
+      "seconds": 14.285,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.285,
+          "text": "有一位基督徒搭乘火車旅行。他的車廂裡有三個人不是基督徒，想打紙牌消遣。因為還少一個人，他們便邀他參加。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "4dd690941a170e11f66a716827456ff8de866cfdf67ef6e54372139ea1da6113",
+      "seconds": 16.167,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.167,
+          "text": "他說：『我很不願意使你們失望，但是我不能參加，因為我沒有把我的手帶來。』他們聽了非常驚訝，問他說：『你這是什麼意思？』他說：『這一雙手不屬於我。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "fc88dce97363ae2f425a097aad6c5b0f53ec201ffcb9c0d31717c0c00741f111",
+      "seconds": 22.935,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.935,
+          "text": "』接著他就向他們解釋，他相信了主耶穌，他的主權已經給主了。這位基督徒認為他身體上所有的肢體，完全是屬於主的；這是真正的奉獻。惟有這樣的奉獻，才能專一向神活著，才能真正討主的喜悅。"
+        }
+      ]
+    }
+  ]
+}

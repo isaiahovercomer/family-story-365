@@ -1,0 +1,302 @@
+{
+  "slug": "warm-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "8db9479cd536d2e9f3be42c85e8b44b47b945a10432ff639a4a9d165bf79dca2",
+      "seconds": 17.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.46,
+          "text": "因著戰爭，有無數烏克蘭人匆匆收拾行李，帶上孩子穿越邊境，進入鄰近的歐洲國家，他們逃亡的路上充滿恐懼和不安，但到了歐洲，他們的不安逐漸被溫暖代替。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fac7652553e580917fab3874638d8b1701bccb6e014f52bb6969922ed810a87f",
+      "seconds": 14.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.107,
+          "text": "一出車站，他們發現外面有各種食物和生活必需品，志工紛紛圍上來，有人準備熱湯，有人準備吃的，有人給小朋友送玩具。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "ba7d055af4e1fc7975a14800c5424794a4915b7d60b3832dd3cbedb318f58c74",
+      "seconds": 9.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.548,
+          "text": "當工作人員發現有個獨自一人的烏克蘭小女孩當天生日時，他們為她辦了一場生日派對。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "94081ca7e8fcb2ed8a460d209d6d55bb84e9d253f563b9a4754313e852cbade0",
+      "seconds": 8.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.866,
+          "text": "還有無數的家庭在火車站口舉著牌子，願意免費接納難民到他們的家過夜休息。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "264b4f5d3d9acbad6efbda51002a55ff233fed55cae1d618f33895e78fea307f",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "歐洲的人們以熱切的愛接待難民，是一幅展現人性溫暖的美麗圖畫。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "48cece44c3ee1676dfb84556adcb7877045785cda927575937fa5e098bb95334",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "當人有危難時，我們也要盡可能幫助他們，使他們得到顧惜和安慰。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "8db9479cd536d2e9f3be42c85e8b44b47b945a10432ff639a4a9d165bf79dca2",
+      "seconds": 17.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.46,
+          "text": "因著戰爭，有無數烏克蘭人匆匆收拾行李，帶上孩子穿越邊境，進入鄰近的歐洲國家，他們逃亡的路上充滿恐懼和不安，但到了歐洲，他們的不安逐漸被溫暖代替。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fac7652553e580917fab3874638d8b1701bccb6e014f52bb6969922ed810a87f",
+      "seconds": 14.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.107,
+          "text": "一出車站，他們發現外面有各種食物和生活必需品，志工紛紛圍上來，有人準備熱湯，有人準備吃的，有人給小朋友送玩具。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "ba7d055af4e1fc7975a14800c5424794a4915b7d60b3832dd3cbedb318f58c74",
+      "seconds": 9.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.548,
+          "text": "當工作人員發現有個獨自一人的烏克蘭小女孩當天生日時，他們為她辦了一場生日派對。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "94081ca7e8fcb2ed8a460d209d6d55bb84e9d253f563b9a4754313e852cbade0",
+      "seconds": 8.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.866,
+          "text": "還有無數的家庭在火車站口舉著牌子，願意免費接納難民到他們的家過夜休息。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "264b4f5d3d9acbad6efbda51002a55ff233fed55cae1d618f33895e78fea307f",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "歐洲的人們以熱切的愛接待難民，是一幅展現人性溫暖的美麗圖畫。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "48cece44c3ee1676dfb84556adcb7877045785cda927575937fa5e098bb95334",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "當人有危難時，我們也要盡可能幫助他們，使他們得到顧惜和安慰。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "8db9479cd536d2e9f3be42c85e8b44b47b945a10432ff639a4a9d165bf79dca2",
+      "seconds": 17.46,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.46,
+          "text": "因著戰爭，有無數烏克蘭人匆匆收拾行李，帶上孩子穿越邊境，進入鄰近的歐洲國家，他們逃亡的路上充滿恐懼和不安，但到了歐洲，他們的不安逐漸被溫暖代替。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fac7652553e580917fab3874638d8b1701bccb6e014f52bb6969922ed810a87f",
+      "seconds": 14.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.107,
+          "text": "一出車站，他們發現外面有各種食物和生活必需品，志工紛紛圍上來，有人準備熱湯，有人準備吃的，有人給小朋友送玩具。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "ba7d055af4e1fc7975a14800c5424794a4915b7d60b3832dd3cbedb318f58c74",
+      "seconds": 9.548,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.548,
+          "text": "當工作人員發現有個獨自一人的烏克蘭小女孩當天生日時，他們為她辦了一場生日派對。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "94081ca7e8fcb2ed8a460d209d6d55bb84e9d253f563b9a4754313e852cbade0",
+      "seconds": 8.866,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.866,
+          "text": "還有無數的家庭在火車站口舉著牌子，願意免費接納難民到他們的家過夜休息。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "264b4f5d3d9acbad6efbda51002a55ff233fed55cae1d618f33895e78fea307f",
+      "seconds": 7.431,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.431,
+          "text": "歐洲的人們以熱切的愛接待難民，是一幅展現人性溫暖的美麗圖畫。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "48cece44c3ee1676dfb84556adcb7877045785cda927575937fa5e098bb95334",
+      "seconds": 7.744,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.744,
+          "text": "當人有危難時，我們也要盡可能幫助他們，使他們得到顧惜和安慰。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "13117e0343267086d5618c77d74ecd8f1c90c11a3bf938ffb5256b06e759c70b",
+      "seconds": 31.06,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.06,
+          "text": "因著戰爭，有無數烏克蘭人匆匆收拾行李，帶上孩子穿越邊境，進入鄰近的歐洲國家，他們逃亡的路上充滿恐懼和不安，但到了歐洲，他們的不安逐漸被溫暖代替。一出車站，他們發現外面有各種食物和生活必需品，志工紛紛圍上來，有人準備熱湯，有人準備吃的，有人給小朋友送玩具。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "200f57fa0a83fb48e53d0bf281c7992ff4c6e89eb1c11e0d53758fee6e997183",
+      "seconds": 17.907,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.907,
+          "text": "當工作人員發現有個獨自一人的烏克蘭小女孩當天生日時，他們為她辦了一場生日派對。還有無數的家庭在火車站口舉著牌子，願意免費接納難民到他們的家過夜休息。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "afeda606b2b06c0193946f6498e05f83c265710a083a2d9b3809e30cf98c52ab",
+      "seconds": 14.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.668,
+          "text": "歐洲的人們以熱切的愛接待難民，是一幅展現人性溫暖的美麗圖畫。當人有危難時，我們也要盡可能幫助他們，使他們得到顧惜和安慰。"
+        }
+      ]
+    }
+  ]
+}

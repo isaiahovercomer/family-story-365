@@ -1,0 +1,302 @@
+{
+  "slug": "weighty-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c24a4d8c41dedab0eb17e4bac1c948a6a29fbb840331826df61d55cbc70afaaa",
+      "seconds": 8.426,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.426,
+          "text": "有一個老人趕路回家鄉，因為天色晚了，必須借住一晚，就向一家叩門。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "85d1aa665609b0d9231626cb63dc2b2752c837aa991bb1a32f93b1934d23a730",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "有人讓他進屋，過了不久，卻有一個強盜闖進來，嚴厲地說，『你這老人家，不知道強盜住在這裡嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "7a41e776da0512e3cca65e94d1965c8f6fdc3d65707e739bd452ef9010adba9e",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "』老人從容地說，『對不起，先生，我不知道。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "b550f9bc9bb61b3cbc6af9e1d43a6fc34230ba57697661ed8d4f8f84a9539284",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "』他從布袋裡面拿出聖經，繼續說：『這是我的武器，所以我不害怕。我今晚要在你們中間念聖經。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "9f5af5a557d23b640cf64c4584af03a1e9eb6b93403e580414e4a9063e1b8cb6",
+      "seconds": 13.063,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.063,
+          "text": "你們如果肯聽，就有祝福。』強盜們聽了，哄然大笑。但是老人並不害怕，打開聖經，一句一句地念。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ecce1b3d40b5301cdcee8cda510d4a73382a9b281ef6a733bef71959e3b2b301",
+      "seconds": 21.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.898,
+          "text": "起先他們吵鬧，慢慢地安靜下來。老人讀完聖經跪下禱告，強盜們也都跟著跪下。禱告完了，他們就為老人鋪床，讓他安睡。隔天吃過早餐，老人離開的時候，強盜們都感謝他的來到。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c24a4d8c41dedab0eb17e4bac1c948a6a29fbb840331826df61d55cbc70afaaa",
+      "seconds": 8.426,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.426,
+          "text": "有一個老人趕路回家鄉，因為天色晚了，必須借住一晚，就向一家叩門。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "85d1aa665609b0d9231626cb63dc2b2752c837aa991bb1a32f93b1934d23a730",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "有人讓他進屋，過了不久，卻有一個強盜闖進來，嚴厲地說，『你這老人家，不知道強盜住在這裡嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "7a41e776da0512e3cca65e94d1965c8f6fdc3d65707e739bd452ef9010adba9e",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "』老人從容地說，『對不起，先生，我不知道。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "b550f9bc9bb61b3cbc6af9e1d43a6fc34230ba57697661ed8d4f8f84a9539284",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "』他從布袋裡面拿出聖經，繼續說：『這是我的武器，所以我不害怕。我今晚要在你們中間念聖經。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "9f5af5a557d23b640cf64c4584af03a1e9eb6b93403e580414e4a9063e1b8cb6",
+      "seconds": 13.063,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.063,
+          "text": "你們如果肯聽，就有祝福。』強盜們聽了，哄然大笑。但是老人並不害怕，打開聖經，一句一句地念。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ecce1b3d40b5301cdcee8cda510d4a73382a9b281ef6a733bef71959e3b2b301",
+      "seconds": 21.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.898,
+          "text": "起先他們吵鬧，慢慢地安靜下來。老人讀完聖經跪下禱告，強盜們也都跟著跪下。禱告完了，他們就為老人鋪床，讓他安睡。隔天吃過早餐，老人離開的時候，強盜們都感謝他的來到。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c24a4d8c41dedab0eb17e4bac1c948a6a29fbb840331826df61d55cbc70afaaa",
+      "seconds": 8.426,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.426,
+          "text": "有一個老人趕路回家鄉，因為天色晚了，必須借住一晚，就向一家叩門。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "85d1aa665609b0d9231626cb63dc2b2752c837aa991bb1a32f93b1934d23a730",
+      "seconds": 11.025,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.025,
+          "text": "有人讓他進屋，過了不久，卻有一個強盜闖進來，嚴厲地說，『你這老人家，不知道強盜住在這裡嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "7a41e776da0512e3cca65e94d1965c8f6fdc3d65707e739bd452ef9010adba9e",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "』老人從容地說，『對不起，先生，我不知道。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "b550f9bc9bb61b3cbc6af9e1d43a6fc34230ba57697661ed8d4f8f84a9539284",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "』他從布袋裡面拿出聖經，繼續說：『這是我的武器，所以我不害怕。我今晚要在你們中間念聖經。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "9f5af5a557d23b640cf64c4584af03a1e9eb6b93403e580414e4a9063e1b8cb6",
+      "seconds": 13.063,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.063,
+          "text": "你們如果肯聽，就有祝福。』強盜們聽了，哄然大笑。但是老人並不害怕，打開聖經，一句一句地念。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ecce1b3d40b5301cdcee8cda510d4a73382a9b281ef6a733bef71959e3b2b301",
+      "seconds": 21.898,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.898,
+          "text": "起先他們吵鬧，慢慢地安靜下來。老人讀完聖經跪下禱告，強盜們也都跟著跪下。禱告完了，他們就為老人鋪床，讓他安睡。隔天吃過早餐，老人離開的時候，強盜們都感謝他的來到。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "4c3f5a37c7a4ce4d5c3aeb3e32a9603279c49feeaa079c2ca5e885cd6126e340",
+      "seconds": 18.944,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.944,
+          "text": "有一個老人趕路回家鄉，因為天色晚了，必須借住一晚，就向一家叩門。有人讓他進屋，過了不久，卻有一個強盜闖進來，嚴厲地說，『你這老人家，不知道強盜住在這裡嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "1b58120c2206c55ff04ce73fc549bf871d8c25878d351525c9fb5ba85dfae4d9",
+      "seconds": 16.202,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.202,
+          "text": "』老人從容地說，『對不起，先生，我不知道。』他從布袋裡面拿出聖經，繼續說：『這是我的武器，所以我不害怕。我今晚要在你們中間念聖經。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "e9e50bdfbd777220a7026b4e9d39f6a850e403d61e4bb57dfa43873e7ebcda57",
+      "seconds": 34.555,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 34.555,
+          "text": "你們如果肯聽，就有祝福。』強盜們聽了，哄然大笑。但是老人並不害怕，打開聖經，一句一句地念。起先他們吵鬧，慢慢地安靜下來。老人讀完聖經跪下禱告，強盜們也都跟著跪下。禱告完了，他們就為老人鋪床，讓他安睡。隔天吃過早餐，老人離開的時候，強盜們都感謝他的來到。"
+        }
+      ]
+    }
+  ]
+}

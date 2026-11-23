@@ -1,0 +1,302 @@
+{
+  "slug": "strong-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "9a86aaca3e88b680f898e35a3b33352f01c55bb5b61f9ecc3484e0995e81c66d",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "有一個基督徒，教會託他去福州買木材要蓋會所。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "80d3926a9ec5839688f557ee994f58704f712294a34929ede7ae564487456005",
+      "seconds": 11.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.522,
+          "text": "不料，他搭上一艘海盜船，上船沒多久，就被搶了五千元，行李也被搶走，又被關在貨艙裡面。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a54843e7c6e4905900841f3c307a0cf27bb6a9e52a68cf5b04eef4fde683cbf8",
+      "seconds": 10.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.215,
+          "text": "海盜們聚集商量，要如何處置他，但這位基督徒卻一點也不害怕，反而在貨艙裡跟主禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "61c729b447e2c901572bc4ad493741073e6adad78db64f29242ccd648a8c1fbe",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "這時忽然起了大風浪，船幾乎要沉沒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "25ab687a8f370056d7ef1af2717770ef9a46cd8c7de38283b4e6fd5ffd2370ee",
+      "seconds": 15.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.457,
+          "text": "海盜聽到他的禱告聲就知道他是基督徒，立刻將他帶來說：『如果你能禱告，求神平靜風浪，我們就將行李和錢財送還給你，也要相信你的神。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "be7c87d394504f36c7d2262be8b96c654367dfa66c222f4eeaf47351b1748609",
+      "seconds": 11.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.082,
+          "text": "』這位基督徒就為他們流淚禱告，不久後風浪就平靜下來，海盜就把東西送還給他，也悔改相信了神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "9a86aaca3e88b680f898e35a3b33352f01c55bb5b61f9ecc3484e0995e81c66d",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "有一個基督徒，教會託他去福州買木材要蓋會所。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "80d3926a9ec5839688f557ee994f58704f712294a34929ede7ae564487456005",
+      "seconds": 11.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.522,
+          "text": "不料，他搭上一艘海盜船，上船沒多久，就被搶了五千元，行李也被搶走，又被關在貨艙裡面。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a54843e7c6e4905900841f3c307a0cf27bb6a9e52a68cf5b04eef4fde683cbf8",
+      "seconds": 10.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.215,
+          "text": "海盜們聚集商量，要如何處置他，但這位基督徒卻一點也不害怕，反而在貨艙裡跟主禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "61c729b447e2c901572bc4ad493741073e6adad78db64f29242ccd648a8c1fbe",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "這時忽然起了大風浪，船幾乎要沉沒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "25ab687a8f370056d7ef1af2717770ef9a46cd8c7de38283b4e6fd5ffd2370ee",
+      "seconds": 15.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.457,
+          "text": "海盜聽到他的禱告聲就知道他是基督徒，立刻將他帶來說：『如果你能禱告，求神平靜風浪，我們就將行李和錢財送還給你，也要相信你的神。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "be7c87d394504f36c7d2262be8b96c654367dfa66c222f4eeaf47351b1748609",
+      "seconds": 11.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.082,
+          "text": "』這位基督徒就為他們流淚禱告，不久後風浪就平靜下來，海盜就把東西送還給他，也悔改相信了神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "9a86aaca3e88b680f898e35a3b33352f01c55bb5b61f9ecc3484e0995e81c66d",
+      "seconds": 5.968,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.968,
+          "text": "有一個基督徒，教會託他去福州買木材要蓋會所。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "80d3926a9ec5839688f557ee994f58704f712294a34929ede7ae564487456005",
+      "seconds": 11.522,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.522,
+          "text": "不料，他搭上一艘海盜船，上船沒多久，就被搶了五千元，行李也被搶走，又被關在貨艙裡面。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a54843e7c6e4905900841f3c307a0cf27bb6a9e52a68cf5b04eef4fde683cbf8",
+      "seconds": 10.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.215,
+          "text": "海盜們聚集商量，要如何處置他，但這位基督徒卻一點也不害怕，反而在貨艙裡跟主禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "61c729b447e2c901572bc4ad493741073e6adad78db64f29242ccd648a8c1fbe",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "這時忽然起了大風浪，船幾乎要沉沒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "25ab687a8f370056d7ef1af2717770ef9a46cd8c7de38283b4e6fd5ffd2370ee",
+      "seconds": 15.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.457,
+          "text": "海盜聽到他的禱告聲就知道他是基督徒，立刻將他帶來說：『如果你能禱告，求神平靜風浪，我們就將行李和錢財送還給你，也要相信你的神。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "be7c87d394504f36c7d2262be8b96c654367dfa66c222f4eeaf47351b1748609",
+      "seconds": 11.082,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.082,
+          "text": "』這位基督徒就為他們流淚禱告，不久後風浪就平靜下來，海盜就把東西送還給他，也悔改相信了神。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "f60e27bb1ec960e84166f7a2a444750112e88e26a469dd94c41989c7854d62ce",
+      "seconds": 16.984,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.984,
+          "text": "有一個基督徒，教會託他去福州買木材要蓋會所。不料，他搭上一艘海盜船，上船沒多久，就被搶了五千元，行李也被搶走，又被關在貨艙裡面。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "e37f73244820a80c360def724575ca556edfb0d97bd66c2b5410cd24b60baef0",
+      "seconds": 14.938,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.938,
+          "text": "海盜們聚集商量，要如何處置他，但這位基督徒卻一點也不害怕，反而在貨艙裡跟主禱告。這時忽然起了大風浪，船幾乎要沉沒。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "84fce187e6e0fe2505642443886d23edf0da91597f9315c4b87dabebbbac8a35",
+      "seconds": 25.215,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.215,
+          "text": "海盜聽到他的禱告聲就知道他是基督徒，立刻將他帶來說：『如果你能禱告，求神平靜風浪，我們就將行李和錢財送還給你，也要相信你的神。』這位基督徒就為他們流淚禱告，不久後風浪就平靜下來，海盜就把東西送還給他，也悔改相信了神。"
+        }
+      ]
+    }
+  ]
+}

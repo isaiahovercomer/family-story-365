@@ -1,0 +1,302 @@
+{
+  "slug": "deep-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "dff4685b70c3c7aac8d907587f2b67d0287f85623d102aa3a50d3651dad5acee",
+      "seconds": 9.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.406,
+          "text": "卡亭喬治是著名『救知樂』的作者，這一本書雖小，卻是全世界流通很廣的一本書。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "b7a6455303f10574db995245ebc42db64c9379f58a0c382c0289a5af444879b3",
+      "seconds": 12.374,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.374,
+          "text": "當倪柝聲弟兄去看他時，卡亭喬治已經八十多歲，頭髮和鬍鬚都白了，並且躺在床上，頭腦也已經不清楚了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3422d598c096a7288c0e109d9c4a0d1adee86bd9679bed9c84d3afd91d6c49f3",
+      "seconds": 7.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.19,
+          "text": "但他說，『倪弟兄，你知道我沒有祂不行，祂沒有我也不行。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "9fc7a13d8dc0a3972c3598affa2798a394139eac9c99c13120e4f66d6765f394",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "』卡亭喬治與主有這樣情深的關係，所以他能帶領他的全家認識、並經歷主的救恩。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "6ef7bd39a37160dd23372c0596b18e843324fac88c580492eaaf494986d94c3b",
+      "seconds": 14.448,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.448,
+          "text": "卡亭喬治的家有八十多個人，包括他的兒子、媳婦、孫子、孫女、外甥、曾孫，大大小小，男男女女，沒有一個不得救的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "bec89580c0125f38a5e301aa136b9db282e7fdc5c0cf78d2d5be2b41227e5dc8",
+      "seconds": 12.261,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.261,
+          "text": "卡亭喬治相信主所說的話：『當信靠主耶穌，你和你一家都必得救。』他在這句話上，很深的經歷主拯救他的全家。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "dff4685b70c3c7aac8d907587f2b67d0287f85623d102aa3a50d3651dad5acee",
+      "seconds": 9.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.406,
+          "text": "卡亭喬治是著名『救知樂』的作者，這一本書雖小，卻是全世界流通很廣的一本書。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "b7a6455303f10574db995245ebc42db64c9379f58a0c382c0289a5af444879b3",
+      "seconds": 12.374,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.374,
+          "text": "當倪柝聲弟兄去看他時，卡亭喬治已經八十多歲，頭髮和鬍鬚都白了，並且躺在床上，頭腦也已經不清楚了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3422d598c096a7288c0e109d9c4a0d1adee86bd9679bed9c84d3afd91d6c49f3",
+      "seconds": 7.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.19,
+          "text": "但他說，『倪弟兄，你知道我沒有祂不行，祂沒有我也不行。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "9fc7a13d8dc0a3972c3598affa2798a394139eac9c99c13120e4f66d6765f394",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "』卡亭喬治與主有這樣情深的關係，所以他能帶領他的全家認識、並經歷主的救恩。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "6ef7bd39a37160dd23372c0596b18e843324fac88c580492eaaf494986d94c3b",
+      "seconds": 14.448,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.448,
+          "text": "卡亭喬治的家有八十多個人，包括他的兒子、媳婦、孫子、孫女、外甥、曾孫，大大小小，男男女女，沒有一個不得救的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "bec89580c0125f38a5e301aa136b9db282e7fdc5c0cf78d2d5be2b41227e5dc8",
+      "seconds": 12.261,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.261,
+          "text": "卡亭喬治相信主所說的話：『當信靠主耶穌，你和你一家都必得救。』他在這句話上，很深的經歷主拯救他的全家。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "dff4685b70c3c7aac8d907587f2b67d0287f85623d102aa3a50d3651dad5acee",
+      "seconds": 9.406,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.406,
+          "text": "卡亭喬治是著名『救知樂』的作者，這一本書雖小，卻是全世界流通很廣的一本書。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "b7a6455303f10574db995245ebc42db64c9379f58a0c382c0289a5af444879b3",
+      "seconds": 12.374,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.374,
+          "text": "當倪柝聲弟兄去看他時，卡亭喬治已經八十多歲，頭髮和鬍鬚都白了，並且躺在床上，頭腦也已經不清楚了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3422d598c096a7288c0e109d9c4a0d1adee86bd9679bed9c84d3afd91d6c49f3",
+      "seconds": 7.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.19,
+          "text": "但他說，『倪弟兄，你知道我沒有祂不行，祂沒有我也不行。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "9fc7a13d8dc0a3972c3598affa2798a394139eac9c99c13120e4f66d6765f394",
+      "seconds": 9.363,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.363,
+          "text": "』卡亭喬治與主有這樣情深的關係，所以他能帶領他的全家認識、並經歷主的救恩。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "6ef7bd39a37160dd23372c0596b18e843324fac88c580492eaaf494986d94c3b",
+      "seconds": 14.448,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.448,
+          "text": "卡亭喬治的家有八十多個人，包括他的兒子、媳婦、孫子、孫女、外甥、曾孫，大大小小，男男女女，沒有一個不得救的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "bec89580c0125f38a5e301aa136b9db282e7fdc5c0cf78d2d5be2b41227e5dc8",
+      "seconds": 12.261,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.261,
+          "text": "卡亭喬治相信主所說的話：『當信靠主耶穌，你和你一家都必得救。』他在這句話上，很深的經歷主拯救他的全家。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7f5fe8c0542f56710c24ecadff777aff491e1a1781b2d455bf13fda64e4af038",
+      "seconds": 21.273,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.273,
+          "text": "卡亭喬治是著名『救知樂』的作者，這一本書雖小，卻是全世界流通很廣的一本書。當倪柝聲弟兄去看他時，卡亭喬治已經八十多歲，頭髮和鬍鬚都白了，並且躺在床上，頭腦也已經不清楚了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "a0d4577a9a5a95ceb88f26740da12f0b8cc7e012e1d43f45603766280e8dbf55",
+      "seconds": 15.002,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.002,
+          "text": "但他說，『倪弟兄，你知道我沒有祂不行，祂沒有我也不行。』卡亭喬治與主有這樣情深的關係，所以他能帶領他的全家認識、並經歷主的救恩。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "1d8ddad679f548b3003e8f7b78f7397f254babe7d9a663e593f4647d3ceb849c",
+      "seconds": 26.202,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.202,
+          "text": "卡亭喬治的家有八十多個人，包括他的兒子、媳婦、孫子、孫女、外甥、曾孫，大大小小，男男女女，沒有一個不得救的。卡亭喬治相信主所說的話：『當信靠主耶穌，你和你一家都必得救。』他在這句話上，很深的經歷主拯救他的全家。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "strict-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "98ee8bd9becfcf4bd2c9ea611d76645c1b5361604ad9531434503c01ba102d41",
+      "seconds": 8.781,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.781,
+          "text": "英國的馬甸亨利想要到印度傳福音，臨行前，他請求醫生幫他檢查身體。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "8e7c507492d8e5bd49ffd2a380794a770c8b637e4dfe594aace6e404b7746c54",
+      "seconds": 7.943,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.943,
+          "text": "醫生說，『你的身體太弱，印度氣候不適合你，恐怕不能活太久。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "d8410f5a4b34ff9714557804f5cfddec30c9caaea4443b5a84e3b9de3f38a694",
+      "seconds": 7.616,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.616,
+          "text": "』馬甸問，『照你預估，我還能活幾年？』醫生說，『最多七年。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c2414c78191337959643d0aa6761aae3f3501a92eab8b760866f1dc1c3f288fa",
+      "seconds": 7.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.19,
+          "text": "』他聽了非常喜樂，說，『我有七年時間，還能去作許多事！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "bad812993c65b2e5e2d4dad54482c49cdbee2be29c4fb27566f68a8a52e64a4b",
+      "seconds": 8.852,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.852,
+          "text": "』因此，他前往印度馬德拉斯，再到加爾各答，將新約聖經翻譯成印度文。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "ab7fe105c5ac04ca51bdae7680a09d0db3df1cd9ad6ab58e7b5b9e078e09c90c",
+      "seconds": 21.913,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.913,
+          "text": "後來，他到了波斯傳福音，又將新約翻譯成波斯文。翻譯完後，他打算回國，途中經過小亞細亞，在那裡病重過世了。馬甸在外國作工總共六年半，時間雖短，所完成的工卻非常鉅大。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "98ee8bd9becfcf4bd2c9ea611d76645c1b5361604ad9531434503c01ba102d41",
+      "seconds": 8.781,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.781,
+          "text": "英國的馬甸亨利想要到印度傳福音，臨行前，他請求醫生幫他檢查身體。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "8e7c507492d8e5bd49ffd2a380794a770c8b637e4dfe594aace6e404b7746c54",
+      "seconds": 7.943,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.943,
+          "text": "醫生說，『你的身體太弱，印度氣候不適合你，恐怕不能活太久。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "d8410f5a4b34ff9714557804f5cfddec30c9caaea4443b5a84e3b9de3f38a694",
+      "seconds": 7.616,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.616,
+          "text": "』馬甸問，『照你預估，我還能活幾年？』醫生說，『最多七年。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c2414c78191337959643d0aa6761aae3f3501a92eab8b760866f1dc1c3f288fa",
+      "seconds": 7.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.19,
+          "text": "』他聽了非常喜樂，說，『我有七年時間，還能去作許多事！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "bad812993c65b2e5e2d4dad54482c49cdbee2be29c4fb27566f68a8a52e64a4b",
+      "seconds": 8.852,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.852,
+          "text": "』因此，他前往印度馬德拉斯，再到加爾各答，將新約聖經翻譯成印度文。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "ab7fe105c5ac04ca51bdae7680a09d0db3df1cd9ad6ab58e7b5b9e078e09c90c",
+      "seconds": 21.913,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.913,
+          "text": "後來，他到了波斯傳福音，又將新約翻譯成波斯文。翻譯完後，他打算回國，途中經過小亞細亞，在那裡病重過世了。馬甸在外國作工總共六年半，時間雖短，所完成的工卻非常鉅大。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "98ee8bd9becfcf4bd2c9ea611d76645c1b5361604ad9531434503c01ba102d41",
+      "seconds": 8.781,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.781,
+          "text": "英國的馬甸亨利想要到印度傳福音，臨行前，他請求醫生幫他檢查身體。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "8e7c507492d8e5bd49ffd2a380794a770c8b637e4dfe594aace6e404b7746c54",
+      "seconds": 7.943,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.943,
+          "text": "醫生說，『你的身體太弱，印度氣候不適合你，恐怕不能活太久。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "d8410f5a4b34ff9714557804f5cfddec30c9caaea4443b5a84e3b9de3f38a694",
+      "seconds": 7.616,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.616,
+          "text": "』馬甸問，『照你預估，我還能活幾年？』醫生說，『最多七年。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c2414c78191337959643d0aa6761aae3f3501a92eab8b760866f1dc1c3f288fa",
+      "seconds": 7.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.19,
+          "text": "』他聽了非常喜樂，說，『我有七年時間，還能去作許多事！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "bad812993c65b2e5e2d4dad54482c49cdbee2be29c4fb27566f68a8a52e64a4b",
+      "seconds": 8.852,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.852,
+          "text": "』因此，他前往印度馬德拉斯，再到加爾各答，將新約聖經翻譯成印度文。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "ab7fe105c5ac04ca51bdae7680a09d0db3df1cd9ad6ab58e7b5b9e078e09c90c",
+      "seconds": 21.913,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.913,
+          "text": "後來，他到了波斯傳福音，又將新約翻譯成波斯文。翻譯完後，他打算回國，途中經過小亞細亞，在那裡病重過世了。馬甸在外國作工總共六年半，時間雖短，所完成的工卻非常鉅大。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "f0b9c7e2eb5ef5629c3b206e8174b8a0036c8bb4a4daf6c1aebce20916bc0e03",
+      "seconds": 16.216,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.216,
+          "text": "英國的馬甸亨利想要到印度傳福音，臨行前，他請求醫生幫他檢查身體。醫生說，『你的身體太弱，印度氣候不適合你，恐怕不能活太久。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "07cebea8c932142f4b1ba864e806e57b24e8629ee0e9a025967abf6ec49541a5",
+      "seconds": 13.61,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.61,
+          "text": "』馬甸問，『照你預估，我還能活幾年？』醫生說，『最多七年。』他聽了非常喜樂，說，『我有七年時間，還能去作許多事！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "2315a8d6b31a3d3fe73c8ed6a6a1a3e5f09d53f39575354a36f19e5c7a39c6c6",
+      "seconds": 30.307,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 30.307,
+          "text": "』因此，他前往印度馬德拉斯，再到加爾各答，將新約聖經翻譯成印度文。後來，他到了波斯傳福音，又將新約翻譯成波斯文。翻譯完後，他打算回國，途中經過小亞細亞，在那裡病重過世了。馬甸在外國作工總共六年半，時間雖短，所完成的工卻非常鉅大。"
+        }
+      ]
+    }
+  ]
+}

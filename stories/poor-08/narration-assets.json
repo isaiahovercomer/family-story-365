@@ -1,0 +1,302 @@
+{
+  "slug": "poor-08",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "1c2f6562b9384b695c8624f6b8ee4e2c87921b7680c6a35827b4b4f2261357cc",
+      "seconds": 12.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.644,
+          "text": "一個寒冷的冬天，一個小女孩進到衛斯理約翰的房子裡，身上只穿一件單薄的衣服，身體發抖，幾乎就要倒下去了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "a5c2e8e785705a8e2b8c9935a679d1d87fef0823e784bfc5ffae7a9113ae06c9",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "衛斯理急忙把手伸進口袋，卻沒有半毛錢，無法幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "9678bf153dbe554879ff8849edf12d0cd62fb232f682e223b5464a661108103c",
+      "seconds": 9.69,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.69,
+          "text": "他非常難過，暗暗許了一個心願：『就算只剩一塊餅和一件衣服，我也要為貧窮人犧牲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "bc6dc64ac87548b9d2138eeeaae037e1d252d532e44db2d4b6a30f8db355a12b",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "』以後他在學院教書時，第一年的收入三十鎊，除了生活費之外，還剩兩鎊，他就施捨給窮人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "35e74a4c09c28537aba353544fcb812ccd72f6001d1e86230e087e00d7896e9e",
+      "seconds": 8.411,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.411,
+          "text": "第二年，收入有六十鎊，但他仍舊只用二十八鎊，把那多的施捨出去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "2be601b7bee17948991f158a80fbba0384dd739c758ffee0a406ba503e9fecaa",
+      "seconds": 15.932,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.932,
+          "text": "第三年，他收入九十鎊，施捨了六十二鎊。第四年，他得到了一百二十鎊的收入，但是除了生活費二十八鎊之外，他還是全部分送給窮人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "1c2f6562b9384b695c8624f6b8ee4e2c87921b7680c6a35827b4b4f2261357cc",
+      "seconds": 12.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.644,
+          "text": "一個寒冷的冬天，一個小女孩進到衛斯理約翰的房子裡，身上只穿一件單薄的衣服，身體發抖，幾乎就要倒下去了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "a5c2e8e785705a8e2b8c9935a679d1d87fef0823e784bfc5ffae7a9113ae06c9",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "衛斯理急忙把手伸進口袋，卻沒有半毛錢，無法幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "9678bf153dbe554879ff8849edf12d0cd62fb232f682e223b5464a661108103c",
+      "seconds": 9.69,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.69,
+          "text": "他非常難過，暗暗許了一個心願：『就算只剩一塊餅和一件衣服，我也要為貧窮人犧牲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "bc6dc64ac87548b9d2138eeeaae037e1d252d532e44db2d4b6a30f8db355a12b",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "』以後他在學院教書時，第一年的收入三十鎊，除了生活費之外，還剩兩鎊，他就施捨給窮人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "35e74a4c09c28537aba353544fcb812ccd72f6001d1e86230e087e00d7896e9e",
+      "seconds": 8.411,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.411,
+          "text": "第二年，收入有六十鎊，但他仍舊只用二十八鎊，把那多的施捨出去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "2be601b7bee17948991f158a80fbba0384dd739c758ffee0a406ba503e9fecaa",
+      "seconds": 15.932,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.932,
+          "text": "第三年，他收入九十鎊，施捨了六十二鎊。第四年，他得到了一百二十鎊的收入，但是除了生活費二十八鎊之外，他還是全部分送給窮人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "1c2f6562b9384b695c8624f6b8ee4e2c87921b7680c6a35827b4b4f2261357cc",
+      "seconds": 12.644,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.644,
+          "text": "一個寒冷的冬天，一個小女孩進到衛斯理約翰的房子裡，身上只穿一件單薄的衣服，身體發抖，幾乎就要倒下去了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "a5c2e8e785705a8e2b8c9935a679d1d87fef0823e784bfc5ffae7a9113ae06c9",
+      "seconds": 7.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.076,
+          "text": "衛斯理急忙把手伸進口袋，卻沒有半毛錢，無法幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "9678bf153dbe554879ff8849edf12d0cd62fb232f682e223b5464a661108103c",
+      "seconds": 9.69,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.69,
+          "text": "他非常難過，暗暗許了一個心願：『就算只剩一塊餅和一件衣服，我也要為貧窮人犧牲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "bc6dc64ac87548b9d2138eeeaae037e1d252d532e44db2d4b6a30f8db355a12b",
+      "seconds": 11.053,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.053,
+          "text": "』以後他在學院教書時，第一年的收入三十鎊，除了生活費之外，還剩兩鎊，他就施捨給窮人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "35e74a4c09c28537aba353544fcb812ccd72f6001d1e86230e087e00d7896e9e",
+      "seconds": 8.411,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.411,
+          "text": "第二年，收入有六十鎊，但他仍舊只用二十八鎊，把那多的施捨出去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "2be601b7bee17948991f158a80fbba0384dd739c758ffee0a406ba503e9fecaa",
+      "seconds": 15.932,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.932,
+          "text": "第三年，他收入九十鎊，施捨了六十二鎊。第四年，他得到了一百二十鎊的收入，但是除了生活費二十八鎊之外，他還是全部分送給窮人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e3c83488b81433c2d6d5b36cdb36e48c52cddc4dc8ece6f9b115bbf9a4a9d7ff",
+      "seconds": 19.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.214,
+          "text": "一個寒冷的冬天，一個小女孩進到衛斯理約翰的房子裡，身上只穿一件單薄的衣服，身體發抖，幾乎就要倒下去了。衛斯理急忙把手伸進口袋，卻沒有半毛錢，無法幫助她。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "1cbdd0b362db01d1a0522e507fe208a51566b006b87007887ed3003132cfce78",
+      "seconds": 19.136,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.136,
+          "text": "他非常難過，暗暗許了一個心願：『就算只剩一塊餅和一件衣服，我也要為貧窮人犧牲。』以後他在學院教書時，第一年的收入三十鎊，除了生活費之外，還剩兩鎊，他就施捨給窮人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "983bd50e7f73b8eb3b0a6069a25e70503080c715070a25034f95bc8cbde2986d",
+      "seconds": 23.887,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.887,
+          "text": "第二年，收入有六十鎊，但他仍舊只用二十八鎊，把那多的施捨出去。第三年，他收入九十鎊，施捨了六十二鎊。第四年，他得到了一百二十鎊的收入，但是除了生活費二十八鎊之外，他還是全部分送給窮人。"
+        }
+      ]
+    }
+  ]
+}

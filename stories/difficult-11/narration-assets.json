@@ -1,0 +1,302 @@
+{
+  "slug": "difficult-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "4b3639f410fba8a680fb6d5de0e4a3b8b81c44514ce1b228173e15041765c9d9",
+      "seconds": 9.59,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.59,
+          "text": "一位皇帝特意在大馬路上放了一塊石頭，然後偷偷躲在附近，看誰要將這塊石頭挪開。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "8815936dcaccbe73250b8df489528e9a0e6ab1aaa56bc133c144c8dc0e9fe100",
+      "seconds": 6.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.721,
+          "text": "許多人走到這個地方，看見大石頭，都會改走別條路。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "a3837a3b66bbaf24ffe95dd07f07bcb196e9e387945fe62347261e35c2a41f57",
+      "seconds": 6.735,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.735,
+          "text": "有人甚至責備皇帝不會治國，但仍然沒有把大石頭挪開。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "037a46538fa1da2275e0ed906fdf5f53bbfa8c79c743c284143651fd0869a456",
+      "seconds": 8.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.909,
+          "text": "最後有一個農夫擔菜經過，看見大石頭，就將菜擔放下，把石頭推到路旁。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "a91f02a9c4ccdba43b7a4b24c532c9cf23bf3053d1e7edf45ac39e97dbd188da",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "當他推開石頭之後，發現石頭底下有一個袋子，打開一看，裡面放了不少金子，還註明這些金子是送給移開石頭的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "bbb758d556f630f37e0fff25c67e88b973aa77632eb1ddfd1a6389b2a638cef2",
+      "seconds": 12.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.168,
+          "text": "有時，我們所遇到的阻礙是主化裝的祝福。如果我們逃避困難，不願意面對，反而會失去主預備的祝福。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "4b3639f410fba8a680fb6d5de0e4a3b8b81c44514ce1b228173e15041765c9d9",
+      "seconds": 9.59,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.59,
+          "text": "一位皇帝特意在大馬路上放了一塊石頭，然後偷偷躲在附近，看誰要將這塊石頭挪開。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "8815936dcaccbe73250b8df489528e9a0e6ab1aaa56bc133c144c8dc0e9fe100",
+      "seconds": 6.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.721,
+          "text": "許多人走到這個地方，看見大石頭，都會改走別條路。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "a3837a3b66bbaf24ffe95dd07f07bcb196e9e387945fe62347261e35c2a41f57",
+      "seconds": 6.735,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.735,
+          "text": "有人甚至責備皇帝不會治國，但仍然沒有把大石頭挪開。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "037a46538fa1da2275e0ed906fdf5f53bbfa8c79c743c284143651fd0869a456",
+      "seconds": 8.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.909,
+          "text": "最後有一個農夫擔菜經過，看見大石頭，就將菜擔放下，把石頭推到路旁。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "a91f02a9c4ccdba43b7a4b24c532c9cf23bf3053d1e7edf45ac39e97dbd188da",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "當他推開石頭之後，發現石頭底下有一個袋子，打開一看，裡面放了不少金子，還註明這些金子是送給移開石頭的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "bbb758d556f630f37e0fff25c67e88b973aa77632eb1ddfd1a6389b2a638cef2",
+      "seconds": 12.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.168,
+          "text": "有時，我們所遇到的阻礙是主化裝的祝福。如果我們逃避困難，不願意面對，反而會失去主預備的祝福。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "4b3639f410fba8a680fb6d5de0e4a3b8b81c44514ce1b228173e15041765c9d9",
+      "seconds": 9.59,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.59,
+          "text": "一位皇帝特意在大馬路上放了一塊石頭，然後偷偷躲在附近，看誰要將這塊石頭挪開。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "8815936dcaccbe73250b8df489528e9a0e6ab1aaa56bc133c144c8dc0e9fe100",
+      "seconds": 6.721,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.721,
+          "text": "許多人走到這個地方，看見大石頭，都會改走別條路。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "a3837a3b66bbaf24ffe95dd07f07bcb196e9e387945fe62347261e35c2a41f57",
+      "seconds": 6.735,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.735,
+          "text": "有人甚至責備皇帝不會治國，但仍然沒有把大石頭挪開。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "037a46538fa1da2275e0ed906fdf5f53bbfa8c79c743c284143651fd0869a456",
+      "seconds": 8.909,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.909,
+          "text": "最後有一個農夫擔菜經過，看見大石頭，就將菜擔放下，把石頭推到路旁。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "a91f02a9c4ccdba43b7a4b24c532c9cf23bf3053d1e7edf45ac39e97dbd188da",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "當他推開石頭之後，發現石頭底下有一個袋子，打開一看，裡面放了不少金子，還註明這些金子是送給移開石頭的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "bbb758d556f630f37e0fff25c67e88b973aa77632eb1ddfd1a6389b2a638cef2",
+      "seconds": 12.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.168,
+          "text": "有時，我們所遇到的阻礙是主化裝的祝福。如果我們逃避困難，不願意面對，反而會失去主預備的祝福。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7621b01b0307f524ca3c1e792df09c40375ffecf04f7232c84bcd11a1df4671e",
+      "seconds": 15.805,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.805,
+          "text": "一位皇帝特意在大馬路上放了一塊石頭，然後偷偷躲在附近，看誰要將這塊石頭挪開。許多人走到這個地方，看見大石頭，都會改走別條路。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "296dd69738e8721fc8328bdd3e50d4144c39620afa228948a371a0fa89f80552",
+      "seconds": 15.137,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.137,
+          "text": "有人甚至責備皇帝不會治國，但仍然沒有把大石頭挪開。最後有一個農夫擔菜經過，看見大石頭，就將菜擔放下，把石頭推到路旁。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "0bf045b374ec5f1993a6be8bd41c5b632baff304787eb4c4d2efb0173e4ecae9",
+      "seconds": 24.569,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.569,
+          "text": "當他推開石頭之後，發現石頭底下有一個袋子，打開一看，裡面放了不少金子，還註明這些金子是送給移開石頭的人。有時，我們所遇到的阻礙是主化裝的祝福。如果我們逃避困難，不願意面對，反而會失去主預備的祝福。"
+        }
+      ]
+    }
+  ]
+}

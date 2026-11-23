@@ -1,0 +1,302 @@
+{
+  "slug": "poor-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "e549394b242417b63a4545f339eb0625e0073bbaec296610e5878e11c67a0975",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "石油大王洛克菲勒是美國十九世紀的三大富翁之一。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "97c71db27041ba8069752ecab0c5c34a1932c3de4df4e89e19bceb24cb51dc56",
+      "seconds": 10.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.4,
+          "text": "他的一生至少賺進十億美元，捐出的就有七億多，但他並不是等自己有錢之後才開始奉獻的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "c6188f01ad3d3296efdf4ab3983f99053ff7272c10751a0bbfa269b301ab3108",
+      "seconds": 9.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.86,
+          "text": "有一次，洛克菲勒給一群青年看他年輕時的帳簿，上面詳細記載了那一年他的經濟情況。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "c8f1dd538d6165533bb79550cb4d952d672bb0aa20bf7c5e94ac835b45259baa",
+      "seconds": 14.122,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.122,
+          "text": "那時他收入微薄，在三個月裡總共才賺了五十塊錢，這錢除了付房租、洗衣等費用之外，只剩下一點，洛克菲勒也都捐出去了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "cad635ae28c96ec441128b97a84db9440816b69d825ef79aebb8167dc05f89df",
+      "seconds": 12.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.19,
+          "text": "帳簿上記著：每禮拜為傳道捐一角，為某人捐五角，送給主日學的教員三角五分，幫助窮信徒一角…等等。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "9d4adcf7a8d264819a304f7cd0b71d5d1521ea8a5af095e402bebce402f4aec1",
+      "seconds": 14.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.747,
+          "text": "雖然都是小數目，但因為洛克菲勒養成奉獻和關心別人的習慣，所以當他成為富人時，他就能將更多財物奉獻出去，顧到更多人的需要。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "e549394b242417b63a4545f339eb0625e0073bbaec296610e5878e11c67a0975",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "石油大王洛克菲勒是美國十九世紀的三大富翁之一。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "97c71db27041ba8069752ecab0c5c34a1932c3de4df4e89e19bceb24cb51dc56",
+      "seconds": 10.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.4,
+          "text": "他的一生至少賺進十億美元，捐出的就有七億多，但他並不是等自己有錢之後才開始奉獻的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "c6188f01ad3d3296efdf4ab3983f99053ff7272c10751a0bbfa269b301ab3108",
+      "seconds": 9.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.86,
+          "text": "有一次，洛克菲勒給一群青年看他年輕時的帳簿，上面詳細記載了那一年他的經濟情況。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "c8f1dd538d6165533bb79550cb4d952d672bb0aa20bf7c5e94ac835b45259baa",
+      "seconds": 14.122,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.122,
+          "text": "那時他收入微薄，在三個月裡總共才賺了五十塊錢，這錢除了付房租、洗衣等費用之外，只剩下一點，洛克菲勒也都捐出去了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "cad635ae28c96ec441128b97a84db9440816b69d825ef79aebb8167dc05f89df",
+      "seconds": 12.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.19,
+          "text": "帳簿上記著：每禮拜為傳道捐一角，為某人捐五角，送給主日學的教員三角五分，幫助窮信徒一角…等等。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "9d4adcf7a8d264819a304f7cd0b71d5d1521ea8a5af095e402bebce402f4aec1",
+      "seconds": 14.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.747,
+          "text": "雖然都是小數目，但因為洛克菲勒養成奉獻和關心別人的習慣，所以當他成為富人時，他就能將更多財物奉獻出去，顧到更多人的需要。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "e549394b242417b63a4545f339eb0625e0073bbaec296610e5878e11c67a0975",
+      "seconds": 6.252,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.252,
+          "text": "石油大王洛克菲勒是美國十九世紀的三大富翁之一。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "97c71db27041ba8069752ecab0c5c34a1932c3de4df4e89e19bceb24cb51dc56",
+      "seconds": 10.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.4,
+          "text": "他的一生至少賺進十億美元，捐出的就有七億多，但他並不是等自己有錢之後才開始奉獻的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "c6188f01ad3d3296efdf4ab3983f99053ff7272c10751a0bbfa269b301ab3108",
+      "seconds": 9.86,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.86,
+          "text": "有一次，洛克菲勒給一群青年看他年輕時的帳簿，上面詳細記載了那一年他的經濟情況。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "c8f1dd538d6165533bb79550cb4d952d672bb0aa20bf7c5e94ac835b45259baa",
+      "seconds": 14.122,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.122,
+          "text": "那時他收入微薄，在三個月裡總共才賺了五十塊錢，這錢除了付房租、洗衣等費用之外，只剩下一點，洛克菲勒也都捐出去了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "cad635ae28c96ec441128b97a84db9440816b69d825ef79aebb8167dc05f89df",
+      "seconds": 12.19,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.19,
+          "text": "帳簿上記著：每禮拜為傳道捐一角，為某人捐五角，送給主日學的教員三角五分，幫助窮信徒一角…等等。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "9d4adcf7a8d264819a304f7cd0b71d5d1521ea8a5af095e402bebce402f4aec1",
+      "seconds": 14.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.747,
+          "text": "雖然都是小數目，但因為洛克菲勒養成奉獻和關心別人的習慣，所以當他成為富人時，他就能將更多財物奉獻出去，顧到更多人的需要。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "13006ad1394b2a222972ddc2549179bfa2b34c3627931e8e806df10e1fca3bc8",
+      "seconds": 16.145,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.145,
+          "text": "石油大王洛克菲勒是美國十九世紀的三大富翁之一。他的一生至少賺進十億美元，捐出的就有七億多，但他並不是等自己有錢之後才開始奉獻的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "d343770e68580636980bec0950e90c2e65f521aa03d4e59dd4d3adb954225689",
+      "seconds": 23.475,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.475,
+          "text": "有一次，洛克菲勒給一群青年看他年輕時的帳簿，上面詳細記載了那一年他的經濟情況。那時他收入微薄，在三個月裡總共才賺了五十塊錢，這錢除了付房租、洗衣等費用之外，只剩下一點，洛克菲勒也都捐出去了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5a89f49ce6b7ca018f7824dc8303ff4c5ac8d60dab8c0200151946b333f8c956",
+      "seconds": 26.43,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.43,
+          "text": "帳簿上記著：每禮拜為傳道捐一角，為某人捐五角，送給主日學的教員三角五分，幫助窮信徒一角…等等。雖然都是小數目，但因為洛克菲勒養成奉獻和關心別人的習慣，所以當他成為富人時，他就能將更多財物奉獻出去，顧到更多人的需要。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "warm-12",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "8820e50c80e35d3bfc72182f6b017cc1bee4cbd6cc81c0909c13b95b94af1e24",
+      "seconds": 11.529,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.529,
+          "text": "一位遊客旅行義大利的南部，經過一座宏偉的別墅。別墅的主人極其富有，但是好久沒有住在這裡。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e146108504d21e0e444e6a185754e7d74f2ecfb17fad73323c2b662a289876d0",
+      "seconds": 14.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.668,
+          "text": "別墅的花園很大，修飾整齊，風景幽美。恰巧園丁走來，欣然讓他四處遊覽。遊客問園丁：『你的主人回來了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "207fe7fae83c96c0b78ffb95087bf6cf09f82027c939eac0b35476de07b8f744",
+      "seconds": 8.518,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.518,
+          "text": "』園丁說：『他十二年沒有來了。』『他寫信給你嗎？』『也沒有。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "7f0c450bd1ecb855b48540bf6d55606fc5e29cfd349f7104e93a34639a182ef9",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "』遊客詫異的問：『那麼是誰指揮你的工作呢？』園丁說，『城裡有位代他管理產業的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "cdd1027a4227fc0efbda72bd7cea4cabe6e4cb11f152749773ce82d18c43a16b",
+      "seconds": 6.749,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.749,
+          "text": "』遊客問：『那人常來嗎？』園丁搖頭說，『從來沒有呢！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "9699b1c6fc120dca286e5a6a7a81f9db320dece7293852cc288abb6898bda245",
+      "seconds": 18.134,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.134,
+          "text": "』遊客不禁稱讚說，『園裡一切都很清潔可愛，好像你預備主人明天就要回來的樣子！』園丁連忙回答：『先生，不要說明天，我天天準備主人回來。或許就在今天啊！』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "8820e50c80e35d3bfc72182f6b017cc1bee4cbd6cc81c0909c13b95b94af1e24",
+      "seconds": 11.529,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.529,
+          "text": "一位遊客旅行義大利的南部，經過一座宏偉的別墅。別墅的主人極其富有，但是好久沒有住在這裡。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e146108504d21e0e444e6a185754e7d74f2ecfb17fad73323c2b662a289876d0",
+      "seconds": 14.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.668,
+          "text": "別墅的花園很大，修飾整齊，風景幽美。恰巧園丁走來，欣然讓他四處遊覽。遊客問園丁：『你的主人回來了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "207fe7fae83c96c0b78ffb95087bf6cf09f82027c939eac0b35476de07b8f744",
+      "seconds": 8.518,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.518,
+          "text": "』園丁說：『他十二年沒有來了。』『他寫信給你嗎？』『也沒有。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "7f0c450bd1ecb855b48540bf6d55606fc5e29cfd349f7104e93a34639a182ef9",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "』遊客詫異的問：『那麼是誰指揮你的工作呢？』園丁說，『城裡有位代他管理產業的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "cdd1027a4227fc0efbda72bd7cea4cabe6e4cb11f152749773ce82d18c43a16b",
+      "seconds": 6.749,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.749,
+          "text": "』遊客問：『那人常來嗎？』園丁搖頭說，『從來沒有呢！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "9699b1c6fc120dca286e5a6a7a81f9db320dece7293852cc288abb6898bda245",
+      "seconds": 18.134,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.134,
+          "text": "』遊客不禁稱讚說，『園裡一切都很清潔可愛，好像你預備主人明天就要回來的樣子！』園丁連忙回答：『先生，不要說明天，我天天準備主人回來。或許就在今天啊！』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "8820e50c80e35d3bfc72182f6b017cc1bee4cbd6cc81c0909c13b95b94af1e24",
+      "seconds": 11.529,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.529,
+          "text": "一位遊客旅行義大利的南部，經過一座宏偉的別墅。別墅的主人極其富有，但是好久沒有住在這裡。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e146108504d21e0e444e6a185754e7d74f2ecfb17fad73323c2b662a289876d0",
+      "seconds": 14.668,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.668,
+          "text": "別墅的花園很大，修飾整齊，風景幽美。恰巧園丁走來，欣然讓他四處遊覽。遊客問園丁：『你的主人回來了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "207fe7fae83c96c0b78ffb95087bf6cf09f82027c939eac0b35476de07b8f744",
+      "seconds": 8.518,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.518,
+          "text": "』園丁說：『他十二年沒有來了。』『他寫信給你嗎？』『也沒有。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "7f0c450bd1ecb855b48540bf6d55606fc5e29cfd349f7104e93a34639a182ef9",
+      "seconds": 9.306,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.306,
+          "text": "』遊客詫異的問：『那麼是誰指揮你的工作呢？』園丁說，『城裡有位代他管理產業的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "cdd1027a4227fc0efbda72bd7cea4cabe6e4cb11f152749773ce82d18c43a16b",
+      "seconds": 6.749,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.749,
+          "text": "』遊客問：『那人常來嗎？』園丁搖頭說，『從來沒有呢！"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "9699b1c6fc120dca286e5a6a7a81f9db320dece7293852cc288abb6898bda245",
+      "seconds": 18.134,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.134,
+          "text": "』遊客不禁稱讚說，『園裡一切都很清潔可愛，好像你預備主人明天就要回來的樣子！』園丁連忙回答：『先生，不要說明天，我天天準備主人回來。或許就在今天啊！』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "12f33b61c9284cfde700e7f8e0edf98a4dc5aac2eecb544fcd628ad2822695f4",
+      "seconds": 25.79,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.79,
+          "text": "一位遊客旅行義大利的南部，經過一座宏偉的別墅。別墅的主人極其富有，但是好久沒有住在這裡。別墅的花園很大，修飾整齊，風景幽美。恰巧園丁走來，欣然讓他四處遊覽。遊客問園丁：『你的主人回來了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "99cb4aa57eba3916c8b44a4a292a02c487a3951f7e8e3874b8f48832fc452705",
+      "seconds": 16.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.302,
+          "text": "』園丁說：『他十二年沒有來了。』『他寫信給你嗎？』『也沒有。』遊客詫異的問：『那麼是誰指揮你的工作呢？』園丁說，『城裡有位代他管理產業的人。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "fd22d7c59b29f3dc66cae2e62a3678b2cdf8a34c84cdc364a0eb2be48e30962c",
+      "seconds": 23.702,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.702,
+          "text": "』遊客問：『那人常來嗎？』園丁搖頭說，『從來沒有呢！』遊客不禁稱讚說，『園裡一切都很清潔可愛，好像你預備主人明天就要回來的樣子！』園丁連忙回答：『先生，不要說明天，我天天準備主人回來。或許就在今天啊！』"
+        }
+      ]
+    }
+  ]
+}

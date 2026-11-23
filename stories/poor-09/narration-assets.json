@@ -1,0 +1,302 @@
+{
+  "slug": "poor-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "3114b2d8b85400c73b9542665815506b24893f6dceb4c7370740922fb90595b5",
+      "seconds": 10.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.684,
+          "text": "瑞士有一位盲眼女孩，她的雙眼都看不見，家境也不富裕，需要她從早到晚工作來維持家計。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e3b51907babd1c403cc6be7dcbfa91da3679f09b9b38b561910a1103f0adc229",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "有一天，她拿了二十七元法郎交給一位牧師，作為傳福音的費用。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "bf9a493a3496dbdfc69e80793024f72c13dadaef853c982368c7f15e1c0f94f9",
+      "seconds": 11.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.508,
+          "text": "牧師知道她的情形，為難的說，『你的眼睛看不見，家庭環境又不好，奉獻這麼多錢，未免太多了吧！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3b2019eca70b6e55520ebe253270f8a3b818862dd21df084562a2b6352234fc0",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "』女孩說，『我晚上工作不需要點燈，我就將這節省下來的油費奉獻給主用，為了感謝主的幫助，使我天天能夠賺錢生活。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "11c111a67076e7fe626eeb3c880481f6ae2379f41e5f50115ce074998a994c07",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "』主喜歡我們不顧一切的愛祂，奉獻給祂；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "4658231a24dabd5fe9b40862d67f13d57e30b81470f1adb2caf615d7986415be",
+      "seconds": 8.738,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.738,
+          "text": "因為在祂看來，我們愛祂，永遠不會太多；我們奉獻給祂，永遠不會太過。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "3114b2d8b85400c73b9542665815506b24893f6dceb4c7370740922fb90595b5",
+      "seconds": 10.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.684,
+          "text": "瑞士有一位盲眼女孩，她的雙眼都看不見，家境也不富裕，需要她從早到晚工作來維持家計。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e3b51907babd1c403cc6be7dcbfa91da3679f09b9b38b561910a1103f0adc229",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "有一天，她拿了二十七元法郎交給一位牧師，作為傳福音的費用。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "bf9a493a3496dbdfc69e80793024f72c13dadaef853c982368c7f15e1c0f94f9",
+      "seconds": 11.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.508,
+          "text": "牧師知道她的情形，為難的說，『你的眼睛看不見，家庭環境又不好，奉獻這麼多錢，未免太多了吧！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3b2019eca70b6e55520ebe253270f8a3b818862dd21df084562a2b6352234fc0",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "』女孩說，『我晚上工作不需要點燈，我就將這節省下來的油費奉獻給主用，為了感謝主的幫助，使我天天能夠賺錢生活。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "11c111a67076e7fe626eeb3c880481f6ae2379f41e5f50115ce074998a994c07",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "』主喜歡我們不顧一切的愛祂，奉獻給祂；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "4658231a24dabd5fe9b40862d67f13d57e30b81470f1adb2caf615d7986415be",
+      "seconds": 8.738,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.738,
+          "text": "因為在祂看來，我們愛祂，永遠不會太多；我們奉獻給祂，永遠不會太過。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "3114b2d8b85400c73b9542665815506b24893f6dceb4c7370740922fb90595b5",
+      "seconds": 10.684,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.684,
+          "text": "瑞士有一位盲眼女孩，她的雙眼都看不見，家境也不富裕，需要她從早到晚工作來維持家計。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e3b51907babd1c403cc6be7dcbfa91da3679f09b9b38b561910a1103f0adc229",
+      "seconds": 7.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.928,
+          "text": "有一天，她拿了二十七元法郎交給一位牧師，作為傳福音的費用。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "bf9a493a3496dbdfc69e80793024f72c13dadaef853c982368c7f15e1c0f94f9",
+      "seconds": 11.508,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.508,
+          "text": "牧師知道她的情形，為難的說，『你的眼睛看不見，家庭環境又不好，奉獻這麼多錢，未免太多了吧！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3b2019eca70b6e55520ebe253270f8a3b818862dd21df084562a2b6352234fc0",
+      "seconds": 12.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.857,
+          "text": "』女孩說，『我晚上工作不需要點燈，我就將這節省下來的油費奉獻給主用，為了感謝主的幫助，使我天天能夠賺錢生活。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "11c111a67076e7fe626eeb3c880481f6ae2379f41e5f50115ce074998a994c07",
+      "seconds": 5.23,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.23,
+          "text": "』主喜歡我們不顧一切的愛祂，奉獻給祂；"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "4658231a24dabd5fe9b40862d67f13d57e30b81470f1adb2caf615d7986415be",
+      "seconds": 8.738,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.738,
+          "text": "因為在祂看來，我們愛祂，永遠不會太多；我們奉獻給祂，永遠不會太過。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "76ad270207913b820b8a57e3e8efbb713dbeaf46d09c4c6f90237689b8fca590",
+      "seconds": 18.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.106,
+          "text": "瑞士有一位盲眼女孩，她的雙眼都看不見，家境也不富裕，需要她從早到晚工作來維持家計。有一天，她拿了二十七元法郎交給一位牧師，作為傳福音的費用。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "b921d84fc003277950024dc0ad28c1dae43c5e6dbe12cb7a2a1203563caa6164",
+      "seconds": 23.099,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.099,
+          "text": "牧師知道她的情形，為難的說，『你的眼睛看不見，家庭環境又不好，奉獻這麼多錢，未免太多了吧！』女孩說，『我晚上工作不需要點燈，我就將這節省下來的油費奉獻給主用，為了感謝主的幫助，使我天天能夠賺錢生活。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "3fcc680e9cd62babb47a903081b7f2e28fde15ac542543ff46af1a73eec4156d",
+      "seconds": 12.659,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.659,
+          "text": "』主喜歡我們不顧一切的愛祂，奉獻給祂；因為在祂看來，我們愛祂，永遠不會太多；我們奉獻給祂，永遠不會太過。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "fair-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "d42f440fbc7c82d9bed8647b85352368ed8afdf3acdce77d3392bcbcdb682813",
+      "seconds": 9.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.107,
+          "text": "有一群乞丐住在一間破房子裡，有患各種病痛的、貧窮的、瞎眼的和癱瘓的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "f989bb0e0ea76a3465a5acb87847f2f7a0d354682da384f9aeb0b8113ccb5ba0",
+      "seconds": 7.119,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.119,
+          "text": "一天，隔壁鄰居房子失火，所有能夠行動的乞丐都跑走了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "f9b437ed97739cc68a8e22db18f5cfd6ac4c3df74e0b322b0233888a5f431270",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "剩下一個癱子看見大火即將蔓延過來，非常緊張，自己卻不能行動；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "f1428c30ddf390d61bb577d2255377698fa3c73a6a42cd7331948d33d5608555",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "另有一個瞎子，東摸西摸，卻怎樣也找不著出路。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "1fd06ef1798b6a56b1d916ec5be3009cf992892539dedea6b1c5363afe52d372",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "癱子就對瞎子說：『你把我背在你肩上，我們兩個人合作，你作我的腳，我作你的眼，我們就可以逃出去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "a9e7198d32a40d564a936101291139d19bc4af487eef5f3974b312b44ff4ae88",
+      "seconds": 16.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.018,
+          "text": "』於是瞎子就把癱子背在身上，癱子指揮方向，瞎子竭力奔逃，結果兩個人都平安逃離了險境。我們每個人都有優、缺點，所以要互相幫助。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "d42f440fbc7c82d9bed8647b85352368ed8afdf3acdce77d3392bcbcdb682813",
+      "seconds": 9.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.107,
+          "text": "有一群乞丐住在一間破房子裡，有患各種病痛的、貧窮的、瞎眼的和癱瘓的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "f989bb0e0ea76a3465a5acb87847f2f7a0d354682da384f9aeb0b8113ccb5ba0",
+      "seconds": 7.119,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.119,
+          "text": "一天，隔壁鄰居房子失火，所有能夠行動的乞丐都跑走了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "f9b437ed97739cc68a8e22db18f5cfd6ac4c3df74e0b322b0233888a5f431270",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "剩下一個癱子看見大火即將蔓延過來，非常緊張，自己卻不能行動；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "f1428c30ddf390d61bb577d2255377698fa3c73a6a42cd7331948d33d5608555",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "另有一個瞎子，東摸西摸，卻怎樣也找不著出路。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "1fd06ef1798b6a56b1d916ec5be3009cf992892539dedea6b1c5363afe52d372",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "癱子就對瞎子說：『你把我背在你肩上，我們兩個人合作，你作我的腳，我作你的眼，我們就可以逃出去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "a9e7198d32a40d564a936101291139d19bc4af487eef5f3974b312b44ff4ae88",
+      "seconds": 16.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.018,
+          "text": "』於是瞎子就把癱子背在身上，癱子指揮方向，瞎子竭力奔逃，結果兩個人都平安逃離了險境。我們每個人都有優、缺點，所以要互相幫助。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "d42f440fbc7c82d9bed8647b85352368ed8afdf3acdce77d3392bcbcdb682813",
+      "seconds": 9.107,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.107,
+          "text": "有一群乞丐住在一間破房子裡，有患各種病痛的、貧窮的、瞎眼的和癱瘓的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "f989bb0e0ea76a3465a5acb87847f2f7a0d354682da384f9aeb0b8113ccb5ba0",
+      "seconds": 7.119,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.119,
+          "text": "一天，隔壁鄰居房子失火，所有能夠行動的乞丐都跑走了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "f9b437ed97739cc68a8e22db18f5cfd6ac4c3df74e0b322b0233888a5f431270",
+      "seconds": 7.985,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.985,
+          "text": "剩下一個癱子看見大火即將蔓延過來，非常緊張，自己卻不能行動；"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "f1428c30ddf390d61bb577d2255377698fa3c73a6a42cd7331948d33d5608555",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "另有一個瞎子，東摸西摸，卻怎樣也找不著出路。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "1fd06ef1798b6a56b1d916ec5be3009cf992892539dedea6b1c5363afe52d372",
+      "seconds": 11.451,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.451,
+          "text": "癱子就對瞎子說：『你把我背在你肩上，我們兩個人合作，你作我的腳，我作你的眼，我們就可以逃出去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "a9e7198d32a40d564a936101291139d19bc4af487eef5f3974b312b44ff4ae88",
+      "seconds": 16.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.018,
+          "text": "』於是瞎子就把癱子背在身上，癱子指揮方向，瞎子竭力奔逃，結果兩個人都平安逃離了險境。我們每個人都有優、缺點，所以要互相幫助。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "253313f76482babebdc371943f3b5a441cc309ff73ac579030a1a4291f63500f",
+      "seconds": 15.719,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.719,
+          "text": "有一群乞丐住在一間破房子裡，有患各種病痛的、貧窮的、瞎眼的和癱瘓的。一天，隔壁鄰居房子失火，所有能夠行動的乞丐都跑走了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6f13e67b5be53264bdec4666852511e38b015416866cf1d1c94230a580968c6e",
+      "seconds": 12.971,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.971,
+          "text": "剩下一個癱子看見大火即將蔓延過來，非常緊張，自己卻不能行動；另有一個瞎子，東摸西摸，卻怎樣也找不著出路。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "d00cbead2ed870ff988da8853333ff85c1a429963b2e72d086bb4dc933693d5f",
+      "seconds": 26.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.018,
+          "text": "癱子就對瞎子說：『你把我背在你肩上，我們兩個人合作，你作我的腳，我作你的眼，我們就可以逃出去。』於是瞎子就把癱子背在身上，癱子指揮方向，瞎子竭力奔逃，結果兩個人都平安逃離了險境。我們每個人都有優、缺點，所以要互相幫助。"
+        }
+      ]
+    }
+  ]
+}

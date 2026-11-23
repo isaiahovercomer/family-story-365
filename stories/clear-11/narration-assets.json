@@ -1,0 +1,302 @@
+{
+  "slug": "clear-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "a0cb50f1314ea180dc65e0ea5d314f691e039dcbac57e94fa3fd54b4d6fa4a74",
+      "seconds": 11.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.181,
+          "text": "六十幾年前，波伽利的母親去看醫生時，醫生竟告訴她肚子裡的胎兒出生後會有殘疾，建議她墮胎。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4cab479fadcce7b6fb6f35b2b10131a9ed109a849e0fcbb79f280a4bc8136947",
+      "seconds": 14.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.214,
+          "text": "但是信仰虔誠的她堅持將孩子生下來。果然，波伽利一出生，就罹患了青光眼，十二歲時又因意外受傷，導致雙眼失明。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "0bc64ade406ef4be39658d2d5da6a17d36c1575bdd289d3a4dc8f6c0890b8ee7",
+      "seconds": 11.543,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.543,
+          "text": "但是他卻有著美妙動人的歌喉，好像是『被神吻過的優美嗓音』。因此，他成為世界第一的盲人歌手。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "6722941e2704f116bed4b5c333b8534de113b1830a8bd55e53ac6cc5f118a2cc",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "一開始，他太快嘗到成功的滋味，就和別人一樣，過著放蕩的生活；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "c79208a4f73a295561e1065ed2dadc6bed3c734ec9c5fbf627b4db3600f2e19f",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "好像站在人生的岔路上，要從『善良』和『邪惡』的兩條路中作出選擇。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "b352f21fa64c65356875d74614e7b380bd07a36ec95fd0ff9275ca5c11daeebb",
+      "seconds": 19.739,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.739,
+          "text": "最後他禱告，求神賜下夠用的智慧，幫助他完成每一個重要決定。因此，波伽利無法想像沒有信仰的生活，會是什麼模樣。如今他說，『信仰，是我真正想要的無價之寶！』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "a0cb50f1314ea180dc65e0ea5d314f691e039dcbac57e94fa3fd54b4d6fa4a74",
+      "seconds": 11.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.181,
+          "text": "六十幾年前，波伽利的母親去看醫生時，醫生竟告訴她肚子裡的胎兒出生後會有殘疾，建議她墮胎。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4cab479fadcce7b6fb6f35b2b10131a9ed109a849e0fcbb79f280a4bc8136947",
+      "seconds": 14.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.214,
+          "text": "但是信仰虔誠的她堅持將孩子生下來。果然，波伽利一出生，就罹患了青光眼，十二歲時又因意外受傷，導致雙眼失明。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "0bc64ade406ef4be39658d2d5da6a17d36c1575bdd289d3a4dc8f6c0890b8ee7",
+      "seconds": 11.543,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.543,
+          "text": "但是他卻有著美妙動人的歌喉，好像是『被神吻過的優美嗓音』。因此，他成為世界第一的盲人歌手。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "6722941e2704f116bed4b5c333b8534de113b1830a8bd55e53ac6cc5f118a2cc",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "一開始，他太快嘗到成功的滋味，就和別人一樣，過著放蕩的生活；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "c79208a4f73a295561e1065ed2dadc6bed3c734ec9c5fbf627b4db3600f2e19f",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "好像站在人生的岔路上，要從『善良』和『邪惡』的兩條路中作出選擇。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "b352f21fa64c65356875d74614e7b380bd07a36ec95fd0ff9275ca5c11daeebb",
+      "seconds": 19.739,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.739,
+          "text": "最後他禱告，求神賜下夠用的智慧，幫助他完成每一個重要決定。因此，波伽利無法想像沒有信仰的生活，會是什麼模樣。如今他說，『信仰，是我真正想要的無價之寶！』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "a0cb50f1314ea180dc65e0ea5d314f691e039dcbac57e94fa3fd54b4d6fa4a74",
+      "seconds": 11.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.181,
+          "text": "六十幾年前，波伽利的母親去看醫生時，醫生竟告訴她肚子裡的胎兒出生後會有殘疾，建議她墮胎。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4cab479fadcce7b6fb6f35b2b10131a9ed109a849e0fcbb79f280a4bc8136947",
+      "seconds": 14.214,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.214,
+          "text": "但是信仰虔誠的她堅持將孩子生下來。果然，波伽利一出生，就罹患了青光眼，十二歲時又因意外受傷，導致雙眼失明。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "0bc64ade406ef4be39658d2d5da6a17d36c1575bdd289d3a4dc8f6c0890b8ee7",
+      "seconds": 11.543,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.543,
+          "text": "但是他卻有著美妙動人的歌喉，好像是『被神吻過的優美嗓音』。因此，他成為世界第一的盲人歌手。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "6722941e2704f116bed4b5c333b8534de113b1830a8bd55e53ac6cc5f118a2cc",
+      "seconds": 8.141,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.141,
+          "text": "一開始，他太快嘗到成功的滋味，就和別人一樣，過著放蕩的生活；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "c79208a4f73a295561e1065ed2dadc6bed3c734ec9c5fbf627b4db3600f2e19f",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "好像站在人生的岔路上，要從『善良』和『邪惡』的兩條路中作出選擇。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "b352f21fa64c65356875d74614e7b380bd07a36ec95fd0ff9275ca5c11daeebb",
+      "seconds": 19.739,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.739,
+          "text": "最後他禱告，求神賜下夠用的智慧，幫助他完成每一個重要決定。因此，波伽利無法想像沒有信仰的生活，會是什麼模樣。如今他說，『信仰，是我真正想要的無價之寶！』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "86a558504798919eafc47a18031482848d1ff39d64162d3234ba458276df607b",
+      "seconds": 24.938,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 24.938,
+          "text": "六十幾年前，波伽利的母親去看醫生時，醫生竟告訴她肚子裡的胎兒出生後會有殘疾，建議她墮胎。但是信仰虔誠的她堅持將孩子生下來。果然，波伽利一出生，就罹患了青光眼，十二歲時又因意外受傷，導致雙眼失明。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "1d1f941e1554028ca765cdfecbf3310f4b233720cbb5c16a93b1109bedbaa244",
+      "seconds": 19.228,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.228,
+          "text": "但是他卻有著美妙動人的歌喉，好像是『被神吻過的優美嗓音』。因此，他成為世界第一的盲人歌手。一開始，他太快嘗到成功的滋味，就和別人一樣，過著放蕩的生活；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "13af14eabdc5d5f5d60b8d4924376971c4c19853b1c4b2772395f052a48e6e23",
+      "seconds": 27.367,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.367,
+          "text": "好像站在人生的岔路上，要從『善良』和『邪惡』的兩條路中作出選擇。最後他禱告，求神賜下夠用的智慧，幫助他完成每一個重要決定。因此，波伽利無法想像沒有信仰的生活，會是什麼模樣。如今他說，『信仰，是我真正想要的無價之寶！』"
+        }
+      ]
+    }
+  ]
+}

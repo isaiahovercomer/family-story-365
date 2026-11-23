@@ -1,0 +1,302 @@
+{
+  "slug": "character-01",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "d52ddaeb3b0cc7c3f8c0a3fdbeb6480217bd457b94d02c3d4b74355aa266a22a",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "中國紡織業是舉世聞名的。一件布料，無論是棉或絲綢，工人都要放進染缸裡，才會染出彩色的織品。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "e09f7d13334f3a067328702dded5f76b417fad1258c8f019568065bcd14e9834",
+      "seconds": 11.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.238,
+          "text": "同樣是紅色的染劑，如果染在最粗、最差的布料上，出來的成果並不漂亮，有些遇到水還容易掉色；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "0ff98677e6d72777be752df01c874c7d5d1e2589e10688a85c584c80a48e2d30",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "但要是染在中國最好的絲綢上，質地細密，結果就會又漂亮又光鮮。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "fd6fe620722fc4987bb1c86e5792e66958d18605f88c0697650628db31f380c6",
+      "seconds": 10.279,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.279,
+          "text": "染料沒有不同，但染色後的結果，完全與紡織品的質料有關。今天聖靈也就像染料；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "7c63f0ba0c205ed8b076afb8fd260dd9b32e439f2e94c67dc1fa02ac0009121d",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "我們都在這一位靈裡，但是出來的成色卻都不一樣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "9010f04fcc5e5e614bec522f7e983ffd6dc75b966f4f3ac12aaba7d617ec12b8",
+      "seconds": 17.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.282,
+          "text": "成色有好壞的差別，不在於我們所接受的聖靈，因為聖靈是同一位；而是在於我們這些被染的人，性格有好壞的差別。只有好的性格，才能彰顯聖靈的工作。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "d52ddaeb3b0cc7c3f8c0a3fdbeb6480217bd457b94d02c3d4b74355aa266a22a",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "中國紡織業是舉世聞名的。一件布料，無論是棉或絲綢，工人都要放進染缸裡，才會染出彩色的織品。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "e09f7d13334f3a067328702dded5f76b417fad1258c8f019568065bcd14e9834",
+      "seconds": 11.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.238,
+          "text": "同樣是紅色的染劑，如果染在最粗、最差的布料上，出來的成果並不漂亮，有些遇到水還容易掉色；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "0ff98677e6d72777be752df01c874c7d5d1e2589e10688a85c584c80a48e2d30",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "但要是染在中國最好的絲綢上，質地細密，結果就會又漂亮又光鮮。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "fd6fe620722fc4987bb1c86e5792e66958d18605f88c0697650628db31f380c6",
+      "seconds": 10.279,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.279,
+          "text": "染料沒有不同，但染色後的結果，完全與紡織品的質料有關。今天聖靈也就像染料；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "7c63f0ba0c205ed8b076afb8fd260dd9b32e439f2e94c67dc1fa02ac0009121d",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "我們都在這一位靈裡，但是出來的成色卻都不一樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "9010f04fcc5e5e614bec522f7e983ffd6dc75b966f4f3ac12aaba7d617ec12b8",
+      "seconds": 17.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.282,
+          "text": "成色有好壞的差別，不在於我們所接受的聖靈，因為聖靈是同一位；而是在於我們這些被染的人，性格有好壞的差別。只有好的性格，才能彰顯聖靈的工作。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "d52ddaeb3b0cc7c3f8c0a3fdbeb6480217bd457b94d02c3d4b74355aa266a22a",
+      "seconds": 12.523,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.523,
+          "text": "中國紡織業是舉世聞名的。一件布料，無論是棉或絲綢，工人都要放進染缸裡，才會染出彩色的織品。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "e09f7d13334f3a067328702dded5f76b417fad1258c8f019568065bcd14e9834",
+      "seconds": 11.238,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.238,
+          "text": "同樣是紅色的染劑，如果染在最粗、最差的布料上，出來的成果並不漂亮，有些遇到水還容易掉色；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "0ff98677e6d72777be752df01c874c7d5d1e2589e10688a85c584c80a48e2d30",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "但要是染在中國最好的絲綢上，質地細密，結果就會又漂亮又光鮮。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "fd6fe620722fc4987bb1c86e5792e66958d18605f88c0697650628db31f380c6",
+      "seconds": 10.279,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.279,
+          "text": "染料沒有不同，但染色後的結果，完全與紡織品的質料有關。今天聖靈也就像染料；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "7c63f0ba0c205ed8b076afb8fd260dd9b32e439f2e94c67dc1fa02ac0009121d",
+      "seconds": 6.124,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.124,
+          "text": "我們都在這一位靈裡，但是出來的成色卻都不一樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "9010f04fcc5e5e614bec522f7e983ffd6dc75b966f4f3ac12aaba7d617ec12b8",
+      "seconds": 17.282,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.282,
+          "text": "成色有好壞的差別，不在於我們所接受的聖靈，因為聖靈是同一位；而是在於我們這些被染的人，性格有好壞的差別。只有好的性格，才能彰顯聖靈的工作。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "649fd78f7cb95a12ab1633201db00d67aae0450cc6971f6faf87c07f14bfffbf",
+      "seconds": 23.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.305,
+          "text": "中國紡織業是舉世聞名的。一件布料，無論是棉或絲綢，工人都要放進染缸裡，才會染出彩色的織品。同樣是紅色的染劑，如果染在最粗、最差的布料上，出來的成果並不漂亮，有些遇到水還容易掉色；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "b3c627304930fc9627c01b20a1e17cad26f5ef59afc434181b980dd763340fe0",
+      "seconds": 17.907,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.907,
+          "text": "但要是染在中國最好的絲綢上，質地細密，結果就會又漂亮又光鮮。染料沒有不同，但染色後的結果，完全與紡織品的質料有關。今天聖靈也就像染料；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "bc6d88e9d4c861b749530372d5a88a49796a8d4742342f6d3185a2ac1803bcdb",
+      "seconds": 22.949,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.949,
+          "text": "我們都在這一位靈裡，但是出來的成色卻都不一樣。成色有好壞的差別，不在於我們所接受的聖靈，因為聖靈是同一位；而是在於我們這些被染的人，性格有好壞的差別。只有好的性格，才能彰顯聖靈的工作。"
+        }
+      ]
+    }
+  ]
+}

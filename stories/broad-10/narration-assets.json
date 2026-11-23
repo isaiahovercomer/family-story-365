@@ -1,0 +1,302 @@
+{
+  "slug": "broad-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "22c3bc45794bbd83e70ad429ac543d5cd42275e848c40b1106f5d5e0579ecc29",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "克羅斯比芬妮的自傳說：『我聽說，那位醫治我眼睛的醫生，自從用錯了藥，使我眼盲之後，一直覺得非常內疚；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "220413bad0097a26a7d175eaff0d6f635d8de9644e4157e135db84ffad17ff77",
+      "seconds": 11.742,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.742,
+          "text": "不錯，這是他一生中最難過的一件事。但我現在若能遇見他，我要對他說：「謝謝你，使我眼盲。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3b5264e1420e680550764ce4d7c63540b7dd9359c2a0d160c283b0e33b63b8db",
+      "seconds": 8.07,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.07,
+          "text": "」雖然這位醫生作了一件大錯的事；但是在神那一方面，總是不會錯的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "dfbd11ef0275d28cd5a725d114850340c7a59b43d00f781ceedd932e2b561efe",
+      "seconds": 10.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.088,
+          "text": "我深信這是祂的旨意，叫我一生盲眼，為要豫備我向祂多有讚美，並且鼓勵別人也要這樣。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "2a2f117db65aa45ecbd5ae4987d26c098d2951a0c7d0f9dae095e52ba9d85fcd",
+      "seconds": 6.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.678,
+          "text": "』她一生寫下九千多首詩，見證她是地上最喜樂的人。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "5939cb0164cdb58d4bd2d44bedd71d79cf4dc7c580c99510e0d418ebfe63f396",
+      "seconds": 14.285,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.285,
+          "text": "神是大的，祂在我們身上得的榮耀，並不會受限於我們的殘缺。相反的，祂要在我們人的軟弱上，彰顯祂無窮盡的智慧和豐富。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "22c3bc45794bbd83e70ad429ac543d5cd42275e848c40b1106f5d5e0579ecc29",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "克羅斯比芬妮的自傳說：『我聽說，那位醫治我眼睛的醫生，自從用錯了藥，使我眼盲之後，一直覺得非常內疚；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "220413bad0097a26a7d175eaff0d6f635d8de9644e4157e135db84ffad17ff77",
+      "seconds": 11.742,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.742,
+          "text": "不錯，這是他一生中最難過的一件事。但我現在若能遇見他，我要對他說：「謝謝你，使我眼盲。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3b5264e1420e680550764ce4d7c63540b7dd9359c2a0d160c283b0e33b63b8db",
+      "seconds": 8.07,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.07,
+          "text": "」雖然這位醫生作了一件大錯的事；但是在神那一方面，總是不會錯的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "dfbd11ef0275d28cd5a725d114850340c7a59b43d00f781ceedd932e2b561efe",
+      "seconds": 10.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.088,
+          "text": "我深信這是祂的旨意，叫我一生盲眼，為要豫備我向祂多有讚美，並且鼓勵別人也要這樣。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "2a2f117db65aa45ecbd5ae4987d26c098d2951a0c7d0f9dae095e52ba9d85fcd",
+      "seconds": 6.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.678,
+          "text": "』她一生寫下九千多首詩，見證她是地上最喜樂的人。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "5939cb0164cdb58d4bd2d44bedd71d79cf4dc7c580c99510e0d418ebfe63f396",
+      "seconds": 14.285,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.285,
+          "text": "神是大的，祂在我們身上得的榮耀，並不會受限於我們的殘缺。相反的，祂要在我們人的軟弱上，彰顯祂無窮盡的智慧和豐富。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "22c3bc45794bbd83e70ad429ac543d5cd42275e848c40b1106f5d5e0579ecc29",
+      "seconds": 12.403,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.403,
+          "text": "克羅斯比芬妮的自傳說：『我聽說，那位醫治我眼睛的醫生，自從用錯了藥，使我眼盲之後，一直覺得非常內疚；"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "220413bad0097a26a7d175eaff0d6f635d8de9644e4157e135db84ffad17ff77",
+      "seconds": 11.742,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.742,
+          "text": "不錯，這是他一生中最難過的一件事。但我現在若能遇見他，我要對他說：「謝謝你，使我眼盲。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3b5264e1420e680550764ce4d7c63540b7dd9359c2a0d160c283b0e33b63b8db",
+      "seconds": 8.07,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.07,
+          "text": "」雖然這位醫生作了一件大錯的事；但是在神那一方面，總是不會錯的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "dfbd11ef0275d28cd5a725d114850340c7a59b43d00f781ceedd932e2b561efe",
+      "seconds": 10.088,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.088,
+          "text": "我深信這是祂的旨意，叫我一生盲眼，為要豫備我向祂多有讚美，並且鼓勵別人也要這樣。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "2a2f117db65aa45ecbd5ae4987d26c098d2951a0c7d0f9dae095e52ba9d85fcd",
+      "seconds": 6.678,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.678,
+          "text": "』她一生寫下九千多首詩，見證她是地上最喜樂的人。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "5939cb0164cdb58d4bd2d44bedd71d79cf4dc7c580c99510e0d418ebfe63f396",
+      "seconds": 14.285,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.285,
+          "text": "神是大的，祂在我們身上得的榮耀，並不會受限於我們的殘缺。相反的，祂要在我們人的軟弱上，彰顯祂無窮盡的智慧和豐富。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "81fe5a51220d38f0f45f0f1a2d00868408ace008253a9e08fe9c3ad3bbe4b60e",
+      "seconds": 22.722,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 22.722,
+          "text": "克羅斯比芬妮的自傳說：『我聽說，那位醫治我眼睛的醫生，自從用錯了藥，使我眼盲之後，一直覺得非常內疚；不錯，這是他一生中最難過的一件事。但我現在若能遇見他，我要對他說：「謝謝你，使我眼盲。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "c14420783d4ad4ed06c039a91c96d40a46d9b30c98ad482abd988bab75544f2e",
+      "seconds": 17.651,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.651,
+          "text": "」雖然這位醫生作了一件大錯的事；但是在神那一方面，總是不會錯的。我深信這是祂的旨意，叫我一生盲眼，為要豫備我向祂多有讚美，並且鼓勵別人也要這樣。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "9823bc66de4cfe1c17b4099ee0b93654902b850bb6c72c6cc6c707282a8e658b",
+      "seconds": 20.506,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.506,
+          "text": "』她一生寫下九千多首詩，見證她是地上最喜樂的人。神是大的，祂在我們身上得的榮耀，並不會受限於我們的殘缺。相反的，祂要在我們人的軟弱上，彰顯祂無窮盡的智慧和豐富。"
+        }
+      ]
+    }
+  ]
+}

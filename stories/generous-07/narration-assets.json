@@ -1,0 +1,302 @@
+{
+  "slug": "generous-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "686136913605dd503e0d649f1234e0c9eba9cf39abcf4e505a292c38c89090db",
+      "seconds": 12.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.474,
+          "text": "德國的洛斯邱先生年輕時一度窮困潦倒，有位朋友拿出一筆錢替他應急，因為了解他的情況，所以不要求他償還。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "7de52c381556315f7f480e019b0cff4418e45aaa1167332373cc9abf4a72c05d",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "後來，洛斯邱先生搬到很遠的地方去，也經過了許多歲月。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b20c1908ee82425bcfdd91b410a4cf80e3fd46640726431069a017db5ae0ace9",
+      "seconds": 10.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.997,
+          "text": "將近五十年之後，洛斯邱先生的朋友到他所經營的慈善機構找他，雖然他的朋友已經不認得洛斯邱，"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "55580f95fc72b780ae62c00e3f2556e00b76da4ba38ef50c21e4cf3ffebaa3f7",
+      "seconds": 7.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.559,
+          "text": "但洛斯邱卻一眼就認出他來，發現他身體衰弱，窮困不堪。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "e0a434b1f427ef4fc9aa4a4b5f0190f6e0efabc585a18669880ed6793bdeb902",
+      "seconds": 15.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.982,
+          "text": "於是，洛斯邱開了一張金額極大的支票給他的朋友，並對他說，『你也許不記得，許多年前我曾經向你借過錢，現在我按利息以五十年計算還給你。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "596a93a6fde4d398df469761b6a07bab4fe667c89b963947774fd36353b53a91",
+      "seconds": 8.56,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.56,
+          "text": "你收下，不要當作是我送給你的！』這張支票使他的朋友驚奇不已。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "686136913605dd503e0d649f1234e0c9eba9cf39abcf4e505a292c38c89090db",
+      "seconds": 12.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.474,
+          "text": "德國的洛斯邱先生年輕時一度窮困潦倒，有位朋友拿出一筆錢替他應急，因為了解他的情況，所以不要求他償還。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "7de52c381556315f7f480e019b0cff4418e45aaa1167332373cc9abf4a72c05d",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "後來，洛斯邱先生搬到很遠的地方去，也經過了許多歲月。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b20c1908ee82425bcfdd91b410a4cf80e3fd46640726431069a017db5ae0ace9",
+      "seconds": 10.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.997,
+          "text": "將近五十年之後，洛斯邱先生的朋友到他所經營的慈善機構找他，雖然他的朋友已經不認得洛斯邱，"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "55580f95fc72b780ae62c00e3f2556e00b76da4ba38ef50c21e4cf3ffebaa3f7",
+      "seconds": 7.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.559,
+          "text": "但洛斯邱卻一眼就認出他來，發現他身體衰弱，窮困不堪。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "e0a434b1f427ef4fc9aa4a4b5f0190f6e0efabc585a18669880ed6793bdeb902",
+      "seconds": 15.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.982,
+          "text": "於是，洛斯邱開了一張金額極大的支票給他的朋友，並對他說，『你也許不記得，許多年前我曾經向你借過錢，現在我按利息以五十年計算還給你。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "596a93a6fde4d398df469761b6a07bab4fe667c89b963947774fd36353b53a91",
+      "seconds": 8.56,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.56,
+          "text": "你收下，不要當作是我送給你的！』這張支票使他的朋友驚奇不已。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "686136913605dd503e0d649f1234e0c9eba9cf39abcf4e505a292c38c89090db",
+      "seconds": 12.474,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.474,
+          "text": "德國的洛斯邱先生年輕時一度窮困潦倒，有位朋友拿出一筆錢替他應急，因為了解他的情況，所以不要求他償還。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "7de52c381556315f7f480e019b0cff4418e45aaa1167332373cc9abf4a72c05d",
+      "seconds": 7.303,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.303,
+          "text": "後來，洛斯邱先生搬到很遠的地方去，也經過了許多歲月。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b20c1908ee82425bcfdd91b410a4cf80e3fd46640726431069a017db5ae0ace9",
+      "seconds": 10.997,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.997,
+          "text": "將近五十年之後，洛斯邱先生的朋友到他所經營的慈善機構找他，雖然他的朋友已經不認得洛斯邱，"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "55580f95fc72b780ae62c00e3f2556e00b76da4ba38ef50c21e4cf3ffebaa3f7",
+      "seconds": 7.559,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.559,
+          "text": "但洛斯邱卻一眼就認出他來，發現他身體衰弱，窮困不堪。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "e0a434b1f427ef4fc9aa4a4b5f0190f6e0efabc585a18669880ed6793bdeb902",
+      "seconds": 15.982,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.982,
+          "text": "於是，洛斯邱開了一張金額極大的支票給他的朋友，並對他說，『你也許不記得，許多年前我曾經向你借過錢，現在我按利息以五十年計算還給你。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "596a93a6fde4d398df469761b6a07bab4fe667c89b963947774fd36353b53a91",
+      "seconds": 8.56,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.56,
+          "text": "你收下，不要當作是我送給你的！』這張支票使他的朋友驚奇不已。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "abbac2a5b2879f6416892528eddd1fe60a66bad2c2f6d0a1a4bda766e5f4d4e3",
+      "seconds": 19.27,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.27,
+          "text": "德國的洛斯邱先生年輕時一度窮困潦倒，有位朋友拿出一筆錢替他應急，因為了解他的情況，所以不要求他償還。後來，洛斯邱先生搬到很遠的地方去，也經過了許多歲月。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "556d7de2388c6db240c5327cf6e33d4383feec892db53ff7d9dc9be9780b7996",
+      "seconds": 17.076,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.076,
+          "text": "將近五十年之後，洛斯邱先生的朋友到他所經營的慈善機構找他，雖然他的朋友已經不認得洛斯邱，但洛斯邱卻一眼就認出他來，發現他身體衰弱，窮困不堪。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "b088ef0dbf7eda891c0f5461b32a52f90bad0bbc4d6128b61e3a35756a98b042",
+      "seconds": 23.29,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.29,
+          "text": "於是，洛斯邱開了一張金額極大的支票給他的朋友，並對他說，『你也許不記得，許多年前我曾經向你借過錢，現在我按利息以五十年計算還給你。你收下，不要當作是我送給你的！』這張支票使他的朋友驚奇不已。"
+        }
+      ]
+    }
+  ]
+}

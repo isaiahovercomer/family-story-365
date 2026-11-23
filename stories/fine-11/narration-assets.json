@@ -1,0 +1,302 @@
+{
+  "slug": "fine-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "8c62869ff85a94674b07da0de4ddf2cb610a038f1dfa2da61c3ab21dba3ebd00",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "有一次宣信的朋友送他一本書，書名叫『真平安』。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "fc04b63c6d3d88143375fdc4bb4a07ede01acb17702d4bb86d991a516ac8fe42",
+      "seconds": 12.268,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.268,
+          "text": "書中說神在我們裡面等著要對我們說話，只要我們安靜自己，就能聽見祂的聲音。宣信就學習安靜自己。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "04f8568ba64524a27db0566b54d907b8a22396179edffc62e8e88997900a62fe",
+      "seconds": 12.58,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.58,
+          "text": "哪知一要安靜，馬上腦中充滿各樣的聲音，有自己的聲音、自己的問題和憂慮。許多的事從各處蜂擁而來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "3a59013ed07995db46863709fdf5664f1df29ee6c087db2411fc49f01c927ba3",
+      "seconds": 11.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.181,
+          "text": "神卻向他說：『你要安息，要知道我是神。』他的心裡稍微安靜一些，但是還有明天的憂慮、難處。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ec20fb895c488b2e642d213cbe472361f75b2e5e576707d9b1f6fffe884db4d9",
+      "seconds": 10.35,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.35,
+          "text": "神就再說：『你要安息。』可是他心中仍有些不安定。神就繼續再說：『你要安息。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "99cb1c8fb90d4eaca99f9afb7fc004ec01c8c6b11e9769cc21ce265ac3797725",
+      "seconds": 17.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.168,
+          "text": "』這時，宣信就聽不見那些外面和自己的聲音，只聽見神在他裡面說話的微小聲音。這個微小的聲音成為神在他裡面的禱告，也成了神在他裡面的生命供應。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "8c62869ff85a94674b07da0de4ddf2cb610a038f1dfa2da61c3ab21dba3ebd00",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "有一次宣信的朋友送他一本書，書名叫『真平安』。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "fc04b63c6d3d88143375fdc4bb4a07ede01acb17702d4bb86d991a516ac8fe42",
+      "seconds": 12.268,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.268,
+          "text": "書中說神在我們裡面等著要對我們說話，只要我們安靜自己，就能聽見祂的聲音。宣信就學習安靜自己。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "04f8568ba64524a27db0566b54d907b8a22396179edffc62e8e88997900a62fe",
+      "seconds": 12.58,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.58,
+          "text": "哪知一要安靜，馬上腦中充滿各樣的聲音，有自己的聲音、自己的問題和憂慮。許多的事從各處蜂擁而來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "3a59013ed07995db46863709fdf5664f1df29ee6c087db2411fc49f01c927ba3",
+      "seconds": 11.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.181,
+          "text": "神卻向他說：『你要安息，要知道我是神。』他的心裡稍微安靜一些，但是還有明天的憂慮、難處。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ec20fb895c488b2e642d213cbe472361f75b2e5e576707d9b1f6fffe884db4d9",
+      "seconds": 10.35,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.35,
+          "text": "神就再說：『你要安息。』可是他心中仍有些不安定。神就繼續再說：『你要安息。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "99cb1c8fb90d4eaca99f9afb7fc004ec01c8c6b11e9769cc21ce265ac3797725",
+      "seconds": 17.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.168,
+          "text": "』這時，宣信就聽不見那些外面和自己的聲音，只聽見神在他裡面說話的微小聲音。這個微小的聲音成為神在他裡面的禱告，也成了神在他裡面的生命供應。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "8c62869ff85a94674b07da0de4ddf2cb610a038f1dfa2da61c3ab21dba3ebd00",
+      "seconds": 6.153,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.153,
+          "text": "有一次宣信的朋友送他一本書，書名叫『真平安』。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "fc04b63c6d3d88143375fdc4bb4a07ede01acb17702d4bb86d991a516ac8fe42",
+      "seconds": 12.268,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.268,
+          "text": "書中說神在我們裡面等著要對我們說話，只要我們安靜自己，就能聽見祂的聲音。宣信就學習安靜自己。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "04f8568ba64524a27db0566b54d907b8a22396179edffc62e8e88997900a62fe",
+      "seconds": 12.58,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.58,
+          "text": "哪知一要安靜，馬上腦中充滿各樣的聲音，有自己的聲音、自己的問題和憂慮。許多的事從各處蜂擁而來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "3a59013ed07995db46863709fdf5664f1df29ee6c087db2411fc49f01c927ba3",
+      "seconds": 11.181,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.181,
+          "text": "神卻向他說：『你要安息，要知道我是神。』他的心裡稍微安靜一些，但是還有明天的憂慮、難處。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ec20fb895c488b2e642d213cbe472361f75b2e5e576707d9b1f6fffe884db4d9",
+      "seconds": 10.35,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.35,
+          "text": "神就再說：『你要安息。』可是他心中仍有些不安定。神就繼續再說：『你要安息。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "99cb1c8fb90d4eaca99f9afb7fc004ec01c8c6b11e9769cc21ce265ac3797725",
+      "seconds": 17.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.168,
+          "text": "』這時，宣信就聽不見那些外面和自己的聲音，只聽見神在他裡面說話的微小聲音。這個微小的聲音成為神在他裡面的禱告，也成了神在他裡面的生命供應。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "8bd7ab40ea7af615927fd2de17e72bd407a3aa8dd0f2364add53ba506516ee9e",
+      "seconds": 17.964,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.964,
+          "text": "有一次宣信的朋友送他一本書，書名叫『真平安』。書中說神在我們裡面等著要對我們說話，只要我們安靜自己，就能聽見祂的聲音。宣信就學習安靜自己。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "1ae63cc6f2f5890728048b9908fbbb3e21256374e389e864e15adda26df170a7",
+      "seconds": 23.305,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.305,
+          "text": "哪知一要安靜，馬上腦中充滿各樣的聲音，有自己的聲音、自己的問題和憂慮。許多的事從各處蜂擁而來。神卻向他說：『你要安息，要知道我是神。』他的心裡稍微安靜一些，但是還有明天的憂慮、難處。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5b98f1b9803140de80bf58c47f46032c8f9e2b23b1b8ca8d6b23510c2dacb8bd",
+      "seconds": 26.174,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 26.174,
+          "text": "神就再說：『你要安息。』可是他心中仍有些不安定。神就繼續再說：『你要安息。』這時，宣信就聽不見那些外面和自己的聲音，只聽見神在他裡面說話的微小聲音。這個微小的聲音成為神在他裡面的禱告，也成了神在他裡面的生命供應。"
+        }
+      ]
+    }
+  ]
+}

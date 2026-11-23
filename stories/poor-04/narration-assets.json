@@ -1,0 +1,302 @@
+{
+  "slug": "poor-04",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c47214338231ecce54e113de1d12bfedb50b354c633f72845c363f2f60c70ead",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "一百年前，日本的一處海岸邊，地面起了震動，海水變成黑色往岸上湧去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "723afbb4ea7f4e8bcd791682e413e96c4d0cfc4b45a2d9423d3055b9c97bcf86",
+      "seconds": 13.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.355,
+          "text": "一個年老的富翁，從窗戶看得非常清楚，他的經驗告訴他待會一定會有海嘯，但村裡有四百多個村民，來不及通知他們逃跑。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "65e86dc0825bfe1976f0c8bb50445572147c4aa7060f1ac936e6c33ba90a5606",
+      "seconds": 14.15,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.15,
+          "text": "於是他一面大聲喊叫，一面拿著火把，跑到田裡放了一把火，把米堆全都燒了，火光驚動了所有的村民，不約而同跑離海岸來救火。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "599b7f9691f38e12b6d79bc05a5d2fec91e426e85055c4d1e28a395bff5db77a",
+      "seconds": 5.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.485,
+          "text": "當他們到齊時，老人指著大海說，『看！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "a8940a1d8d4a98c6a2d9cf8df51d1751056b8f0505d56b5475d7b4f7ed694e80",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "』這時一股黑色的巨浪，排山倒海衝了過來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "bb46ca251b733275504ee67e456ecf07651641e2cc543ddde6a4e55da441d5c9",
+      "seconds": 16.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.018,
+          "text": "不一會兒，海嘯把整個村子都吞沒了。村民全都目瞪口呆，在這場大火中，老人的家產被燒得精光，可是，他卻救了全村四百多人的性命。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c47214338231ecce54e113de1d12bfedb50b354c633f72845c363f2f60c70ead",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "一百年前，日本的一處海岸邊，地面起了震動，海水變成黑色往岸上湧去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "723afbb4ea7f4e8bcd791682e413e96c4d0cfc4b45a2d9423d3055b9c97bcf86",
+      "seconds": 13.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.355,
+          "text": "一個年老的富翁，從窗戶看得非常清楚，他的經驗告訴他待會一定會有海嘯，但村裡有四百多個村民，來不及通知他們逃跑。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "65e86dc0825bfe1976f0c8bb50445572147c4aa7060f1ac936e6c33ba90a5606",
+      "seconds": 14.15,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.15,
+          "text": "於是他一面大聲喊叫，一面拿著火把，跑到田裡放了一把火，把米堆全都燒了，火光驚動了所有的村民，不約而同跑離海岸來救火。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "599b7f9691f38e12b6d79bc05a5d2fec91e426e85055c4d1e28a395bff5db77a",
+      "seconds": 5.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.485,
+          "text": "當他們到齊時，老人指著大海說，『看！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "a8940a1d8d4a98c6a2d9cf8df51d1751056b8f0505d56b5475d7b4f7ed694e80",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "』這時一股黑色的巨浪，排山倒海衝了過來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "bb46ca251b733275504ee67e456ecf07651641e2cc543ddde6a4e55da441d5c9",
+      "seconds": 16.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.018,
+          "text": "不一會兒，海嘯把整個村子都吞沒了。村民全都目瞪口呆，在這場大火中，老人的家產被燒得精光，可是，他卻救了全村四百多人的性命。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c47214338231ecce54e113de1d12bfedb50b354c633f72845c363f2f60c70ead",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "一百年前，日本的一處海岸邊，地面起了震動，海水變成黑色往岸上湧去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "723afbb4ea7f4e8bcd791682e413e96c4d0cfc4b45a2d9423d3055b9c97bcf86",
+      "seconds": 13.355,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.355,
+          "text": "一個年老的富翁，從窗戶看得非常清楚，他的經驗告訴他待會一定會有海嘯，但村裡有四百多個村民，來不及通知他們逃跑。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "65e86dc0825bfe1976f0c8bb50445572147c4aa7060f1ac936e6c33ba90a5606",
+      "seconds": 14.15,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.15,
+          "text": "於是他一面大聲喊叫，一面拿著火把，跑到田裡放了一把火，把米堆全都燒了，火光驚動了所有的村民，不約而同跑離海岸來救火。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "599b7f9691f38e12b6d79bc05a5d2fec91e426e85055c4d1e28a395bff5db77a",
+      "seconds": 5.485,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.485,
+          "text": "當他們到齊時，老人指著大海說，『看！"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "a8940a1d8d4a98c6a2d9cf8df51d1751056b8f0505d56b5475d7b4f7ed694e80",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "』這時一股黑色的巨浪，排山倒海衝了過來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "bb46ca251b733275504ee67e456ecf07651641e2cc543ddde6a4e55da441d5c9",
+      "seconds": 16.018,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.018,
+          "text": "不一會兒，海嘯把整個村子都吞沒了。村民全都目瞪口呆，在這場大火中，老人的家產被燒得精光，可是，他卻救了全村四百多人的性命。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "9879927fd5b4d375ce44d133681280de8b3604a6b3b30e41c6ebd976c074a641",
+      "seconds": 21.728,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.728,
+          "text": "一百年前，日本的一處海岸邊，地面起了震動，海水變成黑色往岸上湧去。一個年老的富翁，從窗戶看得非常清楚，他的經驗告訴他待會一定會有海嘯，但村裡有四百多個村民，來不及通知他們逃跑。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "178dea239b0e908db92b1569e4321c7f5f4367be3ad3f9d30679b86503f36955",
+      "seconds": 19.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.128,
+          "text": "於是他一面大聲喊叫，一面拿著火把，跑到田裡放了一把火，把米堆全都燒了，火光驚動了所有的村民，不約而同跑離海岸來救火。當他們到齊時，老人指著大海說，『看！"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "c0e2ee563b4a3e0ade03c244c324dd96e37871b4a20a92f65f531a4bbf529e70",
+      "seconds": 20.961,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.961,
+          "text": "』這時一股黑色的巨浪，排山倒海衝了過來。不一會兒，海嘯把整個村子都吞沒了。村民全都目瞪口呆，在這場大火中，老人的家產被燒得精光，可是，他卻救了全村四百多人的性命。"
+        }
+      ]
+    }
+  ]
+}

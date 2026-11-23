@@ -1,0 +1,302 @@
+{
+  "slug": "patient-11",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "2f72d447dca13115e9cd1b974363461ed2506598504a0ff8ad13aeb6dd1b9950",
+      "seconds": 10.556,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.556,
+          "text": "從前有一個人，投資採挖油井，但他花了許多時間，也花費了幾萬元，結果卻不見一滴油。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "f0e2193e90b64fbc5a593774968d90f0f2df3b5788eb95eb49468d00c3195285",
+      "seconds": 6.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.593,
+          "text": "他十分的失望，就停止採挖，廉價賣出了他的油井。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "86523af1f25306ccb4621355892a55049f6e8108ec52811e12d75acb075409fa",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "不料，買下油井的人繼續再往下挖六個小時，油卻像泉水一樣不斷的湧出來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "426219323d37b5faaa6a281758756c0b29d5005a43927f11cf902d85e451f1bc",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "第一個主人，由於中途就放棄，沒有繼續堅持，他的損失是無法估計的。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "adfb3a405f54b7b09166c3f18f7e29c7815b10a5d3b7cca084125a3f8563a4d1",
+      "seconds": 12.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.928,
+          "text": "同樣的，我們有許多的禱告沒有得到神的答應，往往是因為我們在過程中等得不耐煩了，灰心失望，就中途放棄了我們的禱告。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "084c5779d37d16f775c3634a2cb9eb1a793d5dde6922aad314f538f22781d60a",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "主耶穌要我們『常常禱告，不可灰心』。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "2f72d447dca13115e9cd1b974363461ed2506598504a0ff8ad13aeb6dd1b9950",
+      "seconds": 10.556,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.556,
+          "text": "從前有一個人，投資採挖油井，但他花了許多時間，也花費了幾萬元，結果卻不見一滴油。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "f0e2193e90b64fbc5a593774968d90f0f2df3b5788eb95eb49468d00c3195285",
+      "seconds": 6.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.593,
+          "text": "他十分的失望，就停止採挖，廉價賣出了他的油井。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "86523af1f25306ccb4621355892a55049f6e8108ec52811e12d75acb075409fa",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "不料，買下油井的人繼續再往下挖六個小時，油卻像泉水一樣不斷的湧出來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "426219323d37b5faaa6a281758756c0b29d5005a43927f11cf902d85e451f1bc",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "第一個主人，由於中途就放棄，沒有繼續堅持，他的損失是無法估計的。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "adfb3a405f54b7b09166c3f18f7e29c7815b10a5d3b7cca084125a3f8563a4d1",
+      "seconds": 12.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.928,
+          "text": "同樣的，我們有許多的禱告沒有得到神的答應，往往是因為我們在過程中等得不耐煩了，灰心失望，就中途放棄了我們的禱告。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "084c5779d37d16f775c3634a2cb9eb1a793d5dde6922aad314f538f22781d60a",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "主耶穌要我們『常常禱告，不可灰心』。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "2f72d447dca13115e9cd1b974363461ed2506598504a0ff8ad13aeb6dd1b9950",
+      "seconds": 10.556,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.556,
+          "text": "從前有一個人，投資採挖油井，但他花了許多時間，也花費了幾萬元，結果卻不見一滴油。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "f0e2193e90b64fbc5a593774968d90f0f2df3b5788eb95eb49468d00c3195285",
+      "seconds": 6.593,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.593,
+          "text": "他十分的失望，就停止採挖，廉價賣出了他的油井。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "86523af1f25306ccb4621355892a55049f6e8108ec52811e12d75acb075409fa",
+      "seconds": 8.965,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.965,
+          "text": "不料，買下油井的人繼續再往下挖六個小時，油卻像泉水一樣不斷的湧出來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "426219323d37b5faaa6a281758756c0b29d5005a43927f11cf902d85e451f1bc",
+      "seconds": 8.752,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.752,
+          "text": "第一個主人，由於中途就放棄，沒有繼續堅持，他的損失是無法估計的。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "adfb3a405f54b7b09166c3f18f7e29c7815b10a5d3b7cca084125a3f8563a4d1",
+      "seconds": 12.928,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.928,
+          "text": "同樣的，我們有許多的禱告沒有得到神的答應，往往是因為我們在過程中等得不耐煩了，灰心失望，就中途放棄了我們的禱告。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "084c5779d37d16f775c3634a2cb9eb1a793d5dde6922aad314f538f22781d60a",
+      "seconds": 4.917,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.917,
+          "text": "主耶穌要我們『常常禱告，不可灰心』。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "16e782c5d2707a4a28747c75813c8bde6dc8f60ac75821b5aa969d29d851f027",
+      "seconds": 16.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.643,
+          "text": "從前有一個人，投資採挖油井，但他花了許多時間，也花費了幾萬元，結果卻不見一滴油。他十分的失望，就停止採挖，廉價賣出了他的油井。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "92a94a7900e917eb7a4c690932e8b8d49437559417debc6847c5792cc561369c",
+      "seconds": 17.211,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.211,
+          "text": "不料，買下油井的人繼續再往下挖六個小時，油卻像泉水一樣不斷的湧出來。第一個主人，由於中途就放棄，沒有繼續堅持，他的損失是無法估計的。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "03e89bad1da5b53d75bc8589a477084290e56a0013033dedf9866bfc1adc57bd",
+      "seconds": 17.339,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.339,
+          "text": "同樣的，我們有許多的禱告沒有得到神的答應，往往是因為我們在過程中等得不耐煩了，灰心失望，就中途放棄了我們的禱告。主耶穌要我們『常常禱告，不可灰心』。"
+        }
+      ]
+    }
+  ]
+}

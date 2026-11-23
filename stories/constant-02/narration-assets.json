@@ -1,0 +1,302 @@
+{
+  "slug": "constant-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "c176039588821dd172a46897266e8eb88326d62313706989bf01af067bf5c5a2",
+      "seconds": 5.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.869,
+          "text": "在荷蘭阿姆斯特丹有一所著名的磨金剛鑽工廠。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "4592dd00dd435f90dfb06797e0461dc5bc1fdc8a73dfabe4bbe766c31807e515",
+      "seconds": 12.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.63,
+          "text": "那些作工的人，把一塊塊粗陋、平常的石頭，用鉗子夾住，放在一個轉輪上面磨礪，將金剛石的外殼全都磨去；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "1f18b6c18172a5d7ff861012497463cf263f8b0ce83d7df74a655f2b3584a649",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "這工作有時得持續好幾個月，甚至好幾年年才能完成。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "ece2596f22e329b8f9d449f6965ebb35d6a499bc4c59dc95be6b764fc57ee560",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "如果這顆金剛石是為國王預備的，時間就要花得更長了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "ed32b51377939f7195ca9c4d0dc4bf2705f010148141d6d48a7603de8c5c6632",
+      "seconds": 14.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.747,
+          "text": "不管顆那金剛石是多麼珍貴，它的外殼都要磨掉大部分，等到去稜、磨光等工作完成後，金剛石才顯出平滑光亮，彩色繽紛的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "0d9641ea1281ac52b35598fd54298146dadfb4cd07c2b6661118378c08699e65",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "前面磨光所花的許多功夫，使它的價值增加了千百倍以上。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "c176039588821dd172a46897266e8eb88326d62313706989bf01af067bf5c5a2",
+      "seconds": 5.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.869,
+          "text": "在荷蘭阿姆斯特丹有一所著名的磨金剛鑽工廠。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "4592dd00dd435f90dfb06797e0461dc5bc1fdc8a73dfabe4bbe766c31807e515",
+      "seconds": 12.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.63,
+          "text": "那些作工的人，把一塊塊粗陋、平常的石頭，用鉗子夾住，放在一個轉輪上面磨礪，將金剛石的外殼全都磨去；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "1f18b6c18172a5d7ff861012497463cf263f8b0ce83d7df74a655f2b3584a649",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "這工作有時得持續好幾個月，甚至好幾年年才能完成。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "ece2596f22e329b8f9d449f6965ebb35d6a499bc4c59dc95be6b764fc57ee560",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "如果這顆金剛石是為國王預備的，時間就要花得更長了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "ed32b51377939f7195ca9c4d0dc4bf2705f010148141d6d48a7603de8c5c6632",
+      "seconds": 14.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.747,
+          "text": "不管顆那金剛石是多麼珍貴，它的外殼都要磨掉大部分，等到去稜、磨光等工作完成後，金剛石才顯出平滑光亮，彩色繽紛的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "0d9641ea1281ac52b35598fd54298146dadfb4cd07c2b6661118378c08699e65",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "前面磨光所花的許多功夫，使它的價值增加了千百倍以上。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "c176039588821dd172a46897266e8eb88326d62313706989bf01af067bf5c5a2",
+      "seconds": 5.869,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.869,
+          "text": "在荷蘭阿姆斯特丹有一所著名的磨金剛鑽工廠。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "4592dd00dd435f90dfb06797e0461dc5bc1fdc8a73dfabe4bbe766c31807e515",
+      "seconds": 12.63,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.63,
+          "text": "那些作工的人，把一塊塊粗陋、平常的石頭，用鉗子夾住，放在一個轉輪上面磨礪，將金剛石的外殼全都磨去；"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "1f18b6c18172a5d7ff861012497463cf263f8b0ce83d7df74a655f2b3584a649",
+      "seconds": 6.82,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.82,
+          "text": "這工作有時得持續好幾個月，甚至好幾年年才能完成。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "ece2596f22e329b8f9d449f6965ebb35d6a499bc4c59dc95be6b764fc57ee560",
+      "seconds": 6.792,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.792,
+          "text": "如果這顆金剛石是為國王預備的，時間就要花得更長了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "ed32b51377939f7195ca9c4d0dc4bf2705f010148141d6d48a7603de8c5c6632",
+      "seconds": 14.747,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.747,
+          "text": "不管顆那金剛石是多麼珍貴，它的外殼都要磨掉大部分，等到去稜、磨光等工作完成後，金剛石才顯出平滑光亮，彩色繽紛的樣子。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "0d9641ea1281ac52b35598fd54298146dadfb4cd07c2b6661118378c08699e65",
+      "seconds": 7.034,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.034,
+          "text": "前面磨光所花的許多功夫，使它的價值增加了千百倍以上。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "08bb3f6353934787d390fe1a757ff586609dec6457af6c14de9b98a1263839e2",
+      "seconds": 17.992,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.992,
+          "text": "在荷蘭阿姆斯特丹有一所著名的磨金剛鑽工廠。那些作工的人，把一塊塊粗陋、平常的石頭，用鉗子夾住，放在一個轉輪上面磨礪，將金剛石的外殼全都磨去；"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "d25320763134ff49a711552e1cb74aeb223a697e2b37238bf2e7bed400fdb64e",
+      "seconds": 13.106,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.106,
+          "text": "這工作有時得持續好幾個月，甚至好幾年年才能完成。如果這顆金剛石是為國王預備的，時間就要花得更長了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "6aa19abbe19386bfe3e16494fe5353b2150bd17c5caed465798d26f58b014ce1",
+      "seconds": 21.273,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.273,
+          "text": "不管顆那金剛石是多麼珍貴，它的外殼都要磨掉大部分，等到去稜、磨光等工作完成後，金剛石才顯出平滑光亮，彩色繽紛的樣子。前面磨光所花的許多功夫，使它的價值增加了千百倍以上。"
+        }
+      ]
+    }
+  ]
+}

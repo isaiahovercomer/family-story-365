@@ -1,0 +1,302 @@
+{
+  "slug": "patient-10",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "698131056550070a01749942e0fb8e08fdb592712a99157a9bea913dc2f343a8",
+      "seconds": 12.715,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.715,
+          "text": "有一位作鐵匠的弟兄在鍛鍊鋼鐵的時候，會先把鋼鐵放在爐中燒紅，然後用鐵錘錘它，緊接著把它投入一桶冷水中。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "745f339e9cbc81a45a7d022729cf5e0eb56a0e02c3a85e0431cc4614958d660a",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "這樣，就能看出這塊鋼鐵到底經不經得起鍛鍊，會不會裂成碎片。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "455fb48695b45af20af3a36864f6b6d8cca07f4f2987d01b14d821f270bdd486",
+      "seconds": 4.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.789,
+          "text": "他把鋼鐵這樣試驗至少二到三次。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "66b2f7dd21016515c4a0b3b86c3136ec764483728a754bd5daac853961a1afd5",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "如果它經不起鍛鍊，就把它丟在廢鐵堆裡；"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "240ce41f18e425711ca3ad8d2c08cfeac7bca93adad13a8666a133ed5ec89123",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "等到收舊貨的人來了，鐵匠弟兄就以一磅一分錢的價格賣給他。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "9cee46d5c1dfce36663d624dfdbf7510f7aefc79eb986c989ff7a350b2f95247",
+      "seconds": 23.248,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.248,
+          "text": "因此，他說，『有一件事是我所害怕的，就是被神丟到廢鐵堆裡去。在我的一生中，主也會用火、用鐵錘試驗我，如果我沒有信心和忍耐，經不起試驗，不能達到主的標準，恐怕祂也會把我丟到「廢鐵堆」裡去！』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "698131056550070a01749942e0fb8e08fdb592712a99157a9bea913dc2f343a8",
+      "seconds": 12.715,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.715,
+          "text": "有一位作鐵匠的弟兄在鍛鍊鋼鐵的時候，會先把鋼鐵放在爐中燒紅，然後用鐵錘錘它，緊接著把它投入一桶冷水中。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "745f339e9cbc81a45a7d022729cf5e0eb56a0e02c3a85e0431cc4614958d660a",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "這樣，就能看出這塊鋼鐵到底經不經得起鍛鍊，會不會裂成碎片。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "455fb48695b45af20af3a36864f6b6d8cca07f4f2987d01b14d821f270bdd486",
+      "seconds": 4.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.789,
+          "text": "他把鋼鐵這樣試驗至少二到三次。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "66b2f7dd21016515c4a0b3b86c3136ec764483728a754bd5daac853961a1afd5",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "如果它經不起鍛鍊，就把它丟在廢鐵堆裡；"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "240ce41f18e425711ca3ad8d2c08cfeac7bca93adad13a8666a133ed5ec89123",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "等到收舊貨的人來了，鐵匠弟兄就以一磅一分錢的價格賣給他。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "9cee46d5c1dfce36663d624dfdbf7510f7aefc79eb986c989ff7a350b2f95247",
+      "seconds": 23.248,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.248,
+          "text": "因此，他說，『有一件事是我所害怕的，就是被神丟到廢鐵堆裡去。在我的一生中，主也會用火、用鐵錘試驗我，如果我沒有信心和忍耐，經不起試驗，不能達到主的標準，恐怕祂也會把我丟到「廢鐵堆」裡去！』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "698131056550070a01749942e0fb8e08fdb592712a99157a9bea913dc2f343a8",
+      "seconds": 12.715,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.715,
+          "text": "有一位作鐵匠的弟兄在鍛鍊鋼鐵的時候，會先把鋼鐵放在爐中燒紅，然後用鐵錘錘它，緊接著把它投入一桶冷水中。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "745f339e9cbc81a45a7d022729cf5e0eb56a0e02c3a85e0431cc4614958d660a",
+      "seconds": 7.857,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.857,
+          "text": "這樣，就能看出這塊鋼鐵到底經不經得起鍛鍊，會不會裂成碎片。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "455fb48695b45af20af3a36864f6b6d8cca07f4f2987d01b14d821f270bdd486",
+      "seconds": 4.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.789,
+          "text": "他把鋼鐵這樣試驗至少二到三次。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "66b2f7dd21016515c4a0b3b86c3136ec764483728a754bd5daac853961a1afd5",
+      "seconds": 5.4,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "如果它經不起鍛鍊，就把它丟在廢鐵堆裡；"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "240ce41f18e425711ca3ad8d2c08cfeac7bca93adad13a8666a133ed5ec89123",
+      "seconds": 7.048,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.048,
+          "text": "等到收舊貨的人來了，鐵匠弟兄就以一磅一分錢的價格賣給他。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "9cee46d5c1dfce36663d624dfdbf7510f7aefc79eb986c989ff7a350b2f95247",
+      "seconds": 23.248,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 23.248,
+          "text": "因此，他說，『有一件事是我所害怕的，就是被神丟到廢鐵堆裡去。在我的一生中，主也會用火、用鐵錘試驗我，如果我沒有信心和忍耐，經不起試驗，不能達到主的標準，恐怕祂也會把我丟到「廢鐵堆」裡去！』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "372310d136666e05fd1fbae01bd86b7ac56410d5b85a6d52c8de01c34ca5cd02",
+      "seconds": 20.066,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.066,
+          "text": "有一位作鐵匠的弟兄在鍛鍊鋼鐵的時候，會先把鋼鐵放在爐中燒紅，然後用鐵錘錘它，緊接著把它投入一桶冷水中。這樣，就能看出這塊鋼鐵到底經不經得起鍛鍊，會不會裂成碎片。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "6151d17f3860493960c82a391b25d5d4f8541cbf93933a711c2a2801372888ba",
+      "seconds": 9.682,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.682,
+          "text": "他把鋼鐵這樣試驗至少二到三次。如果它經不起鍛鍊，就把它丟在廢鐵堆裡；"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "5eca708f9c666f39df1a2d44c96865bc268b1bff961afb7b6d283d009980d0e6",
+      "seconds": 29.839,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 29.839,
+          "text": "等到收舊貨的人來了，鐵匠弟兄就以一磅一分錢的價格賣給他。因此，他說，『有一件事是我所害怕的，就是被神丟到廢鐵堆裡去。在我的一生中，主也會用火、用鐵錘試驗我，如果我沒有信心和忍耐，經不起試驗，不能達到主的標準，恐怕祂也會把我丟到「廢鐵堆」裡去！』"
+        }
+      ]
+    }
+  ]
+}

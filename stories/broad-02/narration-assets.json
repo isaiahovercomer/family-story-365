@@ -1,0 +1,302 @@
+{
+  "slug": "broad-02",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "458a219041ee868b03b08cfcf479385b2e71ab4bd9eb308e43681bb336b8c8ba",
+      "seconds": 10.194,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.194,
+          "text": "當主耶穌要被釘十字架之前，祂在客西馬尼園禱告。有一群人帶著刀棒來捉拿祂。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "f23c19400fd8e38f89e8ef41363b229ee1a65fc44b8fa95ac370122c4d80db87",
+      "seconds": 10.57,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.57,
+          "text": "彼得看見有人來捉拿耶穌，立刻伸手拔出刀來，將大祭司的奴僕砍了一刀，削掉了他一個耳朵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "aeea2e316121e956f455cc237b87aebcbd041bb20fd8bcef49b0c1bd19dd7040",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "主耶穌卻說：『任由他們到這個地步吧！"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "2bb002b7e1ce8a694cab654b9a681df027efaa04891be20968d16cb1320a52dd",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "』又說：『你想我難道不能求我的父，現在為我派遣十二營多的天使來嗎？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3b350a2d69182dabebf6c1f1c017f2af0ef3e17d377b87ab8ce8bf80a1064a08",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "若是這樣，經上所說事情必須如此的話，怎能應驗？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "c83ab9a01eea8b26ab300741a0d96ee2a7f64f60dc7a8cc4265fa92e9cd32170",
+      "seconds": 14.583,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.583,
+          "text": "』於是主摸了那奴僕的耳朵，把他治好了。主耶穌在被捉拿的時候，不但不計較人對他的行為，反而願意醫治人，他的心真是寬宏。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "458a219041ee868b03b08cfcf479385b2e71ab4bd9eb308e43681bb336b8c8ba",
+      "seconds": 10.194,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.194,
+          "text": "當主耶穌要被釘十字架之前，祂在客西馬尼園禱告。有一群人帶著刀棒來捉拿祂。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "f23c19400fd8e38f89e8ef41363b229ee1a65fc44b8fa95ac370122c4d80db87",
+      "seconds": 10.57,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.57,
+          "text": "彼得看見有人來捉拿耶穌，立刻伸手拔出刀來，將大祭司的奴僕砍了一刀，削掉了他一個耳朵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "aeea2e316121e956f455cc237b87aebcbd041bb20fd8bcef49b0c1bd19dd7040",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "主耶穌卻說：『任由他們到這個地步吧！"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "2bb002b7e1ce8a694cab654b9a681df027efaa04891be20968d16cb1320a52dd",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "』又說：『你想我難道不能求我的父，現在為我派遣十二營多的天使來嗎？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3b350a2d69182dabebf6c1f1c017f2af0ef3e17d377b87ab8ce8bf80a1064a08",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "若是這樣，經上所說事情必須如此的話，怎能應驗？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "c83ab9a01eea8b26ab300741a0d96ee2a7f64f60dc7a8cc4265fa92e9cd32170",
+      "seconds": 14.583,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.583,
+          "text": "』於是主摸了那奴僕的耳朵，把他治好了。主耶穌在被捉拿的時候，不但不計較人對他的行為，反而願意醫治人，他的心真是寬宏。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "458a219041ee868b03b08cfcf479385b2e71ab4bd9eb308e43681bb336b8c8ba",
+      "seconds": 10.194,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.194,
+          "text": "當主耶穌要被釘十字架之前，祂在客西馬尼園禱告。有一群人帶著刀棒來捉拿祂。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "f23c19400fd8e38f89e8ef41363b229ee1a65fc44b8fa95ac370122c4d80db87",
+      "seconds": 10.57,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.57,
+          "text": "彼得看見有人來捉拿耶穌，立刻伸手拔出刀來，將大祭司的奴僕砍了一刀，削掉了他一個耳朵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "aeea2e316121e956f455cc237b87aebcbd041bb20fd8bcef49b0c1bd19dd7040",
+      "seconds": 5.073,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.073,
+          "text": "主耶穌卻說：『任由他們到這個地步吧！"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "2bb002b7e1ce8a694cab654b9a681df027efaa04891be20968d16cb1320a52dd",
+      "seconds": 8.085,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.085,
+          "text": "』又說：『你想我難道不能求我的父，現在為我派遣十二營多的天使來嗎？"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3b350a2d69182dabebf6c1f1c017f2af0ef3e17d377b87ab8ce8bf80a1064a08",
+      "seconds": 6.92,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.92,
+          "text": "若是這樣，經上所說事情必須如此的話，怎能應驗？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "c83ab9a01eea8b26ab300741a0d96ee2a7f64f60dc7a8cc4265fa92e9cd32170",
+      "seconds": 14.583,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.583,
+          "text": "』於是主摸了那奴僕的耳朵，把他治好了。主耶穌在被捉拿的時候，不但不計較人對他的行為，反而願意醫治人，他的心真是寬宏。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "9c55228088c4e202a4052c657321f73fb7dc6b646124b84637223433d0c1a746",
+      "seconds": 20.307,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.307,
+          "text": "當主耶穌要被釘十字架之前，祂在客西馬尼園禱告。有一群人帶著刀棒來捉拿祂。彼得看見有人來捉拿耶穌，立刻伸手拔出刀來，將大祭司的奴僕砍了一刀，削掉了他一個耳朵。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "60c4bb22a2afef55edba28f36b7be118867eb13318b3f2c6dc950a8899bc0e71",
+      "seconds": 11.749,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.749,
+          "text": "主耶穌卻說：『任由他們到這個地步吧！』又說：『你想我難道不能求我的父，現在為我派遣十二營多的天使來嗎？"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "51a8197d922150f5aab762273ba998b86cac539a826fe77258489ee0b673aa74",
+      "seconds": 21.046,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 21.046,
+          "text": "若是這樣，經上所說事情必須如此的話，怎能應驗？』於是主摸了那奴僕的耳朵，把他治好了。主耶穌在被捉拿的時候，不但不計較人對他的行為，反而願意醫治人，他的心真是寬宏。"
+        }
+      ]
+    }
+  ]
+}

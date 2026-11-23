@@ -1,0 +1,302 @@
+{
+  "slug": "gentle-07",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "dfd2748f530745d3bca78fe40285fb8d304d34c8e2b1c0779737d16e927ff06b",
+      "seconds": 9.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.789,
+          "text": "有一個人多次立志要作一個溫柔的人，但是當有一點不如意的事臨到他時，他就發起脾氣來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "387e38434eb3fdffe6fb61426f4da499425ad851aaceccc2df64a3a8874fef50",
+      "seconds": 8.766,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.766,
+          "text": "他以為他發脾氣是因著環境不好，所以就獨自住到深山裡，去修心養性。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "799e5cf23bad189b72bd3f9752357b158ef6316e3525443d0a0939ca53a578d2",
+      "seconds": 5.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.812,
+          "text": "他在一條小溪旁邊造了一所屋子，居住下來。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "0731c3a53a44292626838db1081417174213e716520a2a3876ac5243949d73e4",
+      "seconds": 9.15,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.15,
+          "text": "有一天，他拿了一個罐子到溪裡去打水，罐子忽然脫手掉在地上，水都潑掉了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "d171b3b90986324c82f1c6d2e40dd7abba23e9e7c8f8ad0c6de95e3b959aaa5a",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "他再去打水，一不小心，又打翻了。他立刻大發脾氣，把罐子用力往地上一摔，罐子摔破了。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "744f8db1e37e8e0f6470f8dcc03e4c0f2240353ccbf9f2035c3c5aa7c06fbb3d",
+      "seconds": 20.066,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.066,
+          "text": "這個人看見罐子毀了，忽然醒悟過來，說，『我以為從前發脾氣都是由於環境不好，是別人引起的。現在只有我一個人在這裡，我還是會發脾氣，可見不是環境不對，而是我這個人不對。』"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "dfd2748f530745d3bca78fe40285fb8d304d34c8e2b1c0779737d16e927ff06b",
+      "seconds": 9.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.789,
+          "text": "有一個人多次立志要作一個溫柔的人，但是當有一點不如意的事臨到他時，他就發起脾氣來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "387e38434eb3fdffe6fb61426f4da499425ad851aaceccc2df64a3a8874fef50",
+      "seconds": 8.766,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.766,
+          "text": "他以為他發脾氣是因著環境不好，所以就獨自住到深山裡，去修心養性。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "799e5cf23bad189b72bd3f9752357b158ef6316e3525443d0a0939ca53a578d2",
+      "seconds": 5.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.812,
+          "text": "他在一條小溪旁邊造了一所屋子，居住下來。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "0731c3a53a44292626838db1081417174213e716520a2a3876ac5243949d73e4",
+      "seconds": 9.15,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.15,
+          "text": "有一天，他拿了一個罐子到溪裡去打水，罐子忽然脫手掉在地上，水都潑掉了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "d171b3b90986324c82f1c6d2e40dd7abba23e9e7c8f8ad0c6de95e3b959aaa5a",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "他再去打水，一不小心，又打翻了。他立刻大發脾氣，把罐子用力往地上一摔，罐子摔破了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "744f8db1e37e8e0f6470f8dcc03e4c0f2240353ccbf9f2035c3c5aa7c06fbb3d",
+      "seconds": 20.066,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.066,
+          "text": "這個人看見罐子毀了，忽然醒悟過來，說，『我以為從前發脾氣都是由於環境不好，是別人引起的。現在只有我一個人在這裡，我還是會發脾氣，可見不是環境不對，而是我這個人不對。』"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "dfd2748f530745d3bca78fe40285fb8d304d34c8e2b1c0779737d16e927ff06b",
+      "seconds": 9.789,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.789,
+          "text": "有一個人多次立志要作一個溫柔的人，但是當有一點不如意的事臨到他時，他就發起脾氣來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "387e38434eb3fdffe6fb61426f4da499425ad851aaceccc2df64a3a8874fef50",
+      "seconds": 8.766,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.766,
+          "text": "他以為他發脾氣是因著環境不好，所以就獨自住到深山裡，去修心養性。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "799e5cf23bad189b72bd3f9752357b158ef6316e3525443d0a0939ca53a578d2",
+      "seconds": 5.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.812,
+          "text": "他在一條小溪旁邊造了一所屋子，居住下來。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "0731c3a53a44292626838db1081417174213e716520a2a3876ac5243949d73e4",
+      "seconds": 9.15,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.15,
+          "text": "有一天，他拿了一個罐子到溪裡去打水，罐子忽然脫手掉在地上，水都潑掉了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "d171b3b90986324c82f1c6d2e40dd7abba23e9e7c8f8ad0c6de95e3b959aaa5a",
+      "seconds": 11.643,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.643,
+          "text": "他再去打水，一不小心，又打翻了。他立刻大發脾氣，把罐子用力往地上一摔，罐子摔破了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "744f8db1e37e8e0f6470f8dcc03e4c0f2240353ccbf9f2035c3c5aa7c06fbb3d",
+      "seconds": 20.066,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.066,
+          "text": "這個人看見罐子毀了，忽然醒悟過來，說，『我以為從前發脾氣都是由於環境不好，是別人引起的。現在只有我一個人在這裡，我還是會發脾氣，可見不是環境不對，而是我這個人不對。』"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "e0f8f3a17ae1e66cd79897b8ff89f2efa97fd90124235984fb4750660c1c5bef",
+      "seconds": 18.049,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.049,
+          "text": "有一個人多次立志要作一個溫柔的人，但是當有一點不如意的事臨到他時，他就發起脾氣來。他以為他發脾氣是因著環境不好，所以就獨自住到深山裡，去修心養性。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "886e8e40832e913f463443faf5c97c97fbd884ac35fa9b9fe851a8a2f6450820",
+      "seconds": 14.455,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 14.455,
+          "text": "他在一條小溪旁邊造了一所屋子，居住下來。有一天，他拿了一個罐子到溪裡去打水，罐子忽然脫手掉在地上，水都潑掉了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "69e57875ca3b9bb0b9f208d7a8f634200943560434adbc08b446480b02bc2778",
+      "seconds": 31.302,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 31.302,
+          "text": "他再去打水，一不小心，又打翻了。他立刻大發脾氣，把罐子用力往地上一摔，罐子摔破了。這個人看見罐子毀了，忽然醒悟過來，說，『我以為從前發脾氣都是由於環境不好，是別人引起的。現在只有我一個人在這裡，我還是會發脾氣，可見不是環境不對，而是我這個人不對。』"
+        }
+      ]
+    }
+  ]
+}

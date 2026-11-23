@@ -1,0 +1,302 @@
+{
+  "slug": "stable-09",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "425962bfaa3ac0a8332150d6d4e3884cc4626d5c5d8474835a0ff2e38cedb0c2",
+      "seconds": 12.651,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.651,
+          "text": "有幾個遊客在高山上發現一種奇異的花朵。但是這種花開在山谷之中，如果要採摘，必須用繩子將人縋下去。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "854ddabc3c3915c7186de35d86ed15b8316fe791c2f598137e1cf298e8355978",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "他們遇見一個看羊的孩子，便叫他來，請他下去採花，答應給他很多錢。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "429edc1738239c055b516d60cab269e5db5eac25c1fd167e5b4cf3957f50cb65",
+      "seconds": 11.486,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.486,
+          "text": "那些遊客表示，他們會握穩繩子，叫他不要害怕。但那孩子仍不放心，就跑回家去告訴父親。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "d6afeffe7932edfc87aa7e99b66f2aa18440ae082ae809285b8cec39a4d89b0c",
+      "seconds": 8.056,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.056,
+          "text": "他的父親帶了一條很堅牢的繩子來，套在孩子的身上，將他縋入谷中。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "3781e2c6d9018eb45a51567b0668224fbb20b783b85202e93667dc782f72bfe6",
+      "seconds": 11.344,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.344,
+          "text": "他上來的時候，帶著很多的花，因此得到很好的報酬。遊客問孩子說，『為什麼你不相信我們呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "a0a66f2b37bbefd098e806a26eae52b9fa5d71b9faccaa34d5efa4b4eb22e21e",
+      "seconds": 17.424,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.424,
+          "text": "我們會像你父親一樣握牢繩子的。』孩子回答：『我不認識你們，但我認識我的父親；他抓住繩子，我就不怕了。』照樣，我們認識主有多少，就能安穩信靠祂多少。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "425962bfaa3ac0a8332150d6d4e3884cc4626d5c5d8474835a0ff2e38cedb0c2",
+      "seconds": 12.651,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.651,
+          "text": "有幾個遊客在高山上發現一種奇異的花朵。但是這種花開在山谷之中，如果要採摘，必須用繩子將人縋下去。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "854ddabc3c3915c7186de35d86ed15b8316fe791c2f598137e1cf298e8355978",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "他們遇見一個看羊的孩子，便叫他來，請他下去採花，答應給他很多錢。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "429edc1738239c055b516d60cab269e5db5eac25c1fd167e5b4cf3957f50cb65",
+      "seconds": 11.486,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.486,
+          "text": "那些遊客表示，他們會握穩繩子，叫他不要害怕。但那孩子仍不放心，就跑回家去告訴父親。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "d6afeffe7932edfc87aa7e99b66f2aa18440ae082ae809285b8cec39a4d89b0c",
+      "seconds": 8.056,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.056,
+          "text": "他的父親帶了一條很堅牢的繩子來，套在孩子的身上，將他縋入谷中。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "3781e2c6d9018eb45a51567b0668224fbb20b783b85202e93667dc782f72bfe6",
+      "seconds": 11.344,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.344,
+          "text": "他上來的時候，帶著很多的花，因此得到很好的報酬。遊客問孩子說，『為什麼你不相信我們呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "a0a66f2b37bbefd098e806a26eae52b9fa5d71b9faccaa34d5efa4b4eb22e21e",
+      "seconds": 17.424,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.424,
+          "text": "我們會像你父親一樣握牢繩子的。』孩子回答：『我不認識你們，但我認識我的父親；他抓住繩子，我就不怕了。』照樣，我們認識主有多少，就能安穩信靠祂多少。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "425962bfaa3ac0a8332150d6d4e3884cc4626d5c5d8474835a0ff2e38cedb0c2",
+      "seconds": 12.651,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.651,
+          "text": "有幾個遊客在高山上發現一種奇異的花朵。但是這種花開在山谷之中，如果要採摘，必須用繩子將人縋下去。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "854ddabc3c3915c7186de35d86ed15b8316fe791c2f598137e1cf298e8355978",
+      "seconds": 8.695,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.695,
+          "text": "他們遇見一個看羊的孩子，便叫他來，請他下去採花，答應給他很多錢。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "429edc1738239c055b516d60cab269e5db5eac25c1fd167e5b4cf3957f50cb65",
+      "seconds": 11.486,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.486,
+          "text": "那些遊客表示，他們會握穩繩子，叫他不要害怕。但那孩子仍不放心，就跑回家去告訴父親。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "d6afeffe7932edfc87aa7e99b66f2aa18440ae082ae809285b8cec39a4d89b0c",
+      "seconds": 8.056,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.056,
+          "text": "他的父親帶了一條很堅牢的繩子來，套在孩子的身上，將他縋入谷中。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "3781e2c6d9018eb45a51567b0668224fbb20b783b85202e93667dc782f72bfe6",
+      "seconds": 11.344,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.344,
+          "text": "他上來的時候，帶著很多的花，因此得到很好的報酬。遊客問孩子說，『為什麼你不相信我們呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "a0a66f2b37bbefd098e806a26eae52b9fa5d71b9faccaa34d5efa4b4eb22e21e",
+      "seconds": 17.424,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.424,
+          "text": "我們會像你父親一樣握牢繩子的。』孩子回答：『我不認識你們，但我認識我的父親；他抓住繩子，我就不怕了。』照樣，我們認識主有多少，就能安穩信靠祂多少。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "7e879d4e2d6328a0faae7d3521380c12a55a20956214d9f246e7fc2c5563164a",
+      "seconds": 20.89,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.89,
+          "text": "有幾個遊客在高山上發現一種奇異的花朵。但是這種花開在山谷之中，如果要採摘，必須用繩子將人縋下去。他們遇見一個看羊的孩子，便叫他來，請他下去採花，答應給他很多錢。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "7f61e6bb5fa347252067cb805af2d83184db5a661e213fbeee4032c529e083eb",
+      "seconds": 19.086,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 19.086,
+          "text": "那些遊客表示，他們會握穩繩子，叫他不要害怕。但那孩子仍不放心，就跑回家去告訴父親。他的父親帶了一條很堅牢的繩子來，套在孩子的身上，將他縋入谷中。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "7174e29cda1d0292bd485ce05bc0a0e36a21cd1f51cbbeaf9ccb298ac6e2b9b6",
+      "seconds": 27.168,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 27.168,
+          "text": "他上來的時候，帶著很多的花，因此得到很好的報酬。遊客問孩子說，『為什麼你不相信我們呢？我們會像你父親一樣握牢繩子的。』孩子回答：『我不認識你們，但我認識我的父親；他抓住繩子，我就不怕了。』照樣，我們認識主有多少，就能安穩信靠祂多少。"
+        }
+      ]
+    }
+  ]
+}

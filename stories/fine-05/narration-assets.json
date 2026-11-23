@@ -1,0 +1,302 @@
+{
+  "slug": "fine-05",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "87610904799a24a7efc2b8d2222d0e696bd8e018c1943cfe62793199c4bcb4b4",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "一個年輕人因為受不了他父母熱心愛神，就搭火車到別處避開他們。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "be33104ff863d7f77bf1c4c3a55ecb34f4edd1e7d8da5700974a81060e1cef5c",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.663,
+          "text": "當他上火車時，看見對座有兩個老人打開聖經，談論聖經的內容。他不禁怒火中燒。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "3f41664cacea05447b0c9112e173bc2004b44db353447656aac0e708b31be652",
+      "seconds": 12.197,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.197,
+          "text": "下車之後，聽見有幾位婦女在談話，她們所說的也是主耶穌的事。那地方有個湖，有許多人去遊湖。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "49331e4601038b545a6534254767e3c161650dede75fd27eb351c20b35fb9ec9",
+      "seconds": 9.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.128,
+          "text": "他就坐上渡輪往湖的對岸去。他在渡輪上又遇見一個基督徒學校的旅行團。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "5fb4bb96f6dfc36f741d9272f499fd00fadcc936dcb5c07478207c5761f0defe",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "後來，他就走上船艙與船主談話，他氣憤的問船主說：『我要跑到哪裡，才不會遇到基督徒呢？"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "dcf37b9c50c45dd31dd17e389364de741f66eb307d4192abfa57e0e16ea10bd2",
+      "seconds": 15.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.911,
+          "text": "』船主回答說：『除非到地獄去。』聖靈藉著這句話深深刺入這少年的心，在他裡面細細的搜尋、說話、感動他，他在不久之後，也成為一個基督徒了。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "87610904799a24a7efc2b8d2222d0e696bd8e018c1943cfe62793199c4bcb4b4",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "一個年輕人因為受不了他父母熱心愛神，就搭火車到別處避開他們。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "be33104ff863d7f77bf1c4c3a55ecb34f4edd1e7d8da5700974a81060e1cef5c",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.663,
+          "text": "當他上火車時，看見對座有兩個老人打開聖經，談論聖經的內容。他不禁怒火中燒。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "3f41664cacea05447b0c9112e173bc2004b44db353447656aac0e708b31be652",
+      "seconds": 12.197,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.197,
+          "text": "下車之後，聽見有幾位婦女在談話，她們所說的也是主耶穌的事。那地方有個湖，有許多人去遊湖。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "49331e4601038b545a6534254767e3c161650dede75fd27eb351c20b35fb9ec9",
+      "seconds": 9.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.128,
+          "text": "他就坐上渡輪往湖的對岸去。他在渡輪上又遇見一個基督徒學校的旅行團。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "5fb4bb96f6dfc36f741d9272f499fd00fadcc936dcb5c07478207c5761f0defe",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "後來，他就走上船艙與船主談話，他氣憤的問船主說：『我要跑到哪裡，才不會遇到基督徒呢？"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "dcf37b9c50c45dd31dd17e389364de741f66eb307d4192abfa57e0e16ea10bd2",
+      "seconds": 15.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.911,
+          "text": "』船主回答說：『除非到地獄去。』聖靈藉著這句話深深刺入這少年的心，在他裡面細細的搜尋、說話、感動他，他在不久之後，也成為一個基督徒了。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "87610904799a24a7efc2b8d2222d0e696bd8e018c1943cfe62793199c4bcb4b4",
+      "seconds": 7.502,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.502,
+          "text": "一個年輕人因為受不了他父母熱心愛神，就搭火車到別處避開他們。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "be33104ff863d7f77bf1c4c3a55ecb34f4edd1e7d8da5700974a81060e1cef5c",
+      "seconds": 10.663,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.663,
+          "text": "當他上火車時，看見對座有兩個老人打開聖經，談論聖經的內容。他不禁怒火中燒。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "3f41664cacea05447b0c9112e173bc2004b44db353447656aac0e708b31be652",
+      "seconds": 12.197,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 12.197,
+          "text": "下車之後，聽見有幾位婦女在談話，她們所說的也是主耶穌的事。那地方有個湖，有許多人去遊湖。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "49331e4601038b545a6534254767e3c161650dede75fd27eb351c20b35fb9ec9",
+      "seconds": 9.128,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 9.128,
+          "text": "他就坐上渡輪往湖的對岸去。他在渡輪上又遇見一個基督徒學校的旅行團。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "5fb4bb96f6dfc36f741d9272f499fd00fadcc936dcb5c07478207c5761f0defe",
+      "seconds": 10.812,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.812,
+          "text": "後來，他就走上船艙與船主談話，他氣憤的問船主說：『我要跑到哪裡，才不會遇到基督徒呢？"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "dcf37b9c50c45dd31dd17e389364de741f66eb307d4192abfa57e0e16ea10bd2",
+      "seconds": 15.911,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 15.911,
+          "text": "』船主回答說：『除非到地獄去。』聖靈藉著這句話深深刺入這少年的心，在他裡面細細的搜尋、說話、感動他，他在不久之後，也成為一個基督徒了。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "0818f03559ba68d2cb2ea8b69ac96a30d0a91ab98fa856beb19e4bb0143b793d",
+      "seconds": 17.708,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 17.708,
+          "text": "一個年輕人因為受不了他父母熱心愛神，就搭火車到別處避開他們。當他上火車時，看見對座有兩個老人打開聖經，談論聖經的內容。他不禁怒火中燒。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "d4f3bdb84d3b404479c6945f9f0b8980675e24c9f4261933c2b49139a3847c9f",
+      "seconds": 20.918,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.918,
+          "text": "下車之後，聽見有幾位婦女在談話，她們所說的也是主耶穌的事。那地方有個湖，有許多人去遊湖。他就坐上渡輪往湖的對岸去。他在渡輪上又遇見一個基督徒學校的旅行團。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "626e6f7e8e6ce60d5328d4cec4c9cd2a4d0fdbb2cff1af3a26e264c6693df10b",
+      "seconds": 25.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 25.357,
+          "text": "後來，他就走上船艙與船主談話，他氣憤的問船主說：『我要跑到哪裡，才不會遇到基督徒呢？』船主回答說：『除非到地獄去。』聖靈藉著這句話深深刺入這少年的心，在他裡面細細的搜尋、說話、感動他，他在不久之後，也成為一個基督徒了。"
+        }
+      ]
+    }
+  ]
+}

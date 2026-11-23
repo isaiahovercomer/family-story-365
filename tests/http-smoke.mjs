@@ -9,7 +9,7 @@ async function get(path) {
   count++;
   return response;
 }
-for (const file of ['index.html', 'story.html', 'assets/site.css', 'assets/catalog.js', 'assets/story-loader.js', 'assets/reader.js']) await (await get(file)).arrayBuffer();
+for (const file of ['index.html', 'story.html', 'book.html', 'assets/site.css', 'assets/book-experience.css', 'assets/book-experience.js', 'assets/catalog.js', 'assets/story-loader.js', 'assets/reader.js']) await (await get(file)).arrayBuffer();
 const entries = await (await get('stories/index.json')).json();
 for (const entry of entries) {
   await (await get(`story.html?s=${entry.slug}`)).arrayBuffer();

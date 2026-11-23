@@ -138,6 +138,12 @@
 .ref-card h4{margin:0 0 8px;color:var(--green);font-family:var(--font-display);font-size:17px}
 .ref-card p{margin:0;font-size:14px;line-height:1.75;color:#3d4c46}
 
+.audio-stage{position:relative;border-radius:16px;overflow:hidden;background:#e4f1ea;border:1px solid var(--line)}
+.audio-stage .scene{width:100%;max-height:420px;display:block;margin:0 auto}
+.audio-stage-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:#fffdf6f0;border-top:1px solid var(--line);flex-wrap:wrap}
+.stage-chip{font-size:12px;color:var(--green);background:var(--badge-bg);padding:4px 12px;border-radius:999px;font-weight:600}
+.story-pager{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px;flex-wrap:wrap}
+
 @media(max-width:860px){
   .mode-switcher{grid-template-columns:1fr 1fr}
   .book-spread{grid-template-columns:1fr}

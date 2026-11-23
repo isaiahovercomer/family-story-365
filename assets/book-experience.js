@@ -1,6 +1,24 @@
-const root = document.querySelector('#exp-root');
-const slug = new URLSearchParams(location.search).get('s') || 'george-and-father';
+const root = document.querySelector('#exp-root') || document.querySelector('#main');
+const slug = new URLSearchParams(location.search).get('s') || 'ice-cream-money';
+if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+  root.innerHTML = '<section class="library-header"><h1>故事網址無效</h1><p><a href="./index.html">回故事書架</a></p></section>';
+  throw new Error('Invalid slug');
+}
 const basePath = `./stories/${slug}/`;
+const storageKey = slug === 'ice-cream-money' ? 'family-story-365-progress-v1' : `family-story-365-progress-v1:${slug}`;
+
+const unitMap = {
+  真: {en: 'Genuine', group: 1}, 準: {en: 'Exact', group: 1}, 緊: {en: 'Strict', group: 1},
+  勤: {en: 'Diligent', group: 2}, 大: {en: 'Broad', group: 2}, 細: {en: 'Fine', group: 2},
+  穩: {en: 'Stable', group: 3}, 忍: {en: 'Patient', group: 3}, 深: {en: 'Deep', group: 3},
+  純: {en: 'Pure', group: 4}, 正: {en: 'Right', group: 4}, 靜: {en: 'Quiet', group: 4},
+  專: {en: 'Focused', group: 5}, 公: {en: 'Fair', group: 5}, 敞: {en: 'Open', group: 5},
+  親: {en: 'Affectionate', group: 6}, 熱: {en: 'Warm', group: 6}, 就: {en: 'Approachable', group: 6},
+  剛: {en: 'Strong', group: 7}, 柔: {en: 'Gentle', group: 7}, 順: {en: 'Submissive', group: 7},
+  苦: {en: 'Enduring', group: 8}, 低: {en: 'Lowly', group: 8}, 貧: {en: 'Poor', group: 8},
+  恆: {en: 'Constant', group: 9}, 難: {en: 'Difficult', group: 9}, 壓: {en: 'Pressured', group: 9},
+  明: {en: 'Clear', group: 10}, 厚: {en: 'Generous', group: 10}, 重: {en: 'Weighty', group: 10}
+};
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 function annotate(text, zhuyin) {
@@ -12,72 +30,116 @@ function annotate(text, zhuyin) {
   }).join('');
 }
 
-// 每一幕的親子停頓提問與漫畫分格設計（以〈喬治與父親〉為示範）
-const theatrePrompts = [
-  '看看河邊的告示牌，釣魚可以釣到幾點鐘呢？',
-  '哇！釣到一條大魚了，但是爸爸看手錶發現現在幾點了？',
-  '如果是你第一次釣到這麼大的魚，而且沒人看到，你心裡會怎麼想？',
-  '爸爸斬釘截鐵地說「神在看啊！」這句話帶給喬治什麼提醒？',
-  '看著大魚游回河裏，喬治雖然捨不得，心裡卻學到了什麼？',
-  '十多年後，小時候這件誠實的小事，怎麼影響了長大後的喬治？'
-];
-const comicMeta = [
-  {span: 'span-7', zoom: 'wide', speaker: '旁白', caption: '第一格・河邊告示牌', sfx: '九點～四點'},
-  {span: 'span-5', zoom: 'left', speaker: '爸爸看手錶', caption: '第二格・已經超過時間了！', sfx: '滴答 4:12'},
-  {span: 'span-6', zoom: 'close', speaker: '喬治央求', caption: '第三格・又沒有人看到…', sfx: '拜託嘛！', thought: true},
-  {span: 'span-6', zoom: 'wide', speaker: '爸爸堅定地說', caption: '第四格・神都知道', sfx: '神在看啊！'},
-  {span: 'span-5', zoom: 'right', speaker: '放回河裏', caption: '第五格・遵守規定', sfx: '噗通——'},
-  {span: 'span-7', zoom: 'wide', speaker: '十多年後的喬治律師', caption: '第六格・只說事實真相', sfx: '真誠一生'}
+const comicLayouts = [
+  {span: 'span-7', zoom: 'wide'},
+  {span: 'span-5', zoom: 'left'},
+  {span: 'span-6', zoom: 'close', thought: true},
+  {span: 'span-6', zoom: 'wide'},
+  {span: 'span-5', zoom: 'right'},
+  {span: 'span-7', zoom: 'wide'}
 ];
 
-let data, manifest, activeMode = 'toddler', pageIdx = 0, showRuby = true;
-let theatreAutoPause = true, activeClip = 0, currentAudio = null, pausedPromptText = '';
+let data, manifest, catalogList = [], activeMode = 'toddler', pageIdx = 0, showRuby = true;
+let theatreAutoPause = true, activeClip = 0, currentAudio = null, pausedPromptText = '', stagePlaying = false;
+let unitChar = '真', unitEn = 'Genuine';
+
+function saveProgress() {
+  try {
+    const p = activeMode === 'theatre' ? activeClip : pageIdx;
+    localStorage.setItem(storageKey, JSON.stringify({mode: activeMode, page: p}));
+  } catch { /* ignore */ }
+}
+
+function loadInitialRoute() {
+  const m = location.hash.match(/^#story\/(toddler|theatre|comic|reader)(?:\/(\d+))?/);
+  if (m) {
+    activeMode = m[1];
+    const num = Number(m[2] || 0);
+    if (activeMode === 'theatre') activeClip = num;
+    else pageIdx = num;
+    return;
+  }
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    if (saved && ['toddler', 'theatre', 'comic', 'reader'].includes(saved.mode)) {
+      activeMode = saved.mode;
+      if (activeMode === 'theatre') activeClip = Number(saved.page) || 0;
+      else pageIdx = Number(saved.page) || 0;
+    }
+  } catch { /* ignore */ }
+}
 
 function stopAudio() {
+  stagePlaying = false;
   if (currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; currentAudio = null; }
 }
 function playAudio(file, onEnd) {
   stopAudio();
   currentAudio = new Audio(basePath + file);
   currentAudio.onended = () => { currentAudio = null; onEnd?.(); };
-  currentAudio.play().catch(() => {});
+  currentAudio.play().catch(() => { currentAudio = null; stagePlaying = false; });
 }
 
 function getTheatreSegments() {
-  const pages = (manifest?.pages || []).filter(p => p.mode === 'theatre');
+  const tPages = data.versions.theatre.pages;
+  const manifestTheatre = (manifest?.pages || []).filter(p => p.mode === 'theatre');
   let offset = 0;
-  return pages.map((p, idx) => {
-    const start = offset;
-    const end = Number((offset + p.seconds).toFixed(3));
+  return tPages.map((tp, idx) => {
+    const mp = manifestTheatre[idx];
+    const seconds = mp?.seconds || 7;
+    const start = Number(offset.toFixed(3));
+    const end = Number((offset + seconds).toFixed(3));
     offset = end;
     return {
-      idx, start, end, seconds: p.seconds,
-      title: data.versions.theatre.pages[idx]?.title || `第 ${idx + 1} 幕`,
-      lines: data.versions.theatre.pages[idx]?.passages.map(id => data.passages[id].text) || []
+      idx, start, end, seconds, scene: tp.scene,
+      title: tp.title || `第 ${idx + 1} 幕`,
+      audio: data.audio.theatre[idx],
+      lines: tp.passages.map(id => data.passages[id].text)
     };
   });
+}
+
+function promptForClip(idx, total) {
+  if (idx === total - 1) return data.discussion?.question || '讀完這個故事，你最有感覺的是哪一幕？';
+  if (idx === 0) return '看看這一幕發生了什麼事？你猜接下來會怎麼發展？';
+  if (idx === Math.floor(total / 2)) return '停下來想一想：如果換作是你，這時候會怎麼選擇呢？';
+  return '和孩子一起複述剛才聽見的一句話，再進入下一幕吧！';
+}
+
+function renderStoryNav() {
+  if (!catalogList.length) return '';
+  const sorted = [...catalogList].sort((a, b) => a.order - b.order);
+  const pos = sorted.findIndex(e => e.slug === slug);
+  if (pos === -1) return '';
+  const prev = pos > 0 ? sorted[pos - 1] : null;
+  const next = pos < sorted.length - 1 ? sorted[pos + 1] : null;
+  return `<nav class="story-pager" aria-label="切換前後故事">
+    ${prev ? `<a class="btn-soft" href="./story.html?s=${encodeURIComponent(prev.slug)}">← 上一篇：${esc(prev.title)}</a>` : '<span></span>'}
+    <a class="btn-soft" href="./index.html">回到故事書架</a>
+    ${next ? `<a class="btn-soft" href="./story.html?s=${encodeURIComponent(next.slug)}">下一篇：${esc(next.title)} →</a>` : '<span></span>'}
+  </nav>`;
 }
 
 function renderFlipbook(mode, turnDir = '') {
   const version = data.versions[mode];
   const isReader = mode === 'reader';
-  const totalPages = isReader ? version.pages.length + 1 : version.pages.length; // 讀本最後多一頁「經文與親子對話」
+  const totalPages = version.pages.length + 1; // 最後一頁均為「經文・禱告・親子對話」翻頁卡
   const safeIdx = Math.max(0, Math.min(pageIdx, totalPages - 1));
   pageIdx = safeIdx;
-  const isReflection = isReader && safeIdx === version.pages.length;
+  const isReflection = safeIdx === version.pages.length;
   const page = isReflection ? null : version.pages[safeIdx];
   const audioFile = isReflection ? null : data.audio[mode][safeIdx];
 
   const leftContent = isReflection
-    ? `<div class="unit-medallion" style="margin-bottom:16px"><span class="unit-char">${esc(data.story.source?.unit || '真')}</span><span class="unit-en">Genuine</span></div>
+    ? `<div class="unit-medallion" style="margin-bottom:16px"><span class="unit-char">${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
        <h3 style="margin:0 0 8px;color:var(--green);font-family:var(--font-display)">讀完故事，一起聊聊</h3>
-       <p style="margin:0;text-align:center;color:#4f635b;max-width:300px;font-size:14px">${esc(data.story.verseRef)} · 親子品格時光</p>`
-    : `${data.scenes[page.scene]}<span class="spread-page-num">第 ${safeIdx + 1} / ${totalPages} 頁（可左右滑動或按方向鍵翻頁）</span>`;
+       <p style="margin:0;text-align:center;color:#4f635b;max-width:300px;font-size:14px">${esc(data.story.sourceId)} · ${esc(data.story.verseRef || '親子品格時光')}</p>`
+    : `${data.scenes[page.scene]}<span class="spread-page-num">第 ${safeIdx + 1} / ${totalPages} 頁（點擊、方向鍵或左右滑動翻頁）</span>`;
 
   const rightBody = isReflection
     ? `<div class="reflection-grid" style="grid-template-columns:1fr;margin-top:0">
-         <div class="ref-card"><h4>📖 一句經文（${esc(data.story.verseRef)}）</h4><p>${esc(data.story.verse)}</p></div>
-         <div class="ref-card"><h4>🙏 一起禱告</h4><p>${esc(data.story.prayer)}</p></div>
+         ${data.story.verse ? `<div class="ref-card"><h4>📖 一句經文（${esc(data.story.verseRef)}）</h4><p>${esc(data.story.verse)}</p></div>` : ''}
+         ${data.story.prayer ? `<div class="ref-card"><h4>🙏 一起禱告</h4><p>${esc(data.story.prayer)}</p></div>` : ''}
          <div class="ref-card"><h4>💬 ${esc(data.discussion.title)}</h4><p>${esc(data.discussion.question)}<br>${esc(data.discussion.activity)}</p></div>
        </div>`
     : `<div class="spread-text ${showRuby ? '' : 'hide-ruby'}">
@@ -117,25 +179,38 @@ function renderFlipbook(mode, turnDir = '') {
 
 function renderTheatre() {
   const segs = getTheatreSegments();
+  activeClip = Math.max(0, Math.min(activeClip, segs.length - 1));
   const cur = segs[activeClip] || segs[0];
+  const hasVideo = Boolean(data.media?.video && data.videoStatus !== 'pending');
+
+  const stageMarkup = hasVideo
+    ? `<div class="video-stage">
+         <video id="chapter-video" controls playsinline preload="metadata" poster="${basePath}${data.media.poster}">
+           <source src="${basePath}${data.media.video}" type="video/mp4">
+           <track kind="subtitles" src="${basePath}${data.media.subtitles}" srclang="zh-TW" label="繁體中文" default>
+         </video>
+       </div>`
+    : `<div class="audio-stage ${stagePlaying ? 'playing' : ''}">
+         ${data.scenes[cur.scene]}
+         <div class="audio-stage-bar">
+           <button id="stage-play-btn" class="btn-main" type="button">${stagePlaying ? '⏹ 停止播放' : `▶ 播放第 ${cur.idx + 1} 幕朗讀`}</button>
+           <span class="stage-chip">有聲繪本劇場 · 第 ${cur.idx + 1} / ${segs.length} 幕</span>
+         </div>
+       </div>`;
+
   return `
     <section class="theatre-box" aria-label="分段互動故事劇場">
       <div class="theatre-topbar">
         <div>
           <strong style="font-size:18px;color:var(--green);font-family:var(--font-display)">🎬 分段故事劇場（共 ${segs.length} 幕）</strong>
-          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">點擊下方任一幕即可精準播放該片段；開啟「逐幕停頓」方便每幕播完與孩子互動討論。</p>
+          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">${hasVideo ? '點擊下方任一幕精準跳轉播放影片；開啟「逐幕停頓」方便每幕播完與孩子討論。' : '本篇為有聲繪本劇場，點擊下方任一幕即可播放台灣中文朗讀並同步展示分鏡畫面。'}</p>
         </div>
         <div class="theatre-mode-toggle" role="group" aria-label="播放模式">
           <button id="seg-pause-on" class="${theatreAutoPause ? 'active' : ''}" type="button">逐幕停頓共讀</button>
           <button id="seg-pause-off" class="${!theatreAutoPause ? 'active' : ''}" type="button">一鏡到底連播</button>
         </div>
       </div>
-      <div class="video-stage">
-        <video id="chapter-video" controls playsinline preload="metadata" poster="${basePath}${data.media.poster}">
-          <source src="${basePath}${data.media.video}" type="video/mp4">
-          <track kind="subtitles" src="${basePath}${data.media.subtitles}" srclang="zh-TW" label="繁體中文" default>
-        </video>
-      </div>
+      ${stageMarkup}
       ${pausedPromptText ? `<div class="pause-prompt">
         <div><strong>💬 本幕停頓小提問（第 ${activeClip + 1} 幕結束）</strong><p>${esc(pausedPromptText)}</p></div>
         ${activeClip < segs.length - 1 ? `<button id="play-next-clip" class="btn-main" type="button">繼續播放第 ${activeClip + 2} 幕 →</button>` : `<span class="progress-badge" style="margin:0">🎉 故事播放完畢！</span>`}
@@ -145,7 +220,7 @@ function renderTheatre() {
         ${segs.map(s => `<button class="clip-card ${s.idx === activeClip ? 'active' : ''}" data-clip="${s.idx}" type="button">
           <span class="clip-num">第 ${s.idx + 1} 幕</span>
           <span class="clip-title">${esc(s.title)}</span>
-          <span class="clip-time">${s.start.toFixed(1)}s – ${s.end.toFixed(1)}s</span>
+          <span class="clip-time">${hasVideo ? `${s.start.toFixed(1)}s – ${s.end.toFixed(1)}s` : `約 ${Math.round(s.seconds)} 秒`}</span>
         </button>`).join('')}
       </div>
     </section>`;
@@ -158,21 +233,20 @@ function renderComic() {
       <div class="comic-sheet-head">
         <div>
           <strong style="font-size:22px;color:var(--green);font-family:var(--font-display)">💬 彩色分格漫畫（一頁完整看）</strong>
-          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">點擊任一漫畫格即可單獨朗讀該格對話；每格搭配不同景別運鏡、旁白框與對話氣泡。</p>
+          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">點擊任一漫畫格即可單獨朗讀該格對白；注音已置於中文字下方方便低年級自主閱讀。</p>
         </div>
         <button id="comic-ruby-btn" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>
       </div>
       <div class="comic-layout">
         ${pages.map((p, idx) => {
-          const m = comicMeta[idx] || {span: 'span-6', zoom: 'wide', speaker: `第 ${idx + 1} 格`, caption: p.title, sfx: ''};
+          const m = comicLayouts[idx % comicLayouts.length];
           return `<article class="c-panel ${m.span}" data-zoom="${m.zoom}" data-comic-play="${idx}" tabindex="0" role="button" aria-label="朗讀第 ${idx + 1} 格：${esc(p.title)}">
             <div class="c-art">
               ${data.scenes[p.scene]}
-              <span class="c-caption">${esc(m.caption)}</span>
-              ${m.sfx ? `<span class="c-sfx">${esc(m.sfx)}</span>` : ''}
+              <span class="c-caption">第 ${idx + 1} 格・${esc(p.title)}</span>
             </div>
             <div class="c-bubble-wrap">
-              <span class="c-speaker">🔊 ${esc(m.speaker)}（點擊朗讀）</span>
+              <span class="c-speaker">🔊 點擊朗讀這一格</span>
               <div class="c-bubble ${m.thought ? 'thought' : ''} ${showRuby ? '' : 'hide-ruby'}">
                 ${p.passages.map(id => `<div>${annotate(data.passages[id].text, data.passages[id].zhuyin)}</div>`).join('')}
               </div>
@@ -180,15 +254,21 @@ function renderComic() {
           </article>`;
         }).join('')}
       </div>
+      <div class="reflection-grid">
+        ${data.story.verse ? `<div class="ref-card"><h4>📖 一句經文（${esc(data.story.verseRef)}）</h4><p>${esc(data.story.verse)}</p></div>` : ''}
+        ${data.story.prayer ? `<div class="ref-card"><h4>🙏 一起禱告</h4><p>${esc(data.story.prayer)}</p></div>` : ''}
+        <div class="ref-card"><h4>💬 ${esc(data.discussion.title)}</h4><p>${esc(data.discussion.question)}</p></div>
+      </div>
     </section>`;
 }
 
 function render(turnDir = '') {
   stopAudio();
+  saveProgress();
   const modeCards = [
     ['toddler', '0–3 歲', '翻翻繪本', '單頁立體雙頁翻書'],
     ['theatre', '4–6 歲', '分段故事劇場', '6 幕膠捲・逐幕停頓提問'],
-    ['comic', '7–9 歲', '分格彩色漫畫', '一頁 6 格・對話氣泡與狀聲詞'],
+    ['comic', '7–9 歲', '分格彩色漫畫', '一頁 6 格・對話氣泡與注音'],
     ['reader', '10–12 歲', '翻書橋樑讀本', '單頁翻書・注音開關與思考卡']
   ];
   let body = '';
@@ -199,9 +279,9 @@ function render(turnDir = '') {
   root.innerHTML = `
     <div class="exp-hero">
       <div class="exp-hero-left">
-        <div class="unit-medallion"><span class="unit-char">${esc(data.story.source?.unit || '真')}</span><span class="unit-en">Genuine</span></div>
+        <div class="unit-medallion"><span class="unit-char">${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
         <div>
-          <p class="eyebrow" style="margin:0">${esc(data.story.sourceId)} · 新版四分齡架構示範原型</p>
+          <p class="eyebrow" style="margin:0">${esc(data.story.sourceId)} · ${esc(data.story.category)}</p>
           <h1>${esc(data.story.title)}</h1>
           <p>${esc(data.story.description)}</p>
         </div>
@@ -213,9 +293,9 @@ function render(turnDir = '') {
           <small>${age}</small><strong>${label}</strong><span>${desc}</span>
         </button>`).join('')}
     </div>
-    ${body}`;
+    ${body}
+    ${renderStoryNav()}`;
 
-  // Bind mode switcher
   root.querySelectorAll('[data-mode]').forEach(btn => {
     btn.addEventListener('click', () => {
       activeMode = btn.dataset.mode;
@@ -225,10 +305,8 @@ function render(turnDir = '') {
     });
   });
 
-  // Bind flipbook events (click + swipe)
   if (activeMode === 'toddler' || activeMode === 'reader') {
-    const version = data.versions[activeMode];
-    const total = activeMode === 'reader' ? version.pages.length + 1 : version.pages.length;
+    const total = data.versions[activeMode].pages.length + 1;
     root.querySelector('#btn-prev')?.addEventListener('click', () => { if (pageIdx > 0) { pageIdx--; render('prev'); } });
     root.querySelector('#btn-next')?.addEventListener('click', () => { if (pageIdx < total - 1) { pageIdx++; render('next'); } });
     root.querySelectorAll('[data-goto]').forEach(dot => dot.addEventListener('click', () => {
@@ -252,26 +330,47 @@ function render(turnDir = '') {
     }, {passive: true});
   }
 
-  // Bind segmented video theatre
   if (activeMode === 'theatre') {
     const segs = getTheatreSegments();
-    const video = root.querySelector('#chapter-video');
+    const hasVideo = Boolean(data.media?.video && data.videoStatus !== 'pending');
     const playClip = idx => {
       activeClip = idx;
       pausedPromptText = '';
       render();
-      const v = root.querySelector('#chapter-video');
       const seg = segs[idx];
-      if (v && seg) {
-        v.currentTime = seg.start;
-        v.play().catch(() => {});
+      if (!seg) return;
+      if (hasVideo) {
+        const v = root.querySelector('#chapter-video');
+        if (v) { v.currentTime = seg.start; v.play().catch(() => {}); }
+      } else {
+        stagePlaying = true;
+        root.querySelector('.audio-stage')?.classList.add('playing');
+        const btn = root.querySelector('#stage-play-btn');
+        if (btn) btn.textContent = '⏹ 停止播放';
+        playAudio(seg.audio, () => {
+          stagePlaying = false;
+          if (theatreAutoPause) {
+            pausedPromptText = promptForClip(idx, segs.length);
+            render();
+          } else if (idx < segs.length - 1) {
+            playClip(idx + 1);
+          } else {
+            render();
+          }
+        });
       }
     };
+
     root.querySelector('#seg-pause-on')?.addEventListener('click', () => { theatreAutoPause = true; render(); });
     root.querySelector('#seg-pause-off')?.addEventListener('click', () => { theatreAutoPause = false; pausedPromptText = ''; render(); });
     root.querySelectorAll('[data-clip]').forEach(btn => btn.addEventListener('click', () => playClip(Number(btn.dataset.clip))));
     root.querySelector('#play-next-clip')?.addEventListener('click', () => playClip(activeClip + 1));
+    root.querySelector('#stage-play-btn')?.addEventListener('click', () => {
+      if (stagePlaying) { stopAudio(); render(); }
+      else playClip(activeClip);
+    });
 
+    const video = root.querySelector('#chapter-video');
     if (video) {
       video.addEventListener('timeupdate', () => {
         const t = video.currentTime;
@@ -279,7 +378,7 @@ function render(turnDir = '') {
         if (!seg) return;
         if (theatreAutoPause && t >= seg.end - 0.12 && !video.paused) {
           video.pause();
-          pausedPromptText = theatrePrompts[activeClip] || '和孩子聊聊剛才看到的畫面吧！';
+          pausedPromptText = promptForClip(activeClip, segs.length);
           render();
           const v2 = root.querySelector('#chapter-video');
           if (v2) v2.currentTime = seg.end;
@@ -296,7 +395,6 @@ function render(turnDir = '') {
     }
   }
 
-  // Bind comic panels
   if (activeMode === 'comic') {
     root.querySelector('#comic-ruby-btn')?.addEventListener('click', () => { showRuby = !showRuby; render(); });
     root.querySelectorAll('[data-comic-play]').forEach(panel => {
@@ -313,18 +411,31 @@ function render(turnDir = '') {
 }
 
 window.addEventListener('keydown', e => {
-  if (activeMode !== 'toddler' && activeMode !== 'reader') return;
-  const total = activeMode === 'reader' ? data.versions.reader.pages.length + 1 : data.versions.toddler.pages.length;
+  if (!data || (activeMode !== 'toddler' && activeMode !== 'reader')) return;
+  const total = data.versions[activeMode].pages.length + 1;
   if (e.key === 'ArrowRight' && pageIdx < total - 1) { pageIdx++; render('next'); }
   else if (e.key === 'ArrowLeft' && pageIdx > 0) { pageIdx--; render('prev'); }
 });
 
 try {
-  const [sRes, mRes] = await Promise.all([fetch(`${basePath}story.json`), fetch(`${basePath}narration-assets.json`)]);
+  const [sRes, mRes, cRes] = await Promise.all([
+    fetch(`${basePath}story.json`),
+    fetch(`${basePath}narration-assets.json`),
+    fetch('./stories/index.json')
+  ]);
   if (!sRes.ok) throw new Error('找不到故事');
   data = await sRes.json();
   manifest = mRes.ok ? await mRes.json() : null;
+  catalogList = cRes.ok ? await cRes.json() : [];
+
+  unitChar = data.story.source?.unit || String(data.story.sourceId || '真').slice(0, 1);
+  const info = unitMap[unitChar] || {en: data.story.source?.english || 'Genuine', group: 1};
+  unitEn = data.story.source?.english || info.en;
+  if (document.documentElement?.dataset) document.documentElement.dataset.themeGroup = String(info.group);
+  document.title = `${data.story.title}｜家庭時光365`;
+
+  loadInitialRoute();
   render();
 } catch {
-  root.innerHTML = '<section class="library-header"><h1>無法載入原型</h1><p><a href="./index.html">返回故事目錄</a></p></section>';
+  root.innerHTML = '<section class="library-header"><h1>暫時無法載入故事</h1><p>請確認網址，或重新整理再試一次。</p><a href="./index.html">回故事書架</a></section>';
 }

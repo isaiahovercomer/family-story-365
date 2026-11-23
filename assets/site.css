@@ -93,8 +93,8 @@ input[type=search]{min-width:0;width:290px;border:1px solid #c5cfc0;border-radiu
 .speech-bubble p:last-child{margin:0}.article{padding:30px 40px}.article h2{font-size:27px;margin-bottom:25px}
 .article .vignette{float:right;width:31%;margin:0 0 14px 24px;border-radius:50% 50% 12px 12px;overflow:hidden}
 .article p{font-size:var(--reading-size);line-height:2.65;color:#344a3e;margin:0 0 25px}.article:after{content:"";display:block;clear:both}
-rt{font-size:.44em;font-family:"Bopomofo","Noto Sans TC","Microsoft JhengHei",sans-serif;color:#6e8069;letter-spacing:0}
-ruby{ruby-position:over;ruby-align:center;margin:0 .08em}.hide-zhuyin rt{display:none}.hide-zhuyin ruby{margin:0}
+rt{font-size:.44em;font-family:"Bopomofo","Noto Sans TC","Microsoft JhengHei",sans-serif;color:#6e8069;letter-spacing:0;line-height:1.15}
+ruby{ruby-position:under;-webkit-ruby-position:after;ruby-align:center;margin:0 .08em}.hide-zhuyin rt{display:none}.hide-zhuyin ruby{margin:0}
 .transport{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0;flex-wrap:wrap}
 .transport .audio-controls{display:flex;align-items:center;gap:7px}.transport .primary{padding:10px 18px;font-size:14px}
 .transport .pager{display:flex;align-items:center;gap:10px;font-size:12px}.pager button,.replay{border:1px solid #c7d1bd;

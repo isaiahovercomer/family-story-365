@@ -42,7 +42,8 @@
 .spread-kicker{font-size:12px;letter-spacing:1.5px;color:var(--accent-vivid);font-weight:700;margin-bottom:8px}
 .spread-title{font-family:var(--font-display);font-size:28px;margin:0 0 18px;color:var(--green)}
 .spread-text p{font-family:var(--font-body);font-size:24px;line-height:2.05;margin:0 0 14px;color:#2c3631}
-.book-spread.mode-reader .spread-text p{font-size:21px;line-height:2.45}
+.book-spread.mode-reader .spread-text p{font-size:21px;line-height:2.6}
+.spread-text ruby,.c-bubble ruby{ruby-position:under;-webkit-ruby-position:after;ruby-align:center}
 .spread-text.hide-ruby rt{display:none}
 
 .book-controls{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px;flex-wrap:wrap}

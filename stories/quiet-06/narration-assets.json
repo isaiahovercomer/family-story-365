@@ -1,0 +1,302 @@
+{
+  "slug": "quiet-06",
+  "engine": "edge-tts",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-12%",
+  "pages": [
+    {
+      "id": "toddler-01",
+      "mode": "toddler",
+      "file": "p01.mp3",
+      "sha256": "200aa5ed983fe145b4a808071606ab46bab6eece7f2d061012f1471baf2fdea8",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "從前有一位戰士，從仇敵手中逃了出來，半途中發覺他的馬需要換馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-02",
+      "mode": "toddler",
+      "file": "p02.mp3",
+      "sha256": "c7616039abafb06a6b9d0f47cae3cd6ad2e51f14a220d40551b4fe4d1525f281",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "然而仇敵在後面一直追趕他，不容稍微耽延，但是智慧教他停在路上一家鐵匠門口，花數分鐘重換馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-03",
+      "mode": "toddler",
+      "file": "p03.mp3",
+      "sha256": "b0b82256b6ea188ff875e0b22fada78a295745262553430cf210f93abce13953",
+      "seconds": 6.295,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.295,
+          "text": "仇敵的腳步由遠而近，他仍然耐性等候裝好馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-04",
+      "mode": "toddler",
+      "file": "p04.mp3",
+      "sha256": "48ddaaa4435bd6aae814cef40ac6c22d9edccded66cce4e61611122284861122",
+      "seconds": 10.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.457,
+          "text": "當仇敵和他只有一百碼距離的時候，他一躍馬鞍，像風一樣疾馳而去，馬上就脫離了危險。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-05",
+      "mode": "toddler",
+      "file": "p05.mp3",
+      "sha256": "b8c10f145b8cf51d3586a06417e5d541a11a3d88263a3fb19d77c0ff96406e08",
+      "seconds": 5.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.357,
+          "text": "他的暫停並不失算，反而加快他的速度。"
+        }
+      ]
+    },
+    {
+      "id": "toddler-06",
+      "mode": "toddler",
+      "file": "p06.mp3",
+      "sha256": "189bc162261a79ccf2576c828acde9882c2789fd44c8d364fb8332876ca91837",
+      "seconds": 13.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.724,
+          "text": "照樣，神從我們忙碌的工作中，呼召我們回到祂的面前，安靜一些時候，與祂來往，從祂吸取能力，使我們的工作更有果效。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-01",
+      "mode": "theatre",
+      "file": "p01.mp3",
+      "sha256": "200aa5ed983fe145b4a808071606ab46bab6eece7f2d061012f1471baf2fdea8",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "從前有一位戰士，從仇敵手中逃了出來，半途中發覺他的馬需要換馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-02",
+      "mode": "theatre",
+      "file": "p02.mp3",
+      "sha256": "c7616039abafb06a6b9d0f47cae3cd6ad2e51f14a220d40551b4fe4d1525f281",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "然而仇敵在後面一直追趕他，不容稍微耽延，但是智慧教他停在路上一家鐵匠門口，花數分鐘重換馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-03",
+      "mode": "theatre",
+      "file": "p03.mp3",
+      "sha256": "b0b82256b6ea188ff875e0b22fada78a295745262553430cf210f93abce13953",
+      "seconds": 6.295,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.295,
+          "text": "仇敵的腳步由遠而近，他仍然耐性等候裝好馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-04",
+      "mode": "theatre",
+      "file": "p04.mp3",
+      "sha256": "48ddaaa4435bd6aae814cef40ac6c22d9edccded66cce4e61611122284861122",
+      "seconds": 10.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.457,
+          "text": "當仇敵和他只有一百碼距離的時候，他一躍馬鞍，像風一樣疾馳而去，馬上就脫離了危險。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-05",
+      "mode": "theatre",
+      "file": "p05.mp3",
+      "sha256": "b8c10f145b8cf51d3586a06417e5d541a11a3d88263a3fb19d77c0ff96406e08",
+      "seconds": 5.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.357,
+          "text": "他的暫停並不失算，反而加快他的速度。"
+        }
+      ]
+    },
+    {
+      "id": "theatre-06",
+      "mode": "theatre",
+      "file": "p06.mp3",
+      "sha256": "189bc162261a79ccf2576c828acde9882c2789fd44c8d364fb8332876ca91837",
+      "seconds": 13.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.724,
+          "text": "照樣，神從我們忙碌的工作中，呼召我們回到祂的面前，安靜一些時候，與祂來往，從祂吸取能力，使我們的工作更有果效。"
+        }
+      ]
+    },
+    {
+      "id": "comic-01",
+      "mode": "comic",
+      "file": "p01.mp3",
+      "sha256": "200aa5ed983fe145b4a808071606ab46bab6eece7f2d061012f1471baf2fdea8",
+      "seconds": 8.88,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.88,
+          "text": "從前有一位戰士，從仇敵手中逃了出來，半途中發覺他的馬需要換馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-02",
+      "mode": "comic",
+      "file": "p02.mp3",
+      "sha256": "c7616039abafb06a6b9d0f47cae3cd6ad2e51f14a220d40551b4fe4d1525f281",
+      "seconds": 11.977,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 11.977,
+          "text": "然而仇敵在後面一直追趕他，不容稍微耽延，但是智慧教他停在路上一家鐵匠門口，花數分鐘重換馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-03",
+      "mode": "comic",
+      "file": "p03.mp3",
+      "sha256": "b0b82256b6ea188ff875e0b22fada78a295745262553430cf210f93abce13953",
+      "seconds": 6.295,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.295,
+          "text": "仇敵的腳步由遠而近，他仍然耐性等候裝好馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "comic-04",
+      "mode": "comic",
+      "file": "p04.mp3",
+      "sha256": "48ddaaa4435bd6aae814cef40ac6c22d9edccded66cce4e61611122284861122",
+      "seconds": 10.457,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 10.457,
+          "text": "當仇敵和他只有一百碼距離的時候，他一躍馬鞍，像風一樣疾馳而去，馬上就脫離了危險。"
+        }
+      ]
+    },
+    {
+      "id": "comic-05",
+      "mode": "comic",
+      "file": "p05.mp3",
+      "sha256": "b8c10f145b8cf51d3586a06417e5d541a11a3d88263a3fb19d77c0ff96406e08",
+      "seconds": 5.357,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.357,
+          "text": "他的暫停並不失算，反而加快他的速度。"
+        }
+      ]
+    },
+    {
+      "id": "comic-06",
+      "mode": "comic",
+      "file": "p06.mp3",
+      "sha256": "189bc162261a79ccf2576c828acde9882c2789fd44c8d364fb8332876ca91837",
+      "seconds": 13.724,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 13.724,
+          "text": "照樣，神從我們忙碌的工作中，呼召我們回到祂的面前，安靜一些時候，與祂來往，從祂吸取能力，使我們的工作更有果效。"
+        }
+      ]
+    },
+    {
+      "id": "reader-01",
+      "mode": "reader",
+      "file": "r01.mp3",
+      "sha256": "ac5c6b920559b3193beacc4e4bb3d64031b4c23bd6ac24358708cd8b1f099edc",
+      "seconds": 20.35,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 20.35,
+          "text": "從前有一位戰士，從仇敵手中逃了出來，半途中發覺他的馬需要換馬蹄鐵。然而仇敵在後面一直追趕他，不容稍微耽延，但是智慧教他停在路上一家鐵匠門口，花數分鐘重換馬蹄鐵。"
+        }
+      ]
+    },
+    {
+      "id": "reader-02",
+      "mode": "reader",
+      "file": "r02.mp3",
+      "sha256": "0b1d3c06b823e1f3dd93ef00ade004f8da5466eb36e60daec39bdb36a2c365fa",
+      "seconds": 16.245,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 16.245,
+          "text": "仇敵的腳步由遠而近，他仍然耐性等候裝好馬蹄鐵。當仇敵和他只有一百碼距離的時候，他一躍馬鞍，像風一樣疾馳而去，馬上就脫離了危險。"
+        }
+      ]
+    },
+    {
+      "id": "reader-03",
+      "mode": "reader",
+      "file": "r03.mp3",
+      "sha256": "a21bd81e0b234f20ba86beecc3ee3c7b57f3d3ab494b5650b366ce528e9aa6cf",
+      "seconds": 18.574,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 18.574,
+          "text": "他的暫停並不失算，反而加快他的速度。照樣，神從我們忙碌的工作中，呼召我們回到祂的面前，安靜一些時候，與祂來往，從祂吸取能力，使我們的工作更有果效。"
+        }
+      ]
+    }
+  ]
+}

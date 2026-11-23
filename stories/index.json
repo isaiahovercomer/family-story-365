@@ -6540,5 +6540,23 @@
       "dayLabel": "性格總覽第5篇",
       "slide": 6
     }
+  },
+  {
+    "slug": "quiet-06",
+    "title": "換馬蹄鐵",
+    "description": "從前有一位戰士，從仇敵手中逃了出來，半途中發覺他的馬需要換馬蹄鐵。然而仇敵在後面一直追趕他…",
+    "ages": "0–12 歲",
+    "cover": "cover.svg",
+    "published": "2026-11-23",
+    "order": 138,
+    "source": {
+      "publisher": "台中市召會",
+      "book": "家庭時光365",
+      "unit": "靜",
+      "english": "Calm",
+      "day": 6,
+      "dayLabel": "靜單元第6天",
+      "slide": 7
+    }
   }
 ]

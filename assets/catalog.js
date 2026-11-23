@@ -11,7 +11,7 @@ const unitMeta = {
   真: {en: 'Genuine', group: 1, index: 1}, 準: {en: 'Exact', group: 1, index: 2}, 緊: {en: 'Strict', group: 1, index: 3},
   勤: {en: 'Diligent', group: 2, index: 4}, 大: {en: 'Broad', group: 2, index: 5}, 細: {en: 'Fine', group: 2, index: 6},
   穩: {en: 'Stable', group: 3, index: 7}, 忍: {en: 'Patient', group: 3, index: 8}, 深: {en: 'Deep', group: 3, index: 9},
-  純: {en: 'Pure', group: 4, index: 10}, 正: {en: 'Right', group: 4, index: 11}, 靜: {en: 'Quiet', group: 4, index: 12},
+  純: {en: 'Pure', group: 4, index: 10}, 正: {en: 'Right', group: 4, index: 11}, 靜: {en: 'Calm', group: 4, index: 12},
   專: {en: 'Focused', group: 5, index: 13}, 公: {en: 'Fair', group: 5, index: 14}, 敞: {en: 'Open', group: 5, index: 15},
   親: {en: 'Affectionate', group: 6, index: 16}, 熱: {en: 'Warm', group: 6, index: 17}, 就: {en: 'Approachable', group: 6, index: 18},
   剛: {en: 'Strong', group: 7, index: 19}, 柔: {en: 'Gentle', group: 7, index: 20}, 順: {en: 'Submissive', group: 7, index: 21},
@@ -120,28 +120,44 @@ if (!redirectLegacy()) {
     if (controls && unitBar && allStories.length) {
       controls.hidden = false;
       const units = [...new Set(allStories.map(s => getUnitInfo(s).unit))]
-        .sort((a, b) => (unitMeta[a]?.index || 99) - (unitMeta[b]?.index || 99));
+        .sort((a, b) => (unitMeta[a]?.index ?? 99) - (unitMeta[b]?.index ?? 99));
+      const makeChip = (value, label, group) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = value === activeUnit ? 'chip' : 'chip chip-quiet';
+        btn.setAttribute?.('data-theme-group', String(group));
+        btn.textContent = label;
+        btn.setAttribute?.('aria-pressed', String(value === activeUnit));
+        btn.addEventListener?.('click', () => {
+          activeUnit = value;
+          setThemeGroup(group);
+          renderChips();
+          renderStories();
+        });
+        return btn;
+      };
       const renderChips = () => {
         unitBar.textContent = '';
-        const items = [['all', `全部故事（${allStories.length}）`, 1], ...units.map(u => {
-          const count = allStories.filter(s => getUnitInfo(s).unit === u).length;
-          const info = unitMeta[u] || {en: '', group: 1};
-          return [u, `${u} ${info.en}（${count}）`, info.group];
-        })];
-        for (const [value, label, group] of items) {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = value === activeUnit ? 'chip' : 'chip chip-quiet';
-          btn.setAttribute?.('data-theme-group', String(group));
-          btn.textContent = label;
-          btn.setAttribute?.('aria-pressed', String(value === activeUnit));
-          btn.addEventListener?.('click', () => {
-            activeUnit = value;
-            setThemeGroup(group);
-            renderChips();
-            renderStories();
-          });
-          unitBar.append(btn);
+        // 第一行：全部故事 + 性格總覽
+        const topRow = document.createElement('div');
+        topRow.className = 'unit-row unit-row-top';
+        topRow.append(makeChip('all', `全部故事（${allStories.length}）`, 1));
+        if (units.includes('性格')) {
+          const cCount = allStories.filter(s => getUnitInfo(s).unit === '性格').length;
+          topRow.append(makeChip('性格', `性格 Character（${cCount}）`, 1));
+        }
+        unitBar.append(topRow);
+        // 後續每三個單元一行（對應 10 組品格色系）
+        const rest = units.filter(u => u !== '性格');
+        for (let i = 0; i < rest.length; i += 3) {
+          const row = document.createElement('div');
+          row.className = 'unit-row unit-row-trio';
+          for (const u of rest.slice(i, i + 3)) {
+            const count = allStories.filter(s => getUnitInfo(s).unit === u).length;
+            const info = unitMeta[u] || {en: '', group: 1};
+            row.append(makeChip(u, `${u} ${info.en}（${count}）`, info.group));
+          }
+          unitBar.append(row);
         }
       };
       renderChips();

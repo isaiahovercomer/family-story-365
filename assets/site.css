@@ -168,172 +168,192 @@ dialog input[type=range]{width:100%;accent-color:var(--green)}dialog output{floa
 .story-card{transition:transform .22s,box-shadow .22s,border-color .22s;border-top:5px solid var(--green);box-shadow:0 6px 20px #2b3d350a}
 .story-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #2b3d3518}
 
-/* === 鮮活明亮親子共讀設計系統：手機／平板／電腦全響應 + 10 大鮮明品格色系 === */
+/* === 原書 PPT 藝術字體 × 有機疊印色塊 × 明亮親子全響應設計 === */
 :root,[data-theme-group="1"]{
-  --green:#12947f;--accent-vivid:#1fc29b;--accent-soft:#ffe066;
-  --wash-1:#d9fff5;--wash-2:#f4ffd4;--badge-bg:#dffaf1;--line:#bfece0;
-  --ink:#1f332e;--muted:#526b64;--surface:#ffffff;
-  --font-display:'LXGW WenKai TC','BiauKai','Klee One','Noto Serif TC',serif;
+  --green:#1c7c68;--accent-vivid:#2cb37d;--accent-soft:#c5e86c;--pop-yellow:#ffe066;
+  --wash-1:#d4f7eb;--wash-2:#eefad0;--badge-bg:#e0f7ec;--line:#bfe5d4;
+  --ink:#1f332e;--muted:#4d645d;--surface:#ffffff;
+  --font-art:'Ma Shan Zheng','BiauKai','DFKai-SB',cursive;
+  --font-display:'Zen Maru Gothic','Noto Serif TC',sans-serif;
   --font-round:'Zen Maru Gothic','Noto Sans TC',system-ui,sans-serif;
-  --font-en:'Kaushan Script','Georgia',cursive;
+  --font-en:'Berkshire Swash','Georgia',serif;
   --font-body:'Noto Serif TC','PingFang TC',serif;
 }
-[data-theme-group="2"]{--green:#1f7ae0;--accent-vivid:#38a8ff;--accent-soft:#ffd95e;--wash-1:#dbf2ff;--wash-2:#eef7ff;--badge-bg:#e0f1ff;--line:#bdddf8}
-[data-theme-group="3"]{--green:#e67e22;--accent-vivid:#ff9f43;--accent-soft:#ffe680;--wash-1:#fff0cc;--wash-2:#fff8dc;--badge-bg:#fff1d6;--line:#f7d7a3}
-[data-theme-group="4"]{--green:#7c4dff;--accent-vivid:#a37bff;--accent-soft:#ffd466;--wash-1:#efe6ff;--wash-2:#f8f2ff;--badge-bg:#efe8ff;--line:#d9c8ff}
-[data-theme-group="5"]{--green:#e84878;--accent-vivid:#ff6b98;--accent-soft:#ffe082;--wash-1:#ffe4ed;--wash-2:#fff1f6;--badge-bg:#ffe6ef;--line:#f9c3d4}
-[data-theme-group="6"]{--green:#f25c3b;--accent-vivid:#ff875c;--accent-soft:#ffe169;--wash-1:#ffe7dc;--wash-2:#fff4ec;--badge-bg:#ffe9df;--line:#fac8b4}
-[data-theme-group="7"]{--green:#2ea843;--accent-vivid:#52cc62;--accent-soft:#fff07c;--wash-1:#e1fbe4;--wash-2:#f4ffe6;--badge-bg:#e2fae5;--line:#bcecc2}
-[data-theme-group="8"]{--green:#d96b27;--accent-vivid:#f39249;--accent-soft:#ffe58f;--wash-1:#ffecd6;--wash-2:#fff6e8;--badge-bg:#ffeedb;--line:#f5cfa8}
-[data-theme-group="9"]{--green:#3b5bdb;--accent-vivid:#5c7cfa;--accent-soft:#ffd43b;--wash-1:#e2eaff;--wash-2:#f1f4ff;--badge-bg:#e6ecff;--line:#c4d1fa}
-[data-theme-group="10"]{--green:#d48d00;--accent-vivid:#f5b82e;--accent-soft:#a8f0b8;--wash-1:#fff4c2;--wash-2:#fffbe3;--badge-bg:#fff5cc;--line:#f2df96}
+[data-theme-group="2"]{--green:#216bc7;--accent-vivid:#47a0f5;--accent-soft:#8ee0f7;--wash-1:#d8f2ff;--wash-2:#edf7ff;--badge-bg:#e0f1ff;--line:#bdddf8}
+[data-theme-group="3"]{--green:#d96d18;--accent-vivid:#f79a3e;--accent-soft:#ffe27a;--wash-1:#ffefc7;--wash-2:#fff8dc;--badge-bg:#fff1d4;--line:#f5d59c}
+[data-theme-group="4"]{--green:#6c42e0;--accent-vivid:#9b74ff;--accent-soft:#d9c4ff;--wash-1:#efe6ff;--wash-2:#f8f2ff;--badge-bg:#eee6ff;--line:#d6c4ff}
+[data-theme-group="5"]{--green:#d93b6b;--accent-vivid:#ff6c96;--accent-soft:#ffc2d4;--wash-1:#ffe4ed;--wash-2:#fff2f6;--badge-bg:#ffe6ef;--line:#f8c0d2}
+[data-theme-group="6"]{--green:#e35230;--accent-vivid:#ff8259;--accent-soft:#ffd2a8;--wash-1:#ffe7dc;--wash-2:#fff4ec;--badge-bg:#ffe8de;--line:#f9c6b0}
+[data-theme-group="7"]{--green:#24943a;--accent-vivid:#4cc45d;--accent-soft:#c4f288;--wash-1:#e0fae2;--wash-2:#f4ffe6;--badge-bg:#e2fae4;--line:#bae8be}
+[data-theme-group="8"]{--green:#c95e20;--accent-vivid:#eb8944;--accent-soft:#ffd6a1;--wash-1:#ffebd4;--wash-2:#fff6e8;--badge-bg:#ffedd9;--line:#f2cca4}
+[data-theme-group="9"]{--green:#3250c9;--accent-vivid:#5b7bfa;--accent-soft:#b8ceff;--wash-1:#e2eaff;--wash-2:#f1f4ff;--badge-bg:#e6ecff;--line:#c2cff8}
+[data-theme-group="10"]{--green:#c27f00;--accent-vivid:#f0b323;--accent-soft:#c5f0a4;--wash-1:#fff3be;--wash-2:#fffbe3;--badge-bg:#fff5c9;--line:#f0dc90}
 
 *{box-sizing:border-box}
 body.watercolor-page{
   position:relative;overflow-x:hidden;font-family:var(--font-round);color:var(--ink);
-  background:radial-gradient(ellipse 75% 48% at 6% 2%,var(--wash-1),transparent 68%),
-    radial-gradient(ellipse 68% 44% at 92% 6%,var(--wash-2),transparent 68%),
-    linear-gradient(180deg,#ffffff 0%,#fffdf5 100%);
+  background:radial-gradient(ellipse 72% 45% at 5% 2%,var(--wash-1),transparent 66%),
+    radial-gradient(ellipse 65% 42% at 94% 5%,var(--wash-2),transparent 66%),
+    #fffef9;
   transition:background .35s ease;
 }
+/* 原書 PPT 風格：雙層正片疊底有機色塊 + 右上角書法「品格共讀」印章 + 右下彩虹同心弧 */
 .watercolor-backdrop{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 .watercolor-backdrop .blob-tr{
-  position:fixed;top:-20px;right:-14px;width:124px;height:124px;border-radius:46% 54% 58% 42%/44% 48% 52% 56%;
-  background:linear-gradient(135deg,var(--accent-soft),var(--wash-2));opacity:.92;display:flex;align-items:center;justify-content:center;
-  padding:20px 14px 0 0;font-family:var(--font-display);font-weight:700;font-size:19px;line-height:1.15;
-  color:var(--green);letter-spacing:2px;box-shadow:0 8px 24px color-mix(in srgb,var(--accent-vivid) 22%,transparent);
+  position:fixed;top:-16px;right:-12px;width:132px;height:132px;
+  border-radius:42% 58% 48% 52% / 46% 42% 58% 54%;
+  background:var(--accent-soft);display:flex;align-items:center;justify-content:center;
+  padding:16px 14px 0 0;font-family:var(--font-art);font-size:28px;line-height:1.05;
+  color:var(--green);letter-spacing:2px;transform:rotate(4deg);
+}
+.watercolor-backdrop .blob-tr::after{
+  content:'';position:absolute;bottom:8px;left:18px;width:44px;height:44px;border-radius:54% 46% 48% 52%;
+  background:var(--accent-vivid);opacity:.55;mix-blend-mode:multiply;
 }
 .watercolor-backdrop .blob-bl{
-  position:fixed;bottom:-70px;left:-56px;width:230px;height:230px;border-radius:54% 46% 42% 58%/48% 54% 46% 52%;
-  background:var(--wash-1);opacity:.78;box-shadow:34px -26px 0 -22px color-mix(in srgb,var(--accent-soft) 72%,transparent);
+  position:fixed;bottom:-58px;left:-46px;width:230px;height:210px;
+  border-radius:58% 42% 46% 54% / 44% 56% 44% 56%;
+  background:var(--accent-soft);opacity:.68;transform:rotate(-8deg);
+}
+.watercolor-backdrop .blob-bl::after{
+  content:'';position:absolute;top:-18px;left:18px;width:110px;height:110px;border-radius:48% 52% 44% 56%;
+  background:var(--accent-vivid);opacity:.48;mix-blend-mode:multiply;
 }
 .watercolor-backdrop .arc-br{
-  position:fixed;bottom:-96px;right:-64px;width:240px;height:240px;border-radius:50%;
-  border:22px solid color-mix(in srgb,var(--accent-soft) 60%,transparent);
-  box-shadow:0 0 0 18px color-mix(in srgb,var(--wash-1) 80%,transparent);
+  position:fixed;bottom:-96px;right:-60px;width:236px;height:236px;border-radius:50%;
+  border:22px solid color-mix(in srgb,var(--accent-soft) 58%,transparent);
+  box-shadow:0 0 0 18px color-mix(in srgb,var(--wash-1) 75%,transparent);
 }
 
 .header{
-  position:sticky;top:0;z-index:20;max-width:1180px;margin:0 auto;padding:14px 24px;
+  position:sticky;top:0;z-index:20;max-width:1180px;margin:0 auto;padding:12px 24px;
   display:flex;align-items:center;justify-content:space-between;gap:14px;
-  background:#ffffffd9;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-  border-bottom:1px solid color-mix(in srgb,var(--green) 14%,transparent);
-  border-radius:0 0 20px 20px;box-shadow:0 6px 20px #1e332d0a;
+  background:#fffef9e6;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:2px solid var(--line);border-radius:0 0 22px 22px;
 }
-main{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:24px 24px 64px}
+main{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:24px 24px 64px;width:100%}
 .footer{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:24px 24px 40px;color:var(--muted)}
 
 h1,h2,.story-card h2,.article h2,.page-copy h2{font-family:var(--font-display);color:var(--green)}
 .article p,.page-copy p,.speech-bubble p{font-family:var(--font-body)}
 .brand{font-family:var(--font-round);color:var(--green);font-weight:700;display:inline-flex;align-items:center;gap:10px}
 .brand-mark{
-  display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:12px;
-  background:linear-gradient(135deg,var(--green),var(--accent-vivid));color:#fff;font-size:18px;
-  box-shadow:0 4px 12px color-mix(in srgb,var(--green) 30%,transparent);
+  display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;
+  border-radius:38% 62% 52% 48% / 48% 42% 58% 52%;
+  background:var(--accent-soft);color:var(--green);font-size:18px;font-weight:900;
+  border:2px solid var(--green);
 }
 .header nav a{
-  display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:999px;
-  background:var(--badge-bg);color:var(--green);font-weight:700;font-size:14px;transition:transform .15s,background .15s;
+  display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:14px;
+  background:var(--accent-soft);color:var(--ink);font-weight:700;font-size:14px;border:2px solid var(--green);
+  transition:transform .15s,background .15s;
 }
-.header nav a:hover{transform:translateY(-1px);background:var(--green);color:#fff}
+.header nav a:hover{transform:translateY(-1px) rotate(-1deg);background:var(--green);color:#fff}
 
+/* 原書繪本色塊首頁橫幅（去除 AI 漸層感，使用疊印色塊與藝術字） */
 .library-header{
-  padding:28px 32px;margin-bottom:22px;border-radius:26px;
-  background:linear-gradient(135deg,#ffffffeb,color-mix(in srgb,var(--wash-1) 55%,#ffffff));
-  border:2px solid color-mix(in srgb,var(--green) 16%,transparent);
-  box-shadow:0 12px 30px color-mix(in srgb,var(--green) 10%,transparent);
+  position:relative;overflow:hidden;padding:30px 34px;margin-bottom:22px;border-radius:28px;
+  background:#ffffff;border:2.5px solid var(--green);
+  box-shadow:6px 6px 0 var(--accent-soft);
 }
+.library-header::before{
+  content:'';position:absolute;top:-40px;right:-30px;width:240px;height:200px;
+  border-radius:46% 54% 40% 60% / 52% 44% 56% 48%;background:var(--wash-1);z-index:0;
+}
+.library-header::after{
+  content:'';position:absolute;bottom:-50px;right:90px;width:150px;height:130px;
+  border-radius:52% 48% 58% 42%;background:var(--accent-soft);opacity:.65;mix-blend-mode:multiply;z-index:0;
+}
+.library-header > *{position:relative;z-index:1}
 .library-header .eyebrow{
-  display:inline-block;padding:4px 12px;border-radius:999px;background:var(--accent-soft);
-  color:#2b3a34;font-weight:700;font-size:12px;letter-spacing:1.2px;margin:0 0 10px;
+  display:inline-block;padding:4px 14px;border-radius:10px;background:var(--accent-soft);
+  color:var(--ink);font-weight:700;font-size:13px;letter-spacing:1.2px;margin:0 0 10px;transform:rotate(-1deg);
 }
-.library-header h1{font-size:clamp(28px,4vw,42px);margin:0 0 10px;line-height:1.25}
-.library-header p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+.library-header h1{font-family:var(--font-art);font-size:clamp(34px,4.8vw,52px);font-weight:400;margin:0 0 10px;line-height:1.15;color:var(--green)}
+.library-header p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.7;max-width:640px}
 
+/* 修正按鈕超出外框問題：明確 align-items: stretch + width: 100% + min-width: 0 */
 .library-controls{
-  display:flex;flex-direction:column;gap:14px;margin-bottom:24px;padding:16px 18px;border-radius:22px;
-  background:#fffffff0;border:1.5px solid var(--line);box-shadow:0 8px 22px #1e332d08;
+  display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;
+  gap:14px;margin-bottom:26px;padding:18px 20px;border-radius:24px;width:100%;max-width:100%;
+  background:#ffffff;border:2px solid var(--line);box-shadow:4px 4px 0 var(--wash-1);
 }
 .unit-chips{
-  display:flex;flex-wrap:nowrap;overflow-x:auto;gap:10px;padding:2px 2px 6px;
-  -webkit-overflow-scrolling:touch;scrollbar-width:thin;
+  display:flex;flex-wrap:wrap;gap:8px;width:100%;max-width:100%;min-width:0;padding:2px 0;
 }
 .chip{
-  flex:0 0 auto;min-height:40px;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:700;
+  flex:0 0 auto;min-height:38px;padding:6px 14px;border-radius:12px;font-size:13.5px;font-weight:700;
   border:2px solid var(--green);cursor:pointer;white-space:nowrap;
-  transition:background .18s,color .18s,transform .15s,box-shadow .18s;
+  transition:background .16s,color .16s,transform .14s;
 }
-.chip:hover{transform:translateY(-2px)}
-.chip[data-theme-group]{
-  background:linear-gradient(135deg,var(--green),var(--accent-vivid));border-color:transparent;color:#fff;
-  box-shadow:0 6px 14px color-mix(in srgb,var(--green) 32%,transparent);
-}
-.chip-quiet[data-theme-group]{
-  background:#ffffff;color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,transparent);box-shadow:none;
-}
-.chip-quiet[data-theme-group]:hover{background:var(--badge-bg)}
+.chip:hover{transform:translateY(-1px)}
+.chip[data-theme-group]{background:var(--green);border-color:var(--green);color:#fff;box-shadow:2px 2px 0 var(--accent-soft)}
+.chip-quiet[data-theme-group]{background:#ffffff;color:var(--green);border-color:color-mix(in srgb,var(--green) 42%,transparent);box-shadow:none}
+.chip-quiet[data-theme-group]:hover{background:var(--wash-1)}
 #catalog-search{
-  width:100%;max-width:460px;min-height:44px;border:2px solid var(--line);border-radius:999px;
-  background:#ffffff;padding:10px 18px;font-size:15px;color:var(--ink);font-family:var(--font-round);
-  transition:border-color .18s,box-shadow .18s;
+  width:100%;max-width:440px;min-height:44px;border:2px solid var(--line);border-radius:14px;
+  background:#fffef9;padding:10px 16px;font-size:15px;color:var(--ink);font-family:var(--font-round);
 }
-#catalog-search:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 16%,transparent)}
+#catalog-search:focus{outline:none;border-color:var(--green);background:#fff}
 
 .catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .story-card{
-  background:#ffffff;border:2px solid color-mix(in srgb,var(--green) 18%,transparent);border-top:6px solid var(--green);
-  border-radius:22px;overflow:hidden;display:flex;flex-direction:column;
-  box-shadow:0 10px 24px color-mix(in srgb,var(--green) 10%,transparent);
-  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  background:#ffffff;border:2.5px solid color-mix(in srgb,var(--green) 28%,transparent);
+  border-radius:22px;overflow:hidden;display:flex;flex-direction:column;position:relative;
+  box-shadow:5px 5px 0 var(--wash-1);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
 }
-.story-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px color-mix(in srgb,var(--green) 20%,transparent);border-color:var(--accent-vivid)}
-.catalog-cover{width:100%;aspect-ratio:8/5;object-fit:cover;display:block;background:var(--wash-1)}
-.story-card-copy{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
-.story-card h2{font-size:22px;margin:6px 0 8px;line-height:1.3;color:var(--ink)}
+.story-card:hover{transform:translateY(-4px);box-shadow:8px 8px 0 var(--accent-soft);border-color:var(--green)}
+.catalog-cover{width:100%;aspect-ratio:8/5;object-fit:cover;display:block;background:var(--wash-1);border-bottom:2px solid var(--line)}
+.story-card-copy{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.story-card h2{font-size:21px;margin:6px 0 8px;line-height:1.3;color:var(--ink)}
 .story-card p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 12px;flex:1}
 .story-card small{font-size:12px;color:#6c8079;font-weight:500}
 
-.card-unit-tag{display:flex;align-items:center;gap:9px;margin-bottom:8px;flex-wrap:wrap}
+/* 卡片上的原書藝術字體單元色塊印記 */
+.card-unit-tag{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
 .unit-seal-sm{
-  display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 6px;border-radius:12px;
-  background:linear-gradient(135deg,var(--green),var(--accent-vivid));color:#ffffff;
-  font-family:var(--font-display);font-size:19px;font-weight:700;box-shadow:0 4px 10px color-mix(in srgb,var(--green) 30%,transparent);
+  display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:38px;padding:0 6px;
+  border-radius:42% 58% 50% 50% / 48% 44% 56% 52%;
+  background:var(--accent-soft);color:var(--green);border:2px solid var(--green);
+  font-family:var(--font-art);font-size:24px;line-height:1;font-weight:400;
 }
-.unit-en-sm{font-family:var(--font-en);font-size:19px;color:var(--green);letter-spacing:.3px}
-.unit-day-sm{margin-left:auto;font-size:12px;font-weight:700;color:var(--green);background:var(--badge-bg);padding:3px 10px;border-radius:999px}
-.progress-badge{display:inline-block;align-self:flex-start;margin-top:10px;padding:5px 12px;border-radius:999px;background:var(--accent-soft);color:#2c3a34;font-size:12px;font-weight:700}
+.unit-en-sm{font-family:var(--font-en);font-size:20px;color:var(--green);letter-spacing:.3px}
+.unit-day-sm{margin-left:auto;font-size:12px;font-weight:700;color:var(--green);background:var(--wash-1);padding:3px 10px;border-radius:10px}
+.progress-badge{display:inline-block;align-self:flex-start;margin-top:10px;padding:4px 12px;border-radius:10px;background:var(--accent-soft);color:var(--ink);font-size:12px;font-weight:700}
 
 .story-hero-banner,.story-top-title{display:flex;align-items:center;gap:18px}
 .unit-medallion{
-  flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  min-width:86px;padding:12px 14px 10px;border-radius:22px;
-  background:linear-gradient(145deg,#ffffff,var(--wash-1));
-  border:2.5px solid color-mix(in srgb,var(--green) 28%,transparent);
-  box-shadow:0 10px 24px color-mix(in srgb,var(--green) 16%,transparent);
+  position:relative;flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-width:94px;padding:12px 16px 10px;
+  border-radius:36% 64% 48% 52% / 46% 42% 58% 54%;
+  background:var(--accent-soft);border:2.5px solid var(--green);
+  box-shadow:4px 4px 0 var(--wash-1);
 }
-.unit-char{font-family:var(--font-display);font-size:42px;line-height:1.05;font-weight:700;color:var(--green)}
-.unit-en{font-family:var(--font-en);font-size:17px;line-height:1.1;color:var(--accent-vivid);margin-top:2px}
+.unit-char{font-family:var(--font-art);font-size:50px;line-height:1;font-weight:400;color:var(--green)}
+.unit-en{font-family:var(--font-en);font-size:18px;line-height:1.15;color:var(--ink);margin-top:2px}
 .story-badge{background:var(--badge-bg);color:var(--green);font-weight:700}
 .version-tabs a.active{color:var(--green)}
 .chapters a.active{background:var(--badge-bg);color:var(--green)}
-.primary{background:linear-gradient(135deg,var(--green),var(--accent-vivid));border:none;color:#fff}
+.primary{background:var(--green);border:2px solid var(--green);color:#fff}
 
 /* 平板 (<= 1024px) */
 @media(max-width:1024px){
   .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
   main{padding:20px 18px 56px}
 }
-/* 手機 (<= 640px) */
+/* 手機 (<= 640px)：單元按鈕改為安全不溢出的橫向滑動列 */
 @media(max-width:640px){
   .header{padding:12px 16px;border-radius:0 0 16px 16px}
   .brand small{display:none}
   main{padding:14px 14px 48px}
-  .library-header{padding:20px 18px;border-radius:20px;margin-bottom:16px}
-  .library-controls{padding:12px;border-radius:18px;margin-bottom:16px}
+  .library-header{padding:22px 18px;border-radius:22px;margin-bottom:16px}
+  .library-controls{padding:14px 12px;border-radius:18px;margin-bottom:16px}
+  .unit-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch}
   .catalog-grid{grid-template-columns:1fr;gap:16px}
   .story-card-copy{padding:16px}
-  .watercolor-backdrop .blob-tr{width:84px;height:84px;font-size:13px;padding:14px 10px 0 0;opacity:.82}
+  .watercolor-backdrop .blob-tr{width:88px;height:88px;font-size:20px;padding:12px 10px 0 0}
   .story-hero-banner,.story-top-title{flex-direction:column;align-items:flex-start;gap:12px}
-  .unit-medallion{flex-direction:row;gap:10px;padding:8px 14px;min-width:0}
-  .unit-char{font-size:30px}
+  .unit-medallion{flex-direction:row;gap:10px;padding:8px 16px;min-width:0;border-radius:18px}
+  .unit-char{font-size:34px}
 }

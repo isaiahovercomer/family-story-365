@@ -3,7 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#3a5e6c">
+  <meta name="theme-color" content="#1c7c68">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="家庭時光365">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
   <meta name="description" content="家庭時光365：一個故事，四種陪伴。為台灣親子家庭設計的單頁翻翻繪本、分段互動劇場、分格彩色漫畫與翻書橋樑讀本。">
   <title>家庭時光365｜一起讀故事，慢慢長大</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,8 +24,10 @@
       <span class="brand-mark" aria-hidden="true">✳</span>
       <span>家庭時光<span class="brand-number">365</span><small>一起讀故事，慢慢長大</small></span>
     </a>
-    <nav aria-label="主選單">
+    <nav aria-label="主選單" class="header-actions">
       <a href="./index.html" data-nav="library">故事書架</a>
+      <button id="reminder-open" class="header-btn" type="button">🔔 提醒</button>
+      <button id="tour-open" class="header-btn header-btn-quiet" type="button">💡 教學</button>
     </nav>
   </header>
   <main id="exp-root" class="exp-shell" tabindex="-1">正在載入故事…</main>
@@ -32,5 +38,6 @@
   <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
   <noscript><p>這個故事網站需要啟用 JavaScript，才能切換版本與翻頁。</p></noscript>
   <script type="module" src="./assets/book-experience.js"></script>
+  <script type="module" src="./assets/pwa-features.js"></script>
 </body>
 </html>

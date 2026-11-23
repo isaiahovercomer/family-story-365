@@ -360,3 +360,84 @@ h1,h2,.story-card h2,.article h2,.page-copy h2{font-family:var(--font-display);c
   .unit-medallion{flex-direction:row;gap:10px;padding:8px 16px;min-width:0;border-radius:18px}
   .unit-char{font-size:34px}
 }
+
+/* === 頁首操作按鈕、PWA 每日提醒彈窗、首次進入明暗聚光燈教學 === */
+.header-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.header-btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:6px 13px;border-radius:12px;
+  background:var(--accent-soft);color:var(--ink);font-family:var(--font-round);font-weight:700;font-size:13.5px;
+  border:2px solid var(--green);cursor:pointer;white-space:nowrap;transition:transform .14s,background .14s;
+}
+.header-btn:hover{transform:translateY(-1px);background:var(--green);color:#fff}
+.header-btn-quiet{background:#ffffff;color:var(--green)}
+.header-btn-quiet:hover{background:var(--wash-1);color:var(--green)}
+.btn-soft{
+  min-height:40px;display:inline-flex;align-items:center;justify-content:center;
+  border:2px solid color-mix(in srgb,var(--green) 32%,transparent);background:#ffffff;color:var(--green);
+  padding:8px 16px;border-radius:12px;font-size:13.5px;font-weight:700;cursor:pointer;text-decoration:none;
+}
+.btn-soft:hover:not(:disabled){background:var(--wash-1);border-color:var(--green)}
+.btn-soft:disabled{opacity:.38;cursor:not-allowed}
+.btn-main{
+  min-height:40px;display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--green);
+  background:var(--green);color:#ffffff;padding:8px 18px;border-radius:12px;font-size:13.5px;font-weight:700;cursor:pointer;
+  box-shadow:3px 3px 0 var(--accent-soft);
+}
+.btn-main:hover{transform:translateY(-1px);box-shadow:4px 4px 0 var(--accent-soft)}
+
+.pwa-modal{
+  width:min(94vw,540px);max-height:88vh;overflow-y:auto;padding:24px;border-radius:24px;
+  border:2.5px solid var(--green);background:#fffef9;color:var(--ink);
+  box-shadow:8px 8px 0 var(--accent-soft),0 24px 60px #0d1d1844;
+}
+.pwa-modal::backdrop{background:rgba(14,24,21,.62);backdrop-filter:blur(3px)}
+.pwa-modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.pwa-modal-head h2{margin:0;font-size:22px;color:var(--green)}
+.pwa-close{
+  width:38px;height:38px;border-radius:12px;border:2px solid var(--line);background:#fff;
+  color:var(--green);font-size:18px;font-weight:700;cursor:pointer;
+}
+.pwa-section{padding:16px 0;border-top:1.5px solid var(--line)}
+.pwa-section h3{margin:0 0 10px;font-size:16.5px;color:var(--green)}
+.pwa-toggle{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-bottom:12px;cursor:pointer}
+.pwa-toggle input{width:20px;height:20px;accent-color:var(--green)}
+.pwa-time-row{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.pwa-time-row label{font-weight:700;font-size:14px}
+.pwa-time-row select{
+  min-height:42px;padding:6px 14px;border-radius:12px;border:2px solid var(--green);
+  background:#fff;color:var(--ink);font-family:var(--font-round);font-size:14.5px;font-weight:700;
+}
+.pwa-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.pwa-status{margin:8px 0 0;font-size:13.5px;font-weight:600;color:var(--green);line-height:1.6}
+.pwa-desc{margin:0 0 10px;font-size:14px;color:var(--muted);line-height:1.6}
+.pwa-guide{
+  margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--wash-1);border:1.5px solid var(--line);font-size:13.5px;
+}
+.pwa-guide summary{font-weight:700;color:var(--green);cursor:pointer}
+.pwa-guide ul{margin:10px 0 0;padding-left:18px;line-height:1.75;color:var(--ink)}
+.pwa-guide li{margin-bottom:6px}
+
+/* 明暗聚光燈使用教學（Dark scrim + Bright illuminated target） */
+.tour-layer{position:fixed;inset:0;z-index:9999;pointer-events:auto}
+.tour-spotlight{
+  position:fixed;border-radius:16px;pointer-events:none;
+  border:3.5px solid #ffe066;
+  box-shadow:0 0 0 9999px rgba(14,24,21,.74),0 0 24px rgba(255,224,102,.55);
+  transition:top .28s ease,left .28s ease,width .28s ease,height .28s ease;
+}
+.tour-card{
+  position:fixed;width:min(92vw,370px);padding:20px 22px;border-radius:20px;
+  background:#fffef9;border:2.5px solid var(--green);box-shadow:6px 6px 0 #ffe066,0 18px 40px #00000055;
+  z-index:10000;transition:top .28s ease,left .28s ease;
+}
+.tour-step-badge{
+  display:inline-block;padding:3px 10px;border-radius:999px;background:var(--accent-soft);
+  color:var(--ink);font-size:12px;font-weight:700;margin-bottom:8px;
+}
+.tour-card h3{margin:0 0 8px;font-size:19px;color:var(--green);font-family:var(--font-display)}
+.tour-card p{margin:0 0 16px;font-size:14.5px;line-height:1.7;color:var(--ink)}
+.tour-footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tour-nav{display:flex;gap:8px}
+@media(max-width:640px){
+  .header-btn{padding:6px 10px;font-size:12.5px;min-height:36px}
+}

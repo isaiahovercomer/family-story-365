@@ -420,9 +420,9 @@ window.addEventListener('keydown', e => {
 
 try {
   const [sRes, mRes, cRes] = await Promise.all([
-    fetch(`${basePath}story.json`),
-    fetch(`${basePath}narration-assets.json`),
-    fetch('./stories/index.json')
+    fetch(`${basePath}story.json`, {cache: 'no-cache'}),
+    fetch(`${basePath}narration-assets.json`, {cache: 'no-cache'}),
+    fetch('./stories/index.json', {cache: 'no-cache'})
   ]);
   if (!sRes.ok) throw new Error('找不到故事');
   data = await sRes.json();

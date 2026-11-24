@@ -5,20 +5,45 @@ const searchInput = document.getElementById?.('catalog-search');
 const legacyHash = /^#(?:story(?:\/|$)|home$|library$)/;
 const modeLabels = {toddler: '繪本共讀', theatre: '故事劇場', comic: '彩色漫畫', reader: '自主閱讀'};
 
-// 00性格 + 30 品格單元對應英文單詞與「每三個一組」色系編號（1–10）
+// 00性格 + 30 品格單元對應原書英文單詞與「每三個一組」色系編號（1–10）
 const unitMeta = {
   性格: {en: 'Character', group: 1, index: 0},
   真: {en: 'Genuine', group: 1, index: 1}, 準: {en: 'Exact', group: 1, index: 2}, 緊: {en: 'Strict', group: 1, index: 3},
   勤: {en: 'Diligent', group: 2, index: 4}, 大: {en: 'Broad', group: 2, index: 5}, 細: {en: 'Fine', group: 2, index: 6},
   穩: {en: 'Stable', group: 3, index: 7}, 忍: {en: 'Patient', group: 3, index: 8}, 深: {en: 'Deep', group: 3, index: 9},
-  純: {en: 'Pure', group: 4, index: 10}, 正: {en: 'Right', group: 4, index: 11}, 靜: {en: 'Calm', group: 4, index: 12},
-  專: {en: 'Focused', group: 5, index: 13}, 公: {en: 'Fair', group: 5, index: 14}, 敞: {en: 'Open', group: 5, index: 15},
-  親: {en: 'Affectionate', group: 6, index: 16}, 熱: {en: 'Warm', group: 6, index: 17}, 就: {en: 'Approachable', group: 6, index: 18},
-  剛: {en: 'Strong', group: 7, index: 19}, 柔: {en: 'Gentle', group: 7, index: 20}, 順: {en: 'Submissive', group: 7, index: 21},
-  苦: {en: 'Enduring', group: 8, index: 22}, 低: {en: 'Lowly', group: 8, index: 23}, 貧: {en: 'Poor', group: 8, index: 24},
-  恆: {en: 'Constant', group: 9, index: 25}, 難: {en: 'Difficult', group: 9, index: 26}, 壓: {en: 'Pressured', group: 9, index: 27},
-  明: {en: 'Clear', group: 10, index: 28}, 厚: {en: 'Generous', group: 10, index: 29}, 重: {en: 'Weighty', group: 10, index: 30}
+  純: {en: 'Pure', group: 4, index: 10}, 正: {en: 'Just', group: 4, index: 11}, 靜: {en: 'Calm', group: 4, index: 12},
+  專: {en: 'Single', group: 5, index: 13}, 公: {en: 'Corporate', group: 5, index: 14}, 敞: {en: 'Open', group: 5, index: 15},
+  親: {en: 'Affectionate', group: 6, index: 16}, 熱: {en: 'Ardent', group: 6, index: 17}, 就: {en: 'Accommodating', group: 6, index: 18},
+  剛: {en: 'Strong', group: 7, index: 19}, 柔: {en: 'Pliant', group: 7, index: 20}, 順: {en: 'Submissive', group: 7, index: 21},
+  苦: {en: 'Suffering', group: 8, index: 22}, 低: {en: 'Lowly', group: 8, index: 23}, 貧: {en: 'Poor', group: 8, index: 24},
+  恆: {en: 'Steadfast', group: 9, index: 25}, 難: {en: 'Enduring', group: 9, index: 26}, 壓: {en: 'Bearing', group: 9, index: 27},
+  明: {en: 'Clear', group: 10, index: 28}, 厚: {en: 'Magnanimous', group: 10, index: 29}, 重: {en: 'Grave', group: 10, index: 30}
 };
+
+function readStars() {
+  if (typeof localStorage === 'undefined') return {completed: [], dates: []};
+  try {
+    const raw = JSON.parse(localStorage.getItem('family-story-365-stars-v1') || '{}');
+    return {
+      completed: Array.isArray(raw.completed) ? raw.completed : [],
+      dates: Array.isArray(raw.dates) ? raw.dates : []
+    };
+  } catch { return {completed: [], dates: []}; }
+}
+
+function calcStreak(dates) {
+  if (!dates.length) return 0;
+  const set = new Set(dates);
+  let streak = 0;
+  const d = new Date();
+  for (let i = 0; i < 400; i++) {
+    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    if (set.has(key)) { streak++; d.setDate(d.getDate() - 1); }
+    else if (i === 0) { d.setDate(d.getDate() - 1); }
+    else break;
+  }
+  return streak;
+}
 
 function getUnitInfo(story) {
   const unit = story.source?.unit || '真';
@@ -103,12 +128,20 @@ if (!redirectLegacy()) {
           child.textContent = text;
           copy.append(child);
         }
-        const progress = readProgress(story.slug);
-        if (progress) {
-          const badge = document.createElement('span');
-          badge.className = 'progress-badge';
-          badge.textContent = `上次讀到：${modeLabels[progress.mode]} 第 ${progress.page + 1} 頁`;
-          copy.append(badge);
+        const stars = readStars();
+        if (stars.completed.includes(story.slug)) {
+          const doneBadge = document.createElement('span');
+          doneBadge.className = 'progress-badge star-done-badge';
+          doneBadge.textContent = '⭐ 已完成共讀';
+          copy.append(doneBadge);
+        } else {
+          const progress = readProgress(story.slug);
+          if (progress) {
+            const badge = document.createElement('span');
+            badge.className = 'progress-badge';
+            badge.textContent = `上次讀到：${modeLabels[progress.mode]} 第 ${progress.page + 1} 頁`;
+            copy.append(badge);
+          }
         }
         card.append(cover, copy);
         catalog.append(card);
@@ -162,6 +195,16 @@ if (!redirectLegacy()) {
       };
       renderChips();
       searchInput?.addEventListener?.('input', event => { query = event.target.value || ''; renderStories(); });
+    }
+
+    const starBox = document.getElementById?.('star-summary');
+    if (starBox) {
+      const stars = readStars();
+      const count = stars.completed.length;
+      const streak = calcStreak(stars.dates);
+      const rank = count >= 30 ? '🏆 家庭時光達人' : count >= 15 ? '🌻 故事探險家' : count >= 5 ? '🌿 品格小種子' : count >= 1 ? '🌱 萌芽讀者' : '✨ 開始集第一顆星星！';
+      starBox.textContent = `⭐ 已共讀 ${count} / ${allStories.length} 篇 · 🔥 連續 ${streak} 天 · ${rank}`;
+      starBox.hidden = false;
     }
 
     renderStories();

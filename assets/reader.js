@@ -41,13 +41,13 @@ const unitMap = {
   真: {en: 'Genuine', group: 1}, 準: {en: 'Exact', group: 1}, 緊: {en: 'Strict', group: 1},
   勤: {en: 'Diligent', group: 2}, 大: {en: 'Broad', group: 2}, 細: {en: 'Fine', group: 2},
   穩: {en: 'Stable', group: 3}, 忍: {en: 'Patient', group: 3}, 深: {en: 'Deep', group: 3},
-  純: {en: 'Pure', group: 4}, 正: {en: 'Right', group: 4}, 靜: {en: 'Quiet', group: 4},
-  專: {en: 'Focused', group: 5}, 公: {en: 'Fair', group: 5}, 敞: {en: 'Open', group: 5},
-  親: {en: 'Affectionate', group: 6}, 熱: {en: 'Warm', group: 6}, 就: {en: 'Approachable', group: 6},
-  剛: {en: 'Strong', group: 7}, 柔: {en: 'Gentle', group: 7}, 順: {en: 'Submissive', group: 7},
-  苦: {en: 'Enduring', group: 8}, 低: {en: 'Lowly', group: 8}, 貧: {en: 'Poor', group: 8},
-  恆: {en: 'Constant', group: 9}, 難: {en: 'Difficult', group: 9}, 壓: {en: 'Pressured', group: 9},
-  明: {en: 'Clear', group: 10}, 厚: {en: 'Generous', group: 10}, 重: {en: 'Weighty', group: 10}
+  純: {en: 'Pure', group: 4}, 正: {en: 'Just', group: 4}, 靜: {en: 'Calm', group: 4},
+  專: {en: 'Single', group: 5}, 公: {en: 'Corporate', group: 5}, 敞: {en: 'Open', group: 5},
+  親: {en: 'Affectionate', group: 6}, 熱: {en: 'Ardent', group: 6}, 就: {en: 'Accommodating', group: 6},
+  剛: {en: 'Strong', group: 7}, 柔: {en: 'Pliant', group: 7}, 順: {en: 'Submissive', group: 7},
+  苦: {en: 'Suffering', group: 8}, 低: {en: 'Lowly', group: 8}, 貧: {en: 'Poor', group: 8},
+  恆: {en: 'Steadfast', group: 9}, 難: {en: 'Enduring', group: 9}, 壓: {en: 'Bearing', group: 9},
+  明: {en: 'Clear', group: 10}, 厚: {en: 'Magnanimous', group: 10}, 重: {en: 'Grave', group: 10}
 };
 const unitChar = story.source?.unit || String(story.sourceId || '真').slice(0, 1);
 const unitTheme = unitMap[unitChar] || {en: story.source?.english || 'Genuine', group: 1};

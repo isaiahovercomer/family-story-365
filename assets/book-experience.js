@@ -12,14 +12,50 @@ const unitMap = {
   真: {en: 'Genuine', group: 1}, 準: {en: 'Exact', group: 1}, 緊: {en: 'Strict', group: 1},
   勤: {en: 'Diligent', group: 2}, 大: {en: 'Broad', group: 2}, 細: {en: 'Fine', group: 2},
   穩: {en: 'Stable', group: 3}, 忍: {en: 'Patient', group: 3}, 深: {en: 'Deep', group: 3},
-  純: {en: 'Pure', group: 4}, 正: {en: 'Right', group: 4}, 靜: {en: 'Quiet', group: 4},
-  專: {en: 'Focused', group: 5}, 公: {en: 'Fair', group: 5}, 敞: {en: 'Open', group: 5},
-  親: {en: 'Affectionate', group: 6}, 熱: {en: 'Warm', group: 6}, 就: {en: 'Approachable', group: 6},
-  剛: {en: 'Strong', group: 7}, 柔: {en: 'Gentle', group: 7}, 順: {en: 'Submissive', group: 7},
-  苦: {en: 'Enduring', group: 8}, 低: {en: 'Lowly', group: 8}, 貧: {en: 'Poor', group: 8},
-  恆: {en: 'Constant', group: 9}, 難: {en: 'Difficult', group: 9}, 壓: {en: 'Pressured', group: 9},
-  明: {en: 'Clear', group: 10}, 厚: {en: 'Generous', group: 10}, 重: {en: 'Weighty', group: 10}
+  純: {en: 'Pure', group: 4}, 正: {en: 'Just', group: 4}, 靜: {en: 'Calm', group: 4},
+  專: {en: 'Single', group: 5}, 公: {en: 'Corporate', group: 5}, 敞: {en: 'Open', group: 5},
+  親: {en: 'Affectionate', group: 6}, 熱: {en: 'Ardent', group: 6}, 就: {en: 'Accommodating', group: 6},
+  剛: {en: 'Strong', group: 7}, 柔: {en: 'Pliant', group: 7}, 順: {en: 'Submissive', group: 7},
+  苦: {en: 'Suffering', group: 8}, 低: {en: 'Lowly', group: 8}, 貧: {en: 'Poor', group: 8},
+  恆: {en: 'Steadfast', group: 9}, 難: {en: 'Enduring', group: 9}, 壓: {en: 'Bearing', group: 9},
+  明: {en: 'Clear', group: 10}, 厚: {en: 'Magnanimous', group: 10}, 重: {en: 'Grave', group: 10}
 };
+
+const STARS_KEY = 'family-story-365-stars-v1';
+const PREFS_KEY = 'family-story-365-prefs-v1';
+
+function loadPrefs() {
+  try {
+    const p = JSON.parse(localStorage.getItem(PREFS_KEY) || '{}');
+    return {
+      fontScale: [0.9, 1, 1.15, 1.3].includes(Number(p.fontScale)) ? Number(p.fontScale) : 1,
+      rate: [0.8, 1, 1.15].includes(Number(p.rate)) ? Number(p.rate) : 1
+    };
+  } catch { return {fontScale: 1, rate: 1}; }
+}
+function savePrefs(prefs) {
+  try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch { /* ignore */ }
+  document.documentElement.style.setProperty('--book-font-scale', String(prefs.fontScale));
+}
+function loadStars() {
+  try {
+    const s = JSON.parse(localStorage.getItem(STARS_KEY) || '{}');
+    return {completed: Array.isArray(s.completed) ? s.completed : [], dates: Array.isArray(s.dates) ? s.dates : []};
+  } catch { return {completed: [], dates: []}; }
+}
+function markStoryComplete() {
+  const s = loadStars();
+  const now = new Date();
+  const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  if (!s.completed.includes(slug)) s.completed.push(slug);
+  if (!s.dates.includes(today)) s.dates.push(today);
+  try { localStorage.setItem(STARS_KEY, JSON.stringify(s)); } catch { /* ignore */ }
+}
+function isStoryCompleted() {
+  return loadStars().completed.includes(slug);
+}
+let prefs = loadPrefs();
+savePrefs(prefs);
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 function annotate(text, zhuyin) {
@@ -77,6 +113,7 @@ function stopAudio() {
 function playAudio(file, onEnd) {
   stopAudio();
   currentAudio = new Audio(basePath + file);
+  currentAudio.playbackRate = prefs.rate;
   currentAudio.onended = () => { currentAudio = null; onEnd?.(); };
   currentAudio.play().catch(() => { currentAudio = null; stagePlaying = false; });
 }
@@ -282,6 +319,22 @@ function render(turnDir = '') {
   else if (activeMode === 'theatre') body = renderTheatre();
   else body = renderComic();
 
+  const done = isStoryCompleted();
+  const prefsBar = `
+    <div class="prefs-bar" aria-label="閱讀舒適度調整">
+      <div class="prefs-group">
+        <span>🔤 字體：</span>
+        ${[[0.9, '小'], [1, '適中'], [1.15, '大'], [1.3, '特大']].map(([v, lbl]) =>
+          `<button type="button" class="pref-chip ${prefs.fontScale === v ? 'active' : ''}" data-font="${v}">${lbl}</button>`).join('')}
+      </div>
+      <div class="prefs-group">
+        <span>🔊 語速：</span>
+        ${[[0.8, '0.8× 慢速'], [1, '1.0× 標準'], [1.15, '1.15× 輕快']].map(([v, lbl]) =>
+          `<button type="button" class="pref-chip ${prefs.rate === v ? 'active' : ''}" data-rate="${v}">${lbl}</button>`).join('')}
+      </div>
+      <button id="star-checkin-btn" type="button" class="${done ? 'btn-soft star-done-btn' : 'btn-main'}">${done ? '🌟 已完成共讀（已集星）' : '⭐ 讀完打卡集星星'}</button>
+    </div>`;
+
   root.innerHTML = `
     <div class="exp-hero">
       <div class="exp-hero-left">
@@ -299,8 +352,22 @@ function render(turnDir = '') {
           <small>${age}</small><strong>${label}</strong><span>${desc}</span>
         </button>`).join('')}
     </div>
+    ${prefsBar}
     ${body}
     ${renderStoryNav()}`;
+
+  root.querySelectorAll('[data-font]').forEach(b => b.addEventListener('click', () => {
+    prefs.fontScale = Number(b.dataset.font); savePrefs(prefs); render();
+  }));
+  root.querySelectorAll('[data-rate]').forEach(b => b.addEventListener('click', () => {
+    prefs.rate = Number(b.dataset.rate); savePrefs(prefs);
+    const v = root.querySelector('#chapter-video');
+    if (v) v.playbackRate = prefs.rate;
+    render();
+  }));
+  root.querySelector('#star-checkin-btn')?.addEventListener('click', () => {
+    markStoryComplete(); render();
+  });
 
   root.querySelectorAll('[data-mode]').forEach(btn => {
     btn.addEventListener('click', () => {

@@ -324,6 +324,12 @@ h1,h2,.story-card h2,.article h2,.page-copy h2{font-family:var(--font-display);c
 .unit-en-sm{font-family:var(--font-en);font-size:20px;color:var(--green);letter-spacing:.3px}
 .unit-day-sm{margin-left:auto;font-size:12px;font-weight:700;color:var(--green);background:var(--wash-1);padding:3px 10px;border-radius:10px}
 .progress-badge{display:inline-block;align-self:flex-start;margin-top:10px;padding:4px 12px;border-radius:10px;background:var(--accent-soft);color:var(--ink);font-size:12px;font-weight:700}
+.star-done-badge{background:#ffe066;color:#24332d;border:1.5px solid var(--green)}
+.star-summary-pill{
+  display:inline-block;margin-top:14px;padding:8px 16px;border-radius:14px;
+  background:var(--accent-soft);color:var(--ink);border:2px solid var(--green);
+  font-size:14px;font-weight:700;box-shadow:3px 3px 0 var(--wash-1);
+}
 
 .story-hero-banner,.story-top-title{display:flex;align-items:center;gap:18px}
 .unit-medallion{

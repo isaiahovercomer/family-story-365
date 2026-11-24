@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/character-02/cover.jpg\" alt=\"習慣成就美好：第 1 幕\" style=\"object-fit:cover;object-position:50% 50%\">",
-    "<img class=\"scene\" src=\"./stories/character-02/cover.jpg\" alt=\"習慣成就美好：第 2 幕\" style=\"object-fit:cover;object-position:28% 42%\">",
-    "<img class=\"scene\" src=\"./stories/character-02/cover.jpg\" alt=\"習慣成就美好：第 3 幕\" style=\"object-fit:cover;object-position:72% 45%\">",
-    "<img class=\"scene\" src=\"./stories/character-02/cover.jpg\" alt=\"習慣成就美好：第 4 幕\" style=\"object-fit:cover;object-position:48% 35%\">",
-    "<img class=\"scene\" src=\"./stories/character-02/cover.jpg\" alt=\"習慣成就美好：第 5 幕\" style=\"object-fit:cover;object-position:62% 55%\">",
-    "<img class=\"scene\" src=\"./stories/character-02/cover.jpg\" alt=\"習慣成就美好：第 6 幕\" style=\"object-fit:cover;object-position:50% 48%\">"
+    "<img class=\"scene\" src=\"./stories/character-02/scene-01.jpg\" alt=\"習慣成就美好：第 1 幕・三位新人在辦公室認真共事\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-02/scene-02.jpg\" alt=\"習慣成就美好：第 2 幕・老闆告知試用期三天後結束\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-02/scene-05.jpg\" alt=\"習慣成就美好：第 3 幕・平靜深呼吸後依然認真整理文件\" style=\"object-fit:cover;object-position:30% 45%\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-02/scene-01.jpg\" alt=\"習慣成就美好：第 4 幕・另外兩位同事提前離開，他仍留在崗位\" style=\"object-fit:cover;object-position:72% 45%\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-02/scene-05.jpg\" alt=\"習慣成就美好：第 5 幕・老闆在門口看見他盡心盡責完成工作\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-02/scene-06.jpg\" alt=\"習慣成就美好：第 6 幕・老闆溫暖握手留下有好習慣的他\" loading=\"lazy\">"
   ],
   "audio": {
     "toddler": [

@@ -25,6 +25,7 @@ const STARS_KEY = 'family-story-365-stars-v1';
 const PREFS_KEY = 'family-story-365-prefs-v1';
 const FAVS_KEY = 'family-story-365-favs-v1';
 const LAST_READ_KEY = 'family-story-365-last-read-v1';
+const NOTES_KEY = 'family-story-365-notes-v1';
 const OFFLINE_CACHE = 'family-story-365-offline-stories-v1';
 
 function loadPrefs() {
@@ -95,9 +96,55 @@ const comicLayouts = [
 
 let data, manifest, catalogList = [], activeMode = 'toddler', pageIdx = 0, showRuby = prefs.showRuby;
 let theatreAutoPause = true, activeClip = 0, currentAudio = null, pausedPromptText = '', stagePlaying = false;
+let autoReading = false;
 let unitChar = '真', unitEn = 'Genuine';
 let sleepEndAt = 0, sleepMinutes = 0, sleepTickId = null;
 let offlineSaved = false, offlineBusy = false, shareStatus = '';
+
+function loadNote() {
+  try {
+    const all = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}');
+    return all[slug] || {text: '', updatedAt: ''};
+  } catch { return {text: '', updatedAt: ''}; }
+}
+function saveNote(text) {
+  try {
+    const all = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}');
+    if (text.trim()) all[slug] = {text, updatedAt: new Date().toLocaleDateString('zh-TW')};
+    else delete all[slug];
+    localStorage.setItem(NOTES_KEY, JSON.stringify(all));
+  } catch { /* ignore */ }
+}
+
+function updateMediaSession(subtitle = '') {
+  if (typeof navigator === 'undefined' || !('mediaSession' in navigator) || !data) return;
+  try {
+    const entry = catalogList.find(c => c.slug === slug);
+    const coverSrc = entry?.cover ? new URL(`./stories/${slug}/${entry.cover}`, location.href).href : new URL('./assets/icon-512.png', location.href).href;
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: subtitle ? `${data.story.title}（${subtitle}）` : data.story.title,
+      artist: `家庭時光365 · ${unitChar} ${unitEn}`,
+      album: data.story.sourceId || '品格故事',
+      artwork: [{src: coverSrc, sizes: '512x512', type: coverSrc.endsWith('.jpg') ? 'image/jpeg' : 'image/png'}]
+    });
+    navigator.mediaSession.setActionHandler('play', () => { currentAudio?.play().catch(() => {}); });
+    navigator.mediaSession.setActionHandler('pause', () => { currentAudio?.pause(); });
+    navigator.mediaSession.setActionHandler('stop', () => { stopAudio(); render(); });
+    navigator.mediaSession.setActionHandler('previoustrack', () => {
+      if ((activeMode === 'toddler' || activeMode === 'reader') && pageIdx > 0) { pageIdx--; render('prev'); }
+      else if (activeMode === 'theatre' && activeClip > 0) { activeClip--; render(); }
+    });
+    navigator.mediaSession.setActionHandler('nexttrack', () => {
+      if (activeMode === 'toddler' || activeMode === 'reader') {
+        const total = data.versions[activeMode].pages.length + 1;
+        if (pageIdx < total - 1) { pageIdx++; render('next'); }
+      } else if (activeMode === 'theatre') {
+        const segs = getTheatreSegments();
+        if (activeClip < segs.length - 1) { activeClip++; render(); }
+      }
+    });
+  } catch { /* ignore unsupported MediaMetadata */ }
+}
 
 function updateSleepBadge() {
   const badge = document.getElementById('sleep-countdown');
@@ -211,16 +258,18 @@ function loadInitialRoute() {
   } catch { /* ignore */ }
 }
 
-function stopAudio() {
+function stopAudio(keepAuto = false) {
   stagePlaying = false;
+  if (!keepAuto) autoReading = false;
   if (currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; currentAudio = null; }
 }
-function playAudio(file, onEnd) {
-  stopAudio();
+function playAudio(file, onEnd, subtitle = '', keepAuto = false) {
+  stopAudio(keepAuto);
   currentAudio = new Audio(basePath + file);
   currentAudio.playbackRate = prefs.rate;
+  updateMediaSession(subtitle);
   currentAudio.onended = () => { currentAudio = null; onEnd?.(); };
-  currentAudio.play().catch(() => { currentAudio = null; stagePlaying = false; });
+  currentAudio.play().catch(() => { currentAudio = null; stagePlaying = false; autoReading = false; });
 }
 
 function getTheatreSegments() {
@@ -247,6 +296,17 @@ function promptForClip(idx, total) {
   if (idx === 0) return '看看這一幕發生了什麼事？你猜接下來會怎麼發展？';
   if (idx === Math.floor(total / 2)) return '停下來想一想：如果換作是你，這時候會怎麼選擇呢？';
   return '和孩子一起複述剛才聽見的一句話，再進入下一幕吧！';
+}
+
+function renderNotesCard() {
+  const note = loadNote();
+  return `<section class="notes-card" aria-label="親子共讀小記">
+    <div class="notes-head">
+      <strong>✍️ 親子共讀小記（記下孩子今天的金句或禱告）</strong>
+      <small id="note-saved-hint">${note.updatedAt ? `上次記錄：${esc(note.updatedAt)}` : '自動存於本機，並隨備份檔匯出'}</small>
+    </div>
+    <textarea id="story-note-input" rows="2" placeholder="例如：今天睡前聽完這篇，孩子說他以後也要誠實承認錯誤…">${esc(note.text)}</textarea>
+  </section>`;
 }
 
 function renderStoryNav() {
@@ -305,7 +365,8 @@ function renderFlipbook(mode, turnDir = '') {
           <div class="book-controls">
             <button id="btn-prev" class="btn-soft" type="button" ${safeIdx === 0 ? 'disabled' : ''}>← 上一頁</button>
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-              ${audioFile ? `<button id="btn-read" class="btn-main" type="button">🔊 朗讀這一頁</button>` : ''}
+              ${audioFile ? `<button id="btn-read" class="btn-main" type="button">🔊 朗讀這頁</button>` : ''}
+              ${!isReflection ? `<button id="btn-autoread" class="btn-soft" type="button">${autoReading ? '⏹ 停止連讀' : '▶ 自動連讀整篇'}</button>` : ''}
               ${isReader && !isReflection ? `<button id="btn-ruby" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>` : ''}
             </div>
             <button id="btn-next" class="btn-soft" type="button" ${safeIdx === totalPages - 1 ? 'disabled' : ''}>下一頁 →</button>
@@ -383,7 +444,10 @@ function renderComic() {
           <strong style="font-size:22px;color:var(--green);font-family:var(--font-display)">💬 彩色分格漫畫（一頁完整看）</strong>
           <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">點擊任一漫畫格即可單獨朗讀該格對白；注音已置於中文字下方方便低年級自主閱讀。</p>
         </div>
-        <button id="comic-ruby-btn" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button id="comic-autoread-btn" class="btn-main" type="button">${autoReading ? '⏹ 停止連讀' : '▶ 自動連讀全篇'}</button>
+          <button id="comic-ruby-btn" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>
+        </div>
       </div>
       <div class="comic-layout">
         ${pages.map((p, idx) => {
@@ -410,8 +474,8 @@ function renderComic() {
     </section>`;
 }
 
-function render(turnDir = '') {
-  stopAudio();
+function render(turnDir = '', keepAuto = false) {
+  stopAudio(keepAuto);
   saveProgress();
   const modeCards = [
     ['toddler', '0–3 歲', '翻翻繪本', '單頁立體雙頁翻書'],
@@ -471,6 +535,7 @@ function render(turnDir = '') {
       <div class="exp-hero-actions">
         <button id="fav-story-btn" type="button" class="btn-soft ${fav ? 'fav-active' : ''}">${fav ? '❤️ 已收藏' : '🤍 收藏'}</button>
         <button id="share-story-btn" type="button" class="btn-soft">${shareStatus || '🔗 分享這篇'}</button>
+        <button id="print-story-btn" type="button" class="btn-soft">🖨️ 列印學習單</button>
         ${typeof caches !== 'undefined' ? `<button id="offline-story-btn" type="button" class="btn-soft ${offlineSaved ? 'offline-done' : ''}" ${offlineBusy ? 'disabled' : ''}>${offlineLabel}</button>` : ''}
       </div>
     </div>
@@ -482,12 +547,19 @@ function render(turnDir = '') {
     </div>
     ${prefsBar}
     ${body}
+    ${renderNotesCard()}
     ${renderStoryNav()}`;
 
   updateSleepBadge();
   root.querySelector('#fav-story-btn')?.addEventListener('click', () => { toggleStoryFav(); render(); });
   root.querySelector('#share-story-btn')?.addEventListener('click', () => { shareCurrentStory(); });
+  root.querySelector('#print-story-btn')?.addEventListener('click', () => { window.print(); });
   root.querySelector('#offline-story-btn')?.addEventListener('click', () => { saveStoryOffline(); });
+  root.querySelector('#story-note-input')?.addEventListener('input', e => {
+    saveNote(e.target.value);
+    const hint = root.querySelector('#note-saved-hint');
+    if (hint) hint.textContent = e.target.value.trim() ? `已自動儲存（${new Date().toLocaleTimeString('zh-TW', {hour: '2-digit', minute: '2-digit'})}）` : '自動存於本機，並隨備份檔匯出';
+  });
   root.querySelectorAll('[data-font]').forEach(b => b.addEventListener('click', () => {
     prefs.fontScale = Number(b.dataset.font); savePrefs(prefs); render();
   }));
@@ -532,7 +604,25 @@ function render(turnDir = '') {
     root.querySelector('#btn-ruby')?.addEventListener('click', () => { showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render(); });
     root.querySelector('#btn-read')?.addEventListener('click', () => {
       const file = data.audio[activeMode][pageIdx];
-      if (file) playAudio(file);
+      if (file) playAudio(file, null, `第 ${pageIdx + 1} 頁`);
+    });
+    const playFlipSequence = idx => {
+      const audioList = data.audio[activeMode] || [];
+      if (!autoReading || idx >= audioList.length) { autoReading = false; render(); return; }
+      if (idx !== pageIdx) { pageIdx = idx; render('next', true); }
+      const file = audioList[idx];
+      if (!file) { autoReading = false; render(); return; }
+      playAudio(file, () => {
+        if (!autoReading) return;
+        if (idx + 1 < audioList.length) playFlipSequence(idx + 1);
+        else { autoReading = false; pageIdx = audioList.length; render('next'); }
+      }, `第 ${idx + 1} 頁`, true);
+    };
+    root.querySelector('#btn-autoread')?.addEventListener('click', () => {
+      if (autoReading) { stopAudio(); render(); return; }
+      autoReading = true;
+      render('', true);
+      playFlipSequence(pageIdx);
     });
     const spread = root.querySelector('#book-spread');
     let touchStartX = 0;
@@ -567,7 +657,7 @@ function render(turnDir = '') {
           } else {
             render();
           }
-        });
+        }, `第 ${idx + 1} 幕`);
         stagePlaying = true;
         if (currentAudio) {
           currentAudio.ontimeupdate = () => {
@@ -633,13 +723,29 @@ function render(turnDir = '') {
 
   if (activeMode === 'comic') {
     root.querySelector('#comic-ruby-btn')?.addEventListener('click', () => { showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render(); });
-    root.querySelectorAll('[data-comic-play]').forEach(panel => {
-      const trigger = () => {
-        const idx = Number(panel.dataset.comicPlay);
-        root.querySelectorAll('.c-panel').forEach(el => el.classList.remove('speaking'));
-        panel.classList.add('speaking');
-        playAudio(data.audio.comic[idx], () => panel.classList.remove('speaking'));
-      };
+    const panels = [...root.querySelectorAll('[data-comic-play]')];
+    const playComicPanel = (idx, chain = false) => {
+      const panel = panels[idx];
+      const file = data.audio.comic[idx];
+      if (!panel || !file) { autoReading = false; render(); return; }
+      panels.forEach(el => el.classList.remove('speaking'));
+      panel.classList.add('speaking');
+      panel.scrollIntoView?.({behavior: 'smooth', block: 'nearest'});
+      playAudio(file, () => {
+        panel.classList.remove('speaking');
+        if (chain && autoReading && idx + 1 < panels.length) playComicPanel(idx + 1, true);
+        else if (chain) { autoReading = false; const b = root.querySelector('#comic-autoread-btn'); if (b) b.textContent = '▶ 自動連讀全篇'; }
+      }, `第 ${idx + 1} 格`, chain);
+    };
+    root.querySelector('#comic-autoread-btn')?.addEventListener('click', () => {
+      if (autoReading) { stopAudio(); render(); return; }
+      autoReading = true;
+      const b = root.querySelector('#comic-autoread-btn');
+      if (b) b.textContent = '⏹ 停止連讀';
+      playComicPanel(0, true);
+    });
+    panels.forEach(panel => {
+      const trigger = () => playComicPanel(Number(panel.dataset.comicPlay), false);
       panel.addEventListener('click', trigger);
       panel.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); trigger(); } });
     });

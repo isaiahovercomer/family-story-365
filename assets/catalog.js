@@ -372,13 +372,140 @@ if (!redirectLegacy()) {
     }
 
     const starBox = document.getElementById?.('star-summary');
-    if (starBox) {
+    const randomBtn = document.getElementById?.('random-story-btn');
+    const passportModal = document.getElementById?.('passport-modal');
+
+    const updateStarPill = () => {
+      if (!starBox) return;
       const stars = readStars();
       const count = stars.completed.length;
       const streak = calcStreak(stars.dates);
       const rank = count >= 30 ? '🏆 家庭時光達人' : count >= 15 ? '🌻 故事探險家' : count >= 5 ? '🌿 品格小種子' : count >= 1 ? '🌱 萌芽讀者' : '✨ 開始集第一顆星星！';
-      starBox.textContent = `⭐ 已共讀 ${count} / ${allStories.length} 篇 · 🔥 連續 ${streak} 天 · ${rank}`;
+      starBox.textContent = `⭐ 已共讀 ${count} / ${allStories.length} 篇 · 🔥 連續 ${streak} 天 · ${rank}（點看護照）`;
       starBox.hidden = false;
+    };
+
+    const renderPassport = (msg = '') => {
+      if (!passportModal) return;
+      const stars = readStars();
+      const doneSet = new Set(stars.completed);
+      const streak = calcStreak(stars.dates);
+      const units = [...new Set(allStories.map(s => getUnitInfo(s).unit))]
+        .sort((a, b) => (unitMeta[a]?.index ?? 99) - (unitMeta[b]?.index ?? 99));
+
+      const unitRows = units.map(u => {
+        const list = allStories.filter(s => getUnitInfo(s).unit === u);
+        const doneCount = list.filter(s => doneSet.has(s.slug)).length;
+        const pct = list.length ? Math.round((doneCount / list.length) * 100) : 0;
+        const info = unitMeta[u] || {en: '', group: 1};
+        const badge = doneCount === list.length && list.length > 0 ? '🏅' : doneCount > 0 ? '⭐' : '▫️';
+        return `<button type="button" class="passport-unit" data-jump-unit="${u}" data-theme-group="${info.group}">
+          <div class="passport-unit-top">
+            <span class="passport-seal">${u}</span>
+            <strong>${info.en}</strong>
+            <span>${badge} ${doneCount}/${list.length}</span>
+          </div>
+          <div class="passport-bar"><span style="width:${pct}%"></span></div>
+        </button>`;
+      }).join('');
+
+      passportModal.innerHTML = `
+        <div class="pwa-modal-head">
+          <h2>🏅 30 品格集點護照</h2>
+          <button type="button" class="pwa-close" id="passport-close" aria-label="關閉">✕</button>
+        </div>
+        <p class="pwa-desc">已累積 <strong>${doneSet.size} / ${allStories.length}</strong> 顆星星 · 連續共讀 <strong>${streak}</strong> 天。點擊任一單元可立即跳到該單元書架。</p>
+        <div class="passport-grid">${unitRows}</div>
+        <div class="pwa-section">
+          <h3>💾 共讀紀錄備份與還原</h3>
+          <p class="pwa-desc">換手機或清除瀏覽器快取前，可將整年的共讀星星、收藏與親子小記匯出成 JSON 備份檔。</p>
+          <div class="pwa-actions">
+            <button type="button" id="backup-export-btn" class="btn-main">⬇ 匯出備份檔 (.json)</button>
+            <label class="btn-soft" style="cursor:pointer">⬆ 匯入備份檔<input id="backup-import-input" type="file" accept="application/json,.json" hidden></label>
+          </div>
+          ${msg ? `<p class="pwa-status">${msg}</p>` : ''}
+        </div>`;
+
+      passportModal.querySelector('#passport-close')?.addEventListener('click', () => passportModal.close());
+      passportModal.querySelectorAll('[data-jump-unit]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const u = btn.dataset.jumpUnit;
+          const info = unitMeta[u] || {group: 1};
+          activeUnit = u;
+          visibleLimit = PAGE_SIZE;
+          setThemeGroup(info.group);
+          passportModal.close();
+          if (unitBar) {
+            unitBar.querySelectorAll('button').forEach(b => {
+              const pressed = b.textContent.startsWith(`${u} `);
+              b.className = pressed ? 'chip' : 'chip chip-quiet';
+              b.setAttribute('aria-pressed', String(pressed));
+            });
+          }
+          renderStories();
+          catalog.scrollIntoView?.({behavior: 'smooth', block: 'start'});
+        });
+      });
+
+      passportModal.querySelector('#backup-export-btn')?.addEventListener('click', () => {
+        const keys = ['family-story-365-stars-v1', 'family-story-365-favs-v1', 'family-story-365-notes-v1', 'family-story-365-prefs-v1', 'family-story-365-last-read-v1'];
+        const payload = {app: 'family-story-365', exportedAt: new Date().toISOString(), data: {}};
+        for (const k of keys) {
+          try { const v = localStorage.getItem(k); if (v) payload.data[k] = JSON.parse(v); } catch { /* ignore */ }
+        }
+        const blob = new Blob([JSON.stringify(payload, null, 2)], {type: 'application/json'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `family-story-365-backup-${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        renderPassport('✅ 備份檔已下載！請妥善保存。');
+      });
+
+      passportModal.querySelector('#backup-import-input')?.addEventListener('change', async e => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        try {
+          const text = await file.text();
+          const parsed = JSON.parse(text);
+          if (parsed?.app !== 'family-story-365' || !parsed.data || typeof parsed.data !== 'object') {
+            renderPassport('⚠️ 檔案格式不符，請選擇家庭時光365匯出的備份檔。');
+            return;
+          }
+          for (const [k, v] of Object.entries(parsed.data)) {
+            if (k.startsWith('family-story-365-')) {
+              localStorage.setItem?.(k, JSON.stringify(v));
+            }
+          }
+          updateStarPill();
+          renderStatusChips();
+          renderSpotlight();
+          renderStories();
+          renderPassport('🎉 備份已成功還原！您的星星、收藏與筆記都回來了。');
+        } catch {
+          renderPassport('⚠️ 讀取失敗，請確認檔案未損毀。');
+        }
+      });
+    };
+
+    updateStarPill();
+    starBox?.addEventListener?.('click', () => {
+      if (passportModal?.showModal) {
+        renderPassport();
+        passportModal.showModal();
+      }
+    });
+
+    if (randomBtn && allStories.length) {
+      randomBtn.hidden = false;
+      randomBtn.addEventListener?.('click', () => {
+        const doneSet = new Set(readStars().completed);
+        const pool = allStories.filter(s => !doneSet.has(s.slug));
+        const list = pool.length ? pool : allStories;
+        const pick = list[Math.floor(Math.random() * list.length)];
+        if (pick) location.href = `./story.html?s=${encodeURIComponent(pick.slug)}`;
+      });
     }
 
     renderSpotlight();

@@ -488,3 +488,31 @@ h1,h2,.story-card h2,.article h2,.page-copy h2{font-family:var(--font-display);c
   .spot-thumb{width:72px;height:54px}
   .controls-bottom-row{flex-direction:column;align-items:stretch}
 }
+
+/* === 集點護照按鈕、隨機抽一篇、30 品格護照牆 === */
+.header-pill-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.header-pill-row .star-summary-pill{margin-top:0;cursor:pointer;transition:transform .14s,box-shadow .14s}
+.header-pill-row .star-summary-pill:hover{transform:translateY(-1px);box-shadow:4px 4px 0 var(--wash-1)}
+.random-story-pill{
+  padding:8px 16px;border-radius:14px;background:#fff;color:var(--green);border:2px solid var(--green);
+  font-size:14px;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 var(--wash-1);transition:transform .14s,background .14s;
+}
+.random-story-pill:hover{transform:translateY(-1px);background:var(--green);color:#fff}
+.passport-modal{width:min(95vw,680px)}
+.passport-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 18px;max-height:46vh;overflow-y:auto;padding-right:4px}
+.passport-unit{
+  text-align:left;padding:10px 11px;border-radius:14px;border:1.5px solid var(--line);background:#fff;
+  cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:transform .12s,border-color .12s;
+}
+.passport-unit:hover{transform:translateY(-1px);border-color:var(--green)}
+.passport-unit-top{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink)}
+.passport-unit-top strong{font-family:var(--font-en);font-size:14px;color:var(--green);margin-right:auto}
+.passport-seal{
+  display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;
+  background:var(--accent-soft);color:var(--green);border:1.5px solid var(--green);font-family:var(--font-art);font-size:16px;flex-shrink:0;
+}
+.passport-bar{height:7px;border-radius:999px;background:var(--wash-1);overflow:hidden}
+.passport-bar span{display:block;height:100%;background:var(--green);border-radius:999px;transition:width .3s ease}
+@media(max-width:640px){
+  .passport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

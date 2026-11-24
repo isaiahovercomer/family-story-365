@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/character-01/cover.jpg\" alt=\"質料決定成色：第 1 幕\" style=\"object-fit:cover;object-position:50% 50%\">",
-    "<img class=\"scene\" src=\"./stories/character-01/cover.jpg\" alt=\"質料決定成色：第 2 幕\" style=\"object-fit:cover;object-position:28% 42%\">",
-    "<img class=\"scene\" src=\"./stories/character-01/cover.jpg\" alt=\"質料決定成色：第 3 幕\" style=\"object-fit:cover;object-position:72% 45%\">",
-    "<img class=\"scene\" src=\"./stories/character-01/cover.jpg\" alt=\"質料決定成色：第 4 幕\" style=\"object-fit:cover;object-position:48% 35%\">",
-    "<img class=\"scene\" src=\"./stories/character-01/cover.jpg\" alt=\"質料決定成色：第 5 幕\" style=\"object-fit:cover;object-position:62% 55%\">",
-    "<img class=\"scene\" src=\"./stories/character-01/cover.jpg\" alt=\"質料決定成色：第 6 幕\" style=\"object-fit:cover;object-position:50% 48%\">"
+    "<img class=\"scene\" src=\"./stories/character-01/scene-01.jpg\" alt=\"質料決定成色：第 1 幕・染布院中把布料放入大染缸\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-01/scene-02.jpg\" alt=\"質料決定成色：第 2 幕・粗布下水容易掉色\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-01/scene-03.jpg\" alt=\"質料決定成色：第 3 幕・細密絲綢染出光鮮紅彩\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-01/scene-04.jpg\" alt=\"質料決定成色：第 4 幕・同一罐染劑，粗布與絲綢成色對比\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-01/scene-05.jpg\" alt=\"質料決定成色：第 5 幕・在同一道陽光下學習的孩子們\" loading=\"lazy\">",
+    "<img class=\"scene\" src=\"./stories/character-01/scene-06.jpg\" alt=\"質料決定成色：第 6 幕・好性格如光鮮絲綢迎風飛揚\" loading=\"lazy\">"
   ],
   "audio": {
     "toddler": [

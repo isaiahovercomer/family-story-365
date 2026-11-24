@@ -53,7 +53,7 @@ function readProgress(slug) {
 
 if (!redirectLegacy()) {
   try {
-    const response = await fetch('./stories/index.json');
+    const response = await fetch('./stories/index.json', {cache: 'no-cache'});
     if (!response.ok) throw new Error('目錄載入失敗');
     const allStories = (await response.json()).sort((a, b) => a.order - b.order || b.published.localeCompare(a.published));
     let activeUnit = 'all';

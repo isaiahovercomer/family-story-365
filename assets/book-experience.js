@@ -191,11 +191,16 @@ function renderTheatre() {
            <track kind="subtitles" src="${basePath}${data.media.subtitles}" srclang="zh-TW" label="繁體中文" default>
          </video>
        </div>`
-    : `<div class="audio-stage ${stagePlaying ? 'playing' : ''}">
-         ${data.scenes[cur.scene]}
+    : `<div class="audio-stage ${stagePlaying ? 'playing' : ''}" data-motion="${cur.idx % 2 === 0 ? 'in' : 'out'}">
+         <div class="stage-viewport">
+           ${data.scenes[cur.scene]}
+           <div class="stage-glow" aria-hidden="true"></div>
+           <div class="stage-subtitle-overlay">${esc(cur.lines.join(' '))}</div>
+         </div>
+         <div class="stage-progress-track"><span id="stage-progress-fill" style="width:0%"></span></div>
          <div class="audio-stage-bar">
-           <button id="stage-play-btn" class="btn-main" type="button">${stagePlaying ? '⏹ 停止播放' : `▶ 播放第 ${cur.idx + 1} 幕朗讀`}</button>
-           <span class="stage-chip">有聲繪本劇場 · 第 ${cur.idx + 1} / ${segs.length} 幕</span>
+           <button id="stage-play-btn" class="btn-main" type="button">${stagePlaying ? '⏹ 停止播放' : `▶ 播放第 ${cur.idx + 1} 幕動畫`}</button>
+           <span class="stage-chip">✨ 繪本微電影劇場 · 第 ${cur.idx + 1} / ${segs.length} 幕</span>
          </div>
        </div>`;
 
@@ -344,10 +349,6 @@ function render(turnDir = '') {
         const v = root.querySelector('#chapter-video');
         if (v) { v.currentTime = seg.start; v.play().catch(() => {}); }
       } else {
-        stagePlaying = true;
-        root.querySelector('.audio-stage')?.classList.add('playing');
-        const btn = root.querySelector('#stage-play-btn');
-        if (btn) btn.textContent = '⏹ 停止播放';
         playAudio(seg.audio, () => {
           stagePlaying = false;
           if (theatreAutoPause) {
@@ -359,6 +360,24 @@ function render(turnDir = '') {
             render();
           }
         });
+        stagePlaying = true;
+        if (currentAudio) {
+          currentAudio.ontimeupdate = () => {
+            const fill = root.querySelector('#stage-progress-fill');
+            if (fill && currentAudio?.duration) {
+              fill.style.width = `${Math.min(100, (currentAudio.currentTime / currentAudio.duration) * 100).toFixed(1)}%`;
+            }
+          };
+        }
+        const stageEl = root.querySelector('.audio-stage');
+        if (stageEl) {
+          stageEl.classList.remove('playing');
+          void stageEl.offsetWidth; // 重新觸發該幕 Ken Burns 鏡頭動畫
+          stageEl.classList.add('playing');
+          stageEl.dataset.motion = idx % 2 === 0 ? 'in' : 'out';
+        }
+        const btn = root.querySelector('#stage-play-btn');
+        if (btn) btn.textContent = '⏹ 停止播放';
       }
     };
 
@@ -367,7 +386,7 @@ function render(turnDir = '') {
     root.querySelectorAll('[data-clip]').forEach(btn => btn.addEventListener('click', () => playClip(Number(btn.dataset.clip))));
     root.querySelector('#play-next-clip')?.addEventListener('click', () => playClip(activeClip + 1));
     root.querySelector('#stage-play-btn')?.addEventListener('click', () => {
-      if (stagePlaying) { stopAudio(); render(); }
+      if (stagePlaying || currentAudio) { stopAudio(); render(); }
       else playClip(activeClip);
     });
 

@@ -1,9 +1,15 @@
 const catalog = document.querySelector('#catalog');
 const controls = document.getElementById?.('catalog-controls');
 const unitBar = document.getElementById?.('catalog-units');
+const statusBar = document.getElementById?.('status-filters');
 const searchInput = document.getElementById?.('catalog-search');
+const moreBox = document.getElementById?.('catalog-more');
+const spotlightBox = document.getElementById?.('daily-spotlight');
 const legacyHash = /^#(?:story(?:\/|$)|home$|library$)/;
 const modeLabels = {toddler: '繪本共讀', theatre: '故事劇場', comic: '彩色漫畫', reader: '自主閱讀'};
+const FAVS_KEY = 'family-story-365-favs-v1';
+const LAST_READ_KEY = 'family-story-365-last-read-v1';
+const PAGE_SIZE = 24;
 
 // 00性格 + 30 品格單元對應原書英文單詞與「每三個一組」色系編號（1–10）
 const unitMeta = {
@@ -29,6 +35,38 @@ function readStars() {
       dates: Array.isArray(raw.dates) ? raw.dates : []
     };
   } catch { return {completed: [], dates: []}; }
+}
+
+function readFavs() {
+  if (typeof localStorage === 'undefined') return [];
+  try {
+    const raw = JSON.parse(localStorage.getItem(FAVS_KEY) || '[]');
+    return Array.isArray(raw) ? raw : [];
+  } catch { return []; }
+}
+
+function toggleFav(slug) {
+  const favs = readFavs();
+  const idx = favs.indexOf(slug);
+  if (idx >= 0) favs.splice(idx, 1);
+  else favs.push(slug);
+  try { localStorage.setItem?.(FAVS_KEY, JSON.stringify(favs)); } catch { /* ignore */ }
+  return idx < 0;
+}
+
+function readLastRead() {
+  if (typeof localStorage === 'undefined') return null;
+  try {
+    const raw = JSON.parse(localStorage.getItem(LAST_READ_KEY) || 'null');
+    if (raw && typeof raw.slug === 'string') return raw;
+  } catch { /* ignore */ }
+  return null;
+}
+
+function getDayOfYear() {
+  const now = new Date();
+  const start = new Date(now.getFullYear(), 0, 0);
+  return Math.max(1, Math.floor((now - start) / 86400000));
 }
 
 function calcStreak(dates) {
@@ -82,20 +120,120 @@ if (!redirectLegacy()) {
     if (!response.ok) throw new Error('目錄載入失敗');
     const allStories = (await response.json()).sort((a, b) => a.order - b.order || b.published.localeCompare(a.published));
     let activeUnit = 'all';
+    let activeStatus = 'all';
     let query = '';
+    let visibleLimit = PAGE_SIZE;
+
+    const renderSpotlight = () => {
+      if (!spotlightBox || !allStories.length) return;
+      spotlightBox.textContent = '';
+      const dayNum = getDayOfYear();
+      const todayStory = allStories[(dayNum - 1) % allStories.length];
+      const todayInfo = getUnitInfo(todayStory);
+
+      const makeSpotCard = (kicker, story, info, note, primary) => {
+        const a = document.createElement('a');
+        a.className = `spot-card ${primary ? 'spot-primary' : 'spot-continue'}`;
+        a.setAttribute?.('data-theme-group', String(info.group));
+        a.href = `./story.html?s=${encodeURIComponent(story.slug)}`;
+        const img = document.createElement('img');
+        img.className = 'spot-thumb';
+        img.src = `./stories/${story.slug}/${story.cover}`;
+        img.alt = '';
+        const body = document.createElement('div');
+        body.className = 'spot-body';
+        const k = document.createElement('span');
+        k.className = 'spot-kicker';
+        k.textContent = kicker;
+        const h = document.createElement('strong');
+        h.textContent = `${info.unit} · ${story.title}`;
+        const p = document.createElement('small');
+        p.textContent = note;
+        body.append(k, h, p);
+        a.append(img, body);
+        return a;
+      };
+
+      spotlightBox.append(makeSpotCard(
+        `☀️ 今日推薦（第 ${dayNum} 天）`,
+        todayStory,
+        todayInfo,
+        `${todayInfo.unit} ${todayInfo.en} · ${todayStory.source?.dayLabel || ''} — 點擊開始今日親子共讀 →`,
+        true
+      ));
+
+      const last = readLastRead();
+      let resumeStory = last ? allStories.find(s => s.slug === last.slug) : null;
+      let resumeProg = resumeStory ? readProgress(resumeStory.slug) : null;
+      if (!resumeStory) {
+        resumeStory = allStories.find(s => readProgress(s.slug));
+        resumeProg = resumeStory ? readProgress(resumeStory.slug) : null;
+      }
+      if (resumeStory && resumeProg) {
+        const rInfo = getUnitInfo(resumeStory);
+        spotlightBox.append(makeSpotCard(
+          '📖 繼續上次共讀',
+          resumeStory,
+          rInfo,
+          `上次讀到：${modeLabels[resumeProg.mode]} 第 ${resumeProg.page + 1} 頁 — 一鍵接續 →`,
+          false
+        ));
+      }
+      spotlightBox.hidden = false;
+    };
+
+    const renderStatusChips = () => {
+      if (!statusBar) return;
+      const stars = readStars();
+      const favs = readFavs();
+      const doneSet = new Set(stars.completed);
+      const favSet = new Set(favs);
+      const unreadCount = allStories.filter(s => !doneSet.has(s.slug)).length;
+      const items = [
+        ['all', `全部狀態`],
+        ['unread', `未讀（${unreadCount}）`],
+        ['done', `已讀 ⭐（${doneSet.size}）`],
+        ['fav', `收藏 ❤️（${favSet.size}）`]
+      ];
+      statusBar.textContent = '';
+      for (const [val, label] of items) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = activeStatus === val ? 'status-chip active' : 'status-chip';
+        btn.textContent = label;
+        btn.setAttribute?.('aria-pressed', String(activeStatus === val));
+        btn.addEventListener?.('click', () => {
+          activeStatus = val;
+          visibleLimit = PAGE_SIZE;
+          renderStatusChips();
+          renderStories();
+        });
+        statusBar.append(btn);
+      }
+    };
 
     const renderStories = () => {
       const normalized = query.trim().toLowerCase();
+      const stars = readStars();
+      const favs = readFavs();
+      const doneSet = new Set(stars.completed);
+      const favSet = new Set(favs);
+
       const filtered = allStories.filter(story => {
         const info = getUnitInfo(story);
         if (activeUnit !== 'all' && info.unit !== activeUnit) return false;
+        if (activeStatus === 'unread' && doneSet.has(story.slug)) return false;
+        if (activeStatus === 'done' && !doneSet.has(story.slug)) return false;
+        if (activeStatus === 'fav' && !favSet.has(story.slug)) return false;
         if (!normalized) return true;
         const haystack = [story.title, story.description, info.unit, info.en, story.source?.dayLabel, story.slug]
           .filter(Boolean).join(' ').toLowerCase();
         return haystack.includes(normalized);
       });
+
+      const toShow = moreBox ? filtered.slice(0, visibleLimit) : filtered;
       catalog.textContent = '';
-      for (const story of filtered) {
+      for (const story of toShow) {
         const info = getUnitInfo(story);
         const card = document.createElement('a');
         card.className = 'story-card';
@@ -119,7 +257,20 @@ if (!redirectLegacy()) {
         const dayText = document.createElement('span');
         dayText.className = 'unit-day-sm';
         dayText.textContent = story.source?.dayLabel || '';
-        unitTag.append(seal, enWord, dayText);
+        const isFav = favSet.has(story.slug);
+        const favBtn = document.createElement('button');
+        favBtn.type = 'button';
+        favBtn.className = isFav ? 'card-fav-btn active' : 'card-fav-btn';
+        favBtn.textContent = isFav ? '❤️' : '🤍';
+        favBtn.setAttribute?.('aria-label', isFav ? '取消收藏' : '加入收藏');
+        favBtn.addEventListener?.('click', e => {
+          e.preventDefault?.();
+          e.stopPropagation?.();
+          toggleFav(story.slug);
+          renderStatusChips();
+          renderStories();
+        });
+        unitTag.append(seal, enWord, dayText, favBtn);
         copy.append(unitTag);
 
         const meta = [`適合 ${story.ages}`, story.published].filter(Boolean).join(' · ');
@@ -128,8 +279,7 @@ if (!redirectLegacy()) {
           child.textContent = text;
           copy.append(child);
         }
-        const stars = readStars();
-        if (stars.completed.includes(story.slug)) {
+        if (doneSet.has(story.slug)) {
           const doneBadge = document.createElement('span');
           doneBadge.className = 'progress-badge star-done-badge';
           doneBadge.textContent = '⭐ 已完成共讀';
@@ -146,8 +296,30 @@ if (!redirectLegacy()) {
         card.append(cover, copy);
         catalog.append(card);
       }
+
+      if (moreBox) {
+        moreBox.textContent = '';
+        if (filtered.length > toShow.length) {
+          const remain = filtered.length - toShow.length;
+          const loadBtn = document.createElement('button');
+          loadBtn.type = 'button';
+          loadBtn.className = 'btn-main';
+          loadBtn.textContent = `載入更多故事（已顯示 ${toShow.length} / ${filtered.length} 篇）`;
+          loadBtn.addEventListener?.('click', () => { visibleLimit += PAGE_SIZE; renderStories(); });
+          const allBtn = document.createElement('button');
+          allBtn.type = 'button';
+          allBtn.className = 'btn-soft';
+          allBtn.textContent = `一次展開剩餘 ${remain} 篇`;
+          allBtn.addEventListener?.('click', () => { visibleLimit = filtered.length; renderStories(); });
+          moreBox.append(loadBtn, allBtn);
+          moreBox.hidden = false;
+        } else {
+          moreBox.hidden = true;
+        }
+      }
+
       if (!allStories.length) catalog.textContent = '故事準備中，請稍後再來。';
-      else if (!filtered.length) catalog.textContent = '找不到符合條件的故事，請試試其他關鍵字或切換單元。';
+      else if (!filtered.length) catalog.textContent = '找不到符合條件的故事，請試試其他關鍵字、狀態或切換單元。';
     };
 
     if (controls && unitBar && allStories.length) {
@@ -163,6 +335,7 @@ if (!redirectLegacy()) {
         btn.setAttribute?.('aria-pressed', String(value === activeUnit));
         btn.addEventListener?.('click', () => {
           activeUnit = value;
+          visibleLimit = PAGE_SIZE;
           setThemeGroup(group);
           renderChips();
           renderStories();
@@ -194,7 +367,8 @@ if (!redirectLegacy()) {
         }
       };
       renderChips();
-      searchInput?.addEventListener?.('input', event => { query = event.target.value || ''; renderStories(); });
+      renderStatusChips();
+      searchInput?.addEventListener?.('input', event => { query = event.target.value || ''; visibleLimit = PAGE_SIZE; renderStories(); });
     }
 
     const starBox = document.getElementById?.('star-summary');
@@ -207,6 +381,7 @@ if (!redirectLegacy()) {
       starBox.hidden = false;
     }
 
+    renderSpotlight();
     renderStories();
   } catch {
     catalog.textContent = '故事目錄暫時無法載入，請重新整理再試一次。';

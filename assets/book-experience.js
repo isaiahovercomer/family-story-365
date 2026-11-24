@@ -23,19 +23,36 @@ const unitMap = {
 
 const STARS_KEY = 'family-story-365-stars-v1';
 const PREFS_KEY = 'family-story-365-prefs-v1';
+const FAVS_KEY = 'family-story-365-favs-v1';
+const LAST_READ_KEY = 'family-story-365-last-read-v1';
+const OFFLINE_CACHE = 'family-story-365-offline-stories-v1';
 
 function loadPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY) || '{}');
     return {
       fontScale: [0.9, 1, 1.15, 1.3].includes(Number(p.fontScale)) ? Number(p.fontScale) : 1,
-      rate: [0.8, 1, 1.15].includes(Number(p.rate)) ? Number(p.rate) : 1
+      rate: [0.8, 1, 1.15].includes(Number(p.rate)) ? Number(p.rate) : 1,
+      theme: ['day', 'warm', 'night'].includes(p.theme) ? p.theme : 'day',
+      showRuby: typeof p.showRuby === 'boolean' ? p.showRuby : true
     };
-  } catch { return {fontScale: 1, rate: 1}; }
+  } catch { return {fontScale: 1, rate: 1, theme: 'day', showRuby: true}; }
 }
 function savePrefs(prefs) {
   try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch { /* ignore */ }
   document.documentElement.style.setProperty('--book-font-scale', String(prefs.fontScale));
+  if (document.documentElement?.dataset) document.documentElement.dataset.readTheme = prefs.theme;
+}
+function loadFavs() {
+  try { const a = JSON.parse(localStorage.getItem(FAVS_KEY) || '[]'); return Array.isArray(a) ? a : []; }
+  catch { return []; }
+}
+function isStoryFav() { return loadFavs().includes(slug); }
+function toggleStoryFav() {
+  const favs = loadFavs();
+  const idx = favs.indexOf(slug);
+  if (idx >= 0) favs.splice(idx, 1); else favs.push(slug);
+  try { localStorage.setItem(FAVS_KEY, JSON.stringify(favs)); } catch { /* ignore */ }
 }
 function loadStars() {
   try {
@@ -76,14 +93,102 @@ const comicLayouts = [
   {span: 'span-7', zoom: 'wide'}
 ];
 
-let data, manifest, catalogList = [], activeMode = 'toddler', pageIdx = 0, showRuby = true;
+let data, manifest, catalogList = [], activeMode = 'toddler', pageIdx = 0, showRuby = prefs.showRuby;
 let theatreAutoPause = true, activeClip = 0, currentAudio = null, pausedPromptText = '', stagePlaying = false;
 let unitChar = '真', unitEn = 'Genuine';
+let sleepEndAt = 0, sleepMinutes = 0, sleepTickId = null;
+let offlineSaved = false, offlineBusy = false, shareStatus = '';
+
+function updateSleepBadge() {
+  const badge = document.getElementById('sleep-countdown');
+  if (!sleepEndAt) { if (badge) badge.textContent = ''; return; }
+  const leftMs = sleepEndAt - Date.now();
+  if (leftMs <= 0) {
+    clearSleepTimer();
+    stopAudio();
+    const v = root.querySelector('#chapter-video');
+    if (v && !v.paused) v.pause();
+    const ann = document.getElementById('announcement');
+    if (ann) ann.textContent = '睡前定時已到，已自動停止播放，祝晚安。';
+    render();
+    return;
+  }
+  const totalSec = Math.ceil(leftMs / 1000);
+  const mm = String(Math.floor(totalSec / 60)).padStart(2, '0');
+  const ss = String(totalSec % 60).padStart(2, '0');
+  if (badge) badge.textContent = `🌙 剩 ${mm}:${ss}`;
+}
+function clearSleepTimer() {
+  sleepEndAt = 0; sleepMinutes = 0;
+  if (sleepTickId) { clearInterval(sleepTickId); sleepTickId = null; }
+}
+function setSleepTimer(mins) {
+  clearSleepTimer();
+  if (!mins) return;
+  sleepMinutes = mins;
+  sleepEndAt = Date.now() + mins * 60 * 1000;
+  sleepTickId = setInterval(updateSleepBadge, 1000);
+}
+
+function collectStoryOfflineUrls() {
+  const urls = new Set([`${basePath}story.json`, `${basePath}narration-assets.json`]);
+  if (data?.audio) {
+    for (const list of Object.values(data.audio)) {
+      if (Array.isArray(list)) list.forEach(f => { if (f) urls.add(basePath + f); });
+    }
+  }
+  if (Array.isArray(data?.scenes)) {
+    for (const s of data.scenes) {
+      const m = String(s).match(/src=["']([^"']+)["']/);
+      if (m && m[1]) urls.add(m[1]);
+    }
+  }
+  return [...urls];
+}
+async function checkOfflineStatus() {
+  if (typeof caches === 'undefined') return;
+  try {
+    const cache = await caches.open(OFFLINE_CACHE);
+    const hit = await cache.match(`${basePath}story.json`);
+    offlineSaved = Boolean(hit);
+  } catch { offlineSaved = false; }
+}
+async function saveStoryOffline() {
+  if (typeof caches === 'undefined' || offlineBusy) return;
+  offlineBusy = true; render();
+  try {
+    const cache = await caches.open(OFFLINE_CACHE);
+    const urls = collectStoryOfflineUrls();
+    await Promise.all(urls.map(u => cache.add(u).catch(() => {})));
+    offlineSaved = true;
+  } catch { /* ignore */ }
+  offlineBusy = false; render();
+}
+async function shareCurrentStory() {
+  const page = activeMode === 'theatre' ? activeClip : pageIdx;
+  const shareUrl = `${location.origin}${location.pathname}?s=${encodeURIComponent(slug)}#story/${activeMode}/${page}`;
+  const shareTitle = `${data.story.title}｜家庭時光365`;
+  const shareText = `一起來讀《${data.story.title}》（${unitChar} ${unitEn}）：${data.story.description}`;
+  try {
+    if (navigator.share) {
+      await navigator.share({title: shareTitle, text: shareText, url: shareUrl});
+      shareStatus = '已開啟分享！';
+    } else if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(shareUrl);
+      shareStatus = '✅ 已複製連結！';
+    } else {
+      shareStatus = '請複製網址列分享';
+    }
+  } catch { shareStatus = ''; }
+  render();
+  if (shareStatus) setTimeout(() => { shareStatus = ''; const el = root.querySelector('#share-story-btn'); if (el) el.textContent = '🔗 分享這篇'; }, 2400);
+}
 
 function saveProgress() {
   try {
     const p = activeMode === 'theatre' ? activeClip : pageIdx;
     localStorage.setItem(storageKey, JSON.stringify({mode: activeMode, page: p}));
+    localStorage.setItem(LAST_READ_KEY, JSON.stringify({slug, mode: activeMode, page: p, at: Date.now()}));
   } catch { /* ignore */ }
 }
 
@@ -320,8 +425,9 @@ function render(turnDir = '') {
   else body = renderComic();
 
   const done = isStoryCompleted();
+  const fav = isStoryFav();
   const prefsBar = `
-    <div class="prefs-bar" aria-label="閱讀舒適度調整">
+    <div class="prefs-bar" aria-label="閱讀舒適度與睡前設定">
       <div class="prefs-group">
         <span>🔤 字體：</span>
         ${[[0.9, '小'], [1, '適中'], [1.15, '大'], [1.3, '特大']].map(([v, lbl]) =>
@@ -329,11 +435,28 @@ function render(turnDir = '') {
       </div>
       <div class="prefs-group">
         <span>🔊 語速：</span>
-        ${[[0.8, '0.8× 慢速'], [1, '1.0× 標準'], [1.15, '1.15× 輕快']].map(([v, lbl]) =>
+        ${[[0.8, '0.8×'], [1, '1.0×'], [1.15, '1.15×']].map(([v, lbl]) =>
           `<button type="button" class="pref-chip ${prefs.rate === v ? 'active' : ''}" data-rate="${v}">${lbl}</button>`).join('')}
+      </div>
+      <div class="prefs-group">
+        <span>🎨 模式：</span>
+        ${[['day', '☀️ 日間'], ['warm', '🕯️ 護眼'], ['night', '🌙 夜間']].map(([v, lbl]) =>
+          `<button type="button" class="pref-chip ${prefs.theme === v ? 'active' : ''}" data-theme="${v}">${lbl}</button>`).join('')}
+      </div>
+      <div class="prefs-group">
+        <span>ㄅ 注音：</span>
+        <button type="button" id="pref-ruby-btn" class="pref-chip ${showRuby ? 'active' : ''}">${showRuby ? '顯示中' : '已隱藏'}</button>
+      </div>
+      <div class="prefs-group">
+        <span>⏰ 睡前定時：</span>
+        ${[[0, '關'], [10, '10分'], [20, '20分'], [30, '30分']].map(([m, lbl]) =>
+          `<button type="button" class="pref-chip ${sleepMinutes === m ? 'active' : ''}" data-sleep="${m}">${lbl}</button>`).join('')}
+        <span id="sleep-countdown" class="sleep-badge"></span>
       </div>
       <button id="star-checkin-btn" type="button" class="${done ? 'btn-soft star-done-btn' : 'btn-main'}">${done ? '🌟 已完成共讀（已集星）' : '⭐ 讀完打卡集星星'}</button>
     </div>`;
+
+  const offlineLabel = offlineBusy ? '⏳ 保存中…' : offlineSaved ? '✅ 已離線保存' : '📥 離線保存本篇';
 
   root.innerHTML = `
     <div class="exp-hero">
@@ -344,6 +467,11 @@ function render(turnDir = '') {
           <h1>${esc(data.story.title)}</h1>
           <p>${esc(data.story.description)}</p>
         </div>
+      </div>
+      <div class="exp-hero-actions">
+        <button id="fav-story-btn" type="button" class="btn-soft ${fav ? 'fav-active' : ''}">${fav ? '❤️ 已收藏' : '🤍 收藏'}</button>
+        <button id="share-story-btn" type="button" class="btn-soft">${shareStatus || '🔗 分享這篇'}</button>
+        ${typeof caches !== 'undefined' ? `<button id="offline-story-btn" type="button" class="btn-soft ${offlineSaved ? 'offline-done' : ''}" ${offlineBusy ? 'disabled' : ''}>${offlineLabel}</button>` : ''}
       </div>
     </div>
     <div class="mode-switcher" role="tablist" aria-label="選擇分齡體驗方式">
@@ -356,6 +484,10 @@ function render(turnDir = '') {
     ${body}
     ${renderStoryNav()}`;
 
+  updateSleepBadge();
+  root.querySelector('#fav-story-btn')?.addEventListener('click', () => { toggleStoryFav(); render(); });
+  root.querySelector('#share-story-btn')?.addEventListener('click', () => { shareCurrentStory(); });
+  root.querySelector('#offline-story-btn')?.addEventListener('click', () => { saveStoryOffline(); });
   root.querySelectorAll('[data-font]').forEach(b => b.addEventListener('click', () => {
     prefs.fontScale = Number(b.dataset.font); savePrefs(prefs); render();
   }));
@@ -364,6 +496,15 @@ function render(turnDir = '') {
     const v = root.querySelector('#chapter-video');
     if (v) v.playbackRate = prefs.rate;
     render();
+  }));
+  root.querySelectorAll('[data-theme]').forEach(b => b.addEventListener('click', () => {
+    prefs.theme = b.dataset.theme; savePrefs(prefs); render();
+  }));
+  root.querySelector('#pref-ruby-btn')?.addEventListener('click', () => {
+    showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render();
+  });
+  root.querySelectorAll('[data-sleep]').forEach(b => b.addEventListener('click', () => {
+    setSleepTimer(Number(b.dataset.sleep)); render();
   }));
   root.querySelector('#star-checkin-btn')?.addEventListener('click', () => {
     markStoryComplete(); render();
@@ -388,7 +529,7 @@ function render(turnDir = '') {
       pageIdx = target;
       render(dir);
     }));
-    root.querySelector('#btn-ruby')?.addEventListener('click', () => { showRuby = !showRuby; render(); });
+    root.querySelector('#btn-ruby')?.addEventListener('click', () => { showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render(); });
     root.querySelector('#btn-read')?.addEventListener('click', () => {
       const file = data.audio[activeMode][pageIdx];
       if (file) playAudio(file);
@@ -456,6 +597,14 @@ function render(turnDir = '') {
       if (stagePlaying || currentAudio) { stopAudio(); render(); }
       else playClip(activeClip);
     });
+    const audioStage = root.querySelector('.audio-stage');
+    let stageTouchX = 0;
+    audioStage?.addEventListener('touchstart', e => { stageTouchX = e.changedTouches[0].clientX; }, {passive: true});
+    audioStage?.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - stageTouchX;
+      if (dx < -45 && activeClip < segs.length - 1) playClip(activeClip + 1);
+      else if (dx > 45 && activeClip > 0) playClip(activeClip - 1);
+    }, {passive: true});
 
     const video = root.querySelector('#chapter-video');
     if (video) {
@@ -483,7 +632,7 @@ function render(turnDir = '') {
   }
 
   if (activeMode === 'comic') {
-    root.querySelector('#comic-ruby-btn')?.addEventListener('click', () => { showRuby = !showRuby; render(); });
+    root.querySelector('#comic-ruby-btn')?.addEventListener('click', () => { showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render(); });
     root.querySelectorAll('[data-comic-play]').forEach(panel => {
       const trigger = () => {
         const idx = Number(panel.dataset.comicPlay);
@@ -522,6 +671,7 @@ try {
   document.title = `${data.story.title}｜家庭時光365`;
 
   loadInitialRoute();
+  await checkOfflineStatus();
   render();
 } catch {
   root.innerHTML = '<section class="library-header"><h1>暫時無法載入故事</h1><p>請確認網址，或重新整理再試一次。</p><a href="./index.html">回故事書架</a></section>';

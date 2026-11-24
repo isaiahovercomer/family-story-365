@@ -255,3 +255,66 @@
 @media(prefers-reduced-motion:reduce){
   .book-spread.turning-next,.book-spread.turning-prev{animation:none}
 }
+
+/* === 故事頁收藏 / 分享 / 離線按鈕 & 睡前倒數 === */
+.exp-hero-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.fav-active{background:#fff0f0 !important;border-color:#e05263 !important;color:#c93545 !important}
+.offline-done{background:#eaf7ef !important;border-color:#1c7c68 !important;color:#145c4d !important}
+.sleep-badge{font-size:12.5px;font-weight:700;color:var(--green);margin-left:4px}
+
+/* === 護眼暖黃模式（低藍光暖紙） === */
+html[data-read-theme="warm"] body.watercolor-page{background:#f7ebd2 !important;color:#382a1e}
+html[data-read-theme="warm"] .header,
+html[data-read-theme="warm"] .exp-hero,
+html[data-read-theme="warm"] .prefs-bar,
+html[data-read-theme="warm"] .mode-pill,
+html[data-read-theme="warm"] .book-spread,
+html[data-read-theme="warm"] .spread-right,
+html[data-read-theme="warm"] .theatre-box,
+html[data-read-theme="warm"] .comic-sheet,
+html[data-read-theme="warm"] .c-bubble-wrap,
+html[data-read-theme="warm"] .c-bubble{background:#fbf2dd !important;color:#382a1e !important;border-color:#d8c29d !important}
+html[data-read-theme="warm"] .spread-text,
+html[data-read-theme="warm"] .ref-card p{color:#382a1e !important}
+
+/* === 夜間低藍光模式（睡前關燈共讀） === */
+html[data-read-theme="night"] body.watercolor-page{background:#121816 !important;color:#e6eee9}
+html[data-read-theme="night"] .watercolor-backdrop{opacity:.14}
+html[data-read-theme="night"] .header,
+html[data-read-theme="night"] .exp-hero,
+html[data-read-theme="night"] .prefs-bar,
+html[data-read-theme="night"] .mode-pill,
+html[data-read-theme="night"] .book-spread,
+html[data-read-theme="night"] .spread-left,
+html[data-read-theme="night"] .spread-right,
+html[data-read-theme="night"] .theatre-box,
+html[data-read-theme="night"] .comic-sheet,
+html[data-read-theme="night"] .c-bubble-wrap,
+html[data-read-theme="night"] .c-bubble,
+html[data-read-theme="night"] .ref-card,
+html[data-read-theme="night"] .clip-card,
+html[data-read-theme="night"] .theatre-caption-bar{
+  background:#1c2522 !important;color:#e6eee9 !important;border-color:#334640 !important;box-shadow:none !important;
+}
+html[data-read-theme="night"] .pref-chip,
+html[data-read-theme="night"] .btn-soft{background:#24312d !important;color:#dff0e8 !important;border-color:#3d554d !important}
+html[data-read-theme="night"] .pref-chip.active,
+html[data-read-theme="night"] .mode-pill.active,
+html[data-read-theme="night"] .clip-card.active{background:#2d7a67 !important;color:#ffffff !important;border-color:#6bc9b1 !important}
+html[data-read-theme="night"] h1,
+html[data-read-theme="night"] h2,
+html[data-read-theme="night"] h3,
+html[data-read-theme="night"] h4,
+html[data-read-theme="night"] strong,
+html[data-read-theme="night"] .spread-kicker,
+html[data-read-theme="night"] .spread-title,
+html[data-read-theme="night"] .prefs-group,
+html[data-read-theme="night"] .sleep-badge,
+html[data-read-theme="night"] .brand{color:#a8e4d3 !important}
+html[data-read-theme="night"] .spread-text,
+html[data-read-theme="night"] .spread-text p,
+html[data-read-theme="night"] .ref-card p,
+html[data-read-theme="night"] .c-bubble,
+html[data-read-theme="night"] .footer{color:#e6eee9 !important}
+html[data-read-theme="night"] img.scene,
+html[data-read-theme="night"] svg.scene{filter:brightness(.86) contrast(1.03)}

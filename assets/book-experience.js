@@ -99,7 +99,7 @@ let theatreAutoPause = true, activeClip = 0, currentAudio = null, pausedPromptTe
 let autoReading = false;
 let unitChar = '真', unitEn = 'Genuine';
 let sleepEndAt = 0, sleepMinutes = 0, sleepTickId = null;
-let offlineSaved = false, offlineBusy = false, shareStatus = '';
+let offlineSaved = false, offlineBusy = false, offlineStatus = '', shareStatus = '';
 
 function loadNote() {
   try {
@@ -184,32 +184,49 @@ function collectStoryOfflineUrls() {
       if (Array.isArray(list)) list.forEach(f => { if (f) urls.add(basePath + f); });
     }
   }
-  if (Array.isArray(data?.scenes)) {
-    for (const s of data.scenes) {
-      const m = String(s).match(/src=["']([^"']+)["']/);
-      if (m && m[1]) urls.add(m[1]);
+  for (const scene of data?.scenes || []) {
+    for (const match of String(scene).matchAll(/src=["']([^"']+)["']/g)) urls.add(match[1]);
+  }
+  if (data?.media?.video && data.videoStatus !== 'pending') {
+    for (const key of ['video', 'poster', 'subtitles']) {
+      if (data.media[key]) urls.add(basePath + data.media[key]);
     }
   }
   return [...urls];
 }
 async function checkOfflineStatus() {
+  offlineSaved = false;
   if (typeof caches === 'undefined') return;
   try {
     const cache = await caches.open(OFFLINE_CACHE);
-    const hit = await cache.match(`${basePath}story.json`);
-    offlineSaved = Boolean(hit);
+    const hits = await Promise.all(collectStoryOfflineUrls().map(url => cache.match(url)));
+    offlineSaved = hits.length > 0 && hits.every(Boolean);
   } catch { offlineSaved = false; }
 }
 async function saveStoryOffline() {
   if (typeof caches === 'undefined' || offlineBusy) return;
-  offlineBusy = true; render();
+  offlineBusy = true; offlineStatus = ''; render();
   try {
     const cache = await caches.open(OFFLINE_CACHE);
     const urls = collectStoryOfflineUrls();
-    await Promise.all(urls.map(u => cache.add(u).catch(() => {})));
-    offlineSaved = true;
-  } catch { /* ignore */ }
-  offlineBusy = false; render();
+    let failed = 0;
+    // Limit concurrent downloads; retry only missing files after an interrupted save.
+    for (let i = 0; i < urls.length; i += 4) {
+      const results = await Promise.allSettled(urls.slice(i, i + 4).map(async url => {
+        if (!await cache.match(url)) await cache.add(url);
+      }));
+      failed += results.filter(result => result.status === 'rejected').length;
+    }
+    await checkOfflineStatus();
+    if (!offlineSaved) offlineStatus = failed
+      ? `⚠️ ${failed} 個檔案未保存，點此重試`
+      : '⚠️ 保存不完整，點此重試';
+  } catch {
+    offlineSaved = false;
+    offlineStatus = '⚠️ 保存失敗，請確認網路與裝置空間後重試';
+  } finally {
+    offlineBusy = false; render();
+  }
 }
 async function shareCurrentStory() {
   const page = activeMode === 'theatre' ? activeClip : pageIdx;
@@ -520,7 +537,7 @@ function render(turnDir = '', keepAuto = false) {
       <button id="star-checkin-btn" type="button" class="${done ? 'btn-soft star-done-btn' : 'btn-main'}">${done ? '🌟 已完成共讀（已集星）' : '⭐ 讀完打卡集星星'}</button>
     </div>`;
 
-  const offlineLabel = offlineBusy ? '⏳ 保存中…' : offlineSaved ? '✅ 已離線保存' : '📥 離線保存本篇';
+  const offlineLabel = offlineBusy ? '⏳ 保存中…' : offlineStatus || (offlineSaved ? '✅ 已離線保存' : '📥 離線保存本篇');
 
   root.innerHTML = `
     <div class="exp-hero">

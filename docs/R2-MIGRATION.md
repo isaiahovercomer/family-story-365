@@ -1,10 +1,25 @@
 # R2 媒體搬遷
 
-狀態（2026-11-25）：使用者已設定 GitHub Actions Secrets，首次上傳與校驗已啟動。正式網站尚未切換；完成情形以 Actions 結果及報告為準。
+狀態（2026-11-25）：R2 上傳與網站接入已完成。4,846 檔、310.56 MB 於台灣時間 18:29 完成上傳與逐檔 SHA-256 校驗；網站於本輪部署後已確認透過原網址讀取 R2。
 
-搬遷工作：https://github.com/isaiahovercomer/family-story-365/actions/runs/45590859440
+- 上傳紀錄：https://github.com/isaiahovercomer/family-story-365/actions/runs/45590859440
+- 接入版本：a0c3a84186809e057eac99f6cca8bebea2c40470，Cloudflare Pages 部署成功。
+- 47 項單元測試通過；Ubuntu 與 Windows CI 通過。
+- 正式站抽驗 MP3、MP4、SVG、VTT：回應標示 X-Media-Source: r2；下載 SHA-256 與本地原檔一致；Range bytes=0-31 回傳 206，內容正確。首頁回傳 200。
+- Android/iOS 實機播放與完整離線操作尚未重新實測。
 
-工作流程 `.github/workflows/r2-migration.yml` 僅在該流程檔變動或手動執行時啟動，不隨一般網站更新重複上傳。Secrets 僅注入上傳步驟；完成或失敗均保存不含憑證的校驗報告 14 天。
+## 現行架構
+
+`wrangler.toml` 將 `STORY_MEDIA` 綁定到 `familytime365-media`。
+`functions/stories/[[path]].js` 在既有 /stories/ 路徑提供媒體；前端與 JSON 不改網址。
+`_routes.json` 只讓媒體副檔名呼叫 Function，首頁、程式碼與 JSON 維持靜態服務。
+因此不需要公開 R2 儲存桶、另購網域或設定跨來源 CORS。
+R2 缺檔、未綁定或讀取異常時回到現有靜態原檔；原始素材與 Git 歷史均保留。
+目前是「流量讀取來源切換」，尚未移除 Pages 部署中的備援媒體，因此部署包容量尚未縮小。
+Function 每次未命中瀏覽器快取的媒體請求會查詢 R2 metadata，GET 再讀取內容；瀏覽器快取一小時，尚未額外實作 edge Cache API。應監看 Workers / R2 請求量。
+GitHub Pages 舊網址仍使用原靜態媒體。
+
+搬遷工作流程只在流程檔變動或手動觸發時執行，不隨一般網站更新重複上傳。密鑰僅注入上傳步驟；報告保存 14 天。
 
 ## 本次範圍
 
@@ -34,7 +49,7 @@ python scripts/migrate-r2.py verify-public
 預設報告在 `/tmp/family365-r2-report.json`，Windows 請以 `--report` 指定可寫入路徑。腳本不建立儲存桶、不更改公開權限、不刪除任何檔案，也不切換網站。
 每次重新執行都會掃描來源：同 hash 與大小的物件略過，異動同名物件拒絕覆寫。新物件以條件寫入防止競爭覆蓋，上傳後下載比對 SHA-256。錯誤會中止，修復後可重跑；完整性報告 complete=false 表示未完成。
 
-## 公開讀取與 CORS
+## 備用方案：另設媒體網域與 CORS（目前不需要）
 
 正式公開媒體應綁定自己的媒體網域；r2.dev 僅供開發測試，不能當成正式流量方案。若沒有自己的網域，可另實作 Pages Function / Worker 讀取 R2 binding，但須處理 Range、快取與請求費用，再進行切換。
 
@@ -52,13 +67,13 @@ python scripts/migrate-r2.py verify-public
 }
 ```
 
-## 切換閘門（尚未完成）
+## 後續驗證與容量整理
 
-1. 上傳成功，再以公開網址逐檔驗證 SHA-256 與 CORS。
-2. 檢查音檔／影片 Range 請求、MIME、字幕與行動裝置播放。
-3. 網站加入統一媒體來源設定，涵蓋首頁封面、故事場景、音訊、影片、字幕、分享與離線下載；JSON 仍本地讀取。
-4. 小量故事驗證後才切全部，更新 Service Worker 快取版本。保留原路徑與原媒體可即時回復。
-5. 不以刪除 Git 原檔當成本輪搬遷步驟，歷史檔案清理另行評估。
+1. 已完成 authenticated 上傳完整校驗及正式站四種媒體抽驗；可繼續擴大抽樣。
+2. Android/iOS 實測播放、拖曳進度、字幕、離線保存。
+3. 觀察 Workers / R2 請求量，視需要加入 edge Cache API 或自訂媒體網域。
+4. 完成備援替代設計後，再評估從部署產物排除媒體；此輪不刪除來源或 Git 歷史。
+5. 回復：取消媒體 Function 路由即可回到原靜態服務。R2 物件保留，不需重新下載。
 
 ## 官方文件
 

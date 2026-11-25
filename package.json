@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test reader.test.mjs",
+    "test": "node --test reader.test.mjs tests/r2-media.test.mjs",
     "test:http": "node tests/run-smoke.mjs",
     "verify": "npm test && npm run test:http"
   }

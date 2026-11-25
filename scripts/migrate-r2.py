@@ -80,9 +80,12 @@ def verify_public(base, item):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['inventory', 'upload', 'verify-public'])
+    parser.add_argument('--media-prefix', default='', help='Only basenames starting with this prefix')
     parser.add_argument('--report', type=Path, default=Path('/tmp/family365-r2-report.json'))
     args = parser.parse_args()
-    items = inventory()
+    items = [item for item in inventory() if Path(item['key']).name.startswith(args.media_prefix)]
+    if not items:
+        raise SystemExit('No media match the selected prefix')
     report = {'action': args.action, 'files': len(items), 'bytes': sum(i['bytes'] for i in items),
               'complete': False, 'items': items}
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')

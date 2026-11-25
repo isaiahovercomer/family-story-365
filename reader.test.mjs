@@ -534,3 +534,41 @@ test('閱讀器依單元設定每三個一組色系並顯示藝術中文與英�
   assert.equal(catalog.filter(e => e.source?.unit === '真').length, 12);
   assert.equal(catalog.filter(e => e.source?.unit === '準').length, 12);
 });
+
+test('新漫畫介面依裝置選擇單格或整頁，保留頁碼並限制越界', () => {
+  const source = readFileSync(new URL('./assets/book-experience.js', import.meta.url), 'utf8');
+  const modeFn = source.slice(source.indexOf('function comicSingleView()'), source.indexOf('let unitChar'));
+  const renderFn = source.slice(source.indexOf('function renderComic()'), source.indexOf("function render(turnDir"));
+  const ctx = vm.createContext({window: {matchMedia: () => ({matches: true})}, comicView: 'auto',
+    data, pageIdx: 2, showRuby: true, autoReading: false, esc: String, annotate: text => text,
+    comicLayouts: [{span: 'span-6', zoom: 'wide'}]});
+  vm.runInContext(modeFn + renderFn, ctx);
+  let html = ctx.renderComic();
+  assert.equal((html.match(/ hidden tabindex/g) || []).length, data.versions.comic.pages.length - 1);
+  assert.match(html, /第 3 \/ 6 格/);
+  ctx.comicView = 'all'; html = ctx.renderComic();
+  assert.equal((html.match(/ hidden tabindex/g) || []).length, 0);
+  ctx.comicView = 'auto'; ctx.window.matchMedia = () => ({matches: false});
+  assert.equal(ctx.comicSingleView(), false);
+  ctx.comicView = 'single'; ctx.pageIdx = 999; html = ctx.renderComic();
+  assert.equal(ctx.pageIdx, data.versions.comic.pages.length - 1);
+  assert.match(html, /id="comic-next-btn"[^>]*disabled/);
+});
+
+test('漫畫翻格更新可見畫格與書籤，停止朗讀且不超出首尾', () => {
+  const source = readFileSync(new URL('./assets/book-experience.js', import.meta.url), 'utf8');
+  const start = source.indexOf('    const selectComicPanel =');
+  const end = source.indexOf("    root.querySelector('#comic-view-btn')", start);
+  const nodes = new Map(); const panels = Array.from({length: 3}, () => ({hidden: false, classList: {remove(){}}}));
+  let stopped = 0, saved = 0;
+  const ctx = vm.createContext({panels, pageIdx: 0, comicSingleView: () => true,
+    stopAudio: () => stopped++, saveProgress: () => saved++, root: {querySelector: key => {
+      if (!nodes.has(key)) nodes.set(key, {}); return nodes.get(key);
+    }}});
+  vm.runInContext(source.slice(start,end) + '\nthis.select = selectComicPanel;', ctx);
+  ctx.select(1); assert.equal(ctx.pageIdx, 1); assert.deepEqual(panels.map(p=>p.hidden), [true,false,true]);
+  assert.equal(stopped, 1); assert.equal(saved, 1);
+  ctx.select(2, false); assert.equal(stopped, 1); assert.equal(nodes.get('#comic-next-btn').disabled,true);
+  ctx.select(3); assert.equal(ctx.pageIdx,2); assert.equal(saved,2);
+  ctx.select(0); assert.equal(nodes.get('#comic-prev-btn').disabled,true);
+});

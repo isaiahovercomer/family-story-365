@@ -1,0 +1,7 @@
+name = "familytime365"
+pages_build_output_dir = "."
+compatibility_date = "2026-11-25"
+
+[[r2_buckets]]
+binding = "STORY_MEDIA"
+bucket_name = "familytime365-media"

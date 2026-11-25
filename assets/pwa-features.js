@@ -235,6 +235,11 @@ function startSpotlightTour() {
   const isCatalog = Boolean(document.getElementById('catalog'));
   const rawSteps = isCatalog ? [
     {
+      selector: '#parent-guide-title',
+      title: '家長共讀指南・先選陪伴方式',
+      text: '首頁整理了四種分齡版本的呈現與陪伴建議。年齡只是參考：可依孩子的興趣與閱讀能力自由選擇，進入故事後也能隨時切換。'
+    },
+    {
       selector: '#catalog-units',
       title: '1. 三單元一組・明亮品格色系',
       text: '第 1 行是「全部 365 篇」與「性格總覽」，下面每三個單元排成同一行、共用專屬明亮色系！點選任一單元就會自動切換整頁主題色。'

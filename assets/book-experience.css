@@ -370,3 +370,17 @@ html[data-read-theme="night"] .notes-card textarea{background:#1c2522 !important
  .book-spread,.audio-stage svg,.audio-stage img,.audio-stage image,.c-panel{animation:none!important;transition:none!important}
 }
 @media print{.parent-settings,.narration-feedback{display:none!important}}
+
+/* Age-specific shared-reading tasks and text-first older reader. */
+.learning-card{margin:20px 0;padding:20px;border:1px solid #cbd9ce;border-radius:18px;background:var(--card,#fff);color:inherit;overflow-wrap:anywhere}
+.learning-card h3{margin:0 0 12px;color:var(--green)}
+.learning-card p{line-height:1.85;margin:10px 0}
+.learning-card summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}
+.learning-card small{display:block;line-height:1.7;color:inherit;opacity:.8}
+.book-spread.mode-reader.text-first{grid-template-columns:1fr;min-height:0}
+.book-spread.mode-reader.text-first::after,.book-spread.mode-reader.text-first .spread-left{display:none}
+.book-spread.mode-reader.text-first .spread-right{width:100%;max-width:850px;margin:0 auto;box-sizing:border-box}
+.reader-page-label{font-size:14px;color:inherit;opacity:.8}
+html[data-read-theme="night"] .learning-card{background:#22332d;color:#edf3ee;border-color:#587062}
+html[data-read-theme="warm"] .learning-card{background:#fff6e3}
+@media print{.learning-card details p{display:block}.learning-card summary{display:none}#reader-art-toggle{display:none}}

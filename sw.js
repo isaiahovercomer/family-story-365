@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v7';
+const CACHE_NAME = 'family-story-365-shell-v8';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 const SHELL_ASSETS = [
   './',
@@ -25,7 +25,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE_NAME && k !== OFFLINE_STORIES_CACHE).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => k.startsWith('family-story-365-shell-') && k !== CACHE_NAME).map(k => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
 });

@@ -572,3 +572,42 @@ test('漫畫翻格更新可見畫格與書籤，停止朗讀且不超出首尾',
   ctx.select(3); assert.equal(ctx.pageIdx,2); assert.equal(saved,2);
   ctx.select(0); assert.equal(nodes.get('#comic-prev-btn').disabled,true);
 });
+
+function launchNarration() {
+  const source = readFileSync(new URL('./assets/book-experience.js', import.meta.url), 'utf8');
+  const code = source.slice(source.indexOf("let audioError = ''"), source.indexOf('function getTheatreSegments()'));
+  const nodes = new Map(), audios = [];
+  class AudioMock {
+    constructor(src) {this.src=src; audios.push(this);}
+    play() {return new Promise((resolve,reject)=>{this.resolve=resolve;this.reject=reject;});}
+    pause() {this.paused=true;}
+  }
+  const ctx = vm.createContext({Audio:AudioMock,currentAudio:null,stagePlaying:false,autoReading:false,
+    basePath:'./stories/test/',prefs:{rate:1},updateMediaSession(){},root:{
+      querySelector(selector){if(!nodes.has(selector))nodes.set(selector,{hidden:true,textContent:'',classList:{remove(){}}});return nodes.get(selector);},
+      querySelectorAll(){return [];}
+    }});
+  vm.runInContext(code,ctx);return {ctx,audios,nodes};
+}
+
+test('新閱讀器朗讀失敗顯示重播，重試不跳段或偷偷連讀', async () => {
+  const {ctx,audios,nodes}=launchNarration();let ended=0;ctx.autoReading=true;
+  ctx.playAudio('page.mp3',()=>ended++,'第一頁',true);audios[0].reject(new Error('offline'));
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(ctx.currentAudio,null);assert.equal(ctx.autoReading,false);assert.equal(ended,0);
+  assert.match(nodes.get('#narration-status').textContent,/無法播放/);
+  assert.equal(nodes.get('#narration-retry').hidden,false);
+  vm.runInContext('retryNarration()',ctx);assert.equal(audios[1].src,'./stories/test/page.mp3');
+  assert.equal(nodes.get('#narration-retry').hidden,true);audios[1].onended();assert.equal(ended,0);
+});
+
+test('切換朗讀後舊音檔事件不能停止新音檔，手動停止清除回呼', async () => {
+  const {ctx,audios,nodes}=launchNarration();let ended=0;
+  ctx.playAudio('old.mp3',()=>ended++);const oldEnd=audios[0].onended,oldError=audios[0].onerror;
+  ctx.playAudio('new.mp3',()=>ended++);oldEnd();oldError();audios[0].reject(new Error('late'));
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(ctx.currentAudio,audios[1]);assert.equal(ended,0);assert.equal(audios[0].paused,true);
+  assert.equal(nodes.get('#narration-stop').hidden,false);
+  const newEnd=audios[1].onended;ctx.stopAudio();newEnd();assert.equal(ended,0);
+  assert.equal(audios[1].onended,null);assert.equal(nodes.get('#narration-stop').hidden,true);
+});

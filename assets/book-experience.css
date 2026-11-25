@@ -346,3 +346,15 @@ html[data-read-theme="night"] .notes-card textarea{background:#1c2522 !important
   .comic-layout{gap:10px !important}
   .c-panel{break-inside:avoid}
 }
+
+/* Single-panel comic reading, with a full-page option on every device. */
+.comic-navigation{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.comic-navigation button{min-height:44px}
+.comic-navigation button:disabled{opacity:.45;cursor:default}
+.comic-single .comic-layout{display:block;max-width:900px;margin-inline:auto}
+.comic-layout .c-panel[hidden]{display:none}
+.comic-single .c-panel{width:100%;box-sizing:border-box}
+@media print{
+  .comic-navigation,#comic-view-btn{display:none!important}
+  .comic-layout .c-panel[hidden]{display:block!important}
+}

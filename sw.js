@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v9';
+const CACHE_NAME = 'family-story-365-shell-v10';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 const SHELL_ASSETS = [
   './',
@@ -39,11 +39,30 @@ self.addEventListener('fetch', event => {
     event.respondWith(
       fetch(event.request)
         .then(res => {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then(c => c.put(event.request, copy)).catch(() => {});
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then(c => c.put(event.request, copy)).catch(() => {});
+          }
           return res;
         })
-        .catch(() => caches.match(event.request))
+        .catch(async () => {
+          const cached = await caches.match(event.request);
+          if (cached) return cached;
+          if (event.request.mode === 'navigate') {
+            const scope = new URL(self.registration.scope);
+            const route = url.pathname.slice(scope.pathname.length);
+            const shell = {'': 'index.html', 'index': 'index.html', 'index.html': 'index.html',
+              'story': 'story.html', 'story.html': 'story.html',
+              'book': 'book.html', 'book.html': 'book.html'}[route];
+            if (shell) {
+              const page = await caches.match(new URL(shell, scope).href);
+              if (page) return page;
+            }
+          }
+          return new Response('此內容尚未離線保存，請連線後再試。', {
+            status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'}
+          });
+        })
     );
     return;
   }

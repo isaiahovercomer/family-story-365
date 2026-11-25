@@ -11,16 +11,28 @@
   "lang": "zh-Hant-TW",
   "icons": [
     {
-      "src": "./assets/icon-192.png",
+      "src": "./assets/app-icon-v2-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./assets/icon-512.png",
+      "src": "./assets/app-icon-v2-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/app-maskable-v2-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
+  ],
+  "id": "./index.html",
+  "categories": [
+    "education",
+    "kids",
+    "books"
   ]
 }

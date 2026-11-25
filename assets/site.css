@@ -516,3 +516,17 @@ h1,h2,.story-card h2,.article h2,.page-copy h2{font-family:var(--font-display);c
 @media(max-width:640px){
   .passport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+
+/* Branded PWA entry and bounded spotlight guidance. */
+.brand-app-icon{display:block;width:48px;height:48px;border-radius:13px;flex-shrink:0;object-fit:contain}
+.header-actions{flex-wrap:wrap}
+.install-icon{display:block;border-radius:18px;margin:0 0 16px}
+.install-note{font-size:14px;line-height:1.8;color:var(--muted)}
+#install-status{line-height:1.85;white-space:normal}
+.tour-card{box-sizing:border-box;max-height:calc(100dvh - 24px);overflow-y:auto;color:#243c33}
+.tour-card .tour-footer{flex-wrap:wrap}.tour-card button{min-height:44px}
+@media(prefers-reduced-motion:reduce){.tour-spotlight,.tour-card{transition:none}}
+@media(max-width:480px){.brand-app-icon{width:40px;height:40px}.tour-card{padding:16px}.tour-nav{gap:4px}}
+
+.tour-card,#install-dialog{--ink:#243c33;--green:#165c50;--muted:#596b62;--accent-soft:#e5edda;background:#fffef9;color:#243c33}

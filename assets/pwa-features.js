@@ -1,6 +1,6 @@
 // PWA 安裝、每日定時共讀提醒（含開啟通知教學）與首次進入明暗聚光燈教學
 const REMINDER_KEY = 'family-story-365-reminder-v1';
-const TOUR_KEY = 'family-story-365-tour-v1';
+const TOUR_KEY = 'family-story-365-tour-v2-' + (location.pathname.endsWith('story') || /(?:story|book)\.html$/.test(location.pathname) ? 'reader' : 'catalog');
 
 let deferredInstallPrompt = null;
 let swRegistration = null;
@@ -10,6 +10,7 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js').then(reg => {
       swRegistration = reg;
+      reg.update().catch(() => {});
     }).catch(() => {});
   });
 }
@@ -19,6 +20,61 @@ window.addEventListener('beforeinstallprompt', event => {
   deferredInstallPrompt = event;
   document.querySelectorAll('[data-pwa-install]').forEach(btn => { btn.hidden = false; });
 });
+
+function isStandalone() {
+  return window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+}
+function installInstructions() {
+  if (isStandalone()) return '目前已從主畫面 App 開啟，可以直接開始閱讀。';
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios) return 'iPhone／iPad：用 Safari 開啟本網站，點「分享」，再選「加入主畫面」。若有「作為網頁 App 開啟」選項，請保持開啟。';
+  if (/Android/i.test(ua)) return 'Android：用 Chrome 開啟本網站，點選單 ⋮，再選「加入主畫面」或「安裝應用程式」。若在 LINE 等 App 內瀏覽，請先改用 Chrome 開啟。';
+  return '電腦：在 Chrome／Edge 使用網址列的安裝圖示或瀏覽器選單。Mac Safari 可從「檔案」選擇「加入 Dock」。選項名稱依瀏覽器版本略有不同。';
+}
+function refreshInstallButtons() {
+  document.querySelectorAll('[data-pwa-install]').forEach(btn => { btn.hidden = false; btn.textContent = isStandalone() ? '已在 App 中' : '加入主畫面'; });
+}
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  refreshInstallButtons();
+  const status = document.getElementById('install-status');
+  if (status) status.textContent = '已完成安裝，下次可以從主畫面開啟。';
+  const action = document.getElementById('install-confirm');
+  if (action) action.hidden = true;
+});
+function showInstallDialog() {
+  let dialog = document.getElementById('install-dialog');
+  if (!dialog) {
+    dialog = document.createElement('dialog');
+    dialog.id = 'install-dialog'; dialog.className = 'pwa-modal';
+    dialog.setAttribute('aria-labelledby', 'install-title');
+    dialog.innerHTML = `<button type="button" class="pwa-close" aria-label="關閉安裝說明">×</button>
+      <img class="install-icon" src="./assets/app-icon-v2-192.png" width="80" height="80" alt="">
+      <h2 id="install-title">把家庭時光放進主畫面</h2>
+      <p>每天點一下圖示，就能回來陪孩子讀故事。</p>
+      <p id="install-status" class="pwa-status" role="status"></p>
+      <button id="install-confirm" class="btn-main" type="button">安裝家庭時光365</button>
+      <p class="install-note">想離線讀故事？進入故事後，先點「離線保存本篇」。安裝 App 不會自動下載全部 365 篇。</p>`;
+    document.body.append(dialog);
+    dialog.querySelector('.pwa-close').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', e => { if (e.target === dialog) { const r=dialog.getBoundingClientRect(); if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) dialog.close(); } });
+    dialog.querySelector('#install-confirm').addEventListener('click', async () => {
+      const event = deferredInstallPrompt;
+      if (!event) return;
+      deferredInstallPrompt = null;
+      const btn = dialog.querySelector('#install-confirm'); btn.disabled = true;
+      try {
+        await event.prompt(); const choice = await event.userChoice;
+        dialog.querySelector('#install-status').textContent = choice.outcome === 'accepted' ? '已接受安裝，請依系統提示完成。' : '已取消安裝；需要時可再從瀏覽器選單加入主畫面。';
+      } catch { dialog.querySelector('#install-status').textContent = installInstructions(); }
+      finally { btn.disabled = false; btn.hidden = true; }
+    });
+  }
+  dialog.querySelector('#install-status').textContent = installInstructions();
+  dialog.querySelector('#install-confirm').hidden = !deferredInstallPrompt || isStandalone();
+  dialog.showModal();
+}
 
 function loadReminder() {
   try {
@@ -55,8 +111,8 @@ async function sendNotification(title, body) {
   if (!('Notification' in window) || Notification.permission !== 'granted') return false;
   const opts = {
     body,
-    icon: './assets/icon-192.png',
-    badge: './assets/icon-192.png',
+    icon: './assets/app-icon-v2-192.png',
+    badge: './assets/app-icon-v2-192.png',
     tag: 'family-story-365-daily'
   };
   try {
@@ -199,19 +255,7 @@ function ensureModal() {
     statusEl.textContent = `📅 已下載每天 ${time} 的行事曆提醒檔（.ics），點開即可加入手機行事曆！`;
   });
 
-  modal.querySelector('#pwa-install-btn').addEventListener('click', async () => {
-    if (deferredInstallPrompt) {
-      deferredInstallPrompt.prompt();
-      const choice = await deferredInstallPrompt.userChoice;
-      installHint.textContent = choice.outcome === 'accepted' ? '🎉 正在安裝到您的主畫面！' : '您已取消安裝，隨時可再點此按鈕。';
-      deferredInstallPrompt = null;
-    } else {
-      const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-      installHint.textContent = isIOS
-        ? '🍎 iPhone／iPad 請點 Safari 下方的「分享 ⬆️」按鈕，再點選「加入主畫面」即可安裝！'
-        : '📱 請點瀏覽器右上角選單（⋮）→ 選擇「安裝應用程式」或「加到主畫面」即可完成安裝！';
-    }
-  });
+  modal.querySelector('#pwa-install-btn').addEventListener('click', () => { modal.close(); showInstallDialog(); });
 
   return modal;
 }
@@ -230,46 +274,23 @@ setInterval(() => {
 }, 30000);
 
 // 3. 首次進入「明暗聚光燈使用教學」（Spotlight Onboarding Tour）
+let activeTourCleanup = null;
 function startSpotlightTour() {
+  activeTourCleanup?.();
   document.getElementById('tour-layer')?.remove();
   const isCatalog = Boolean(document.getElementById('catalog'));
   const rawSteps = isCatalog ? [
-    {
-      selector: '#parent-guide-title',
-      title: '家長共讀指南・先選陪伴方式',
-      text: '首頁整理了四種分齡版本的呈現與陪伴建議。年齡只是參考：可依孩子的興趣與閱讀能力自由選擇，進入故事後也能隨時切換。'
-    },
-    {
-      selector: '#catalog-units',
-      title: '1. 三單元一組・明亮品格色系',
-      text: '第 1 行是「全部 365 篇」與「性格總覽」，下面每三個單元排成同一行、共用專屬明亮色系！點選任一單元就會自動切換整頁主題色。'
-    },
-    {
-      selector: '#catalog-search',
-      title: '2. 快速搜尋想讀的故事',
-      text: '可以直接輸入故事名稱、關鍵字或品格英文單詞（例如 Genuine、Exact、Calm），立刻找到想陪孩子讀的那一篇。'
-    },
-    {
-      selector: '.story-card',
-      title: '3. 點進故事・四種分齡陪讀',
-      text: '每篇故事都內建「0–3 歲翻翻繪本」、「4–6 歲分段劇場」、「7–9 歲分格漫畫」與「10–12 歲翻書讀本」，注音貼心放在中文字下方！'
-    },
-    {
-      selector: '#reminder-open',
-      title: '4. 每日提醒 & 安裝到手機主畫面',
-      text: '點這裡可設定每天幾點跳出親子共讀提醒（附開啟通知教學與行事曆下載），也能一鍵把網站安裝成手機主畫面 App！'
-    }
+    {selector:'#parent-guide-title', title:'同一個故事，四種陪伴', text:'先看看分齡介紹，再依孩子的興趣與閱讀能力選擇。年齡只是參考，進入故事後也能隨時切換。'},
+    {selector:'#catalog-search', title:'找一本今天想讀的故事', text:'輸入故事名稱或關鍵字，也可以使用單元分類挑選品格主題。'},
+    {selector:'.story-card', title:'從故事封面開始', text:'點進故事後，可選繪本、劇場、漫畫或文字讀本。插畫正在分批更新為 D 蠟筆風格。'},
+    {selector:'#install-open', title:'放進手機主畫面', text:'點「加入主畫面」查看適合這台裝置的安裝方式。安裝後每天點圖示，就能回來共讀。'},
+    {selector:'#reminder-open', title:'留下每天的家庭時光', text:'網頁提醒需要網站保持開啟；若希望關閉網站後也能提醒，請下載並加入每日行事曆。'}
   ] : [
-    {
-      selector: '.mode-switcher',
-      title: '1. 四種分齡閱讀模式',
-      text: '可隨時切換「翻翻繪本」、「分段故事劇場」、「分格彩色漫畫」與「翻書橋樑讀本」，手機左右滑動就能像真書一樣翻頁！'
-    },
-    {
-      selector: '#reminder-open',
-      title: '2. 每日提醒 & 安裝 App',
-      text: '點這裡設定每天固定的家庭時光提醒，也能安裝到手機主畫面方便每天開啟。'
-    }
+    {selector:'.mode-switcher', title:'選擇孩子喜歡的閱讀方式', text:'繪本適合一起看圖，劇場搭配分段朗讀，漫畫可以逐格閱讀，讀本以文字為主。版本可自由切換。'},
+    {selector:'.parent-settings summary, .prefs-bar', title:'調整舒服的閱讀設定', text:'家長可以調整字級、語速、注音、明暗閱讀主題與睡前定時。繪本版先展開「家長設定」。'},
+    {selector:'#btn-read, #stage-play-btn, .comic-controls', title:'按自己的步調讀', text:'可逐頁聽朗讀，再手動翻頁；漫畫可切換單格或整頁。暫停時留點時間，讓孩子說說看見了什麼。'},
+    {selector:'#offline-story-btn', title:'出門前先存好這篇', text:'點「離線保存本篇」，等待保存完成後，即可在沒有網路時閱讀已保存的內容。'},
+    {selector:'#install-open', title:'每天從主畫面回來', text:'加入主畫面後，可以像 App 一樣開啟。右上方的「教學」隨時都能重新播放這份說明。'}
   ];
 
   const steps = rawSteps.filter(s => document.querySelector(s.selector));
@@ -293,29 +314,48 @@ function startSpotlightTour() {
       </div>
     </div>
   `;
+  const previousFocus = document.activeElement;
   document.body.append(layer);
 
   let idx = 0;
   const spot = layer.querySelector('#tour-spot');
   const card = layer.querySelector('#tour-card');
 
+  let positionTimer;
+  const onKey = event => {
+    if (event.key === 'Escape') { event.preventDefault(); finish(); }
+    if (event.key === 'Tab') {
+      const buttons = [...card.querySelectorAll('button:not(:disabled)')];
+      const first = buttons[0], last = buttons[buttons.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    }
+  };
   const finish = () => {
     try { localStorage.setItem(TOUR_KEY, 'done'); } catch { /* ignore */ }
+    clearTimeout(positionTimer);
+    window.removeEventListener('resize', positionStep);
+    window.removeEventListener('scroll', reposition);
+    document.removeEventListener('keydown', onKey);
     layer.remove();
+    activeTourCleanup = null;
+    previousFocus?.focus();
   };
 
   const positionStep = () => {
     const step = steps[idx];
     const target = document.querySelector(step.selector);
     if (!target) return finish();
-    target.scrollIntoView({behavior: 'smooth', block: 'center'});
-    setTimeout(() => {
+    target.scrollIntoView({behavior: 'instant', block: 'center'});
+    clearTimeout(positionTimer);
+    positionTimer = setTimeout(() => {
+      if (!layer.isConnected) return;
       const rect = target.getBoundingClientRect();
       const pad = 8;
       const top = Math.max(8, rect.top - pad);
       const left = Math.max(8, rect.left - pad);
       const width = Math.min(window.innerWidth - 16, rect.width + pad * 2);
-      const height = Math.min(window.innerHeight - 16, rect.height + pad * 2);
+      const height = Math.max(0, Math.min(window.innerHeight - top - 8, rect.bottom + pad - top));
 
       spot.style.top = `${top}px`;
       spot.style.left = `${left}px`;
@@ -330,23 +370,29 @@ function startSpotlightTour() {
 
       const cardH = card.offsetHeight || 200;
       const placeBelow = top + height + 14 + cardH < window.innerHeight;
-      card.style.top = placeBelow ? `${top + height + 14}px` : `${Math.max(12, top - cardH - 14)}px`;
+      card.style.top = `${Math.max(12, Math.min(window.innerHeight - cardH - 12, placeBelow ? top + height + 14 : top - cardH - 14))}px`;
       card.style.left = `${Math.max(12, Math.min(window.innerWidth - card.offsetWidth - 12, left))}px`;
-    }, 260);
+    }, 60);
   };
 
+  activeTourCleanup = finish;
   layer.querySelector('#tour-skip').addEventListener('click', finish);
   layer.querySelector('#tour-prev').addEventListener('click', () => { if (idx > 0) { idx--; positionStep(); } });
   layer.querySelector('#tour-next').addEventListener('click', () => {
     if (idx < steps.length - 1) { idx++; positionStep(); }
     else finish();
   });
+  const reposition = () => { clearTimeout(positionTimer); positionTimer = setTimeout(positionStep, 80); };
   window.addEventListener('resize', positionStep, {passive: true});
+  document.addEventListener('keydown', onKey);
+  layer.querySelector('#tour-next').focus({preventScroll:true});
   positionStep();
 }
 
 // 4. 綁定頁首按鈕與首次自動教學
 function initUI() {
+  refreshInstallButtons();
+  document.getElementById('install-open')?.addEventListener('click', showInstallDialog);
   document.getElementById('reminder-open')?.addEventListener('click', () => {
     ensureModal().showModal();
   });
@@ -366,3 +412,4 @@ function initUI() {
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initUI);
 else initUI();
+

@@ -20,7 +20,8 @@
 
 - 329 clear-05〈獨特的權利〉：六圖已發布，正式站逐圖確認 R2 來源及 SHA-256 相符；非歷史照片，太空艙為敘事示意。約 1.05 MB。
 - 330 clear-06〈製造飛機的萊特兄弟〉：六圖已製作及視覺檢查，隨本次提交發布；約 1.14 MB。
-- 331–365：待依序製作。
+- 331 clear-07〈不熄滅的燈塔〉：六圖完成，隨本次提交發布；第 4、5 幕清楚標示假設情境。
+- 332–365：待依序製作。
 - 1–328：仍維持既有插畫，不可宣稱全站已換完。
 
 ## 第 329 篇生成提示詞（內建圖片生成）
@@ -81,3 +82,35 @@ Create ONE full-bleed 16:9 illustration for a children's picture book. Reference
 Edit this exact crayon illustration. Remove father on left, replace with bushes. Retain only the two brothers observing their glowing paper kite at dusk. Replace kite wing pattern with plain uninterrupted pale yellow-green crayon color with NO veins, no rods, no intersecting lines. Retain short oval central butterfly body, simple butterfly silhouette, tail and string. Keep warm textured crayon style and boys' consistent appearance. No other changes. No text or symbols or crosses. Full16:9.
 
 Edit this illustration preserving the exact crayon texture, people, composition and night setting. Remove ALL the brown wooden rods crossing on the butterfly kite. Make its wings simple uninterrupted pale green and yellow glowing paper with only irregular crayon color texture, NO lines or framework or vein patterns on it; retain only one short oval butterfly body. Remove ALL window muntins/grids so each window is one plain glowing rectangle. Remove the father on far left and replace his area with leafy bushes; this scene is the boys' prank, father is absent. No crosses, plus symbols, religious imagery, text or logos. Keep boys, two surprised villagers and kite string. 16:9 full bleed.
+
+
+## 第331篇提示詞
+
+### Scene 1
+
+Use case illustration-story. ONE full bleed 16:9 children's story illustration. Reference image STYLE ONLY: exact chunky wax-crayon D style, broken ochre terracotta sage blue strokes and visible cream paper grain, rounded simple faces, NOT smooth digital painting or watercolor. Story: a visitor questions a conscientious lighthouse keeper on the Calais coast. Scene1 daylight outside a tall plain cream cylindrical lighthouse with red domed lantern roof and uninterrupted glass panes, sea in background. Keeper aged55, gray short beard, navy round knitted cap, navy coat, cream shirt, brown trousers. Visitor aged30 clean-shaven, short chestnut hair, sage jacket, tan trousers, plain shoulder satchel. They talk with friendly curious expressions; visitor gestures at lighthouse, keeper listens. Low coastal grasses, gulls, blue sea. Lighthouse architectural interpretation, not documentary. No text letters numerals logos flags watermark. No God Jesus divine personification, no halos, religious portraits statues altars idols or worship objects. No crosses or cross-shaped symbols, no crossing window bars or roof finial. Single scene only.
+
+### Scene 2
+
+Use case illustration-story. One full bleed16:9 children's illustration. Image1 STYLE ONLY: chunky D wax crayon with broken strokes and cream paper grain, warm ochre terracotta sage navy palette, rounded simple dot-eyed faces. Image2 exact characters and lighthouse continuity: gray short-bearded keeper navy knitted cap/navy coat/cream shirt/brown trousers; clean-shaven chestnut-haired visitor sage jacket tan trousers satchel; cream cylindrical lighthouse red domed top. No text numbers letters logos watermark flags. No God/Jesus or divine depiction/personification, no halo statues portraits idols altars religious or worship objects; no crosses/cross-shaped marks. Plain uninterrupted windows without intersecting muntins. Not watercolor or smooth digital painting. Scene 2: Interior lantern room in daytime. Medium close keeper patiently explains his responsibility to visitor while polishing the glass lamp housing with a cloth. Large cylindrical brass lens at right, sea visible through uninterrupted curved glass behind. Warm confident faces, conscientious care, no supernatural light.
+
+### Scene 3
+
+Use case illustration-story. One full bleed16:9 children's illustration. Image1 STYLE ONLY: chunky D wax crayon with broken strokes and cream paper grain, warm ochre terracotta sage navy palette, rounded simple dot-eyed faces. Image2 exact characters and lighthouse continuity: gray short-bearded keeper navy knitted cap/navy coat/cream shirt/brown trousers; clean-shaven chestnut-haired visitor sage jacket tan trousers satchel; cream cylindrical lighthouse red domed top. No text numbers letters logos watermark flags. No God/Jesus or divine depiction/personification, no halo statues portraits idols altars religious or worship objects; no crosses/cross-shaped marks. Plain uninterrupted windows without intersecting muntins. Not watercolor or smooth digital painting. Scene 3: Wide night seascape, cream lighthouse at far left casts broad warm light across deep blue sea. Three small early steamships follow safe open-water routes, rounded smokestacks and simple cabins, no masts or rigging/cross shapes. Tiny ordinary round cabin lights. No humans in foreground. Calm beautiful sky with tiny dot stars, no symbolic stars. Lighthouse and ships are practical navigation, not divine light.
+
+### Scene 4
+
+Use case illustration-story. One full bleed16:9 children's illustration. Image1 STYLE ONLY: chunky D wax crayon with broken strokes and cream paper grain, warm ochre terracotta sage navy palette, rounded simple dot-eyed faces. Image2 exact characters and lighthouse continuity: gray short-bearded keeper navy knitted cap/navy coat/cream shirt/brown trousers; clean-shaven chestnut-haired visitor sage jacket tan trousers satchel; cream cylindrical lighthouse red domed top. No text numbers letters logos watermark flags. No God/Jesus or divine depiction/personification, no halo statues portraits idols altars religious or worship objects; no crosses/cross-shaped marks. Plain uninterrupted windows without intersecting muntins. Not watercolor or smooth digital painting. Scene 4: Hypothetical scene of lighthouse lamp being unlit, shown as a quiet close-up of dark cylindrical brass lamp lens inside lantern room at night, distant dark blue sea visible. Keeper stands nearby thoughtfully examining lamp, same navy clothes. NO wreck, fire, death, supernatural figures or panic. Scene represents the visitor's what-if question, not an event claim. Clear readable gentle nighttime crayon palette.
+
+### Scene 5
+
+Use case illustration-story. One full bleed16:9 children's illustration. Image1 STYLE ONLY: chunky D wax crayon with broken strokes and cream paper grain, warm ochre terracotta sage navy palette, rounded simple dot-eyed faces. Image2 exact characters and lighthouse continuity: gray short-bearded keeper navy knitted cap/navy coat/cream shirt/brown trousers; clean-shaven chestnut-haired visitor sage jacket tan trousers satchel; cream cylindrical lighthouse red domed top. No text numbers letters logos watermark flags. No God/Jesus or divine depiction/personification, no halo statues portraits idols altars religious or worship objects; no crosses/cross-shaped marks. Plain uninterrupted windows without intersecting muntins. Not watercolor or smooth digital painting. Scene 5: Hypothetical consequence discussed in story. Keeper and visitor sit at a plain round table in modest cream-wall office examining a few blank cream letter papers and plain envelopes, thoughtful concerned faces. No readable or simulated writing anywhere, no stamps/flags or icons. Plain single pane window shows sea. Distinct intimate indoor scene.
+
+### Scene 6
+
+Use case illustration-story. One full bleed16:9 children's illustration. Image1 STYLE ONLY: chunky D wax crayon with broken strokes and cream paper grain, warm ochre terracotta sage navy palette, rounded simple dot-eyed faces. Image2 exact characters and lighthouse continuity: gray short-bearded keeper navy knitted cap/navy coat/cream shirt/brown trousers; clean-shaven chestnut-haired visitor sage jacket tan trousers satchel; cream cylindrical lighthouse red domed top. No text numbers letters logos watermark flags. No God/Jesus or divine depiction/personification, no halo statues portraits idols altars religious or worship objects; no crosses/cross-shaped marks. Plain uninterrupted windows without intersecting muntins. Not watercolor or smooth digital painting. Scene 6: Return to actual dependable lighthouse duty. Wide view inside lantern room at dusk: keeper attentively tends bright cylindrical brass lamp, visitor watches appreciatively from behind. Outside uninterrupted glass, a small steamship safely travels beyond coast. Ordinary warm lamp illuminates faces, duty and care for others, no saintly aura or supernatural light. This is everyday responsible conduct, do not draw God or any religious symbols.
+
+### 第六幕移除交叉桅杆
+
+Edit ONLY the tiny steamship in sea at right: remove its forward mast and every cross-shaped mast or horizontal spar. Leave a simple low steamship cabin and single smokestack. Keep absolutely everything else unchanged, including two men, lamp, crayon texture, composition, palette. No text, no crosses, no religious symbols.16:9.
+

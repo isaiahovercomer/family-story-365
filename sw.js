@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v14';
+const CACHE_NAME = 'family-story-365-shell-v15';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 const SHELL_ASSETS = [
   './',
@@ -11,8 +11,11 @@ const SHELL_ASSETS = [
   './assets/catalog.js',
   './assets/book-experience.js',
   './assets/pwa-features.js',
-  './assets/icon-192.png',
-  './assets/icon-512.png',
+  './assets/app-icon-v2-192.png',
+  './assets/apple-touch-icon-v2.png',
+  './assets/favicon-v2.png',
+  './assets/app-icon-v2-512.png',
+  './assets/app-maskable-v2-512.png',
   './stories/index.json'
 ];
 
@@ -82,3 +85,4 @@ self.addEventListener('notificationclick', event => {
     })
   );
 });
+

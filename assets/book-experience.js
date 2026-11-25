@@ -279,18 +279,66 @@ function loadInitialRoute() {
   } catch { /* ignore */ }
 }
 
+let audioError = '';
+let retryNarration = null;
+function syncNarrationUI() {
+  const status = root.querySelector('#narration-status');
+  if (status) status.textContent = audioError || (currentAudio ? '正在朗讀，隨時可以停止。' : '');
+  const retry = root.querySelector('#narration-retry');
+  if (retry) retry.hidden = !audioError || !retryNarration;
+  const stop = root.querySelector('#narration-stop');
+  if (stop) stop.hidden = !currentAudio;
+  const read = root.querySelector('#btn-read');
+  if (read) read.textContent = currentAudio ? '⏹ 停止朗讀' : '🔊 朗讀這頁';
+  if (!autoReading) {
+    const flip = root.querySelector('#btn-autoread');
+    const comic = root.querySelector('#comic-autoread-btn');
+    if (flip) flip.textContent = '▶ 自動連讀整篇';
+    if (comic) comic.textContent = '▶ 自動連讀全篇';
+  }
+  if (!currentAudio) {
+    root.querySelectorAll('.c-panel.speaking').forEach(el => el.classList.remove('speaking'));
+    root.querySelector('.audio-stage')?.classList.remove('playing');
+    const stage = root.querySelector('#stage-play-btn');
+    if (stage) stage.textContent = '▶ 播放這一幕';
+  }
+}
 function stopAudio(keepAuto = false) {
   stagePlaying = false;
   if (!keepAuto) autoReading = false;
-  if (currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; currentAudio = null; }
+  if (currentAudio) {
+    const audio = currentAudio;
+    currentAudio = null;
+    audio.onended = null; audio.onerror = null; audio.ontimeupdate = null;
+    audio.pause();
+  }
+  audioError = ''; retryNarration = null;
+  syncNarrationUI();
 }
 function playAudio(file, onEnd, subtitle = '', keepAuto = false) {
   stopAudio(keepAuto);
-  currentAudio = new Audio(basePath + file);
-  currentAudio.playbackRate = prefs.rate;
+  const audio = new Audio(basePath + file);
+  currentAudio = audio;
+  audio.playbackRate = prefs.rate;
   updateMediaSession(subtitle);
-  currentAudio.onended = () => { currentAudio = null; onEnd?.(); };
-  currentAudio.play().catch(() => { currentAudio = null; stagePlaying = false; autoReading = false; });
+  const fail = () => {
+    if (currentAudio !== audio) return;
+    stopAudio();
+    audioError = '朗讀暫時無法播放，請確認網路或離線保存是否完整，再點重試。';
+    // Retry only this passage; never skip a failed passage or restart auto-reading silently.
+    retryNarration = () => playAudio(file, null, subtitle);
+    syncNarrationUI();
+  };
+  audio.onerror = fail;
+  audio.onended = () => {
+    if (currentAudio !== audio) return;
+    currentAudio = null;
+    audio.onended = null; audio.onerror = null; audio.ontimeupdate = null;
+    syncNarrationUI();
+    onEnd?.();
+  };
+  syncNarrationUI();
+  audio.play().catch(fail);
 }
 
 function getTheatreSegments() {
@@ -382,6 +430,7 @@ function renderFlipbook(mode, turnDir = '') {
             <div class="spread-kicker">${esc(version.label)} · ${esc(version.age)}</div>
             <h2 class="spread-title">${isReflection ? '經文・禱告・親子對話' : esc(page.title)}</h2>
             ${rightBody}
+            ${!isReader && !isReflection ? '<p class="parent-prompt"><strong>一起指一指、說一說：</strong>畫面裡有誰？他正在做什麼？<br><small>聽完這頁會停下來，準備好了再翻頁；也可由家長選擇連讀。</small></p>' : ''}
           </div>
           <div class="book-controls">
             <button id="btn-prev" class="btn-soft" type="button" ${safeIdx === 0 ? 'disabled' : ''}>← 上一頁</button>
@@ -574,12 +623,19 @@ function render(turnDir = '', keepAuto = false) {
           <small>${age}</small><strong>${label}</strong><span>${desc}</span>
         </button>`).join('')}
     </div>
-    ${prefsBar}
+    ${activeMode === 'toddler' ? `<details class="parent-settings"><summary>家長設定：字級、語速、注音與睡前定時</summary>${prefsBar}</details>` : prefsBar}
+    <div class="narration-feedback">
+      <span id="narration-status" role="status" aria-live="polite"></span>
+      <button id="narration-stop" class="btn-soft" type="button" hidden>⏹ 停止朗讀</button>
+      <button id="narration-retry" class="btn-soft" type="button" hidden>重新播放這一段</button>
+    </div>
     ${body}
     ${renderNotesCard()}
     ${renderStoryNav()}`;
 
   updateSleepBadge();
+  root.querySelector('#narration-stop')?.addEventListener('click', () => stopAudio());
+  root.querySelector('#narration-retry')?.addEventListener('click', () => retryNarration?.());
   root.querySelector('#fav-story-btn')?.addEventListener('click', () => { toggleStoryFav(); render(); });
   root.querySelector('#share-story-btn')?.addEventListener('click', () => { shareCurrentStory(); });
   root.querySelector('#print-story-btn')?.addEventListener('click', () => { window.print(); });
@@ -632,6 +688,7 @@ function render(turnDir = '', keepAuto = false) {
     }));
     root.querySelector('#btn-ruby')?.addEventListener('click', () => { showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render(); });
     root.querySelector('#btn-read')?.addEventListener('click', () => {
+      if (currentAudio) { stopAudio(); return; }
       const file = data.audio[activeMode][pageIdx];
       if (file) playAudio(file, null, `第 ${pageIdx + 1} 頁`);
     });
@@ -654,12 +711,18 @@ function render(turnDir = '', keepAuto = false) {
       playFlipSequence(pageIdx);
     });
     const spread = root.querySelector('#book-spread');
-    let touchStartX = 0;
-    spread?.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, {passive: true});
+    let touchStart = null;
+    spread?.addEventListener('touchstart', e => {
+      touchStart = e.touches.length === 1 ? {x: e.touches[0].clientX, y: e.touches[0].clientY} : null;
+    }, {passive: true});
     spread?.addEventListener('touchend', e => {
-      const dx = e.changedTouches[0].clientX - touchStartX;
-      if (dx < -45 && pageIdx < total - 1) { pageIdx++; render('next'); }
-      else if (dx > 45 && pageIdx > 0) { pageIdx--; render('prev'); }
+      if (!touchStart) return;
+      const dx = e.changedTouches[0].clientX - touchStart.x;
+      const dy = e.changedTouches[0].clientY - touchStart.y;
+      touchStart = null;
+      if (Math.abs(dx) <= Math.abs(dy) * 1.5) return;
+      if (dx < -50 && pageIdx < total - 1) { pageIdx++; render('next'); }
+      else if (dx > 50 && pageIdx > 0) { pageIdx--; render('prev'); }
     }, {passive: true});
   }
 
@@ -799,13 +862,13 @@ function render(turnDir = '', keepAuto = false) {
       if (!panel || !file) { autoReading = false; render(); return; }
       selectComicPanel(idx, false);
       panels.forEach(el => el.classList.remove('speaking'));
-      panel.classList.add('speaking');
       panel.scrollIntoView?.({behavior: 'smooth', block: 'nearest'});
       playAudio(file, () => {
         panel.classList.remove('speaking');
         if (chain && autoReading && idx + 1 < panels.length) playComicPanel(idx + 1, true);
         else if (chain) { autoReading = false; const b = root.querySelector('#comic-autoread-btn'); if (b) b.textContent = '▶ 自動連讀全篇'; }
       }, `第 ${idx + 1} 格`, chain);
+      panel.classList.add('speaking');
     };
     root.querySelector('#comic-autoread-btn')?.addEventListener('click', () => {
       if (autoReading) { stopAudio(); render(); return; }
@@ -824,6 +887,8 @@ function render(turnDir = '', keepAuto = false) {
 
 window.addEventListener('keydown', e => {
   if (!data || (activeMode !== 'toddler' && activeMode !== 'reader')) return;
+  if (/INPUT|TEXTAREA|SELECT|VIDEO/.test(e.target?.tagName) || e.target?.isContentEditable) return;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') e.preventDefault();
   const total = data.versions[activeMode].pages.length + 1;
   if (e.key === 'ArrowRight' && pageIdx < total - 1) { pageIdx++; render('next'); }
   else if (e.key === 'ArrowLeft' && pageIdx > 0) { pageIdx--; render('prev'); }

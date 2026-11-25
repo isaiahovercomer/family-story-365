@@ -133,3 +133,14 @@ Edit ONLY the tiny steamship in sea at right: remove its forward mast and every 
 - generous-03：六張，1.03 MiB。
 - generous-04：六張，0.98 MiB。
 已檢查角色、分鏡與禁用宗教形象。原文、注音、音檔未改動。
+
+
+
+## 蠟筆分鏡批次 341-346
+- generous-05：六張，1.05 MiB。
+- generous-06：六張，1.04 MiB。
+- generous-07：六張，1.03 MiB。
+- generous-08：六張，1.14 MiB。
+- generous-09：六張，1.06 MiB。
+- generous-10：六張，1.02 MiB。
+已檢查角色、分鏡與禁用宗教形象。原文、注音、音檔未改動。

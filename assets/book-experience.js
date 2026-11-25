@@ -361,10 +361,26 @@ function getTheatreSegments() {
 }
 
 function promptForClip(idx, total) {
+  const specific = data.learning?.theatre?.prompts?.[idx];
+  if (specific) return specific;
   if (idx === total - 1) return data.discussion?.question || '讀完這個故事，你最有感覺的是哪一幕？';
   if (idx === 0) return '看看這一幕發生了什麼事？你猜接下來會怎麼發展？';
   if (idx === Math.floor(total / 2)) return '停下來想一想：如果換作是你，這時候會怎麼選擇呢？';
   return '和孩子一起複述剛才聽見的一句話，再進入下一幕吧！';
+}
+
+let readerTextOnly = true;
+
+function renderLearningCard(mode) {
+  const guide = data.learning?.[mode];
+  if (!guide) return '';
+  return `<section class="learning-card" aria-label="${esc(guide.title)}">
+    <h3>${esc(guide.title)}</h3><p>${esc(guide.intro)}</p>
+    <p><strong>${mode === 'toddler' ? '一起看看' : '想一想'}：</strong>${esc(guide.question)}</p>
+    <details><summary>需要時，看看提示</summary><p>${esc(guide.hint)}</p></details>
+    <p><strong>試一試：</strong>${esc(guide.activity)}</p>
+    <small>這些是延伸共讀提示，不是故事原文，也不會加入原有朗讀。</small>
+  </section>`;
 }
 
 function renderNotesCard() {
@@ -423,20 +439,22 @@ function renderFlipbook(mode, turnDir = '') {
 
   return `
     <section class="flipbook-stage" aria-label="${esc(version.label)}單頁翻書">
-      <div id="book-spread" class="book-spread mode-${mode} ${turnDir ? 'turning-' + turnDir : ''}">
+      <div id="book-spread" class="book-spread mode-${mode} ${isReader && readerTextOnly ? 'text-first' : ''} ${turnDir ? 'turning-' + turnDir : ''}">
         <div class="spread-left">${leftContent}</div>
         <div class="spread-right">
           <div>
             <div class="spread-kicker">${esc(version.label)} · ${esc(version.age)}</div>
             <h2 class="spread-title">${isReflection ? '經文・禱告・親子對話' : esc(page.title)}</h2>
+            ${isReader ? `<p class="reader-page-label">第 ${safeIdx + 1} / ${totalPages} 頁</p>` : ''}
             ${rightBody}
-            ${!isReader && !isReflection ? '<p class="parent-prompt"><strong>一起指一指、說一說：</strong>畫面裡有誰？他正在做什麼？<br><small>聽完這頁會停下來，準備好了再翻頁；也可由家長選擇連讀。</small></p>' : ''}
+            ${!isReader && !isReflection ? `<p class="parent-prompt"><strong>一起指一指、說一說：</strong>${esc(data.learning?.toddler?.prompts?.[safeIdx] || '畫面裡有誰？他正在做什麼？')}<br><small>聽完這頁會停下來，準備好了再翻頁；也可由家長選擇連讀。</small></p>` : ''}
           </div>
           <div class="book-controls">
             <button id="btn-prev" class="btn-soft" type="button" ${safeIdx === 0 ? 'disabled' : ''}>← 上一頁</button>
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
               ${audioFile ? `<button id="btn-read" class="btn-main" type="button">🔊 朗讀這頁</button>` : ''}
               ${!isReflection ? `<button id="btn-autoread" class="btn-soft" type="button">${autoReading ? '⏹ 停止連讀' : '▶ 自動連讀整篇'}</button>` : ''}
+              ${isReader ? `<button id="reader-art-toggle" class="btn-soft" type="button" aria-pressed="${!readerTextOnly}">${readerTextOnly ? '展開插圖' : '專心讀文字'}</button>` : ''}
               ${isReader && !isReflection ? `<button id="btn-ruby" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>` : ''}
             </div>
             <button id="btn-next" class="btn-soft" type="button" ${safeIdx === totalPages - 1 ? 'disabled' : ''}>下一頁 →</button>
@@ -630,6 +648,7 @@ function render(turnDir = '', keepAuto = false) {
       <button id="narration-retry" class="btn-soft" type="button" hidden>重新播放這一段</button>
     </div>
     ${body}
+    ${renderLearningCard(activeMode)}
     ${renderNotesCard()}
     ${renderStoryNav()}`;
 
@@ -686,6 +705,7 @@ function render(turnDir = '', keepAuto = false) {
       pageIdx = target;
       render(dir);
     }));
+    root.querySelector('#reader-art-toggle')?.addEventListener('click', () => { readerTextOnly = !readerTextOnly; render(); });
     root.querySelector('#btn-ruby')?.addEventListener('click', () => { showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render(); });
     root.querySelector('#btn-read')?.addEventListener('click', () => {
       if (currentAudio) { stopAudio(); return; }

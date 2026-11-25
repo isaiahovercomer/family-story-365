@@ -87,7 +87,7 @@ function downloadDailyICS(timeStr) {
     `DTSTART:${y}${mo}${d}T${hh}${mm}00`,
     `RRULE:FREQ=DAILY`,
     'SUMMARY:家庭時光365｜親子品格共讀時間',
-    'DESCRIPTION:每天留一點時間給彼此，一起讀一篇《家庭時光365》故事吧！https://isaiahovercomer.github.io/family-story-365/',
+    'DESCRIPTION:每天留一點時間給彼此，一起讀一篇《家庭時光365》故事吧！https://familytime365.pages.dev/',
     'BEGIN:VALARM',
     'TRIGGER:-PT0M',
     'ACTION:DISPLAY',

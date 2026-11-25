@@ -1,6 +1,10 @@
 # R2 媒體搬遷
 
-狀態（2026-11-25）：已完成盤點與搬遷程式，尚未上傳或切換正式網站。執行環境沒有 Cloudflare 登入或 R2 憑證。
+狀態（2026-11-25）：使用者已設定 GitHub Actions Secrets，首次上傳與校驗已啟動。正式網站尚未切換；完成情形以 Actions 結果及報告為準。
+
+搬遷工作：https://github.com/isaiahovercomer/family-story-365/actions/runs/45590859440
+
+工作流程 `.github/workflows/r2-migration.yml` 僅在該流程檔變動或手動執行時啟動，不隨一般網站更新重複上傳。Secrets 僅注入上傳步驟；完成或失敗均保存不含憑證的校驗報告 14 天。
 
 ## 本次範圍
 

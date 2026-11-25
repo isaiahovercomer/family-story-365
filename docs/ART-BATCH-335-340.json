@@ -1,0 +1,317 @@
+{
+  "generator": "built-in image generation",
+  "batch": [
+    {
+      "slug": "clear-11",
+      "titles": [
+        "母親面對難題",
+        "母親的陪伴",
+        "用歌聲感動人",
+        "成功之後的迷惘",
+        "人生的選擇",
+        "信仰是無價之寶"
+      ],
+      "character": "Italian family: mother chestnut hair, cream blouse and sage dress. Son grows into adult male singer with curly dark hair, short beard, navy suit, closed eyes expressing blindness; dignified, not pitiable.",
+      "scenes": [
+        "A pregnant mother sits thoughtfully speaking with kindly doctor at plain desk. No medical instruments/procedure or diagrams.",
+        "Mother lovingly accompanies young son at home beside a piano, boy rests hands gently on keys. No injury or medical imagery.",
+        "Adult blind male singer sings confidently at simple concert microphone, navy suit, closed eyes, plain warm stage. No religious symbols.",
+        "Same adult singer sits alone thoughtfully at edge of quiet dressing room after concert, reflecting on success, no alcohol or vice imagery.",
+        "Same adult singer pauses thoughtfully in garden where two paths diverge, ordinary natural scene, no signs or labels.",
+        "Same adult singer sits in quiet personal prayer at home beside piano, hands resting together, no deity or divine light."
+      ],
+      "assets": [
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-ee469763-a958-40cc-be73-02a26c826997.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Italian family: mother chestnut hair, cream blouse and sage dress. Son grows into adult male singer with curly dark hair, short beard, navy suit, closed eyes expressing blindness; dignified, not pitiable. Scene: A pregnant mother sits thoughtfully speaking with kindly doctor at plain desk. No medical instruments/procedure or diagrams. Only include people explicitly needed for this scene; reference composition must NOT be copied.",
+          "file": "stories/clear-11/crayon-d-01.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-d206d1b8-9b16-4a43-b458-9cf4b4b4ead0.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Italian family: mother chestnut hair, cream blouse and sage dress. Son grows into adult male singer with curly dark hair, short beard, navy suit, closed eyes expressing blindness; dignified, not pitiable. Scene: Mother lovingly accompanies young son at home beside a piano, boy rests hands gently on keys. No injury or medical imagery. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/clear-11/crayon-d-02.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-8e84740a-2fc1-430c-966c-511fa3b136cd.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Italian family: mother chestnut hair, cream blouse and sage dress. Son grows into adult male singer with curly dark hair, short beard, navy suit, closed eyes expressing blindness; dignified, not pitiable. Scene: Adult blind male singer sings confidently at simple concert microphone, navy suit, closed eyes, plain warm stage. No religious symbols.",
+          "file": "stories/clear-11/crayon-d-03.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-12d2df28-9a09-4568-9d4f-4906d15ce8c0.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Italian family: mother chestnut hair, cream blouse and sage dress. Son grows into adult male singer with curly dark hair, short beard, navy suit, closed eyes expressing blindness; dignified, not pitiable. Scene: Same adult singer sits alone thoughtfully at edge of quiet dressing room after concert, reflecting on success, no alcohol or vice imagery. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/clear-11/crayon-d-04.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-85ec77a2-bd99-4c5e-b960-008057bd557e.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Italian family: mother chestnut hair, cream blouse and sage dress. Son grows into adult male singer with curly dark hair, short beard, navy suit, closed eyes expressing blindness; dignified, not pitiable. Scene: Same adult singer pauses thoughtfully in garden where two paths diverge, ordinary natural scene, no signs or labels. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/clear-11/crayon-d-05.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-6ca1d194-54ea-4e12-8868-62480d0713a2.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Italian family: mother chestnut hair, cream blouse and sage dress. Son grows into adult male singer with curly dark hair, short beard, navy suit, closed eyes expressing blindness; dignified, not pitiable. Scene: Same adult singer sits in quiet personal prayer at home beside piano, hands resting together, no deity or divine light. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/clear-11/crayon-d-06.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "clear-12",
+      "titles": [
+        "視察軍艦",
+        "仔細觀察",
+        "辨認出假船",
+        "關鍵的線索",
+        "海鷗與食物",
+        "深入探究"
+      ],
+      "character": "Older stout British statesman bald crown and gray side hair, navy suit, navy bow tie, no cigar; officer in plain blue uniform no insignia. Low naval ships with funnels and railings, NO masts/antenna crosses, no weapons.",
+      "scenes": [
+        "Statesman and naval officer stand at quiet harbor looking at several low gray ships in distance. Calm, no battle.",
+        "Statesman points toward a low gray decoy ship on calm water, thoughtful officer listens.",
+        "Officer looks surprised beside statesman and plain harbor ship models on table, no labels.",
+        "Statesman gestures toward open sky above decoy ship with NO birds, explains observation to officer.",
+        "A real ship at harbor, several small seagulls circle nearby around a few food crumbs over water. No masts or guns.",
+        "Statesman and officer thoughtfully compare two distant low ships, one surrounded by seagulls and the other with none."
+      ],
+      "assets": [
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-f3cf810e-cc88-4ae0-b601-fdc47880e9dd.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Older stout British statesman bald crown and gray side hair, navy suit, navy bow tie, no cigar; officer in plain blue uniform no insignia. Low naval ships with funnels and railings, NO masts/antenna crosses, no weapons. Scene: Statesman and naval officer stand at quiet harbor looking at several low gray ships in distance. Calm, no battle.",
+          "file": "stories/clear-12/crayon-d-01.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-917c1922-05c4-4136-855d-e44256c08c96.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Older stout British statesman bald crown and gray side hair, navy suit, navy bow tie, no cigar; officer in plain blue uniform no insignia. Low naval ships with funnels and railings, NO masts/antenna crosses, no weapons. Scene: Statesman points toward a low gray decoy ship on calm water, thoughtful officer listens. Only include people explicitly needed for this scene; reference composition must NOT be copied.",
+          "file": "stories/clear-12/crayon-d-02.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-74a9063b-013a-4f04-982c-00eefd0b44cf.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Older stout British statesman bald crown and gray side hair, navy suit, navy bow tie, no cigar; officer in plain blue uniform no insignia. Low naval ships with funnels and railings, NO masts/antenna crosses, no weapons. Scene: Officer looks surprised beside statesman and plain harbor ship models on table, no labels. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/clear-12/crayon-d-03.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-b989d16b-4730-4ab7-96b7-a371765795ea.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Older stout British statesman bald crown and gray side hair, navy suit, navy bow tie, no cigar; officer in plain blue uniform no insignia. Low naval ships with funnels and railings, NO masts/antenna crosses, no weapons. Scene: Statesman gestures toward open sky above decoy ship with NO birds, explains observation to officer. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/clear-12/crayon-d-04.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-ac246b29-8e78-4317-910b-9208c1224249.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Older stout British statesman bald crown and gray side hair, navy suit, navy bow tie, no cigar; officer in plain blue uniform no insignia. Low naval ships with funnels and railings, NO masts/antenna crosses, no weapons. Scene: A real ship at harbor, several small seagulls circle nearby around a few food crumbs over water. No masts or guns. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/clear-12/crayon-d-05.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-b23c7d78-fe20-4ff8-ad56-f33acef9159a.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Older stout British statesman bald crown and gray side hair, navy suit, navy bow tie, no cigar; officer in plain blue uniform no insignia. Low naval ships with funnels and railings, NO masts/antenna crosses, no weapons. Scene: Statesman and officer thoughtfully compare two distant low ships, one surrounded by seagulls and the other with none. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/clear-12/crayon-d-06.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "generous-01",
+      "titles": [
+        "休兵的戰場",
+        "少年帶來清水",
+        "為士兵解渴",
+        "聽見求助",
+        "給敵方士兵水喝",
+        "以愛對待人"
+      ],
+      "character": "Teen boy drummer short dark hair, plain blue military jacket, tan trousers, round small drum strap. Adult soldiers plain blue or muted brown clothing no insignia. No weapons, blood, injuries, warfare or corpses.",
+      "scenes": [
+        "Quiet empty field after fighting has ceased, distant tents and a small drum in foreground, gentle cloudy sky. No soldiers harmed or weapons.",
+        "Teen drummer carries canteen of water from quiet camp toward resting soldiers.",
+        "Teen offers water to tired adult soldier seated comfortably on grass, all skin intact.",
+        "Another tired adult soldier in brown uniform sits against tree and lifts hand asking teen for water.",
+        "Teen in blue gently holds canteen for seated brown-uniform soldier to drink, compassionate ordinary act.",
+        "Brown-uniform soldier gratefully speaks to teen drummer, both kind expressions, canteen and small drum nearby."
+      ],
+      "assets": [
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-38a71e6b-647d-433e-af3c-17683340e0f5.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Teen boy drummer short dark hair, plain blue military jacket, tan trousers, round small drum strap. Adult soldiers plain blue or muted brown clothing no insignia. No weapons, blood, injuries, warfare or corpses. Scene: Quiet empty field after fighting has ceased, distant tents and a small drum in foreground, gentle cloudy sky. No soldiers harmed or weapons. Only include people explicitly needed for this scene; reference composition must NOT be copied.",
+          "file": "stories/generous-01/crayon-d-01.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-6d8c1947-ca83-4b6c-b601-d59b8f97412c.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Teen boy drummer short dark hair, plain blue military jacket, tan trousers, round small drum strap. Adult soldiers plain blue or muted brown clothing no insignia. No weapons, blood, injuries, warfare or corpses. Scene: Teen drummer carries canteen of water from quiet camp toward resting soldiers.",
+          "file": "stories/generous-01/crayon-d-02.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-29fdb578-f10e-45bc-904f-ab54b94f879b.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Teen boy drummer short dark hair, plain blue military jacket, tan trousers, round small drum strap. Adult soldiers plain blue or muted brown clothing no insignia. No weapons, blood, injuries, warfare or corpses. Scene: Teen offers water to tired adult soldier seated comfortably on grass, all skin intact. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/generous-01/crayon-d-03.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-37f89c0e-e97a-4e48-be49-375d3766c072.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Teen boy drummer short dark hair, plain blue military jacket, tan trousers, round small drum strap. Adult soldiers plain blue or muted brown clothing no insignia. No weapons, blood, injuries, warfare or corpses. Scene: Another tired adult soldier in brown uniform sits against tree and lifts hand asking teen for water. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/generous-01/crayon-d-04.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-5933b491-cfe7-43fe-9834-534ef8a4dad1.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Teen boy drummer short dark hair, plain blue military jacket, tan trousers, round small drum strap. Adult soldiers plain blue or muted brown clothing no insignia. No weapons, blood, injuries, warfare or corpses. Scene: Teen in blue gently holds canteen for seated brown-uniform soldier to drink, compassionate ordinary act. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/generous-01/crayon-d-05.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-d2519c95-d9e3-4f49-b9f4-bd5f96dc2a50.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Teen boy drummer short dark hair, plain blue military jacket, tan trousers, round small drum strap. Adult soldiers plain blue or muted brown clothing no insignia. No weapons, blood, injuries, warfare or corpses. Scene: Brown-uniform soldier gratefully speaks to teen drummer, both kind expressions, canteen and small drum nearby. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/generous-01/crayon-d-06.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "generous-02",
+      "titles": [
+        "放下小紙條",
+        "計算做過的事",
+        "收到零錢",
+        "看見母親的愛",
+        "把錢還給媽媽",
+        "白白的恩典"
+      ],
+      "character": "Boy age8 short brown hair ochre sweater sage trousers, mother brown bob hair cream blouse terracotta skirt; modest home.",
+      "scenes": [
+        "Boy places folded unmarked paper under mother's pillow, thoughtful expression.",
+        "Boy at desk reflecting on chores, plain envelope and schoolbook nearby, NO invented memory bubbles or writing.",
+        "Boy opens small cloth packet with plain round coins at breakfast table, cheerful surprise.",
+        "Boy looks thoughtfully at unmarked letter seen from BACK, mother cooking meal in background.",
+        "Boy returns plain coins to mother with tender tearful expression, she bends warmly toward him.",
+        "Mother and boy share affectionate hug at home, warm ordinary daylight, no deity or divine symbolism."
+      ],
+      "assets": [
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-1f230091-6a8d-45e5-8030-57b4ad4fdcef.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Boy age8 short brown hair ochre sweater sage trousers, mother brown bob hair cream blouse terracotta skirt; modest home. Scene: Boy places folded unmarked paper under mother's pillow, thoughtful expression.",
+          "file": "stories/generous-02/crayon-d-01.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-82e6028b-c26f-4fb0-953f-37bd4d99e543.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Boy age8 short brown hair ochre sweater sage trousers, mother brown bob hair cream blouse terracotta skirt; modest home. Scene: Boy at desk reflecting on chores, plain envelope and schoolbook nearby, NO invented memory bubbles or writing. Only include people explicitly needed for this scene; reference composition must NOT be copied.",
+          "file": "stories/generous-02/crayon-d-02.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-37083dfd-c485-44c0-b17e-4cb9dca774da.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Boy age8 short brown hair ochre sweater sage trousers, mother brown bob hair cream blouse terracotta skirt; modest home. Scene: Boy opens small cloth packet with plain round coins at breakfast table, cheerful surprise. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/generous-02/crayon-d-03.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-22afd5f1-32df-4875-b7f3-30bc41b6d0ba.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Boy age8 short brown hair ochre sweater sage trousers, mother brown bob hair cream blouse terracotta skirt; modest home. Scene: Boy looks thoughtfully at unmarked letter seen from BACK, mother cooking meal in background. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/generous-02/crayon-d-04.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-ee4bc664-1272-4c0b-9d12-1a4c1c64a9b4.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Boy age8 short brown hair ochre sweater sage trousers, mother brown bob hair cream blouse terracotta skirt; modest home. Scene: Boy returns plain coins to mother with tender tearful expression, she bends warmly toward him. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/generous-02/crayon-d-05.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-8c870ce9-98e3-46a0-9d2a-8f8e76f0ea76.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Boy age8 short brown hair ochre sweater sage trousers, mother brown bob hair cream blouse terracotta skirt; modest home. Scene: Mother and boy share affectionate hug at home, warm ordinary daylight, no deity or divine symbolism. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/generous-02/crayon-d-06.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "generous-03",
+      "titles": [
+        "登上王位",
+        "記下往事",
+        "眾人的害怕",
+        "宣告赦免",
+        "提醒自己饒恕",
+        "為人禱告"
+      ],
+      "character": "French king mature man brown shoulder-length hair dark red velvet robe, simple gold circlet with rounded jewels NO cross or fleur-de-lis; plain stone palace, ordinary people in muted medieval clothes.",
+      "scenes": [
+        "King sits thoughtfully on plain wooden throne, simple circlet, no symbols, people at respectful distance.",
+        "King holds a rolled parchment with its unmarked BACK facing viewer; his thoughtful face is focus. Absolutely no visible writing or marks.",
+        "Several worried ordinary men pack bags in plain medieval courtyard, no weapons or pursuit.",
+        "King kindly extends open hand toward relieved men in palace courtyard, offering pardon.",
+        "Close view of king's reflective face beside rolled parchment on table; no marks on any surface, no religious image.",
+        "King sits quietly in personal prayer in ordinary room, hands loosely together, no sacred objects or deity."
+      ],
+      "assets": [
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-ecbd18c3-e366-46c8-9973-b02abd0d07f9.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: French king mature man brown shoulder-length hair dark red velvet robe, simple gold circlet with rounded jewels NO cross or fleur-de-lis; plain stone palace, ordinary people in muted medieval clothes. Scene: King sits thoughtfully on plain wooden throne, simple circlet, no symbols, people at respectful distance.",
+          "file": "stories/generous-03/crayon-d-01.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-7d715ae3-1354-4439-ba8e-d56958a82859.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: French king mature man brown shoulder-length hair dark red velvet robe, simple gold circlet with rounded jewels NO cross or fleur-de-lis; plain stone palace, ordinary people in muted medieval clothes. Scene: King holds a rolled parchment with its unmarked BACK facing viewer; his thoughtful face is focus. Absolutely no visible writing or marks. Only include people explicitly needed for this scene; reference composition must NOT be copied.",
+          "file": "stories/generous-03/crayon-d-02.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-5f236b83-8561-4d9e-95ca-461e16052ecc.png",
+          "prompt": "Edit this illustration only: REMOVE the crowned king in red robe completely. Replace his entire space with an ordinary WORRIED civilian man wearing a plain gray tunic, brown trousers, NO crown or regal robe, packing the bag. All remaining people are worried civilians preparing to flee. Keep wax crayon style, all other composition and 16:9 ratio. No crosses, no religious figures, no text.",
+          "file": "stories/generous-03/crayon-d-03.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-9cd8f440-037c-4e75-a589-13f4784e4fcd.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: French king mature man brown shoulder-length hair dark red velvet robe, simple gold circlet with rounded jewels NO cross or fleur-de-lis; plain stone palace, ordinary people in muted medieval clothes. Scene: King kindly extends open hand toward relieved men in palace courtyard, offering pardon. Only include people explicitly needed for this scene; change location/composition as specified.",
+          "file": "stories/generous-03/crayon-d-04.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-eb304300-12e8-4ea0-89b8-e76096a4bbd0.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: French king mature man brown shoulder-length hair dark red velvet robe, simple gold circlet with rounded jewels NO cross or fleur-de-lis; plain stone palace, ordinary people in muted medieval clothes. Scene: Close view of king's reflective face beside rolled parchment on table; no marks on any surface, no religious image. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/generous-03/crayon-d-05.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-fd833011-cd3f-4afd-924c-3e934385cca8.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: French king mature man brown shoulder-length hair dark red velvet robe, simple gold circlet with rounded jewels NO cross or fleur-de-lis; plain stone palace, ordinary people in muted medieval clothes. Scene: King sits quietly in personal prayer in ordinary room, hands loosely together, no sacred objects or deity. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/generous-03/crayon-d-06.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "generous-04",
+      "titles": [
+        "帶著怒氣出門",
+        "停下腳步",
+        "想到忍耐",
+        "心裡漸漸柔軟",
+        "禱告求赦免",
+        "主動和好"
+      ],
+      "character": "Medieval German nobleman wavy dark brown hair short beard, sage tunic and rust cloak; other nobleman short gray hair blue tunic. No swords. Church interior may be plain arches only NO paintings shown, no sacred objects, no crosses or symbols.",
+      "scenes": [
+        "Dark-haired nobleman walks angrily on medieval village path, clenched face but empty hands, no weapon.",
+        "Nobleman pauses at simple arched doorway, gazes into plain quiet hall. No cross or church symbols.",
+        "Close view of nobleman's face looking thoughtfully at something OUTSIDE frame. Background plain stone wall; do NOT draw any painting or its content.",
+        "Same nobleman seated on plain bench in quiet hall, expression softens into reflection, no painting visible.",
+        "Same nobleman kneels in personal prayer facing plain unadorned wall, no religious image or objects.",
+        "Dark-haired nobleman extends hands in reconciliation to gray-haired man in blue, both smiling gently in courtyard."
+      ],
+      "assets": [
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-1821630a-172f-4858-983d-66be8f03a1c7.png",
+          "prompt": "Edit this illustration only: REMOVE the gray-haired man in BLUE clothes completely from this picture, fill his space with the surrounding wall/courtyard/background. Only the DARK-HAIRED man wearing GREEN and RUST remains; preserve exactly his pose, face, clothes and all other scene details. Keep wax crayon style and 16:9 composition. No added people, no religious paintings, no Jesus, no crosses, no text.",
+          "file": "stories/generous-04/crayon-d-01.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-edfe9619-70a6-4be9-9206-c924bccf917b.png",
+          "prompt": "Edit this illustration only: REMOVE the gray-haired man in BLUE clothes completely from this picture, fill his space with the surrounding wall/courtyard/background. Only the DARK-HAIRED man wearing GREEN and RUST remains; preserve exactly his pose, face, clothes and all other scene details. Keep wax crayon style and 16:9 composition. No added people, no religious paintings, no Jesus, no crosses, no text.",
+          "file": "stories/generous-04/crayon-d-02.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-7c729f02-bcf5-4799-9392-01a0f82e5299.png",
+          "prompt": "Edit this illustration only: REMOVE the gray-haired man in BLUE clothes completely from this picture, fill his space with the surrounding wall/courtyard/background. Only the DARK-HAIRED man wearing GREEN and RUST remains; preserve exactly his pose, face, clothes and all other scene details. Keep wax crayon style and 16:9 composition. No added people, no religious paintings, no Jesus, no crosses, no text.",
+          "file": "stories/generous-04/crayon-d-03.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-d359447b-e7ea-4f57-89a1-14b0ea89f920.png",
+          "prompt": "Edit this illustration only: REMOVE the gray-haired man in BLUE clothes completely from this picture, fill his space with the surrounding wall/courtyard/background. Only the DARK-HAIRED man wearing GREEN and RUST remains; preserve exactly his pose, face, clothes and all other scene details. Keep wax crayon style and 16:9 composition. No added people, no religious paintings, no Jesus, no crosses, no text.",
+          "file": "stories/generous-04/crayon-d-04.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-ea986bc5-dc8e-44a5-ab02-c60cc45ce72f.png",
+          "prompt": "Edit this illustration only: REMOVE the gray-haired man in BLUE clothes completely from this picture, fill his space with the surrounding wall/courtyard/background. Only the DARK-HAIRED man wearing GREEN and RUST remains; preserve exactly his pose, face, clothes and all other scene details. Keep wax crayon style and 16:9 composition. No added people, no religious paintings, no Jesus, no crosses, no text.",
+          "file": "stories/generous-04/crayon-d-05.jpg"
+        },
+        {
+          "path": "/workspace/scratch/74210e8de580/generated_images/exec-2c7839b2-e9d3-4ef8-b131-27cc4610c330.png",
+          "prompt": "Use case: illustration-story. Full-bleed landscape 16:9 children's picture book, ONE scene. D wax crayon: coarse broken strokes, cream paper grain, warm ochre/terracotta/sage/blue, rounded friendly dot-eye people. Reference 1 STYLE ONLY, not its characters or setting. Reference 2 if supplied locks ONLY this story's main character identity. Completely new scene composition as described. STRICT no God, Jesus, divine beings or personification, halos, religious portraits, statues, altars, idols, cross symbols or cross-shaped marks. No divine hands/light rays/faces. No AI text, letters, numerals, writing, logos, watermark; books/papers entirely plain. No wounds,blood,dead bodies,threatening weapons. No intersecting windowbars or cross-shaped ship masts; simple single-pane openings. Narrative interpretation, not historical documentation. Characters: Medieval German nobleman wavy dark brown hair short beard, sage tunic and rust cloak; other nobleman short gray hair blue tunic. No swords. Church interior may be plain arches only NO paintings shown, no sacred objects, no crosses or symbols. Scene: Dark-haired nobleman extends hands in reconciliation to gray-haired man in blue, both smiling gently in courtyard. ONLY people explicitly mentioned in this scene; omit other reference people.",
+          "file": "stories/generous-04/crayon-d-06.jpg"
+        }
+      ]
+    }
+  ]
+}

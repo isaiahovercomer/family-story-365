@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v10';
+const CACHE_NAME = 'family-story-365-shell-v11';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 const SHELL_ASSETS = [
   './',

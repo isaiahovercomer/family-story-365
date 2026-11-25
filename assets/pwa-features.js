@@ -289,6 +289,7 @@ function startSpotlightTour() {
     {selector:'.mode-switcher', title:'選擇孩子喜歡的閱讀方式', text:'繪本適合一起看圖，劇場搭配分段朗讀，漫畫可以逐格閱讀，讀本以文字為主。版本可自由切換。'},
     {selector:'.parent-settings summary, .prefs-bar', title:'調整舒服的閱讀設定', text:'家長可以調整字級、語速、注音、明暗閱讀主題與睡前定時。繪本版先展開「家長設定」。'},
     {selector:'#btn-read, #stage-play-btn, .comic-controls', title:'按自己的步調讀', text:'可逐頁聽朗讀，再手動翻頁；漫畫可切換單格或整頁。暫停時留點時間，讓孩子說說看見了什麼。'},
+    {selector:'.faith-route', title:'故事之後，讀經與禱告', text:'四種版本都有醒目的經文禱告區，可分別朗讀，也可在故事播完後接續朗讀。這段使用裝置本機中文語音。10–12 歲版另有情境插畫與四種探索筆記。'},
     {selector:'#offline-story-btn', title:'出門前先存好這篇', text:'點「離線保存本篇」，等待保存完成後，即可在沒有網路時閱讀已保存的內容。'},
     {selector:'#install-open', title:'每天從主畫面回來', text:'加入主畫面後，可以像 App 一樣開啟。右上方的「教學」隨時都能重新播放這份說明。'}
   ];

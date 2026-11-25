@@ -384,3 +384,31 @@ html[data-read-theme="night"] .notes-card textarea{background:#1c2522 !important
 html[data-read-theme="night"] .learning-card{background:#22332d;color:#edf3ee;border-color:#587062}
 html[data-read-theme="warm"] .learning-card{background:#fff6e3}
 @media print{.learning-card details p{display:block}.learning-card summary{display:none}#reader-art-toggle{display:none}}
+
+
+/* Shared faith ending and older-reader exploration, 2026-11-25. */
+.faith-route,.faith-ending,.reader-challenge{border:2px solid #b88626;border-radius:20px;padding:clamp(16px,3vw,28px);margin:22px 0;background:#fff9e9;color:#263d35;overflow-wrap:anywhere}
+.faith-route{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.faith-route label{display:block;flex-basis:100%;line-height:1.8}
+.faith-ending{scroll-margin-top:24px;box-shadow:0 8px 22px #84602b14}
+.faith-ending h2{font-size:clamp(22px,3vw,30px);line-height:1.5;margin:8px 0}
+.faith-ending p,.faith-ending blockquote{line-height:1.9}
+.faith-ending blockquote{margin:0;padding:12px 16px;border-left:4px solid #b88626;font-size:1.2em}
+.faith-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.faith-actions{display:flex;gap:12px;flex-wrap:wrap}
+.faith-voice-note,#challenge-status{font-size:14px;line-height:1.7}
+.faith-ending:focus{outline:3px solid #327c62;outline-offset:4px}
+.reader-challenge{background:#f1f6f2;border-color:#93b09e}
+.reader-challenge summary{padding:15px 0;cursor:pointer;font-weight:700;min-height:44px;box-sizing:border-box}
+.reader-challenge label{display:block;line-height:1.8;margin:0 0 10px}
+.reader-challenge textarea{box-sizing:border-box;width:100%;font:inherit;line-height:1.8;padding:12px;border:1px solid #809b8b;border-radius:12px;resize:vertical;color:#263d35;background:#fff}
+.book-spread.mode-reader:not(.text-first){display:block;min-height:0}
+.book-spread.mode-reader:not(.text-first)::after{display:none}
+.book-spread.mode-reader:not(.text-first) .spread-left{min-height:0;padding:20px;max-width:430px;margin:0 auto;background:transparent}
+.book-spread.mode-reader:not(.text-first) .spread-left .scene{width:100%;height:auto;max-height:240px;object-fit:contain}
+.book-spread.mode-reader:not(.text-first) .spread-right{max-width:850px;margin:0 auto;width:100%;box-sizing:border-box}
+.book-spread.mode-reader .spread-page-num{display:none}
+html[data-read-theme="night"] .faith-route,html[data-read-theme="night"] .faith-ending,html[data-read-theme="night"] .reader-challenge{background:#22332d;color:#edf3ee;border-color:#b29b62}
+html[data-read-theme="night"] .reader-challenge textarea{background:#17261f;color:#edf3ee}
+@media(max-width:640px){.faith-columns{grid-template-columns:1fr;gap:10px}.faith-actions button{flex:1 1 180px}}
+@media print{.faith-route,.faith-actions,[data-faith],#faith-stop,.faith-voice-note{display:none!important}.reader-challenge details{display:block}.reader-challenge details>*{display:block!important}}

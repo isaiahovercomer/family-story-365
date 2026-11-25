@@ -582,7 +582,7 @@ function launchNarration() {
     play() {return new Promise((resolve,reject)=>{this.resolve=resolve;this.reject=reject;});}
     pause() {this.paused=true;}
   }
-  const ctx = vm.createContext({Audio:AudioMock,currentAudio:null,stagePlaying:false,autoReading:false,
+  const ctx = vm.createContext({faithVoice:{stop(){}},Audio:AudioMock,currentAudio:null,stagePlaying:false,autoReading:false,
     basePath:'./stories/test/',prefs:{rate:1},updateMediaSession(){},root:{
       querySelector(selector){if(!nodes.has(selector))nodes.set(selector,{hidden:true,textContent:'',classList:{remove(){}}});return nodes.get(selector);},
       querySelectorAll(){return [];}

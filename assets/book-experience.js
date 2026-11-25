@@ -1,3 +1,4 @@
+import {faithLines, FaithVoice} from './faith-reading.js';
 const root = document.querySelector('#exp-root') || document.querySelector('#main');
 const slug = new URLSearchParams(location.search).get('s') || 'ice-cream-money';
 if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
@@ -304,6 +305,7 @@ function syncNarrationUI() {
   }
 }
 function stopAudio(keepAuto = false) {
+  faithVoice.stop();
   stagePlaying = false;
   if (!keepAuto) autoReading = false;
   if (currentAudio) {
@@ -369,7 +371,63 @@ function promptForClip(idx, total) {
   return '和孩子一起複述剛才聽見的一句話，再進入下一幕吧！';
 }
 
-let readerTextOnly = true;
+let readerTextOnly = false;
+let autoFaith = true;
+const faithVoice = new FaithVoice(window.speechSynthesis,
+  text => new SpeechSynthesisUtterance(text),
+  text => { const el = root.querySelector('#faith-status'); if (el) el.textContent = text; });
+function playFaith(part = 'all') {
+  stopAudio();
+  root.querySelector('#chapter-video')?.pause();
+  faithVoice.play(faithLines(data.story, part), prefs.rate);
+}
+function finishStory() {
+  const card = root.querySelector('#faith-ending');
+  card?.scrollIntoView({block: 'start', behavior: 'auto'});
+  card?.focus({preventScroll: true});
+  if (autoFaith) playFaith();
+}
+function renderFaithEnding() {
+  const hints = {
+    toddler: '抱著孩子，家長帶讀一句經文，再慢慢陪他說禱告。不必要求孩子背完。',
+    theatre: '故事演完了，先一起讀經，再把剛才的感受帶進禱告。',
+    comic: '讀完漫畫，找一找經文和故事的關聯，再用自己的話禱告。',
+    reader: '用故事中的線索想想經文的意思，再把一個真實的需要帶進禱告。'
+  };
+  return `<section id="faith-ending" class="faith-ending" tabindex="-1" aria-labelledby="faith-heading">
+    <p class="eyebrow">每個故事的最後一站</p><h2 id="faith-heading">讀經，讓故事進到生活；禱告，把心向主敞開</h2>
+    <p>${hints[activeMode]}</p>
+    <div class="faith-actions"><button type="button" class="btn-main" data-faith="all">🔊 連讀經文與禱告</button>
+      <button type="button" class="btn-soft" id="faith-stop">停止朗讀</button></div>
+    <p id="faith-status" role="status" aria-live="polite"></p>
+    <p class="faith-voice-note">經文與禱告使用裝置本機中文語音，優先台灣聲音；音色可能與故事旁白不同。影片在網頁播放完會接到這裡，下載的影片檔尚未加入此段。</p>
+    <div class="faith-columns">
+      ${data.story.verse ? `<section><h3>1 · 一起讀經</h3><blockquote>${esc(data.story.verse)}</blockquote><p>${esc(data.story.verseRef || '')}</p><button type="button" class="btn-soft" data-faith="verse">朗讀經文</button></section>` : '<p>本篇尚無經文，請家長陪同選讀。</p>'}
+      ${data.story.prayer ? `<section><h3>2 · 一起禱告</h3><p>${esc(data.story.prayer)}</p><button type="button" class="btn-soft" data-faith="prayer">朗讀禱告</button></section>` : '<p>用自己的話向主禱告。</p>'}
+    </div><p><strong>3 · 帶進今天：</strong>${esc(data.discussion?.activity || '想一件今天可以實行的小事，和家人分享。')}</p>
+  </section>`;
+}
+function renderReaderChallenge() {
+  const page = data.versions.reader.pages[pageIdx];
+  if (!page) return '';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(`family-story-365-challenge:${slug}`) || '{}'); } catch {}
+  if (!saved || typeof saved !== 'object' || Array.isArray(saved)) saved = {};
+  const tasks = [
+    ['clue', '找線索', '挑出本頁一句話，說說它讓你看見人物怎樣的想法或選擇。'],
+    ['reason', '說理由', data.discussion?.question || '你認同人物的選擇嗎？請用故事中的線索說明。'],
+    ['perspective', '換個角度', '如果你是另一位人物，你會有什麼不同的感受？哪些是原文說的，哪些是你的推測？'],
+    ['action', '今日行動', '連結下方經文，寫下一件今天能做的小事，以及你想向主說的一句禱告。']
+  ];
+  return `<section class="reader-challenge" aria-labelledby="challenge-title"><p class="eyebrow">10–12 歲 · 閱讀探索筆記</p>
+    <h3 id="challenge-title">讀懂，還要想得更深</h3><p>每頁選一題即可。沒有標準答案；說出理由，比答得快更重要。</p>
+    ${tasks.map(([key, title, question], i) => {
+      const id = `${pageIdx}-${key}`;
+      return `<details ${i === 0 ? 'open' : ''}><summary>${i + 1} · ${title}</summary><label for="challenge-${key}">${esc(question)}</label>
+        <textarea id="challenge-${key}" data-challenge="${id}" rows="3" maxlength="3000" placeholder="寫下我的線索與想法…">${esc(saved[id] || '')}</textarea></details>`;
+    }).join('')}
+    <p id="challenge-status" role="status">筆記只保存在這台裝置；不評分，也不公開。這些問題是延伸活動，不是故事原文。</p></section>`;
+}
 
 function renderLearningCard(mode) {
   const guide = data.learning?.[mode];
@@ -425,11 +483,7 @@ function renderFlipbook(mode, turnDir = '') {
     : `${data.scenes[page.scene]}<span class="spread-page-num">第 ${safeIdx + 1} / ${totalPages} 頁（點擊、方向鍵或左右滑動翻頁）</span>`;
 
   const rightBody = isReflection
-    ? `<div class="reflection-grid" style="grid-template-columns:1fr;margin-top:0">
-         ${data.story.verse ? `<div class="ref-card"><h4>📖 一句經文（${esc(data.story.verseRef)}）</h4><p>${esc(data.story.verse)}</p></div>` : ''}
-         ${data.story.prayer ? `<div class="ref-card"><h4>🙏 一起禱告</h4><p>${esc(data.story.prayer)}</p></div>` : ''}
-         <div class="ref-card"><h4>💬 ${esc(data.discussion.title)}</h4><p>${esc(data.discussion.question)}<br>${esc(data.discussion.activity)}</p></div>
-       </div>`
+    ? `<div class="ref-card"><h3>故事讀完了，接著讀經與禱告</h3><p>${esc(data.discussion.question)}</p><button class="btn-main" type="button" data-jump-faith>前往讀經與禱告 ↓</button></div>`
     : `<div class="spread-text ${showRuby ? '' : 'hide-ruby'}">
          ${page.passages.map(id => {
            const p = data.passages[id];
@@ -454,7 +508,7 @@ function renderFlipbook(mode, turnDir = '') {
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
               ${audioFile ? `<button id="btn-read" class="btn-main" type="button">🔊 朗讀這頁</button>` : ''}
               ${!isReflection ? `<button id="btn-autoread" class="btn-soft" type="button">${autoReading ? '⏹ 停止連讀' : '▶ 自動連讀整篇'}</button>` : ''}
-              ${isReader ? `<button id="reader-art-toggle" class="btn-soft" type="button" aria-pressed="${!readerTextOnly}">${readerTextOnly ? '展開插圖' : '專心讀文字'}</button>` : ''}
+              ${isReader ? `<button id="reader-art-toggle" class="btn-soft" type="button" aria-pressed="${!readerTextOnly}">${readerTextOnly ? '顯示情境插畫' : '專心讀文字'}</button>` : ''}
               ${isReader && !isReflection ? `<button id="btn-ruby" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>` : ''}
             </div>
             <button id="btn-next" class="btn-soft" type="button" ${safeIdx === totalPages - 1 ? 'disabled' : ''}>下一頁 →</button>
@@ -562,11 +616,7 @@ function renderComic() {
           </article>`;
         }).join('')}
       </div>
-      <div class="reflection-grid">
-        ${data.story.verse ? `<div class="ref-card"><h4>📖 一句經文（${esc(data.story.verseRef)}）</h4><p>${esc(data.story.verse)}</p></div>` : ''}
-        ${data.story.prayer ? `<div class="ref-card"><h4>🙏 一起禱告</h4><p>${esc(data.story.prayer)}</p></div>` : ''}
-        <div class="ref-card"><h4>💬 ${esc(data.discussion.title)}</h4><p>${esc(data.discussion.question)}</p></div>
-      </div>
+      <p><button class="btn-main" type="button" data-jump-faith>讀完了，一起讀經與禱告 ↓</button></p>
     </section>`;
 }
 
@@ -577,7 +627,7 @@ function render(turnDir = '', keepAuto = false) {
     ['toddler', '0–3 歲', '翻翻繪本', '單頁立體雙頁翻書'],
     ['theatre', '4–6 歲', '分段故事劇場', '6 幕膠捲・逐幕停頓提問'],
     ['comic', '7–9 歲', '分格彩色漫畫', '單格／整頁切換・注音漫畫'],
-    ['reader', '10–12 歲', '翻書橋樑讀本', '單頁翻書・注音開關與思考卡']
+    ['reader', '10–12 歲', '閱讀探索讀本', '情境插畫・找線索・思考挑戰']
   ];
   let body = '';
   if (activeMode === 'toddler' || activeMode === 'reader') body = renderFlipbook(activeMode, turnDir);
@@ -647,12 +697,35 @@ function render(turnDir = '', keepAuto = false) {
       <button id="narration-stop" class="btn-soft" type="button" hidden>⏹ 停止朗讀</button>
       <button id="narration-retry" class="btn-soft" type="button" hidden>重新播放這一段</button>
     </div>
+    <div class="faith-route"><strong>故事 → 讀經 → 禱告 → 生活實行</strong>
+      <button class="btn-soft" type="button" data-jump-faith>前往經文與禱告 ↓</button>
+      <label><input id="auto-faith" type="checkbox" ${autoFaith ? 'checked' : ''}>故事播放結束後，接續朗讀經文與禱告</label></div>
     ${body}
+    ${activeMode === 'reader' ? renderReaderChallenge() : ''}
+    ${renderFaithEnding()}
     ${renderLearningCard(activeMode)}
     ${renderNotesCard()}
     ${renderStoryNav()}`;
 
   updateSleepBadge();
+  root.querySelector('#auto-faith')?.addEventListener('change', e => { autoFaith = e.target.checked; });
+  root.querySelectorAll('[data-faith]').forEach(b => b.addEventListener('click', () => playFaith(b.dataset.faith)));
+  root.querySelector('#faith-stop')?.addEventListener('click', () => {
+    faithVoice.stop(); root.querySelector('#faith-status').textContent = '已停止朗讀。';
+  });
+  root.querySelectorAll('[data-jump-faith]').forEach(b => b.addEventListener('click', () => {
+    const card = root.querySelector('#faith-ending'); card.focus({preventScroll:true}); card.scrollIntoView({block:'start'});
+  }));
+  root.querySelectorAll('[data-challenge]').forEach(el => el.addEventListener('input', () => {
+    const status = root.querySelector('#challenge-status');
+    try {
+      const key = `family-story-365-challenge:${slug}`;
+      let notes; try { notes = JSON.parse(localStorage.getItem(key) || '{}'); } catch { notes = {}; }
+      if (!notes || typeof notes !== 'object' || Array.isArray(notes)) notes = {};
+      notes[el.dataset.challenge] = el.value;
+      localStorage.setItem(key, JSON.stringify(notes)); status.textContent = '探索筆記已存於這台裝置。';
+    } catch { status.textContent = '這台裝置無法保存筆記，離開前請先自行複製。'; }
+  }));
   root.querySelector('#narration-stop')?.addEventListener('click', () => stopAudio());
   root.querySelector('#narration-retry')?.addEventListener('click', () => retryNarration?.());
   root.querySelector('#fav-story-btn')?.addEventListener('click', () => { toggleStoryFav(); render(); });
@@ -710,7 +783,9 @@ function render(turnDir = '', keepAuto = false) {
     root.querySelector('#btn-read')?.addEventListener('click', () => {
       if (currentAudio) { stopAudio(); return; }
       const file = data.audio[activeMode][pageIdx];
-      if (file) playAudio(file, null, `第 ${pageIdx + 1} 頁`);
+      if (file) playAudio(file, () => {
+        if (pageIdx === data.versions[activeMode].pages.length - 1) { pageIdx++; render('next'); finishStory(); }
+      }, `第 ${pageIdx + 1} 頁`);
     });
     const playFlipSequence = idx => {
       const audioList = data.audio[activeMode] || [];
@@ -721,7 +796,7 @@ function render(turnDir = '', keepAuto = false) {
       playAudio(file, () => {
         if (!autoReading) return;
         if (idx + 1 < audioList.length) playFlipSequence(idx + 1);
-        else { autoReading = false; pageIdx = audioList.length; render('next'); }
+        else { autoReading = false; pageIdx = audioList.length; render('next'); finishStory(); }
       }, `第 ${idx + 1} 頁`, true);
     };
     root.querySelector('#btn-autoread')?.addEventListener('click', () => {
@@ -761,7 +836,8 @@ function render(turnDir = '', keepAuto = false) {
       } else {
         playAudio(seg.audio, () => {
           stagePlaying = false;
-          if (theatreAutoPause) {
+          if (idx === segs.length - 1) { render(); finishStory(); }
+          else if (theatreAutoPause) {
             pausedPromptText = promptForClip(idx, segs.length);
             render();
           } else if (idx < segs.length - 1) {
@@ -810,6 +886,8 @@ function render(turnDir = '', keepAuto = false) {
 
     const video = root.querySelector('#chapter-video');
     if (video) {
+      video.addEventListener('play', () => stopAudio());
+      video.addEventListener('ended', finishStory);
       video.addEventListener('timeupdate', () => {
         const t = video.currentTime;
         const seg = segs[activeClip];
@@ -820,6 +898,7 @@ function render(turnDir = '', keepAuto = false) {
           render();
           const v2 = root.querySelector('#chapter-video');
           if (v2) v2.currentTime = seg.end;
+          if (activeClip === segs.length - 1) finishStory();
         } else if (!theatreAutoPause) {
           const found = segs.findIndex(s => t >= s.start && t < s.end);
           if (found !== -1 && found !== activeClip) {
@@ -886,7 +965,7 @@ function render(turnDir = '', keepAuto = false) {
       playAudio(file, () => {
         panel.classList.remove('speaking');
         if (chain && autoReading && idx + 1 < panels.length) playComicPanel(idx + 1, true);
-        else if (chain) { autoReading = false; const b = root.querySelector('#comic-autoread-btn'); if (b) b.textContent = '▶ 自動連讀全篇'; }
+        else { autoReading = false; syncNarrationUI(); if (idx === panels.length - 1) finishStory(); }
       }, `第 ${idx + 1} 格`, chain);
       panel.classList.add('speaking');
     };
@@ -904,6 +983,9 @@ function render(turnDir = '', keepAuto = false) {
     });
   }
 }
+
+window.addEventListener('pagehide', () => stopAudio());
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopAudio(); });
 
 window.addEventListener('keydown', e => {
   if (!data || (activeMode !== 'toddler' && activeMode !== 'reader')) return;

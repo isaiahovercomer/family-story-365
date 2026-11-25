@@ -5934,7 +5934,7 @@
     "title": "哥白尼和日心說",
     "description": "十六世紀初，哥白尼首次提出了地球繞太陽旋轉的日心說。他發現以太陽為中心，行星軌道的計算才合理…",
     "ages": "0–12 歲",
-    "cover": "cover.svg",
+    "cover": "crayon-d-01.jpg",
     "published": "2026-11-22",
     "order": 332,
     "source": {
@@ -5952,7 +5952,7 @@
     "title": "創造花生的神",
     "description": "黑人科學家加爾博士自幼生長在美國南部，常勸他的同胞，除了種棉花外，再種其他農作物。這樣即使棉…",
     "ages": "0–12 歲",
-    "cover": "cover.svg",
+    "cover": "crayon-d-01.jpg",
     "published": "2026-11-22",
     "order": 333,
     "source": {
@@ -5970,7 +5970,7 @@
     "title": "愚人金的故事",
     "description": "多年前，有人在美國一座山上，看到一塊黃色的大石頭，顏色看起來像真的黃金一樣，俗稱『愚人金』…",
     "ages": "0–12 歲",
-    "cover": "cover.svg",
+    "cover": "crayon-d-01.jpg",
     "published": "2026-11-22",
     "order": 334,
     "source": {
@@ -6560,4 +6560,3 @@
     }
   }
 ]
-

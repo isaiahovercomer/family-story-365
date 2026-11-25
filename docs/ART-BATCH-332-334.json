@@ -1,0 +1,139 @@
+{
+  "style": "D-crayon",
+  "generator": "built-in image generation",
+  "note": "初始圖沿用前批已生成的第一場景；以下保留後續場景及修正版提示詞。",
+  "assets": {
+    "clear-08": [
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-61cad35d-7af1-4e7b-9ff8-a5f69edee804.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Initial story scene.",
+        "file": "crayon-d-01.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-12ae1c68-0ec0-4fc7-b838-ee20a784d7cb.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Scholar arranges simple wooden spheres representing Sun and planets on study table, reflecting carefully on his observations and understanding.",
+        "file": "crayon-d-02.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-c449d345-c62e-48c8-a444-36d292a5c28e.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Scholar sits by window reading a plain unmarked book, thoughtful expression. Quiet ordinary daylight, no mystical symbolism.",
+        "file": "crayon-d-03.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-ffb4d683-453d-41ba-9b24-38d94691c101.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Scholar compares two arrangements of wooden spheres, contemplating that human understanding can be mistaken and improved.",
+        "file": "crayon-d-04.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-dd32408d-abe1-4821-8f62-ed99870db6f9.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Scholar looks determined, writes invisible notes on blank-paper notebook beside simple wooden spheres by candlelight; pursuing knowledge.",
+        "file": "crayon-d-05.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-e3adccad-6f1e-4e50-ba7e-9aef72bfe189.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Scholar smiles at tabletop Sun and planet wooden spheres, orderly orbital arrangement; dawn sky through open arch, no rays or religious symbolism.",
+        "file": "crayon-d-06.jpg",
+        "width": 959,
+        "height": 540
+      }
+    ],
+    "clear-09": [
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-494b447d-fe08-4770-9df3-d9657c596bcc.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Initial story scene.",
+        "file": "crayon-d-01.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-c7a944dc-9953-4cdb-8657-da3733649aed.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Same elderly Black American scientist listens to farmers carrying abundant baskets of peanuts, beside green peanut field.",
+        "file": "crayon-d-02.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-941f6ec0-d3f1-4beb-9176-f2f23e0fd6ab.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Same scientist sits quietly in personal prayer at plain wooden desk with peanuts, eyes closed, no visible divine presence.",
+        "file": "crayon-d-03.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-742ac0af-6d8a-4aae-b98a-1a0f4ae8160c.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Same scientist examines peanuts and simple food samples in modest laboratory; plain glass jars, oil, bowls, no labels.",
+        "file": "crayon-d-04.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-c53af848-e0ae-4209-b2bb-aa1d2a99c323.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. REFERENCE ONLY fixes the elderly scientist's gray curly hair, mustache, brown suit and wax style. Completely NEW LOCATION: formal 1920s American congressional committee room, wooden paneled room, long meeting table. ONLY TWO ADULTS: scientist on left and white-haired clean-shaven male committee chairman wearing navy suit on right. No farmers, children, hats, farms, crops, lab or rural landscape. Scientist presents several peanut foods and a glass of peanut oil; chairman listens curiously.",
+        "file": "crayon-d-05.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-983e3c76-8a33-4b2f-9cc0-3f5844b9fb06.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. REFERENCE ONLY fixes the elderly scientist's gray curly hair, mustache, brown suit and wax style. Completely NEW LOCATION: formal 1920s American congressional committee room, wooden paneled room, long meeting table. ONLY TWO ADULTS: scientist on left and white-haired clean-shaven male committee chairman wearing navy suit on right. No farmers, children, hats, farms, crops, lab or rural landscape. Closer conversation, chairman asks a question and scientist gestures toward a CLOSED PLAIN BROWN BOOK beside bowl of peanuts. Neither book nor room has any symbol or text.",
+        "file": "crayon-d-06.jpg",
+        "width": 959,
+        "height": 540
+      }
+    ],
+    "clear-10": [
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-4387265f-054a-4a8e-876c-e4fa1a42f921.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Initial story scene.",
+        "file": "crayon-d-01.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-1aea5a6b-600b-458a-a5f4-c8cecf9478b7.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Use only the traveler as character reference; change composition to fit this new scene. Same traveler on mountain trail lifts a large heavy yellow mineral rock, delighted and wrongly believing it valuable.",
+        "file": "crayon-d-02.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-660a4d08-1e47-4b72-9ec1-2f72289814fe.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Use only the traveler as character reference; change composition to fit this new scene. Same traveler struggles along mountain path carrying the heavy yellow rock in both arms; no injury.",
+        "file": "crayon-d-03.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-d4827127-c136-496a-9798-8e8ca2752016.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Use only the traveler as character reference; change composition to fit this new scene. Same traveler struggles tired, sitting beside mountain path but tightly holding the heavy yellow rock, unwilling to let it go. No other people, no injury.",
+        "file": "crayon-d-04.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-bf60e86a-2819-463b-86bc-8eddb191b00c.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Use only the traveler as character reference; change composition to fit this new scene. Same traveler lost on mountain path, seated exhausted beside heavy yellow rock, eyes open, no death injury gore or threatening scenery.",
+        "file": "crayon-d-05.jpg",
+        "width": 959,
+        "height": 540
+      },
+      {
+        "path": "/workspace/scratch/74210e8de580/generated_images/exec-d2514914-fa6b-4e9e-a6c4-6bc3168b5c8c.png",
+        "prompt": "Use case: illustration-story. ONE full bleed 16:9 children's book illustration, no collage. Reference fixes the D wax crayon style and SAME character identity and clothes. Coarse broken wax strokes, visible cream paper grain, warm ochre terracotta sage blue palette, rounded friendly people simple dot eyes. No photorealism/watercolor/smooth vector. STRICT: no God, Jesus, divine beings, personifications, halos, crosses or cross-shaped marks, religious portraits/statues/altars/idols; no divine rays/hands/faces. No intersecting window bars. No text/letters/numerals/logos/watermarks; books and papers unmarked. Non-graphic child-friendly. Use only the traveler as character reference; change composition to fit this new scene. Reflective still life: ordinary rough yellow mineral rock on grassy mountain path, beautiful landscape beyond; a visual reflection about discerning true value, not a new story event. No person, no treasure glow.",
+        "file": "crayon-d-06.jpg",
+        "width": 959,
+        "height": 540
+      }
+    ]
+  }
+}

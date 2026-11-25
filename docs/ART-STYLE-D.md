@@ -114,3 +114,11 @@ Use case illustration-story. One full bleed16:9 children's illustration. Image1 
 
 Edit ONLY the tiny steamship in sea at right: remove its forward mast and every cross-shaped mast or horizontal spar. Leave a simple low steamship cabin and single smokestack. Keep absolutely everything else unchanged, including two men, lamp, crayon texture, composition, palette. No text, no crosses, no religious symbols.16:9.
 
+
+
+
+## 2026-11-25：332–334 蠟筆分鏡
+- clear-08：6 張，1.03 MiB。
+- clear-09：6 張，1.24 MiB。
+- clear-10：6 張，1.15 MiB。
+完成 clear-08、clear-09、clear-10 各六幅、封面與四分齡引用；下一篇 clear-11（335）。原文、注音、音檔不變。圖像提示詞見 ART-BATCH-332-334.json。已檢查畫面未見禁用宗教形象與記號。花生會議圖已重製為兩位成人的正式會議；愚人金末幅為價值反思配圖，不表示原文中的人物獲救。

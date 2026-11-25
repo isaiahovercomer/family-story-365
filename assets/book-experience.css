@@ -358,3 +358,15 @@ html[data-read-theme="night"] .notes-card textarea{background:#1c2522 !important
   .comic-navigation,#comic-view-btn{display:none!important}
   .comic-layout .c-panel[hidden]{display:block!important}
 }
+
+.parent-settings{margin:14px 0;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.parent-settings summary{cursor:pointer;font-weight:700;min-height:32px;line-height:1.8}
+.parent-prompt{padding:12px 16px;background:var(--wash-1);border-radius:14px;line-height:1.8;font-size:16px}
+.parent-prompt small{font-size:14px}
+.narration-feedback{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0;line-height:1.7}
+.narration-feedback button{min-height:44px}
+.narration-feedback [hidden]{display:none}
+@media(prefers-reduced-motion:reduce){
+ .book-spread,.audio-stage svg,.audio-stage img,.audio-stage image,.c-panel{animation:none!important;transition:none!important}
+}
+@media print{.parent-settings,.narration-feedback{display:none!important}}

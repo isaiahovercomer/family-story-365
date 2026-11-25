@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "include": [
+    "/stories/*.mp3",
+    "/stories/*.wav",
+    "/stories/*.ogg",
+    "/stories/*.m4a",
+    "/stories/*.mp4",
+    "/stories/*.webm",
+    "/stories/*.mov",
+    "/stories/*.png",
+    "/stories/*.jpg",
+    "/stories/*.jpeg",
+    "/stories/*.webp",
+    "/stories/*.svg",
+    "/stories/*.vtt"
+  ],
+  "exclude": []
+}

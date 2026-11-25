@@ -97,6 +97,10 @@ const comicLayouts = [
 let data, manifest, catalogList = [], activeMode = 'toddler', pageIdx = 0, showRuby = prefs.showRuby;
 let theatreAutoPause = true, activeClip = 0, currentAudio = null, pausedPromptText = '', stagePlaying = false;
 let autoReading = false;
+let comicView = 'auto';
+function comicSingleView() {
+  return comicView === 'single' || (comicView === 'auto' && Boolean(window.matchMedia?.('(max-width: 640px)').matches));
+}
 let unitChar = '真', unitEn = 'Genuine';
 let sleepEndAt = 0, sleepMinutes = 0, sleepTickId = null;
 let offlineSaved = false, offlineBusy = false, offlineStatus = '', shareStatus = '';
@@ -454,22 +458,30 @@ function renderTheatre() {
 
 function renderComic() {
   const pages = data.versions.comic.pages;
+  pageIdx = Math.max(0, Math.min(pageIdx, pages.length - 1));
+  const single = comicSingleView();
   return `
-    <section class="comic-sheet" aria-label="7-9 歲多格彩色漫畫">
+    <section class="comic-sheet ${single ? 'comic-single' : ''}" aria-label="7-9 歲多格彩色漫畫">
       <div class="comic-sheet-head">
         <div>
-          <strong style="font-size:22px;color:var(--green);font-family:var(--font-display)">💬 彩色分格漫畫（一頁完整看）</strong>
-          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">點擊任一漫畫格即可單獨朗讀該格對白；注音已置於中文字下方方便低年級自主閱讀。</p>
+          <strong style="font-size:22px;color:var(--green);font-family:var(--font-display)">💬 彩色分格漫畫</strong>
+          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">一格一格讀，或切換整頁看。點選畫格可聽朗讀；單格模式支援左右滑動與方向鍵。</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button id="comic-view-btn" class="btn-soft" type="button" aria-pressed="${single}">${single ? '切換整頁看' : '切換單格讀'}</button>
           <button id="comic-autoread-btn" class="btn-main" type="button">${autoReading ? '⏹ 停止連讀' : '▶ 自動連讀全篇'}</button>
           <button id="comic-ruby-btn" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>
         </div>
       </div>
+      <nav class="comic-navigation" aria-label="漫畫翻格">
+        <button id="comic-prev-btn" class="btn-soft" type="button" ${pageIdx === 0 ? 'disabled' : ''}>← 上一格</button>
+        <span id="comic-position" role="status" aria-live="polite">第 ${pageIdx + 1} / ${pages.length} 格</span>
+        <button id="comic-next-btn" class="btn-soft" type="button" ${pageIdx >= pages.length - 1 ? 'disabled' : ''}>下一格 →</button>
+      </nav>
       <div class="comic-layout">
         ${pages.map((p, idx) => {
           const m = comicLayouts[idx % comicLayouts.length];
-          return `<article class="c-panel ${m.span}" data-zoom="${m.zoom}" data-comic-play="${idx}" tabindex="0" role="button" aria-label="朗讀第 ${idx + 1} 格：${esc(p.title)}">
+          return `<article class="c-panel ${m.span}" data-zoom="${m.zoom}" data-comic-play="${idx}" ${single && idx !== pageIdx ? 'hidden' : ''} tabindex="0" role="button" aria-label="朗讀第 ${idx + 1} 格：${esc(p.title)}">
             <div class="c-art">
               ${data.scenes[p.scene]}
               <span class="c-caption">第 ${idx + 1} 格・${esc(p.title)}</span>
@@ -497,7 +509,7 @@ function render(turnDir = '', keepAuto = false) {
   const modeCards = [
     ['toddler', '0–3 歲', '翻翻繪本', '單頁立體雙頁翻書'],
     ['theatre', '4–6 歲', '分段故事劇場', '6 幕膠捲・逐幕停頓提問'],
-    ['comic', '7–9 歲', '分格彩色漫畫', '一頁 6 格・對話氣泡與注音'],
+    ['comic', '7–9 歲', '分格彩色漫畫', '單格／整頁切換・注音漫畫'],
     ['reader', '10–12 歲', '翻書橋樑讀本', '單頁翻書・注音開關與思考卡']
   ];
   let body = '';
@@ -741,10 +753,51 @@ function render(turnDir = '', keepAuto = false) {
   if (activeMode === 'comic') {
     root.querySelector('#comic-ruby-btn')?.addEventListener('click', () => { showRuby = !showRuby; prefs.showRuby = showRuby; savePrefs(prefs); render(); });
     const panels = [...root.querySelectorAll('[data-comic-play]')];
+    const selectComicPanel = (idx, stop = true) => {
+      if (idx < 0 || idx >= panels.length) return;
+      if (stop) {
+        stopAudio();
+        panels.forEach(el => el.classList.remove('speaking'));
+        const button = root.querySelector('#comic-autoread-btn');
+        if (button) button.textContent = '▶ 自動連讀全篇';
+      }
+      pageIdx = idx;
+      const single = comicSingleView();
+      panels.forEach((el, i) => { el.hidden = single && i !== idx; });
+      root.querySelector('#comic-prev-btn').disabled = idx === 0;
+      root.querySelector('#comic-next-btn').disabled = idx === panels.length - 1;
+      root.querySelector('#comic-position').textContent = `第 ${idx + 1} / ${panels.length} 格`;
+      saveProgress();
+    };
+    root.querySelector('#comic-view-btn')?.addEventListener('click', () => {
+      comicView = comicSingleView() ? 'all' : 'single'; render();
+      root.querySelector('#comic-view-btn')?.focus?.();
+    });
+    root.querySelector('#comic-prev-btn')?.addEventListener('click', () => selectComicPanel(pageIdx - 1));
+    root.querySelector('#comic-next-btn')?.addEventListener('click', () => selectComicPanel(pageIdx + 1));
+    const sheet = root.querySelector('.comic-sheet');
+    sheet?.addEventListener('keydown', e => {
+      if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.target.isContentEditable) return;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault(); selectComicPanel(pageIdx + (e.key === 'ArrowRight' ? 1 : -1));
+      }
+    });
+    let comicTouch = null;
+    sheet?.addEventListener('touchstart', e => {
+      comicTouch = e.touches.length === 1 ? {x: e.touches[0].clientX, y: e.touches[0].clientY} : null;
+    }, {passive: true});
+    sheet?.addEventListener('touchend', e => {
+      if (!comicTouch || !comicSingleView()) return;
+      const dx = e.changedTouches[0].clientX - comicTouch.x;
+      const dy = e.changedTouches[0].clientY - comicTouch.y;
+      comicTouch = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) selectComicPanel(pageIdx + (dx < 0 ? 1 : -1));
+    }, {passive: true});
     const playComicPanel = (idx, chain = false) => {
       const panel = panels[idx];
       const file = data.audio.comic[idx];
       if (!panel || !file) { autoReading = false; render(); return; }
+      selectComicPanel(idx, false);
       panels.forEach(el => el.classList.remove('speaking'));
       panel.classList.add('speaking');
       panel.scrollIntoView?.({behavior: 'smooth', block: 'nearest'});
@@ -759,7 +812,7 @@ function render(turnDir = '', keepAuto = false) {
       autoReading = true;
       const b = root.querySelector('#comic-autoread-btn');
       if (b) b.textContent = '⏹ 停止連讀';
-      playComicPanel(0, true);
+      playComicPanel(comicSingleView() ? pageIdx : 0, true);
     });
     panels.forEach(panel => {
       const trigger = () => playComicPanel(Number(panel.dataset.comicPlay), false);

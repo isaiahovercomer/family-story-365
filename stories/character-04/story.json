@@ -119,42 +119,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 幕",
+          "title": "又離開一份工作",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 幕",
+          "title": "父親為孩子掛心",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 幕",
+          "title": "看看守墓的地方",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 幕",
+          "title": "坐在椅子上值守",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 幕",
+          "title": "說出辭職的理由",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 幕",
+          "title": "父親聽他說完",
           "passages": [
             "f"
           ]
@@ -170,42 +170,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 格",
+          "title": "又離開一份工作",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 格",
+          "title": "父親為孩子掛心",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 格",
+          "title": "看看守墓的地方",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 格",
+          "title": "坐在椅子上值守",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 格",
+          "title": "說出辭職的理由",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 格",
+          "title": "父親聽他說完",
           "passages": [
             "f"
           ]
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/character-04/cover.jpg\" alt=\"懶惰人有一百種理由：第 1 幕\" style=\"object-fit:cover;object-position:50% 50%\">",
-    "<img class=\"scene\" src=\"./stories/character-04/cover.jpg\" alt=\"懶惰人有一百種理由：第 2 幕\" style=\"object-fit:cover;object-position:28% 42%\">",
-    "<img class=\"scene\" src=\"./stories/character-04/cover.jpg\" alt=\"懶惰人有一百種理由：第 3 幕\" style=\"object-fit:cover;object-position:72% 45%\">",
-    "<img class=\"scene\" src=\"./stories/character-04/cover.jpg\" alt=\"懶惰人有一百種理由：第 4 幕\" style=\"object-fit:cover;object-position:48% 35%\">",
-    "<img class=\"scene\" src=\"./stories/character-04/cover.jpg\" alt=\"懶惰人有一百種理由：第 5 幕\" style=\"object-fit:cover;object-position:62% 55%\">",
-    "<img class=\"scene\" src=\"./stories/character-04/cover.jpg\" alt=\"懶惰人有一百種理由：第 6 幕\" style=\"object-fit:cover;object-position:50% 48%\">"
+    "<img class=\"scene\" src=\"./stories/character-04/crayon-d-01.jpg\" alt=\"懶惰人有一百種理由：又離開一份工作\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-04/crayon-d-02.jpg\" alt=\"懶惰人有一百種理由：父親為孩子掛心\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-04/crayon-d-03.jpg\" alt=\"懶惰人有一百種理由：看看守墓的地方\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-04/crayon-d-04.jpg\" alt=\"懶惰人有一百種理由：坐在椅子上值守\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-04/crayon-d-05.jpg\" alt=\"懶惰人有一百種理由：說出辭職的理由\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-04/crayon-d-06.jpg\" alt=\"懶惰人有一百種理由：父親聽他說完\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "cover.jpg",
+    "poster": "crayon-d-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"
@@ -295,7 +295,7 @@
     "question": "年輕人把自己和誰相比？為什麼這個比較會讓讀者發笑？",
     "activity": "和家人一起立下一個本週想共同養成的品格小習慣！"
   },
-  "productionNote": "依台中市召會《家庭時光365》性格-04分齡改寫；已完成六幅原創插畫、台灣中文 AI 朗讀與字幕。",
+  "productionNote": "六幅D蠟筆插畫已完成，四分齡共用。原文、注音與音檔保留。網頁劇場搭配分鏡及旁白；獨立影片仍待製作。六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀。",
   "kitNote": "製作包含本篇文稿、字幕與影片交接規格。",
   "learning": {
@@ -313,5 +313,12 @@
       "hint": "把他原本受託做的工作和他辭職的理由各說一次。",
       "activity": "如果你是父親，試著問一句能幫他跨出第一步的話。"
     }
+  },
+  "artwork": {
+    "style": "D-crayon",
+    "revision": 1,
+    "sceneCount": 6,
+    "reviewed": "2026-11-26",
+    "note": "六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。"
   }
 }

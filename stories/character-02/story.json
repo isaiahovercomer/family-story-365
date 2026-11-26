@@ -119,42 +119,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 幕",
+          "title": "三人一同報到",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 幕",
+          "title": "聽見試用期的消息",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 幕",
+          "title": "同事提前離開",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 幕",
+          "title": "完成手上的工作",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 幕",
+          "title": "說出認真的理由",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 幕",
+          "title": "老闆挽留青年",
           "passages": [
             "f"
           ]
@@ -170,42 +170,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 格",
+          "title": "三人一同報到",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 格",
+          "title": "聽見試用期的消息",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 格",
+          "title": "同事提前離開",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 格",
+          "title": "完成手上的工作",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 格",
+          "title": "說出認真的理由",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 格",
+          "title": "老闆挽留青年",
           "passages": [
             "f"
           ]
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/character-02/scene-01.jpg\" alt=\"習慣成就美好：第 1 幕・三位新人在辦公室認真共事\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-02/scene-02.jpg\" alt=\"習慣成就美好：第 2 幕・老闆告知試用期三天後結束\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-02/scene-05.jpg\" alt=\"習慣成就美好：第 3 幕・平靜深呼吸後依然認真整理文件\" style=\"object-fit:cover;object-position:30% 45%\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-02/scene-01.jpg\" alt=\"習慣成就美好：第 4 幕・另外兩位同事提前離開，他仍留在崗位\" style=\"object-fit:cover;object-position:72% 45%\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-02/scene-05.jpg\" alt=\"習慣成就美好：第 5 幕・老闆在門口看見他盡心盡責完成工作\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-02/scene-06.jpg\" alt=\"習慣成就美好：第 6 幕・老闆溫暖握手留下有好習慣的他\" loading=\"lazy\">"
+    "<img class=\"scene\" src=\"./stories/character-02/crayon-d-01.jpg\" alt=\"習慣成就美好：三人一同報到\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-02/crayon-d-02.jpg\" alt=\"習慣成就美好：聽見試用期的消息\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-02/crayon-d-03.jpg\" alt=\"習慣成就美好：同事提前離開\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-02/crayon-d-04.jpg\" alt=\"習慣成就美好：完成手上的工作\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-02/crayon-d-05.jpg\" alt=\"習慣成就美好：說出認真的理由\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-02/crayon-d-06.jpg\" alt=\"習慣成就美好：老闆挽留青年\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "cover.jpg",
+    "poster": "crayon-d-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"
@@ -295,7 +295,7 @@
     "question": "假如結局改了，年輕人做完手上的工作還值得嗎？為什麼？",
     "activity": "和家人一起立下一個本週想共同養成的品格小習慣！"
   },
-  "productionNote": "依台中市召會《家庭時光365》性格-02分齡改寫；已完成六幅原創插畫、台灣中文 AI 朗讀與字幕。",
+  "productionNote": "六幅D蠟筆插畫已完成，四分齡共用。原文、注音與音檔保留。網頁劇場搭配分鏡及旁白；獨立影片仍待製作。六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀。",
   "kitNote": "製作包含本篇文稿、字幕與影片交接規格。",
   "learning": {
@@ -313,5 +313,12 @@
       "hint": "留意他怎樣解釋自己安心的原因。",
       "activity": "寫下一件即使沒有人稱讚，你今天也願意做完的小事。"
     }
+  },
+  "artwork": {
+    "style": "D-crayon",
+    "revision": 1,
+    "sceneCount": 6,
+    "reviewed": "2026-11-26",
+    "note": "六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。"
   }
 }

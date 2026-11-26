@@ -119,42 +119,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 幕",
+          "title": "比較兩種布料",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 幕",
+          "title": "調好同一缸紅染料",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 幕",
+          "title": "粗布入缸",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 幕",
+          "title": "檢視粗布成色",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 幕",
+          "title": "絲綢染出鮮紅",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 幕",
+          "title": "並排比較染好的布",
           "passages": [
             "f"
           ]
@@ -170,42 +170,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 格",
+          "title": "比較兩種布料",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 格",
+          "title": "調好同一缸紅染料",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 格",
+          "title": "粗布入缸",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 格",
+          "title": "檢視粗布成色",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 格",
+          "title": "絲綢染出鮮紅",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 格",
+          "title": "並排比較染好的布",
           "passages": [
             "f"
           ]
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/character-01/scene-01.jpg\" alt=\"質料決定成色：第 1 幕・染布院中把布料放入大染缸\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-01/scene-02.jpg\" alt=\"質料決定成色：第 2 幕・粗布下水容易掉色\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-01/scene-03.jpg\" alt=\"質料決定成色：第 3 幕・細密絲綢染出光鮮紅彩\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-01/scene-04.jpg\" alt=\"質料決定成色：第 4 幕・同一罐染劑，粗布與絲綢成色對比\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-01/scene-05.jpg\" alt=\"質料決定成色：第 5 幕・在同一道陽光下學習的孩子們\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/character-01/scene-06.jpg\" alt=\"質料決定成色：第 6 幕・好性格如光鮮絲綢迎風飛揚\" loading=\"lazy\">"
+    "<img class=\"scene\" src=\"./stories/character-01/crayon-d-01.jpg\" alt=\"質料決定成色：比較兩種布料\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-01/crayon-d-02.jpg\" alt=\"質料決定成色：調好同一缸紅染料\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-01/crayon-d-03.jpg\" alt=\"質料決定成色：粗布入缸\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-01/crayon-d-04.jpg\" alt=\"質料決定成色：檢視粗布成色\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-01/crayon-d-05.jpg\" alt=\"質料決定成色：絲綢染出鮮紅\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-01/crayon-d-06.jpg\" alt=\"質料決定成色：並排比較染好的布\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "cover.jpg",
+    "poster": "crayon-d-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"
@@ -295,7 +295,7 @@
     "question": "假如工人又拿來一塊布，你還想知道什麼，才能猜它染好的樣子？",
     "activity": "和家人一起立下一個本週想共同養成的品格小習慣！"
   },
-  "productionNote": "依台中市召會《家庭時光365》性格-01分齡改寫；已完成六幅原創插畫、台灣中文 AI 朗讀與字幕。",
+  "productionNote": "六幅D蠟筆插畫已完成，四分齡共用。原文、注音與音檔保留。網頁劇場搭配分鏡及旁白；獨立影片仍待製作。六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀。",
   "kitNote": "製作包含本篇文稿、字幕與影片交接規格。",
   "learning": {
@@ -313,5 +313,12 @@
       "hint": "找出故事裡相同的條件，再找出不同的條件。",
       "activity": "把兩種布各畫一小格，說說這個比喻如何幫助你讀懂今天的經文。"
     }
+  },
+  "artwork": {
+    "style": "D-crayon",
+    "revision": 1,
+    "sceneCount": 6,
+    "reviewed": "2026-11-26",
+    "note": "六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。"
   }
 }

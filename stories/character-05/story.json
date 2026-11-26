@@ -119,42 +119,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 幕",
+          "title": "擦乾淨橡木桶",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 幕",
+          "title": "一個一個排好",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 幕",
+          "title": "夜風吹倒空桶",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 幕",
+          "title": "父親陪他想辦法",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 幕",
+          "title": "往桶裡加水",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 幕",
+          "title": "隔天木桶仍然直立",
           "passages": [
             "f"
           ]
@@ -170,42 +170,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 格",
+          "title": "擦乾淨橡木桶",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 格",
+          "title": "一個一個排好",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 格",
+          "title": "夜風吹倒空桶",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 格",
+          "title": "父親陪他想辦法",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 格",
+          "title": "往桶裡加水",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 格",
+          "title": "隔天木桶仍然直立",
           "passages": [
             "f"
           ]
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/character-05/cover.jpg\" alt=\"改變面對問題的態度：第 1 幕\" style=\"object-fit:cover;object-position:50% 50%\">",
-    "<img class=\"scene\" src=\"./stories/character-05/cover.jpg\" alt=\"改變面對問題的態度：第 2 幕\" style=\"object-fit:cover;object-position:28% 42%\">",
-    "<img class=\"scene\" src=\"./stories/character-05/cover.jpg\" alt=\"改變面對問題的態度：第 3 幕\" style=\"object-fit:cover;object-position:72% 45%\">",
-    "<img class=\"scene\" src=\"./stories/character-05/cover.jpg\" alt=\"改變面對問題的態度：第 4 幕\" style=\"object-fit:cover;object-position:48% 35%\">",
-    "<img class=\"scene\" src=\"./stories/character-05/cover.jpg\" alt=\"改變面對問題的態度：第 5 幕\" style=\"object-fit:cover;object-position:62% 55%\">",
-    "<img class=\"scene\" src=\"./stories/character-05/cover.jpg\" alt=\"改變面對問題的態度：第 6 幕\" style=\"object-fit:cover;object-position:50% 48%\">"
+    "<img class=\"scene\" src=\"./stories/character-05/crayon-d-01.jpg\" alt=\"改變面對問題的態度：擦乾淨橡木桶\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-05/crayon-d-02.jpg\" alt=\"改變面對問題的態度：一個一個排好\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-05/crayon-d-03.jpg\" alt=\"改變面對問題的態度：夜風吹倒空桶\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-05/crayon-d-04.jpg\" alt=\"改變面對問題的態度：父親陪他想辦法\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-05/crayon-d-05.jpg\" alt=\"改變面對問題的態度：往桶裡加水\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/character-05/crayon-d-06.jpg\" alt=\"改變面對問題的態度：隔天木桶仍然直立\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "cover.jpg",
+    "poster": "crayon-d-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"
@@ -295,7 +295,7 @@
     "question": "哪一幕顯示男孩找到了自己能改變的事？你怎麼知道他的方法有效？",
     "activity": "和家人一起立下一個本週想共同養成的品格小習慣！"
   },
-  "productionNote": "依台中市召會《家庭時光365》性格-05分齡改寫；已完成六幅原創插畫、台灣中文 AI 朗讀與字幕。",
+  "productionNote": "六幅D蠟筆插畫已完成，四分齡共用。原文、注音與音檔保留。網頁劇場搭配分鏡及旁白；獨立影片仍待製作。六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀。",
   "kitNote": "製作包含本篇文稿、字幕與影片交接規格。",
   "learning": {
@@ -313,5 +313,12 @@
       "hint": "比較兩個清晨的木桶，再找出中間發生的動作。",
       "activity": "想一件最近使你委屈的事，寫下你能做的一步，並為此向主禱告。"
     }
+  },
+  "artwork": {
+    "style": "D-crayon",
+    "revision": 1,
+    "sceneCount": 6,
+    "reviewed": "2026-11-26",
+    "note": "六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。"
   }
 }

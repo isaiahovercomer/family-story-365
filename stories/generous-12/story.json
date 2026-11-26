@@ -119,35 +119,35 @@
       "pages": [
         {
           "scene": 0,
-          "title": "耶路撒冷城外",
+          "title": "城外的清晨",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "山坡上的人群",
+          "title": "眾人聚在山坡上",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "兵丁聆聽",
+          "title": "兵丁側耳聆聽",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "聽見赦免的禱告",
+          "title": "兩人談起赦免",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "緊握的手鬆開",
+          "title": "鬆開緊握的手",
           "passages": [
             "e"
           ]
@@ -170,35 +170,35 @@
       "pages": [
         {
           "scene": 0,
-          "title": "耶路撒冷城外",
+          "title": "城外的清晨",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "山坡上的人群",
+          "title": "眾人聚在山坡上",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "兵丁聆聽",
+          "title": "兵丁側耳聆聽",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "聽見赦免的禱告",
+          "title": "兩人談起赦免",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "緊握的手鬆開",
+          "title": "鬆開緊握的手",
           "passages": [
             "e"
           ]
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-01.jpg\" alt=\"主耶穌為仇敵禱告：耶路撒冷城外\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-02.jpg\" alt=\"主耶穌為仇敵禱告：山坡上的人群\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-03.jpg\" alt=\"主耶穌為仇敵禱告：兵丁聆聽\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-04.jpg\" alt=\"主耶穌為仇敵禱告：聽見赦免的禱告\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-05.jpg\" alt=\"主耶穌為仇敵禱告：緊握的手鬆開\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-06.jpg\" alt=\"主耶穌為仇敵禱告：帶著所聽見的話回家\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
+    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-v2-01.jpg\" alt=\"主耶穌為仇敵禱告：城外的清晨\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-v2-02.jpg\" alt=\"主耶穌為仇敵禱告：眾人聚在山坡上\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-v2-03.jpg\" alt=\"主耶穌為仇敵禱告：兵丁側耳聆聽\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-v2-04.jpg\" alt=\"主耶穌為仇敵禱告：兩人談起赦免\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-v2-05.jpg\" alt=\"主耶穌為仇敵禱告：鬆開緊握的手\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/generous-12/crayon-d-v2-06.jpg\" alt=\"主耶穌為仇敵禱告：帶著所聽見的話回家\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "crayon-d-01.jpg",
+    "poster": "crayon-d-v2-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"
@@ -300,7 +300,7 @@
   "kitNote": "製作包含本篇文稿、字幕與影片交接規格。",
   "artwork": {
     "style": "D-crayon",
-    "revision": 1,
+    "revision": 2,
     "sceneCount": 6,
     "reviewed": "2026-11-26",
     "note": "六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。"

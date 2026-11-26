@@ -119,42 +119,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 幕",
+          "title": "老師和孩子談話",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 幕",
+          "title": "學生提出疑問",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 幕",
+          "title": "一起收集枯葉",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 幕",
+          "title": "戒指和一堆葉子",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 幕",
+          "title": "孩子說明選擇",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 幕",
+          "title": "聽老師解釋",
           "passages": [
             "f"
           ]
@@ -170,42 +170,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 格",
+          "title": "老師和孩子談話",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 格",
+          "title": "學生提出疑問",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 格",
+          "title": "一起收集枯葉",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 格",
+          "title": "戒指和一堆葉子",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 格",
+          "title": "孩子說明選擇",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 格",
+          "title": "聽老師解釋",
           "passages": [
             "f"
           ]
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"鑽石與枯葉：第 1 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fff4e0\"/><rect x=\"34\" y=\"54\" width=\"164\" height=\"254\" rx=\"10\" fill=\"#b37c4d\"/><g fill=\"#47a0f5\"><rect x=\"48\" y=\"72\" width=\"20\" height=\"52\" rx=\"3\"/><rect x=\"74\" y=\"80\" width=\"18\" height=\"44\" rx=\"3\"/></g><g fill=\"#ff6b8b\"><rect x=\"98\" y=\"68\" width=\"22\" height=\"56\" rx=\"3\"/><rect x=\"52\" y=\"148\" width=\"20\" height=\"50\" rx=\"3\"/></g><g fill=\"#2cb37d\"><rect x=\"126\" y=\"76\" width=\"20\" height=\"48\" rx=\"3\"/><rect x=\"78\" y=\"152\" width=\"22\" height=\"46\" rx=\"3\"/></g><g fill=\"#ffe066\"><rect x=\"106\" y=\"144\" width=\"18\" height=\"54\" rx=\"3\"/><rect x=\"54\" y=\"224\" width=\"24\" height=\"50\" rx=\"3\"/></g><rect x=\"454\" y=\"48\" width=\"140\" height=\"162\" rx=\"70\" fill=\"#d4f4ff\" stroke=\"#ffffff\" stroke-width=\"8\"/><circle class=\"sun\" cx=\"542\" cy=\"96\" r=\"22\" fill=\"#ffe066\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e6c89e\"/><g transform=\"translate(380 226)\"><polygon points=\"0,-54 54,-12 0,58 -54,-12\" fill=\"#7ce8ff\" stroke=\"#1f7ae0\" stroke-width=\"4\"/><polygon points=\"0,-54 24,-12 0,58 -24,-12\" fill=\"#c7f6ff\" opacity=\".8\"/><line x1=\"-54\" y1=\"-12\" x2=\"54\" y2=\"-12\" stroke=\"#ffffff\" stroke-width=\"3\"/><path d=\"M-76-36l14 8M76-36l-14 8M0-80v16\" stroke=\"#ffe066\" stroke-width=\"4\"/></g><g class=\"person\" transform=\"translate(178 244) scale(0.67)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#fff3b0\"/><path d=\"M-22 24L-38 52\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"鑽石與枯葉：第 2 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fffbe3\"/><rect x=\"34\" y=\"54\" width=\"164\" height=\"254\" rx=\"10\" fill=\"#b37c4d\"/><g fill=\"#47a0f5\"><rect x=\"48\" y=\"72\" width=\"20\" height=\"52\" rx=\"3\"/><rect x=\"74\" y=\"80\" width=\"18\" height=\"44\" rx=\"3\"/></g><g fill=\"#ff6b8b\"><rect x=\"98\" y=\"68\" width=\"22\" height=\"56\" rx=\"3\"/><rect x=\"52\" y=\"148\" width=\"20\" height=\"50\" rx=\"3\"/></g><g fill=\"#2cb37d\"><rect x=\"126\" y=\"76\" width=\"20\" height=\"48\" rx=\"3\"/><rect x=\"78\" y=\"152\" width=\"22\" height=\"46\" rx=\"3\"/></g><g fill=\"#ffe066\"><rect x=\"106\" y=\"144\" width=\"18\" height=\"54\" rx=\"3\"/><rect x=\"54\" y=\"224\" width=\"24\" height=\"50\" rx=\"3\"/></g><rect x=\"454\" y=\"48\" width=\"140\" height=\"162\" rx=\"70\" fill=\"#d4f4ff\" stroke=\"#ffffff\" stroke-width=\"8\"/><circle class=\"sun\" cx=\"542\" cy=\"96\" r=\"22\" fill=\"#ffe066\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e6c89e\"/><g class=\"person\" transform=\"translate(190 244) scale(0.66)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#fff3b0\"/><path d=\"M-22 24L-38 52\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><path d=\"M22 24L40 50\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M40 50L44 58\" stroke=\"#f7c59f\" stroke-width=\"11\"/><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g><g transform=\"translate(390 264)\"><circle cx=\"-30\" cy=\"10\" r=\"26\" fill=\"#ffd43b\" stroke=\"#c27f00\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"-6\" r=\"28\" fill=\"#ffe066\" stroke=\"#c27f00\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"18\" r=\"24\" fill=\"#ffd43b\" stroke=\"#c27f00\" stroke-width=\"4\"/></g><g class=\"person\" transform=\"translate(470 246) scale(0.82)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-16-8Q0 8 16-8Z\" fill=\"#e6e9ec\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#f0b323\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><path d=\"M22 24L40 50\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M40 50L44 58\" stroke=\"#f7c59f\" stroke-width=\"11\"/><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#e6e9ec\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"鑽石與枯葉：第 3 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fff4e0\"/><rect x=\"34\" y=\"54\" width=\"164\" height=\"254\" rx=\"10\" fill=\"#b37c4d\"/><g fill=\"#47a0f5\"><rect x=\"48\" y=\"72\" width=\"20\" height=\"52\" rx=\"3\"/><rect x=\"74\" y=\"80\" width=\"18\" height=\"44\" rx=\"3\"/></g><g fill=\"#ff6b8b\"><rect x=\"98\" y=\"68\" width=\"22\" height=\"56\" rx=\"3\"/><rect x=\"52\" y=\"148\" width=\"20\" height=\"50\" rx=\"3\"/></g><g fill=\"#2cb37d\"><rect x=\"126\" y=\"76\" width=\"20\" height=\"48\" rx=\"3\"/><rect x=\"78\" y=\"152\" width=\"22\" height=\"46\" rx=\"3\"/></g><g fill=\"#ffe066\"><rect x=\"106\" y=\"144\" width=\"18\" height=\"54\" rx=\"3\"/><rect x=\"54\" y=\"224\" width=\"24\" height=\"50\" rx=\"3\"/></g><rect x=\"454\" y=\"48\" width=\"140\" height=\"162\" rx=\"70\" fill=\"#d4f4ff\" stroke=\"#ffffff\" stroke-width=\"8\"/><circle class=\"sun\" cx=\"542\" cy=\"96\" r=\"22\" fill=\"#ffe066\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e6c89e\"/><g transform=\"translate(30 -10) scale(1.06)\"><g transform=\"translate(380 226)\"><polygon points=\"0,-54 54,-12 0,58 -54,-12\" fill=\"#7ce8ff\" stroke=\"#1f7ae0\" stroke-width=\"4\"/><polygon points=\"0,-54 24,-12 0,58 -24,-12\" fill=\"#c7f6ff\" opacity=\".8\"/><line x1=\"-54\" y1=\"-12\" x2=\"54\" y2=\"-12\" stroke=\"#ffffff\" stroke-width=\"3\"/><path d=\"M-76-36l14 8M76-36l-14 8M0-80v16\" stroke=\"#ffe066\" stroke-width=\"4\"/></g></g><g class=\"person\" transform=\"translate(164 248) scale(0.69)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#fff3b0\"/><path d=\"M-22 24L-38 52\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><path d=\"M22 24L40 50\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M40 50L44 58\" stroke=\"#f7c59f\" stroke-width=\"11\"/><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"鑽石與枯葉：第 4 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fffbe3\"/><rect x=\"34\" y=\"54\" width=\"164\" height=\"254\" rx=\"10\" fill=\"#b37c4d\"/><g fill=\"#47a0f5\"><rect x=\"48\" y=\"72\" width=\"20\" height=\"52\" rx=\"3\"/><rect x=\"74\" y=\"80\" width=\"18\" height=\"44\" rx=\"3\"/></g><g fill=\"#ff6b8b\"><rect x=\"98\" y=\"68\" width=\"22\" height=\"56\" rx=\"3\"/><rect x=\"52\" y=\"148\" width=\"20\" height=\"50\" rx=\"3\"/></g><g fill=\"#2cb37d\"><rect x=\"126\" y=\"76\" width=\"20\" height=\"48\" rx=\"3\"/><rect x=\"78\" y=\"152\" width=\"22\" height=\"46\" rx=\"3\"/></g><g fill=\"#ffe066\"><rect x=\"106\" y=\"144\" width=\"18\" height=\"54\" rx=\"3\"/><rect x=\"54\" y=\"224\" width=\"24\" height=\"50\" rx=\"3\"/></g><rect x=\"454\" y=\"48\" width=\"140\" height=\"162\" rx=\"70\" fill=\"#d4f4ff\" stroke=\"#ffffff\" stroke-width=\"8\"/><circle class=\"sun\" cx=\"542\" cy=\"96\" r=\"22\" fill=\"#ffe066\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e6c89e\"/><polygon points=\"320,0 160,400 480,400\" fill=\"#fff6bd\" opacity=\".32\"/><g transform=\"translate(390 264)\"><circle cx=\"-30\" cy=\"10\" r=\"26\" fill=\"#ffd43b\" stroke=\"#c27f00\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"-6\" r=\"28\" fill=\"#ffe066\" stroke=\"#c27f00\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"18\" r=\"24\" fill=\"#ffd43b\" stroke=\"#c27f00\" stroke-width=\"4\"/></g><g class=\"person\" transform=\"translate(210 244) scale(0.67)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#f0b323\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#fff3b0\"/><path d=\"M-22 24L-38 52\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"鑽石與枯葉：第 5 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fff4e0\"/><rect x=\"34\" y=\"54\" width=\"164\" height=\"254\" rx=\"10\" fill=\"#b37c4d\"/><g fill=\"#47a0f5\"><rect x=\"48\" y=\"72\" width=\"20\" height=\"52\" rx=\"3\"/><rect x=\"74\" y=\"80\" width=\"18\" height=\"44\" rx=\"3\"/></g><g fill=\"#ff6b8b\"><rect x=\"98\" y=\"68\" width=\"22\" height=\"56\" rx=\"3\"/><rect x=\"52\" y=\"148\" width=\"20\" height=\"50\" rx=\"3\"/></g><g fill=\"#2cb37d\"><rect x=\"126\" y=\"76\" width=\"20\" height=\"48\" rx=\"3\"/><rect x=\"78\" y=\"152\" width=\"22\" height=\"46\" rx=\"3\"/></g><g fill=\"#ffe066\"><rect x=\"106\" y=\"144\" width=\"18\" height=\"54\" rx=\"3\"/><rect x=\"54\" y=\"224\" width=\"24\" height=\"50\" rx=\"3\"/></g><rect x=\"454\" y=\"48\" width=\"140\" height=\"162\" rx=\"70\" fill=\"#d4f4ff\" stroke=\"#ffffff\" stroke-width=\"8\"/><circle class=\"sun\" cx=\"542\" cy=\"96\" r=\"22\" fill=\"#ffe066\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e6c89e\"/><g transform=\"translate(380 226)\"><polygon points=\"0,-54 54,-12 0,58 -54,-12\" fill=\"#7ce8ff\" stroke=\"#1f7ae0\" stroke-width=\"4\"/><polygon points=\"0,-54 24,-12 0,58 -24,-12\" fill=\"#c7f6ff\" opacity=\".8\"/><line x1=\"-54\" y1=\"-12\" x2=\"54\" y2=\"-12\" stroke=\"#ffffff\" stroke-width=\"3\"/><path d=\"M-76-36l14 8M76-36l-14 8M0-80v16\" stroke=\"#ffe066\" stroke-width=\"4\"/></g><g class=\"person\" transform=\"translate(188 244) scale(0.67)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#f0b323\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#fff3b0\"/><path d=\"M-22 24L-38 52\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g><g class=\"person\" transform=\"translate(454 248) scale(0.64)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#fff3b0\"/><path d=\"M-22 24L-38 52\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"鑽石與枯葉：第 6 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fffbe3\"/><rect x=\"34\" y=\"54\" width=\"164\" height=\"254\" rx=\"10\" fill=\"#b37c4d\"/><g fill=\"#47a0f5\"><rect x=\"48\" y=\"72\" width=\"20\" height=\"52\" rx=\"3\"/><rect x=\"74\" y=\"80\" width=\"18\" height=\"44\" rx=\"3\"/></g><g fill=\"#ff6b8b\"><rect x=\"98\" y=\"68\" width=\"22\" height=\"56\" rx=\"3\"/><rect x=\"52\" y=\"148\" width=\"20\" height=\"50\" rx=\"3\"/></g><g fill=\"#2cb37d\"><rect x=\"126\" y=\"76\" width=\"20\" height=\"48\" rx=\"3\"/><rect x=\"78\" y=\"152\" width=\"22\" height=\"46\" rx=\"3\"/></g><g fill=\"#ffe066\"><rect x=\"106\" y=\"144\" width=\"18\" height=\"54\" rx=\"3\"/><rect x=\"54\" y=\"224\" width=\"24\" height=\"50\" rx=\"3\"/></g><rect x=\"454\" y=\"48\" width=\"140\" height=\"162\" rx=\"70\" fill=\"#d4f4ff\" stroke=\"#ffffff\" stroke-width=\"8\"/><circle class=\"sun\" cx=\"542\" cy=\"96\" r=\"22\" fill=\"#ffe066\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e6c89e\"/><g transform=\"translate(380 226)\"><polygon points=\"0,-54 54,-12 0,58 -54,-12\" fill=\"#7ce8ff\" stroke=\"#1f7ae0\" stroke-width=\"4\"/><polygon points=\"0,-54 24,-12 0,58 -24,-12\" fill=\"#c7f6ff\" opacity=\".8\"/><line x1=\"-54\" y1=\"-12\" x2=\"54\" y2=\"-12\" stroke=\"#ffffff\" stroke-width=\"3\"/><path d=\"M-76-36l14 8M76-36l-14 8M0-80v16\" stroke=\"#ffe066\" stroke-width=\"4\"/></g><g class=\"person\" transform=\"translate(200 244) scale(0.69)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#fff3b0\"/><path d=\"M-22 24L-38 52\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#fff3b0\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g><path class=\"heart\" d=\"M320 96C296 76 288 106 320 124C352 106 344 76 320 96Z\" fill=\"#f0b323\" opacity=\".9\"/></svg>"
+    "<img class=\"scene\" src=\"./stories/weighty-10/crayon-d-01.jpg\" alt=\"鑽石與枯葉：老師和孩子談話\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-10/crayon-d-02.jpg\" alt=\"鑽石與枯葉：學生提出疑問\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-10/crayon-d-03.jpg\" alt=\"鑽石與枯葉：一起收集枯葉\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-10/crayon-d-04.jpg\" alt=\"鑽石與枯葉：戒指和一堆葉子\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-10/crayon-d-05.jpg\" alt=\"鑽石與枯葉：孩子說明選擇\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-10/crayon-d-06.jpg\" alt=\"鑽石與枯葉：聽老師解釋\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "cover.svg",
+    "poster": "crayon-d-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"
@@ -295,7 +295,14 @@
     "question": "在〈鑽石與枯葉〉這個故事裡，你看見什麼是「重（Grave）」的表現？",
     "activity": "今天和家人一起為「重」的品格禱告，並約定一個可以在家裡實行的小行動。"
   },
-  "productionNote": "依台中市召會《家庭時光365》重-10分齡改寫；已完成六幅單元色系插畫、台灣中文 AI 朗讀與字幕，正式動畫影片待製作。",
+  "productionNote": "六幅D蠟筆插畫已完成，四分齡共用。原文、注音與音檔保留。網頁劇場搭配分鏡及旁白；獨立影片仍待製作。六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀，發音與注音仍建議人工複核。",
-  "kitNote": "製作包含本篇文稿、字幕與影片交接規格。"
+  "kitNote": "製作包含本篇文稿、字幕與影片交接規格。",
+  "artwork": {
+    "style": "D-crayon",
+    "revision": 1,
+    "sceneCount": 6,
+    "reviewed": "2026-11-26",
+    "note": "六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。"
+  }
 }

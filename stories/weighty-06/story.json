@@ -119,42 +119,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 幕",
+          "title": "鞋店裡的少年",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 幕",
+          "title": "慕迪愛主",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 幕",
+          "title": "向眾人傳福音",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 幕",
+          "title": "聽學者指出錯誤",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 幕",
+          "title": "慕迪回答學者",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 幕",
+          "title": "福音傳到各地",
           "passages": [
             "f"
           ]
@@ -170,42 +170,42 @@
       "pages": [
         {
           "scene": 0,
-          "title": "第 1 格",
+          "title": "鞋店裡的少年",
           "passages": [
             "a"
           ]
         },
         {
           "scene": 1,
-          "title": "第 2 格",
+          "title": "慕迪愛主",
           "passages": [
             "b"
           ]
         },
         {
           "scene": 2,
-          "title": "第 3 格",
+          "title": "向眾人傳福音",
           "passages": [
             "c"
           ]
         },
         {
           "scene": 3,
-          "title": "第 4 格",
+          "title": "聽學者指出錯誤",
           "passages": [
             "d"
           ]
         },
         {
           "scene": 4,
-          "title": "第 5 格",
+          "title": "慕迪回答學者",
           "passages": [
             "e"
           ]
         },
         {
           "scene": 5,
-          "title": "第 6 格",
+          "title": "福音傳到各地",
           "passages": [
             "f"
           ]
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"慕迪的文法：第 1 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fff0d4\"/><rect x=\"44\" y=\"46\" width=\"160\" height=\"130\" rx=\"14\" fill=\"#cceeff\" stroke=\"#ffffff\" stroke-width=\"8\"/><path d=\"M124 46V176M44 111H204\" stroke=\"#ffffff\" stroke-width=\"7\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e0b887\"/><rect x=\"40\" y=\"268\" width=\"560\" height=\"28\" rx=\"6\" fill=\"#b87b46\"/><g transform=\"translate(410 194)\"><circle cx=\"0\" cy=\"0\" r=\"56\" fill=\"#ffe066\" stroke=\"#d96d18\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"0\" r=\"46\" fill=\"#ffffff\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#1f332e\" stroke-width=\"5\"/><line x1=\"0\" y1=\"0\" x2=\"24\" y2=\"12\" stroke=\"#e84855\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#1f332e\"/></g><g class=\"person\" transform=\"translate(178 244) scale(0.67)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><circle cx=\"-30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><circle cx=\"30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"慕迪的文法：第 2 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fffbe3\"/><rect x=\"44\" y=\"46\" width=\"160\" height=\"130\" rx=\"14\" fill=\"#cceeff\" stroke=\"#ffffff\" stroke-width=\"8\"/><path d=\"M124 46V176M44 111H204\" stroke=\"#ffffff\" stroke-width=\"7\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e0b887\"/><rect x=\"40\" y=\"268\" width=\"560\" height=\"28\" rx=\"6\" fill=\"#b87b46\"/><g class=\"person\" transform=\"translate(190 244) scale(0.66)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><circle cx=\"-30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><circle cx=\"30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><path d=\"M22 24L40 50\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M40 50L44 58\" stroke=\"#f7c59f\" stroke-width=\"11\"/><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g><g transform=\"translate(380 244)\"><path d=\"M-86-26Q-44-42 0-24Q44-42 86-26V44Q44 28 0 44Q-44 28-86 44Z\" fill=\"#fffdf5\" stroke=\"#c98838\" stroke-width=\"4\"/><line x1=\"0\" y1=\"-24\" x2=\"0\" y2=\"44\" stroke=\"#c98838\" stroke-width=\"3\"/><path d=\"M-64-4h44M-64 12h44M20-4h44M20 12h44\" stroke=\"#99b3a8\" stroke-width=\"3.5\"/><path d=\"M0-66v24M-10-56h20\" stroke=\"#ffe066\" stroke-width=\"5\"/></g><g class=\"person\" transform=\"translate(470 246) scale(0.82)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-16-8Q0 8 16-8Z\" fill=\"#e6e9ec\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#f0b323\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><path d=\"M22 24L40 50\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M40 50L44 58\" stroke=\"#f7c59f\" stroke-width=\"11\"/><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#e6e9ec\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"慕迪的文法：第 3 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fff0d4\"/><rect x=\"44\" y=\"46\" width=\"160\" height=\"130\" rx=\"14\" fill=\"#cceeff\" stroke=\"#ffffff\" stroke-width=\"8\"/><path d=\"M124 46V176M44 111H204\" stroke=\"#ffffff\" stroke-width=\"7\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e0b887\"/><rect x=\"40\" y=\"268\" width=\"560\" height=\"28\" rx=\"6\" fill=\"#b87b46\"/><g transform=\"translate(30 -10) scale(1.06)\"><g transform=\"translate(410 194)\"><circle cx=\"0\" cy=\"0\" r=\"56\" fill=\"#ffe066\" stroke=\"#d96d18\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"0\" r=\"46\" fill=\"#ffffff\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#1f332e\" stroke-width=\"5\"/><line x1=\"0\" y1=\"0\" x2=\"24\" y2=\"12\" stroke=\"#e84855\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#1f332e\"/></g></g><g class=\"person\" transform=\"translate(164 248) scale(0.69)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><circle cx=\"-30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><circle cx=\"30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><path d=\"M22 24L40 50\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M40 50L44 58\" stroke=\"#f7c59f\" stroke-width=\"11\"/><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"慕迪的文法：第 4 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fffbe3\"/><rect x=\"44\" y=\"46\" width=\"160\" height=\"130\" rx=\"14\" fill=\"#cceeff\" stroke=\"#ffffff\" stroke-width=\"8\"/><path d=\"M124 46V176M44 111H204\" stroke=\"#ffffff\" stroke-width=\"7\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e0b887\"/><rect x=\"40\" y=\"268\" width=\"560\" height=\"28\" rx=\"6\" fill=\"#b87b46\"/><polygon points=\"320,0 160,400 480,400\" fill=\"#fff6bd\" opacity=\".32\"/><g transform=\"translate(380 244)\"><path d=\"M-86-26Q-44-42 0-24Q44-42 86-26V44Q44 28 0 44Q-44 28-86 44Z\" fill=\"#fffdf5\" stroke=\"#c98838\" stroke-width=\"4\"/><line x1=\"0\" y1=\"-24\" x2=\"0\" y2=\"44\" stroke=\"#c98838\" stroke-width=\"3\"/><path d=\"M-64-4h44M-64 12h44M20-4h44M20 12h44\" stroke=\"#99b3a8\" stroke-width=\"3.5\"/><path d=\"M0-66v24M-10-56h20\" stroke=\"#ffe066\" stroke-width=\"5\"/></g><g class=\"person\" transform=\"translate(210 244) scale(0.67)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><circle cx=\"-30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><circle cx=\"30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#f0b323\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"慕迪的文法：第 5 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fff0d4\"/><rect x=\"44\" y=\"46\" width=\"160\" height=\"130\" rx=\"14\" fill=\"#cceeff\" stroke=\"#ffffff\" stroke-width=\"8\"/><path d=\"M124 46V176M44 111H204\" stroke=\"#ffffff\" stroke-width=\"7\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e0b887\"/><rect x=\"40\" y=\"268\" width=\"560\" height=\"28\" rx=\"6\" fill=\"#b87b46\"/><g transform=\"translate(410 194)\"><circle cx=\"0\" cy=\"0\" r=\"56\" fill=\"#ffe066\" stroke=\"#d96d18\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"0\" r=\"46\" fill=\"#ffffff\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#1f332e\" stroke-width=\"5\"/><line x1=\"0\" y1=\"0\" x2=\"24\" y2=\"12\" stroke=\"#e84855\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#1f332e\"/></g><g class=\"person\" transform=\"translate(188 244) scale(0.67)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><circle cx=\"-30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><circle cx=\"30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#f0b323\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g><g class=\"person\" transform=\"translate(454 248) scale(0.82)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><path d=\"M-16-8Q0 8 16-8Z\" fill=\"#e6e9ec\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#e6e9ec\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g></svg>",
-    "<svg class=\"scene\" viewBox=\"0 0 640 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"慕迪的文法：第 6 幕\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"640\" height=\"400\" fill=\"#fffbe3\"/><rect x=\"44\" y=\"46\" width=\"160\" height=\"130\" rx=\"14\" fill=\"#cceeff\" stroke=\"#ffffff\" stroke-width=\"8\"/><path d=\"M124 46V176M44 111H204\" stroke=\"#ffffff\" stroke-width=\"7\"/><rect y=\"308\" width=\"640\" height=\"92\" fill=\"#e0b887\"/><rect x=\"40\" y=\"268\" width=\"560\" height=\"28\" rx=\"6\" fill=\"#b87b46\"/><g transform=\"translate(410 194)\"><circle cx=\"0\" cy=\"0\" r=\"56\" fill=\"#ffe066\" stroke=\"#d96d18\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"0\" r=\"46\" fill=\"#ffffff\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-28\" stroke=\"#1f332e\" stroke-width=\"5\"/><line x1=\"0\" y1=\"0\" x2=\"24\" y2=\"12\" stroke=\"#e84855\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#1f332e\"/></g><g class=\"person\" transform=\"translate(200 244) scale(0.69)\"><ellipse cx=\"0\" cy=\"116\" rx=\"36\" ry=\"8\" fill=\"#1f332e\" opacity=\".13\"/><path d=\"M-15 68L-18 106M15 68L18 106\" stroke=\"#3d5366\" stroke-width=\"15\"/><path d=\"M-18 110H-30M18 110H30\" stroke=\"#3c2b23\" stroke-width=\"10\"/><circle cx=\"-30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><circle cx=\"30\" cy=\"-34\" r=\"11\" fill=\"#3a2720\"/><path d=\"M-24 14Q0 4 24 14L30 74Q0 84-30 74Z\" fill=\"#c27f00\"/><path d=\"M-10 12L0 30L10 12Z\" fill=\"#ffffff\"/><path d=\"M-22 24L-38 52\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M-38 52L-42 60\" stroke=\"#f7c59f\" stroke-width=\"11\"/><g class=\"wave-arm\"><path d=\"M22 24L44 38\" stroke=\"#ffffff\" stroke-width=\"14\"/><path d=\"M44 38L50 30\" stroke=\"#f7c59f\" stroke-width=\"11\"/></g><rect x=\"-7\" y=\"-2\" width=\"14\" height=\"18\" rx=\"6\" fill=\"#f7c59f\"/><ellipse cy=\"-26\" rx=\"27\" ry=\"30\" fill=\"#f7c59f\"/><path d=\"M-27-26Q-32-58 4-58Q34-56 27-24L19-34Q4-28-11-41L-21-29Z\" fill=\"#36251f\"/><circle cx=\"-10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><circle cx=\"10\" cy=\"-24\" r=\"3\" fill=\"#231c18\"/><path d=\"M-6-11Q0-5 7-12\" fill=\"none\" stroke=\"#9e5344\" stroke-width=\"2.5\"/><ellipse cx=\"-17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/><ellipse cx=\"17\" cy=\"-15\" rx=\"5\" ry=\"3\" fill=\"#ff8fab\" opacity=\".5\"/></g><path class=\"heart\" d=\"M320 96C296 76 288 106 320 124C352 106 344 76 320 96Z\" fill=\"#f0b323\" opacity=\".9\"/></svg>"
+    "<img class=\"scene\" src=\"./stories/weighty-06/crayon-d-01.jpg\" alt=\"慕迪的文法：鞋店裡的少年\" width=\"960\" height=\"540\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-06/crayon-d-02.jpg\" alt=\"慕迪的文法：慕迪愛主\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-06/crayon-d-03.jpg\" alt=\"慕迪的文法：向眾人傳福音\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-06/crayon-d-04.jpg\" alt=\"慕迪的文法：聽學者指出錯誤\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-06/crayon-d-05.jpg\" alt=\"慕迪的文法：慕迪回答學者\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/weighty-06/crayon-d-06.jpg\" alt=\"慕迪的文法：福音傳到各地\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "cover.svg",
+    "poster": "crayon-d-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"
@@ -295,7 +295,14 @@
     "question": "在〈慕迪的文法〉這個故事裡，你看見什麼是「重（Grave）」的表現？",
     "activity": "今天和家人一起為「重」的品格禱告，並約定一個可以在家裡實行的小行動。"
   },
-  "productionNote": "依台中市召會《家庭時光365》重-06分齡改寫；已完成六幅單元色系插畫、台灣中文 AI 朗讀與字幕，正式動畫影片待製作。",
+  "productionNote": "六幅D蠟筆插畫已完成，四分齡共用。原文、注音與音檔保留。網頁劇場搭配分鏡及旁白；獨立影片仍待製作。六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀，發音與注音仍建議人工複核。",
-  "kitNote": "製作包含本篇文稿、字幕與影片交接規格。"
+  "kitNote": "製作包含本篇文稿、字幕與影片交接規格。",
+  "artwork": {
+    "style": "D-crayon",
+    "revision": 1,
+    "sceneCount": 6,
+    "reviewed": "2026-11-26",
+    "note": "六幅獨立D蠟筆分鏡。配圖不描繪神、耶穌、十字架、聖像或偶像；宗教內容以普通人物反應或風景呈現。歷史場景為敘事插畫，非精確考證圖。"
+  }
 }

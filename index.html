@@ -18,6 +18,8 @@
 .library-header .home-invitation{font-size:15px;line-height:1.8}
 
 .parent-guide{margin:0 0 28px;padding:clamp(18px,3vw,32px);border:2px solid var(--line);border-radius:24px;background:#fffef9;scroll-margin-top:24px}
+.parent-guide>summary{cursor:pointer;font-size:1.2rem;font-weight:700;color:var(--green);padding:10px 0}
+.parent-guide[open]>summary{margin-bottom:12px}
 .parent-guide h2{margin:0 0 12px;color:var(--green);font-size:clamp(24px,3vw,32px)}
 .parent-guide>p,.parent-age-grid p,.parent-guide-help{line-height:1.85}
 .parent-age-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
@@ -48,8 +50,8 @@ a.parent-guide-link{text-decoration:none;display:inline-flex;align-items:center;
 </nav></header>
 <main id="main"><section class="library-header"><p class="eyebrow">家庭時光 365 · 品格共讀書架</p><h1>今天，想讀哪一個品格故事？</h1><p class="home-subtitle"><strong>從一起聽故事，到自己讀懂故事，陪孩子慢慢長大。</strong></p><p class="home-age-summary"><span>0–3 歲，抱抱看繪本。</span> <span>4–6 歲，一起看劇場。</span><br><span>7–9 歲，自己讀漫畫。</span> <span>10–12 歲，找線索、練思考。</span></p><p class="home-invitation">每天一個品格故事，從故事走向經文與禱告，把所讀的帶進生活。</p><div class="header-pill-row"><button id="star-summary" type="button" class="star-summary-pill" hidden></button><button id="random-story-btn" type="button" class="random-story-pill" hidden>🎲 隨機抽一篇未讀故事</button></div></section>
 
-<section id="parent-guide" class="parent-guide" aria-labelledby="parent-guide-title">
-  <p class="eyebrow">給家長的共讀指南</p>
+<details id="parent-guide" class="parent-guide">
+  <summary>家長共讀指南</summary>
   <h2 id="parent-guide-title">同一個故事，四種陪伴方式</h2>
   <p>差別不只在文字多寡，也在看圖、聆聽、操作與思考的方式。年齡是參考，請依孩子的興趣與閱讀能力選擇，也可以一起換個版本再讀一次。</p>
   <div class="parent-age-grid">
@@ -60,7 +62,7 @@ a.parent-guide-link{text-decoration:none;display:inline-flex;align-items:center;
   </div>
   <details class="parent-guide-help"><summary>第一次來？三個步驟開始共讀</summary><ol><li>從下方目錄挑選故事，也可以使用搜尋或今日推薦。</li><li>進入故事頁後，在分齡版本按鈕選擇繪本、劇場、漫畫或讀本。</li><li>需要聆聽時按播放；想討論就暫停。隨時可以切換版本，不必依年齡固定使用。</li></ol><p>不需要註冊或登入。手機、平板與電腦都可以開啟；幼兒版建議由家長陪同操作，也可以只聽朗讀、一起聊天。</p></details>
   <p class="parent-guide-note">目前各版本已提供不同閱讀呈現；部分故事仍共用文字與音檔，分齡改寫及插畫會逐篇完善。這裡的提問是家長共讀建議。</p>
-</section>
+</details>
 
 <section id="daily-spotlight" class="daily-spotlight" aria-label="今日推薦與繼續閱讀" hidden></section>
 <section id="catalog-controls" class="library-controls" aria-label="篩選與搜尋故事" hidden>
@@ -75,6 +77,15 @@ a.parent-guide-link{text-decoration:none;display:inline-flex;align-items:center;
 <footer class="footer"><span>家庭時光365 <span class="footer-dot">·</span> 每天，留一點時間給彼此。</span><span>親子分齡品格故事</span></footer>
 <dialog id="passport-modal" class="pwa-modal passport-modal" aria-label="30 品格集點護照與備份"></dialog>
 <noscript>請啟用 JavaScript 以載入故事目錄。</noscript>
+<script>
+const guide = document.getElementById('parent-guide');
+function openGuideFromHash() {
+  if (location.hash === '#parent-guide') guide.open = true;
+}
+document.querySelector('.parent-guide-link').addEventListener('click', () => { guide.open = true; });
+window.addEventListener('hashchange', openGuideFromHash);
+openGuideFromHash();
+</script>
 <script type="module" src="./assets/catalog.js"></script>
 <script type="module" src="./assets/pwa-features.js"></script></body></html>
 

@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/poor-02/scene-01.jpg\" alt=\"寧捨財富而要傳福音 第 1 幕插畫\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/poor-02/scene-02.jpg\" alt=\"寧捨財富而要傳福音 第 2 幕插畫\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/poor-02/scene-03.jpg\" alt=\"寧捨財富而要傳福音 第 3 幕插畫\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/poor-02/scene-04.jpg\" alt=\"寧捨財富而要傳福音 第 4 幕插畫\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/poor-02/scene-05.jpg\" alt=\"寧捨財富而要傳福音 第 5 幕插畫\" loading=\"lazy\">",
-    "<img class=\"scene\" src=\"./stories/poor-02/scene-06.jpg\" alt=\"寧捨財富而要傳福音 第 6 幕插畫\" loading=\"lazy\">"
+    "<img class=\"scene\" src=\"./stories/poor-02/crayon-d-01.jpg\" alt=\"寧捨財富而要傳福音 第 1 幕插畫\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/poor-02/crayon-d-02.jpg\" alt=\"寧捨財富而要傳福音 第 2 幕插畫\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/poor-02/crayon-d-03.jpg\" alt=\"寧捨財富而要傳福音 第 3 幕插畫\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/poor-02/crayon-d-04.jpg\" alt=\"寧捨財富而要傳福音 第 4 幕插畫\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/poor-02/crayon-d-05.jpg\" alt=\"寧捨財富而要傳福音 第 5 幕插畫\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/poor-02/crayon-d-06.jpg\" alt=\"寧捨財富而要傳福音 第 6 幕插畫\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "cover.svg",
+    "poster": "crayon-d-01.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"

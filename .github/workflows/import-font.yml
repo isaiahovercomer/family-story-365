@@ -1,23 +1,18 @@
-name: Import pinned Bakudai webfont
+name: Verify deployed webfont
 on:
   push:
     branches: [build/bakudai-font-05385cf0]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  vendor:
+  public-site:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: assets/fonts
-      - name: Verify upstream font and store blob
-        run: |
-          set -eu
-          mkdir -p assets/fonts
-          file=assets/fonts/Bakudai-Regular-05385cf0.woff2
-          curl --fail --location --retry 3 https://raw.githubusercontent.com/max32002/bakudaifont/f1eb195cfd665d95311f2fd720068ef5b1cf6115/webfont/Bakudai-Regular.woff2 -o "$file"
-          test "$(git hash-object "$file")" = 05385cf0a6adad5cb29a86d87a7d67e18e0be318
-          git add "$file"
-          git -c user.name=github-actions -c user.email=github-actions[bot]@users.noreply.github.com commit -m 'Vendor verified Bakudai Regular webfont'
-          git push origin HEAD:build/bakudai-font-05385cf0
+          sparse-checkout: |
+            assets/fonts
+            scripts
+      - run: python -m pip install --quiet playwright fonttools brotli
+      - run: python scripts/check-font-release.py

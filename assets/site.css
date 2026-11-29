@@ -537,3 +537,5 @@ h1,h2,.story-card h2,.article h2,.page-copy h2{font-family:var(--font-display);c
   background:#a43d31;color:#fff8e8;border-color:#862f25;
   border-radius:5px;white-space:nowrap;line-height:1.2;
 }
+
+:root.display-font-ready{--font-art:'Family Display','LiSu','DFKai-SB','Noto Serif TC',serif}

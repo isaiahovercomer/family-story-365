@@ -1,4 +1,3 @@
-import './load-display-font.js';
 // PWA 安裝、每日定時共讀提醒（含開啟通知教學）與首次進入明暗聚光燈教學
 const REMINDER_KEY = 'family-story-365-reminder-v1';
 const TOUR_KEY = 'family-story-365-tour-v2-' + (location.pathname.endsWith('story') || /(?:story|book)\.html$/.test(location.pathname) ? 'reader' : 'catalog');

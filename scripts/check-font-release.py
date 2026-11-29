@@ -3,14 +3,15 @@ from playwright.async_api import async_playwright
 from fontTools.ttLib import TTFont
 base = 'https://familytime365.pages.dev'
 font = pathlib.Path('assets/fonts/Bakudai-Regular-05385cf0.woff2')
-for attempt in range(60):
+for attempt in range(5):
     try:
-        remote = urllib.request.urlopen(base + '/' + str(font) + '?check=d91730709b08960cc964a70fc2687aedbc23f972', timeout=12).read()
+        remote = urllib.request.urlopen(base + '/' + str(font) + '?check=ed9f59544cfdabd6788016d1d6e01892ded94f83-' + str(attempt), timeout=12).read()
+        print('Response length:',len(remote),'local:',font.stat().st_size,flush=True)
         if remote == font.read_bytes():
             break
-    except OSError:
-        pass
-    time.sleep(8)
+    except OSError as error:
+        print(error,flush=True)
+    time.sleep(2)
 else:
     raise Exception('Public font did not match')
 index = json.load(urllib.request.urlopen(base + '/stories/index.json'))

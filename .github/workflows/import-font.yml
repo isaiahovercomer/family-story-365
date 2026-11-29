@@ -14,5 +14,17 @@ jobs:
           sparse-checkout: |
             assets/fonts
             scripts
+      - uses: actions/checkout@v4
+        with:
+          ref: ed9f59544cfdabd6788016d1d6e01892ded94f83
+          path: site
+          sparse-checkout: |
+            assets
+            stories/index.json
+            stories/clear-04
+          sparse-checkout-cone-mode: false
+      - run: |
+          git -C site sparse-checkout add '/*.html' '/sw.js' '/manifest.webmanifest'
+          python -m http.server 8124 --directory site >/tmp/font-server.log 2>&1 &
       - run: python -m pip install --quiet playwright fonttools brotli
       - run: python scripts/check-font-release.py

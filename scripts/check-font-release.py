@@ -1,11 +1,11 @@
 import asyncio, hashlib, json, pathlib, time, urllib.request
 from playwright.async_api import async_playwright
 from fontTools.ttLib import TTFont
-base = 'https://familytime365.pages.dev'
-font = pathlib.Path('assets/fonts/Bakudai-Regular-05385cf0.woff2')
+base = 'http://localhost:8124'
+font = pathlib.Path('site/assets/fonts/Bakudai-Regular-05385cf0.woff2')
 for attempt in range(5):
     try:
-        remote = urllib.request.urlopen(base + '/' + str(font) + '?check=ed9f59544cfdabd6788016d1d6e01892ded94f83-' + str(attempt), timeout=12).read()
+        remote = urllib.request.urlopen(base + '/' + str(font.relative_to('site')) + '?check=ed9f59544cfdabd6788016d1d6e01892ded94f83-' + str(attempt), timeout=12).read()
         print('Response length:',len(remote),'local:',font.stat().st_size,flush=True)
         if remote == font.read_bytes():
             break
@@ -23,7 +23,7 @@ async def main():
         browser = await p.chromium.launch(channel='chrome', args=['--no-sandbox'])
         ctx = await browser.new_context(viewport={'width':390,'height':844})
         page = await ctx.new_page()
-        for path in ['/', '/story?s=clear-04']:
+        for path in ['/', '/story.html?s=clear-04']:
             await page.goto(base+path,wait_until='domcontentloaded')
             await page.wait_for_function("document.documentElement.classList.contains('display-font-ready')",timeout=60000)
             await page.wait_for_function("caches.match('/assets/fonts/Bakudai-Regular-05385cf0.woff2').then(Boolean)")

@@ -1,4 +1,5 @@
 import {faithLines, FaithVoice} from './faith-reading.js';
+import {viewingToolbarHtml, installViewingDisplay, afterViewingRender} from './viewing-display.js';
 const root = document.querySelector('#exp-root') || document.querySelector('#main');
 const slug = new URLSearchParams(location.search).get('s') || 'ice-cream-money';
 if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
@@ -84,6 +85,11 @@ function annotate(text, zhuyin) {
     const s = /\p{Script=Han}/u.test(ch) ? (sounds[i++] || '') : '';
     return s ? `<ruby>${esc(ch)}<rp>（</rp><rt>${esc(s)}</rt><rp>）</rp></ruby>` : esc(ch);
   }).join('');
+}
+
+
+function viewingToolbar(label) {
+  return typeof viewingToolbarHtml === 'function' ? viewingToolbarHtml(label) : '';
 }
 
 const comicLayouts = [
@@ -394,7 +400,8 @@ function renderFaithEnding() {
     comic: '讀完漫畫，找一找經文和故事的關聯，再用自己的話禱告。',
     reader: '用故事中的線索想想經文的意思，再把一個真實的需要帶進禱告。'
   };
-  return `<section id="faith-ending" class="faith-ending" tabindex="-1" aria-labelledby="faith-heading">
+  return `<section id="faith-ending" class="faith-ending" data-viewing-host data-viewing-label="讀經與禱告" tabindex="-1" aria-labelledby="faith-heading">
+    ${(typeof viewingToolbar === 'function' ? viewingToolbar('讀經與禱告') : '')}
     <p class="eyebrow">每個故事的最後一站</p><h2 id="faith-heading">讀經，讓故事進到生活；禱告，把心向主敞開</h2>
     <p>${hints[activeMode]}</p>
     <div class="faith-actions"><button type="button" class="btn-main" data-faith="all">🔊 連讀經文與禱告</button>
@@ -419,7 +426,7 @@ function renderReaderChallenge() {
     ['perspective', '換個角度', '如果你是另一位人物，你會有什麼不同的感受？哪些是原文說的，哪些是你的推測？'],
     ['action', '今日行動', '連結下方經文，寫下一件今天能做的小事，以及你想向主說的一句禱告。']
   ];
-  return `<section class="reader-challenge" aria-labelledby="challenge-title"><p class="eyebrow">10–12 歲 · 閱讀探索筆記</p>
+  return `<section class="reader-challenge" data-viewing-host data-viewing-label="閱讀探索筆記" aria-labelledby="challenge-title">${(typeof viewingToolbar === 'function' ? viewingToolbar('閱讀探索筆記') : '')}<p class="eyebrow">10–12 歲 · 閱讀探索筆記</p>
     <h3 id="challenge-title">讀懂，還要想得更深</h3><p>每頁選一題即可。沒有標準答案；說出理由，比答得快更重要。</p>
     ${tasks.map(([key, title, question], i) => {
       const id = `${pageIdx}-${key}`;
@@ -432,7 +439,8 @@ function renderReaderChallenge() {
 function renderLearningCard(mode) {
   const guide = data.learning?.[mode];
   if (!guide) return '';
-  return `<section class="learning-card" aria-label="${esc(guide.title)}">
+  return `<section class="learning-card" data-viewing-host data-viewing-label="${esc(guide.title)}" aria-label="${esc(guide.title)}">
+    ${(typeof viewingToolbar === 'function' ? viewingToolbar(guide.title) : '')}
     <h3>${esc(guide.title)}</h3><p>${esc(guide.intro)}</p>
     <p><strong>${mode === 'toddler' ? '一起看看' : '想一想'}：</strong>${esc(guide.question)}</p>
     <details><summary>需要時，看看提示</summary><p>${esc(guide.hint)}</p></details>
@@ -492,7 +500,8 @@ function renderFlipbook(mode, turnDir = '') {
        </div>`;
 
   return `
-    <section class="flipbook-stage" aria-label="${esc(version.label)}單頁翻書">
+    <section class="flipbook-stage" data-viewing-host data-viewing-primary data-viewing-label="${esc(version.label)}翻書" aria-label="${esc(version.label)}單頁翻書">
+      ${(typeof viewingToolbar === 'function' ? viewingToolbar(version.label + '翻書') : '')}
       <div id="book-spread" class="book-spread mode-${mode} ${isReader && readerTextOnly ? 'text-first' : ''} ${turnDir ? 'turning-' + turnDir : ''}">
         <div class="spread-left">${leftContent}</div>
         <div class="spread-right">
@@ -550,7 +559,8 @@ function renderTheatre() {
        </div>`;
 
   return `
-    <section class="theatre-box" aria-label="分段互動故事劇場">
+    <section class="theatre-box" data-viewing-host data-viewing-primary data-viewing-label="分段故事劇場" aria-label="分段互動故事劇場">
+      ${(typeof viewingToolbar === 'function' ? viewingToolbar('分段故事劇場') : '')}
       <div class="theatre-topbar">
         <div>
           <strong style="font-size:18px;color:var(--green);font-family:var(--font-display)">🎬 分段故事劇場（共 ${segs.length} 幕）</strong>
@@ -582,7 +592,8 @@ function renderComic() {
   pageIdx = Math.max(0, Math.min(pageIdx, pages.length - 1));
   const single = comicSingleView();
   return `
-    <section class="comic-sheet ${single ? 'comic-single' : ''}" aria-label="7-9 歲多格彩色漫畫">
+    <section class="comic-sheet ${single ? 'comic-single' : ''}" data-viewing-host data-viewing-primary data-viewing-label="彩色分格漫畫" aria-label="7-9 歲多格彩色漫畫">
+      ${(typeof viewingToolbar === 'function' ? viewingToolbar('彩色分格漫畫') : '')}
       <div class="comic-sheet-head">
         <div>
           <strong style="font-size:22px;color:var(--green);font-family:var(--font-display)">💬 彩色分格漫畫</strong>
@@ -707,6 +718,7 @@ function render(turnDir = '', keepAuto = false) {
     ${renderNotesCard()}
     ${renderStoryNav()}`;
 
+  if (typeof afterViewingRender === 'function') afterViewingRender(root);
   updateSleepBadge();
   root.querySelector('#auto-faith')?.addEventListener('change', e => { autoFaith = e.target.checked; });
   root.querySelectorAll('[data-faith]').forEach(b => b.addEventListener('click', () => playFaith(b.dataset.faith)));
@@ -995,6 +1007,8 @@ window.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight' && pageIdx < total - 1) { pageIdx++; render('next'); }
   else if (e.key === 'ArrowLeft' && pageIdx > 0) { pageIdx--; render('prev'); }
 });
+
+if (typeof installViewingDisplay === 'function') installViewingDisplay(document);
 
 try {
   const [sRes, mRes, cRes] = await Promise.all([

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {faithLines, FaithVoice} from '../assets/faith-reading.js';
+import {viewingToolbarHtml, installViewingDisplay, afterViewingRender} from '../assets/viewing-display.js';
 const story = {verse:'你們是世上的光。', verseRef:'馬太福音五章十四節', prayer:'主耶穌，使我活在光中。'};
 test('scripture and prayer remain verbatim and in the right order', () => {
  assert.deepEqual(faithLines(story), ['一起讀經。',story.verse,story.verseRef,'一起禱告。',story.prayer]);
@@ -40,9 +41,9 @@ function reader(mode, withVideo = false) {
  }
  const data = JSON.parse(readFileSync(new URL('../stories/clear-07/story.json',import.meta.url)));
  if (withVideo) {data.videoStatus='ready';data.media.video='story.mp4';}
- const source = readFileSync(new URL('../assets/book-experience.js',import.meta.url),'utf8').replace(/^import[^\n]*\n/,'').split('try {\n  const [sRes, mRes, cRes]')[0];
+ const source = readFileSync(new URL('../assets/book-experience.js',import.meta.url),'utf8').replace(/^(?:import[^\n]*\n)+/,'').split('try {\n  const [sRes, mRes, cRes]')[0];
  const store = new Map();
- const ctx = vm.createContext({FaithVoice,faithLines,storyData:data,URLSearchParams,location:{search:'?s=clear-07',hash:''},
+ const ctx = vm.createContext({FaithVoice,faithLines,viewingToolbarHtml,installViewingDisplay,afterViewingRender,storyData:data,URLSearchParams,location:{search:'?s=clear-07',hash:''},
   document:{querySelector:node,getElementById:node,documentElement:{style:{setProperty(){}},dataset:{}},addEventListener(){}},
   window:{speechSynthesis:{getVoices:()=>[{lang:'zh-TW',localService:true}],speak:u=>spoken.push(u),cancel(){}},addEventListener(){}},
   SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
@@ -74,4 +75,16 @@ test('last animated scene and actual video ended both enter the faith ending',()
 });
 test('starting story narration cancels faith speech and ignores its old callback',()=>{
  const app=reader('reader');app.run('playFaith()');const old=app.spoken[0];app.run("playAudio('r01.mp3')");old.onend();assert.equal(app.spoken.length,1);
+});
+
+test('四種觀看模式與圖卡、讀經頁都有全螢幕與一鍵投影按鈕',()=>{
+ for (const mode of ['toddler','theatre','comic','reader']) {
+  const app=reader(mode);
+  const html=app.html();
+  assert.match(html,/data-viewing-fullscreen/);
+  assert.match(html,/data-viewing-cast/);
+  assert.match(html,/>全螢幕</);
+  assert.match(html,/>一鍵投影</);
+  assert.equal((html.match(/data-viewing-host/g)||[]).length >= 2, true);
+ }
 });

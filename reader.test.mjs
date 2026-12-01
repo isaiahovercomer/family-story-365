@@ -324,7 +324,7 @@ test('首頁依清單排序產生多篇故事卡片與相對連結', async () =>
   const app = await loadCatalog('', [catalog[0], extra]);
   assert.equal(app.node.children.length, 2);
   assert.equal(app.node.children[0].href, './story.html?s=second-story');
-  assert.equal(app.node.children[0].children[0].src, './stories/second-story/video-poster.png');
+  assert.equal(app.node.children[0].children[0].src, `./stories/second-story/${catalog[0].cover}`);
 });
 
 test('舊錨點保留路由導向第一篇，首頁跳讀錨點不誤導向', async () => {
@@ -391,7 +391,8 @@ test('第二篇依真-11原書製作四版本21頁與正式影片', () => {
   assert.ok(!existsSync(new URL('./stories/block-bridge/', import.meta.url)));
   const d = json('./stories/george-and-father/story.json');
   assert.equal(d.videoStatus, 'ready');
-  assert.equal(catalog.find(e => e.slug === 'george-and-father').cover, 'video-poster.png');
+  assert.equal(catalog.find(e => e.slug === 'george-and-father').cover, 'crayon-d-01.jpg');
+  assert.equal(d.media.poster, 'video-poster.png');
   assert.equal(d.scenes.length, 6);
   for (const scene of d.scenes) assert.doesNotMatch(scene, /文字佔位|正式插畫待製作/);
   assert.equal(d.media.video, 'narrated-preview.mp4');

@@ -412,3 +412,97 @@ html[data-read-theme="night"] .faith-route,html[data-read-theme="night"] .faith-
 html[data-read-theme="night"] .reader-challenge textarea{background:#17261f;color:#edf3ee}
 @media(max-width:640px){.faith-columns{grid-template-columns:1fr;gap:10px}.faith-actions button{flex:1 1 180px}}
 @media print{.faith-route,.faith-actions,[data-faith],#faith-stop,.faith-voice-note{display:none!important}.reader-challenge details{display:block}.reader-challenge details>*{display:block!important}}
+
+/* === 全螢幕與一鍵投影 === */
+.viewing-display-toolbar{
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  margin:0 0 12px;
+}
+.viewing-display-btn,
+.viewing-display-exit,
+.viewing-display-tip-close{
+  min-height:44px;min-width:44px;box-sizing:border-box;
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:10px 16px;border-radius:999px;font-size:14px;font-weight:700;
+  cursor:pointer;line-height:1.2;
+}
+.viewing-display-btn{
+  border:2px solid color-mix(in srgb,var(--green) 28%,transparent);
+  background:#ffffff;color:var(--green);
+}
+.viewing-display-btn:hover,
+.viewing-display-btn:focus-visible{
+  background:var(--badge-bg);border-color:var(--green);outline:2px solid var(--green);outline-offset:2px;
+}
+.viewing-display-exit{
+  position:absolute;top:12px;right:12px;z-index:30;
+  border:2px solid #fff;background:#16352d;color:#fff;
+  box-shadow:0 6px 18px rgba(0,0,0,.28);
+}
+.viewing-display-exit:hover,
+.viewing-display-exit:focus-visible{background:#0f241f;outline:2px solid #fff;outline-offset:2px}
+.viewing-display-tip{
+  margin:8px 0 0;padding:10px 14px;border-radius:14px;
+  background:#16352d;color:#f4fff9;font-size:14px;line-height:1.55;
+}
+.viewing-display-tip-close{
+  margin-left:8px;padding:6px 12px;min-height:36px;
+  border:1px solid #fff;background:transparent;color:#fff;border-radius:999px;font-size:13px;
+}
+[data-viewing-host]{position:relative}
+[data-viewing-host]:fullscreen,
+[data-viewing-host]:-webkit-full-screen,
+[data-viewing-host].is-viewing-fullscreen{
+  position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;
+  z-index:80;box-sizing:border-box;margin:0;
+  padding:64px 20px 24px;
+  background:#10231e;overflow:auto;
+  display:flex;flex-direction:column;align-items:center;
+  border-radius:0;
+}
+[data-viewing-host]:fullscreen > *:not(.viewing-display-exit),
+[data-viewing-host]:-webkit-full-screen > *:not(.viewing-display-exit),
+[data-viewing-host].is-viewing-fullscreen > *:not(.viewing-display-exit){
+  width:min(1100px,100%);max-width:1100px;
+}
+[data-viewing-host]:fullscreen .book-spread,
+[data-viewing-host]:-webkit-full-screen .book-spread,
+[data-viewing-host].is-viewing-fullscreen .book-spread,
+[data-viewing-host]:fullscreen .theatre-box,
+[data-viewing-host]:-webkit-full-screen .video-stage,
+[data-viewing-host].is-viewing-fullscreen .video-stage,
+[data-viewing-host]:fullscreen .audio-stage,
+[data-viewing-host]:-webkit-full-screen .audio-stage,
+[data-viewing-host].is-viewing-fullscreen .audio-stage,
+[data-viewing-host]:fullscreen .comic-layout,
+[data-viewing-host]:-webkit-full-screen .comic-layout,
+[data-viewing-host].is-viewing-fullscreen .comic-layout{
+  margin-inline:auto;
+}
+[data-viewing-host]:fullscreen .spread-text,
+[data-viewing-host]:-webkit-full-screen .spread-text,
+[data-viewing-host].is-viewing-fullscreen .spread-text,
+[data-viewing-host]:fullscreen .c-bubble,
+[data-viewing-host]:-webkit-full-screen .c-bubble,
+[data-viewing-host].is-viewing-fullscreen .c-bubble,
+[data-viewing-host]:fullscreen .faith-ending,
+[data-viewing-host]:-webkit-full-screen .learning-card,
+[data-viewing-host].is-viewing-fullscreen{
+  font-size:calc(1.05em * var(--book-font-scale, 1));
+  line-height:1.7;
+}
+[data-viewing-host]:fullscreen video,
+[data-viewing-host]:-webkit-full-screen video,
+[data-viewing-host].is-viewing-fullscreen video{
+  width:100%;max-height:min(70dvh,720px);background:#000;
+}
+html.viewing-display-active,
+body.viewing-display-active{overflow:hidden}
+html[data-read-theme="night"] .viewing-display-btn{
+  background:#24312d;color:#dff0e8;border-color:#3d554d;
+}
+@media print{
+  .viewing-display-toolbar,
+  .viewing-display-exit,
+  .viewing-display-tip{display:none!important}
+}

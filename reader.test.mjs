@@ -309,7 +309,7 @@ function domNode() {
 }
 async function loadCatalog(hash = '', entries = catalog, ok = true) {
   const node = domNode(), redirects = [], requests = [];
-  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8');
+  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8').replace(/^import .*?;\n/, '');
   await vm.runInNewContext(`(async () => {${source}})()`, {
     location: {hash, replace: url => redirects.push(url)},
     window: {addEventListener() {}}, encodeURIComponent,
@@ -324,7 +324,7 @@ test('首頁依清單排序產生多篇故事卡片與相對連結', async () =>
   const app = await loadCatalog('', [catalog[0], extra]);
   assert.equal(app.node.children.length, 2);
   assert.equal(app.node.children[0].href, './story.html?s=second-story');
-  assert.equal(app.node.children[0].children[0].src, './stories/second-story/video-poster.png');
+  assert.equal(app.node.children[0].children[0].src, './stories/second-story/crayon-d-01.jpg');
 });
 
 test('舊錨點保留路由導向第一篇，首頁跳讀錨點不誤導向', async () => {
@@ -391,7 +391,7 @@ test('第二篇依真-11原書製作四版本21頁與正式影片', () => {
   assert.ok(!existsSync(new URL('./stories/block-bridge/', import.meta.url)));
   const d = json('./stories/george-and-father/story.json');
   assert.equal(d.videoStatus, 'ready');
-  assert.equal(catalog.find(e => e.slug === 'george-and-father').cover, 'video-poster.png');
+  assert.equal(catalog.find(e => e.slug === 'george-and-father').cover, 'crayon-d-01.jpg');
   assert.equal(d.scenes.length, 6);
   for (const scene of d.scenes) assert.doesNotMatch(scene, /文字佔位|正式插畫待製作/);
   assert.equal(d.media.video, 'narrated-preview.mp4');
@@ -410,7 +410,7 @@ test('第二篇依真-11原書製作四版本21頁與正式影片', () => {
   assert.equal(d.story.source.day, 11);
   assert.deepEqual(catalog.find(e => e.slug === 'george-and-father').source, d.story.source);
   assert.equal(d.story.verse, '不可使慈愛、真實離棄你：要繫在你頸項上，寫在你心版上。');
-  assert.equal(d.story.prayer, '主耶穌！你知道我做了什麼，說了什麼，我要活在你的面前。');
+  assert.equal(d.story.prayer, '主耶穌！你知道我做了甚麼，說了甚麼，我要活在你的面前。');
   assert.match(d.story.original, /四點十二分/);
   assert.match(d.story.original, /喬治．漢彌爾頓/);
   assert.match(d.story.original, /放回河裡去/);
@@ -483,7 +483,7 @@ test('首頁書架支援卡片閱讀進度標記與單元搜尋篩選', async ()
     return el;
   };
   const nodes = {catalog: makeEl(), 'catalog-controls': makeEl(), 'catalog-units': makeEl(), 'catalog-search': makeEl()};
-  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8');
+  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8').replace(/^import .*?;\n/, '');
   await vm.runInNewContext(`(async () => {${source}})()`, {
     location: {hash: '', replace() {}},
     window: {addEventListener() {}}, encodeURIComponent,

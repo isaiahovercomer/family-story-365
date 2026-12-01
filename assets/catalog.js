@@ -1,3 +1,4 @@
+import {backupKey, collectBackup, mergeBackup} from './backup.js';
 const catalog = document.querySelector('#catalog');
 const controls = document.getElementById?.('catalog-controls');
 const unitBar = document.getElementById?.('catalog-units');
@@ -213,7 +214,7 @@ if (!redirectLegacy()) {
     };
 
     const renderStories = () => {
-      const normalized = query.trim().toLowerCase();
+      const normalized = query.trim().toLowerCase().replaceAll('什麼', '甚麼');
       const stars = readStars();
       const favs = readFavs();
       const doneSet = new Set(stars.completed);
@@ -228,7 +229,7 @@ if (!redirectLegacy()) {
         if (!normalized) return true;
         const haystack = [story.title, story.description, info.unit, info.en, story.source?.dayLabel, story.slug]
           .filter(Boolean).join(' ').toLowerCase();
-        return haystack.includes(normalized);
+        return haystack.replaceAll('什麼', '甚麼').includes(normalized);
       });
 
       const toShow = moreBox ? filtered.slice(0, visibleLimit) : filtered;
@@ -448,11 +449,9 @@ if (!redirectLegacy()) {
       });
 
       passportModal.querySelector('#backup-export-btn')?.addEventListener('click', () => {
-        const keys = ['family-story-365-stars-v1', 'family-story-365-favs-v1', 'family-story-365-notes-v1', 'family-story-365-prefs-v1', 'family-story-365-last-read-v1'];
-        const payload = {app: 'family-story-365', exportedAt: new Date().toISOString(), data: {}};
-        for (const k of keys) {
-          try { const v = localStorage.getItem(k); if (v) payload.data[k] = JSON.parse(v); } catch { /* ignore */ }
-        }
+        let payload;
+        try { payload = {app: 'family-story-365', exportedAt: new Date().toISOString(), data: collectBackup(localStorage)}; }
+        catch { renderPassport('⚠️ 無法讀取本機資料，備份未匯出。'); return; }
         const blob = new Blob([JSON.stringify(payload, null, 2)], {type: 'application/json'});
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
@@ -473,18 +472,20 @@ if (!redirectLegacy()) {
             renderPassport('⚠️ 檔案格式不符，請選擇家庭時光365匯出的備份檔。');
             return;
           }
-          for (const [k, v] of Object.entries(parsed.data)) {
-            if (k.startsWith('family-story-365-')) {
-              localStorage.setItem?.(k, JSON.stringify(v));
-            }
-          }
+          const keys = Object.keys(parsed.data).filter(backupKey);
+          if (!keys.length) { renderPassport('⚠️ 備份檔沒有可還原的資料。'); return; }
+          const conflicts = keys.filter(k => localStorage.getItem(k) !== null).length;
+          if (!window.confirm(`將還原 ${keys.length} 項資料，包含閱讀進度、探索筆記及其他共讀紀錄；其中 ${conflicts} 項在本機已有資料。收藏與星星會合併。是否繼續？`)) return;
+          const useBackup = conflicts > 0 && window.confirm('衝突時要使用備份中的資料嗎？按「取消」保留本機資料。');
+          const merged = mergeBackup(localStorage, parsed.data, useBackup);
+          for (const [k, v] of Object.entries(merged)) localStorage.setItem(k, JSON.stringify(v));
           updateStarPill();
           renderStatusChips();
           renderSpotlight();
           renderStories();
           renderPassport('🎉 備份已成功還原！您的星星、收藏與筆記都回來了。');
         } catch {
-          renderPassport('⚠️ 讀取失敗，請確認檔案未損毀。');
+          renderPassport('⚠️ 讀取或儲存失敗，部分資料可能已還原；請檢查裝置空間與備份檔。');
         }
       });
     };

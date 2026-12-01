@@ -191,11 +191,12 @@ function ensureModal() {
         <label for="rem-time">每天提醒時間：</label>
         <select id="rem-time">${timeOptionsHTML(state.time)}</select>
       </div>
+      <p class="pwa-desc">網頁提醒需要頁面持續運作，背景暫停或錯過時間可能無法發送。關閉網頁後需要提醒，請加入手機行事曆並開啟通知。</p>
       <p id="rem-status" class="pwa-status">${permText()}</p>
       <div class="pwa-actions">
         <button id="rem-save" type="button" class="btn-main">開啟並儲存提醒</button>
         <button id="rem-test" type="button" class="btn-soft">發送測試通知</button>
-        <button id="rem-ics" type="button" class="btn-soft">📅 匯入手機行事曆（離線必響）</button>
+        <button id="rem-ics" type="button" class="btn-soft">📅 加入手機行事曆</button>
       </div>
       <details class="pwa-guide" open>
         <summary>📖 如何開啟通知權限？（手機／電腦教學）</summary>
@@ -203,7 +204,7 @@ function ensureModal() {
           <li><strong>iPhone / iPad（iOS 16.4 以上）</strong>：請先在 Safari 點底部「<strong>分享 ⬆️</strong>」→「<strong>加入主畫面</strong>」，再<strong>從桌面圖示打開 App</strong>，點「開啟並儲存提醒」並按「允許」。</li>
           <li><strong>Android（Chrome / Edge）</strong>：點網址列左側的「<strong>鎖頭／設定圖示</strong>」→「<strong>權限</strong>」→「<strong>通知</strong>」切換為「允許」。</li>
           <li><strong>電腦（Chrome / Edge / Safari）</strong>：點網址列左側圖示將「通知」改為「允許」，並確認系統未開啟勿擾模式。</li>
-          <li><strong>貼心提示</strong>：若希望手機完全關閉網頁時也 100% 準時提醒，建議點上方「📅 匯入手機行事曆」，一次加入每日重複鬧鐘！</li>
+          <li><strong>貼心提示</strong>：若希望關閉網頁後也能收到提醒，建議點上方「📅 匯入手機行事曆」，並確認行事曆通知已開啟。</li>
         </ul>
       </details>
     </div>
@@ -233,7 +234,7 @@ function ensureModal() {
     const cur = loadReminder();
     saveReminder({enabled, time, lastDate: cur.lastDate});
     if (enabled && 'Notification' in window && Notification.permission === 'granted') {
-      statusEl.textContent = `✅ 已儲存！每天 ${time} 將提醒您一起享受家庭時光。`;
+      statusEl.textContent = `✅ 已儲存！已設定 ${time} 的網頁提醒；頁面須持續運作，關閉網頁請使用行事曆。`;
     } else if (!enabled) {
       statusEl.textContent = '已關閉每日網頁提醒。';
     } else {
@@ -245,8 +246,8 @@ function ensureModal() {
     if ('Notification' in window && Notification.permission === 'default') {
       await Notification.requestPermission();
     }
-    const ok = await sendNotification('家庭時光365｜測試通知成功！', '太棒了！每天到了設定時間，我們就會這樣提醒您陪孩子共讀故事。');
-    statusEl.textContent = ok ? '✅ 已發送測試通知，請查看您的系統通知列！' : permText();
+    const ok = await sendNotification('家庭時光365｜測試通知成功！', '網頁運作時會嘗試在設定時間提醒您陪孩子共讀故事。');
+    statusEl.textContent = ok ? '✅ 已發送測試通知，請查看您的系統通知列！' : '⚠️ 測試通知未能發送，請檢查通知權限與系統設定。';
   });
 
   modal.querySelector('#rem-ics').addEventListener('click', () => {
@@ -261,15 +262,15 @@ function ensureModal() {
 }
 
 // 每 30 秒檢查是否到達設定的每日提醒時間
-setInterval(() => {
+setInterval(async () => {
   const state = loadReminder();
   if (!state.enabled) return;
   const now = new Date();
   const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
   const hhmm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
   if (hhmm === state.time && state.lastDate !== today) {
-    saveReminder({...state, lastDate: today});
-    sendNotification('家庭時光365｜親子共讀時間到了！', '今天想讀哪一個品格故事呢？一起留點時間給彼此吧！');
+    const sent = await sendNotification('家庭時光365｜親子共讀時間到了！', '今天想讀哪一個品格故事呢？一起留點時間給彼此吧！');
+    if (sent) saveReminder({...state, lastDate: today});
   }
 }, 30000);
 
@@ -288,7 +289,7 @@ function startSpotlightTour() {
   ] : [
     {selector:'.mode-switcher', title:'選擇孩子喜歡的閱讀方式', text:'繪本適合一起看圖，劇場搭配分段朗讀，漫畫可以逐格閱讀，讀本以文字為主。版本可自由切換。'},
     {selector:'.parent-settings summary, .prefs-bar', title:'調整舒服的閱讀設定', text:'家長可以調整字級、語速、注音、明暗閱讀主題與睡前定時。繪本版先展開「家長設定」。'},
-    {selector:'#btn-read, #stage-play-btn, .comic-controls', title:'按自己的步調讀', text:'可逐頁聽朗讀，再手動翻頁；漫畫可切換單格或整頁。暫停時留點時間，讓孩子說說看見了什麼。'},
+    {selector:'#btn-read, #stage-play-btn, .comic-controls', title:'按自己的步調讀', text:'可逐頁聽朗讀，再手動翻頁；漫畫可切換單格或整頁。暫停時留點時間，讓孩子說說看見了甚麼。'},
     {selector:'.faith-route', title:'故事之後，讀經與禱告', text:'四種版本都有醒目的經文禱告區，可分別朗讀，也可在故事播完後接續朗讀。這段使用裝置本機中文語音。10–12 歲版另有情境插畫與四種探索筆記。'},
     {selector:'#offline-story-btn', title:'出門前先存好這篇', text:'點「離線保存本篇」，等待保存完成後，即可在沒有網路時閱讀已保存的內容。'},
     {selector:'#install-open', title:'每天從主畫面回來', text:'加入主畫面後，可以像 App 一樣開啟。右上方的「教學」隨時都能重新播放這份說明。'}

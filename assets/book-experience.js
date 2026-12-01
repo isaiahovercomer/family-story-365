@@ -118,7 +118,8 @@ function saveNote(text) {
     if (text.trim()) all[slug] = {text, updatedAt: new Date().toLocaleDateString('zh-TW')};
     else delete all[slug];
     localStorage.setItem(NOTES_KEY, JSON.stringify(all));
-  } catch { /* ignore */ }
+    return true;
+  } catch { return false; }
 }
 
 function updateMediaSession(subtitle = '') {
@@ -366,7 +367,7 @@ function promptForClip(idx, total) {
   const specific = data.learning?.theatre?.prompts?.[idx];
   if (specific) return specific;
   if (idx === total - 1) return data.discussion?.question || '讀完這個故事，你最有感覺的是哪一幕？';
-  if (idx === 0) return '看看這一幕發生了什麼事？你猜接下來會怎麼發展？';
+  if (idx === 0) return '看看這一幕發生了甚麼事？你猜接下來會怎麼發展？';
   if (idx === Math.floor(total / 2)) return '停下來想一想：如果換作是你，這時候會怎麼選擇呢？';
   return '和孩子一起複述剛才聽見的一句話，再進入下一幕吧！';
 }
@@ -416,7 +417,7 @@ function renderReaderChallenge() {
   const tasks = [
     ['clue', '找線索', '挑出本頁一句話，說說它讓你看見人物怎樣的想法或選擇。'],
     ['reason', '說理由', data.discussion?.question || '你認同人物的選擇嗎？請用故事中的線索說明。'],
-    ['perspective', '換個角度', '如果你是另一位人物，你會有什麼不同的感受？哪些是原文說的，哪些是你的推測？'],
+    ['perspective', '換個角度', '如果你是另一位人物，你會有甚麼不同的感受？哪些是原文說的，哪些是你的推測？'],
     ['action', '今日行動', '連結下方經文，寫下一件今天能做的小事，以及你想向主說的一句禱告。']
   ];
   return `<section class="reader-challenge" aria-labelledby="challenge-title"><p class="eyebrow">10–12 歲 · 閱讀探索筆記</p>
@@ -501,7 +502,7 @@ function renderFlipbook(mode, turnDir = '') {
             <h2 class="spread-title">${isReflection ? '經文・禱告・親子對話' : esc(page.title)}</h2>
             ${isReader ? `<p class="reader-page-label">第 ${safeIdx + 1} / ${totalPages} 頁</p>` : ''}
             ${rightBody}
-            ${!isReader && !isReflection ? `<p class="parent-prompt"><strong>一起指一指、說一說：</strong>${esc(data.learning?.toddler?.prompts?.[safeIdx] || '畫面裡有誰？他正在做什麼？')}<br><small>聽完這頁會停下來，準備好了再翻頁；也可由家長選擇連讀。</small></p>` : ''}
+            ${!isReader && !isReflection ? `<p class="parent-prompt"><strong>一起指一指、說一說：</strong>${esc(data.learning?.toddler?.prompts?.[safeIdx] || '畫面裡有誰？他正在做甚麼？')}<br><small>聽完這頁會停下來，準備好了再翻頁；也可由家長選擇連讀。</small></p>` : ''}
           </div>
           <div class="book-controls">
             <button id="btn-prev" class="btn-soft" type="button" ${safeIdx === 0 ? 'disabled' : ''}>← 上一頁</button>
@@ -733,9 +734,9 @@ function render(turnDir = '', keepAuto = false) {
   root.querySelector('#print-story-btn')?.addEventListener('click', () => { window.print(); });
   root.querySelector('#offline-story-btn')?.addEventListener('click', () => { saveStoryOffline(); });
   root.querySelector('#story-note-input')?.addEventListener('input', e => {
-    saveNote(e.target.value);
+    const saved = saveNote(e.target.value);
     const hint = root.querySelector('#note-saved-hint');
-    if (hint) hint.textContent = e.target.value.trim() ? `已自動儲存（${new Date().toLocaleTimeString('zh-TW', {hour: '2-digit', minute: '2-digit'})}）` : '自動存於本機，並隨備份檔匯出';
+    if (hint) hint.textContent = !saved ? '無法保存親子小記，離開前請先複製內容。' : e.target.value.trim() ? `已自動儲存（${new Date().toLocaleTimeString('zh-TW', {hour: '2-digit', minute: '2-digit'})}）` : '自動存於本機，並隨備份檔匯出';
   });
   root.querySelectorAll('[data-font]').forEach(b => b.addEventListener('click', () => {
     prefs.fontScale = Number(b.dataset.font); savePrefs(prefs); render();

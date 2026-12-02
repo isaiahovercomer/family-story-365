@@ -372,7 +372,7 @@ function promptForClip(idx, total) {
   const specific = data.learning?.theatre?.prompts?.[idx];
   if (specific) return specific;
   if (idx === total - 1) return data.discussion?.question || '讀完這個故事，你最有感覺的是哪一幕？';
-  if (idx === 0) return '看看這一幕發生了什麼事？你猜接下來會怎麼發展？';
+  if (idx === 0) return '看看這一幕發生了甚麼事？你猜接下來會怎麼發展？';
   if (idx === Math.floor(total / 2)) return '停下來想一想：如果換作是你，這時候會怎麼選擇呢？';
   return '和孩子一起複述剛才聽見的一句話，再進入下一幕吧！';
 }
@@ -407,7 +407,7 @@ function renderFaithEnding() {
     <div class="faith-actions"><button type="button" class="btn-main" data-faith="all">🔊 連讀經文與禱告</button>
       <button type="button" class="btn-soft" id="faith-stop">停止朗讀</button></div>
     <p id="faith-status" role="status" aria-live="polite"></p>
-    <p class="faith-voice-note">經文與禱告使用裝置本機中文語音，優先台灣聲音；音色可能與故事旁白不同。影片在網頁播放完會接到這裡，下載的影片檔尚未加入此段。</p>
+    <p class="faith-voice-note">經文與禱告使用裝置本機中文語音，優先台灣聲音；音色可能與故事旁白不同。影片在網頁播放完會接到這裏，下載的影片檔尚未加入此段。</p>
     <div class="faith-columns">
       ${data.story.verse ? `<section><h3>1 · 一起讀經</h3><blockquote>${esc(data.story.verse)}</blockquote><p>${esc(data.story.verseRef || '')}</p><button type="button" class="btn-soft" data-faith="verse">朗讀經文</button></section>` : '<p>本篇尚無經文，請家長陪同選讀。</p>'}
       ${data.story.prayer ? `<section><h3>2 · 一起禱告</h3><p>${esc(data.story.prayer)}</p><button type="button" class="btn-soft" data-faith="prayer">朗讀禱告</button></section>` : '<p>用自己的話向主禱告。</p>'}
@@ -423,7 +423,7 @@ function renderReaderChallenge() {
   const tasks = [
     ['clue', '找線索', '挑出本頁一句話，說說它讓你看見人物怎樣的想法或選擇。'],
     ['reason', '說理由', data.discussion?.question || '你認同人物的選擇嗎？請用故事中的線索說明。'],
-    ['perspective', '換個角度', '如果你是另一位人物，你會有什麼不同的感受？哪些是原文說的，哪些是你的推測？'],
+    ['perspective', '換個角度', '如果你是另一位人物，你會有甚麼不同的感受？哪些是原文說的，哪些是你的推測？'],
     ['action', '今日行動', '連結下方經文，寫下一件今天能做的小事，以及你想向主說的一句禱告。']
   ];
   return `<section class="reader-challenge" data-viewing-host data-viewing-label="閱讀探索筆記" aria-labelledby="challenge-title">${(typeof viewingToolbar === 'function' ? viewingToolbar('閱讀探索筆記') : '')}<p class="eyebrow">10–12 歲 · 閱讀探索筆記</p>
@@ -510,7 +510,7 @@ function renderFlipbook(mode, turnDir = '') {
             <h2 class="spread-title">${isReflection ? '經文・禱告・親子對話' : esc(page.title)}</h2>
             ${isReader ? `<p class="reader-page-label">第 ${safeIdx + 1} / ${totalPages} 頁</p>` : ''}
             ${rightBody}
-            ${!isReader && !isReflection ? `<p class="parent-prompt"><strong>一起指一指、說一說：</strong>${esc(data.learning?.toddler?.prompts?.[safeIdx] || '畫面裡有誰？他正在做什麼？')}<br><small>聽完這頁會停下來，準備好了再翻頁；也可由家長選擇連讀。</small></p>` : ''}
+            ${!isReader && !isReflection ? `<p class="parent-prompt"><strong>一起指一指、說一說：</strong>${esc(data.learning?.toddler?.prompts?.[safeIdx] || '畫面裏有誰？他正在做甚麼？')}<br><small>聽完這頁會停下來，準備好了再翻頁；也可由家長選擇連讀。</small></p>` : ''}
           </div>
           <div class="book-controls">
             <button id="btn-prev" class="btn-soft" type="button" ${safeIdx === 0 ? 'disabled' : ''}>← 上一頁</button>

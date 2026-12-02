@@ -11,15 +11,16 @@ Chinese must stay byte-for-byte unchanged in behaviour; English is added only be
 - Voice plan: `<id>.en.mp3` next to the zh file (new files only). No Gemini API key / Gemini CLI login on the box, so TTS = edge-tts `en-US-AvaNeural`; browser speechSynthesis (en-US) is the fallback when an mp3 is missing.
 - Model quota (agy): Claude models 0% until 2026-12-03 11:59 Taipei; Gemini 5-hour window exhausted, resets 2026-12-03 ~04:11 Taipei; weekly 38%. gemini CLI installed via npx but unauthenticated; no GEMINI_API_KEY.
 
-## Stage 2: UI i18n (NOT started: waiting for agy quota)
-Spec: /workspace/fs365-i18n-work/CODE-SPEC.md. `pipeline.py` (background, waits for quota) runs it, then translations.
+## Stage 2: UI i18n (done, 2026-12-03 07:50 Taipei)
+assets/i18n.js (toggle 中/EN top right, remembers choice in localStorage `family-story-365-lang`, `?lang=en|zh`), assets/i18n-en.json (423 exact + 101 patterns), story/catalog/audio integration in book-experience.js, catalog.js, faith-reading.js, pwa-features.js, viewing-display.js; sw cache v21. Zh render verified identical to main (only the toggle added). npm run verify passes (80 tests + 7612 HTTP checks). Headless Chrome 390/1280, zh+en: 0 pageerror; only leftover Chinese in EN = the intentional bilingual toggle label and decorative unit seal.
+English voice now: browser speechSynthesis (en-US) reading the English page text; used when `_meta.audioEn` is absent/false or the `.en.mp3` fails to load.
 
-## Stage 3: content translation (146 of 365 stories translated, in /workspace/fs365-i18n-work/final)
-Tools: scripts/i18n/extract.py (zh units), orchestrate.py (batches, validation, retries), scripts/i18n/build-en.py (assemble stories/*/story.en.json + stories/index.en.json).
-Still to translate: 219 stories, 334 shared strings, catalog index (730 strings).
+## Stage 3: content translation (146 of 365 stories published as stories/<slug>/story.en.json; catalog index.en.json 365/365; shared strings 334/334)
+Remaining 219 stories are translated by /workspace/fs365-i18n-work/orchestrate.py (resumable; started by pipeline.py; waits for agy Gemini quota). After it finishes: `python3 scripts/i18n/build-en.py /workspace/fs365-i18n-work` (no --partial) then commit stories/*/story.en.json. Untranslated stories show Chinese text + banner "English for this story is coming soon." in EN mode.
+Shared strings 300-333 (shared02) were translated by hand because quota was out; the model run may overwrite final/__shared__02.json (harmless).
 
-## Stage 4: English voice (not started; needs stage 3)
-scripts/i18n/make-audio.py (resumable, never overwrites). Adds stories/<slug>/<id>.en.mp3 and narration-assets.en.json. ~430 MB at 32 kbps mono.
+## Stage 4: English voice recordings (not started)
+Isaiah's decision: wait for Gemini TTS; recordings go to R2 familytime365-media (he will add write access). scripts/i18n/make-audio.py (edge-tts) exists but is NOT to be used for publishing unless he changes his mind. When recordings exist, add `"_meta": {"audioEn": true}` to story.en.json and narration-assets.en.json.
 
-## Stage 5: deploy (not started)
-Pages auto-deploys main. PR -> merge -> verify live.
+## Stage 5: deploy
+See PR for feat/i18n-en. Pages auto-deploys main.

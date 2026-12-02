@@ -1,4 +1,9 @@
+import {ready, isEn, t} from './i18n.js';
+await ready;
+
 // PWA 安裝、每日定時共讀提醒（含開啟通知教學）與首次進入明暗聚光燈教學
+const _en = () => typeof isEn === 'function' && isEn();
+const _t = (s, v) => (_en() && typeof t === 'function' ? t(s, v) : s);
 const REMINDER_KEY = 'family-story-365-reminder-v1';
 const TOUR_KEY = 'family-story-365-tour-v2-' + (location.pathname.endsWith('story') || /(?:story|book)\.html$/.test(location.pathname) ? 'reader' : 'catalog');
 
@@ -134,7 +139,24 @@ function downloadDailyICS(timeStr) {
   const y = now.getFullYear();
   const mo = String(now.getMonth() + 1).padStart(2, '0');
   const d = String(now.getDate()).padStart(2, '0');
-  const ics = [
+  const ics = (_en() ? [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//FamilyStory365//DailyReminder//EN',
+    'BEGIN:VEVENT',
+    `UID:family-story-365-daily@isaiahovercomer.github.io`,
+    `DTSTART:${y}${mo}${d}T${hh}${mm}00`,
+    `RRULE:FREQ=DAILY`,
+    'SUMMARY:Family Time 365 | Daily Family Story Time',
+    'DESCRIPTION:Make a little time for each other every day — read a story together on Family Time 365! https://familytime365.pages.dev/',
+    'BEGIN:VALARM',
+    'TRIGGER:-PT0M',
+    'ACTION:DISPLAY',
+    'DESCRIPTION:Time for Family Time 365!',
+    'END:VALARM',
+    'END:VEVENT',
+    'END:VCALENDAR'
+  ] : [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
     'PRODID:-//FamilyStory365//DailyReminder//ZH',
@@ -151,7 +173,7 @@ function downloadDailyICS(timeStr) {
     'END:VALARM',
     'END:VEVENT',
     'END:VCALENDAR'
-  ].join('\r\n');
+  ]).join('\r\n');
   const blob = new Blob([ics], {type: 'text/calendar;charset=utf-8'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
@@ -199,12 +221,17 @@ function ensureModal() {
       </div>
       <details class="pwa-guide" open>
         <summary>📖 如何開啟通知權限？（手機／電腦教學）</summary>
-        <ul>
+        ${_en() ? `<ul data-no-i18n>
+          <li><strong>iPhone / iPad (iOS 16.4+)</strong>: In Safari, tap <strong>Share ⬆️</strong> → <strong>Add to Home Screen</strong>, then <strong>open the app from your Home Screen</strong>, tap "Enable &amp; Save Reminder", and tap "Allow".</li>
+          <li><strong>Android (Chrome / Edge)</strong>: Tap the <strong>lock / site settings icon</strong> in the address bar → <strong>Permissions</strong> → set <strong>Notifications</strong> to "Allow".</li>
+          <li><strong>Computer (Chrome / Edge / Safari)</strong>: Click the icon beside the address bar, set "Notifications" to "Allow", and check that Do Not Disturb is off.</li>
+          <li><strong>Helpful Tip</strong>: Want a guaranteed daily alarm even when the browser is closed? Tap <strong>📅 Add to Calendar</strong> above!</li>
+        </ul>` : `<ul>
           <li><strong>iPhone / iPad（iOS 16.4 以上）</strong>：請先在 Safari 點底部「<strong>分享 ⬆️</strong>」→「<strong>加入主畫面</strong>」，再<strong>從桌面圖示打開 App</strong>，點「開啟並儲存提醒」並按「允許」。</li>
           <li><strong>Android（Chrome / Edge）</strong>：點網址列左側的「<strong>鎖頭／設定圖示</strong>」→「<strong>權限</strong>」→「<strong>通知</strong>」切換為「允許」。</li>
           <li><strong>電腦（Chrome / Edge / Safari）</strong>：點網址列左側圖示將「通知」改為「允許」，並確認系統未開啟勿擾模式。</li>
           <li><strong>貼心提示</strong>：若希望手機完全關閉網頁時也 100% 準時提醒，建議點上方「📅 匯入手機行事曆」，一次加入每日重複鬧鐘！</li>
-        </ul>
+        </ul>`}
       </details>
     </div>
     <div class="pwa-section">
@@ -245,7 +272,7 @@ function ensureModal() {
     if ('Notification' in window && Notification.permission === 'default') {
       await Notification.requestPermission();
     }
-    const ok = await sendNotification('家庭時光365｜測試通知成功！', '太棒了！每天到了設定時間，我們就會這樣提醒您陪孩子共讀故事。');
+    const ok = await sendNotification(_t('家庭時光365｜測試通知成功！'), _t('太棒了！每天到了設定時間，我們就會這樣提醒您陪孩子共讀故事。'));
     statusEl.textContent = ok ? '✅ 已發送測試通知，請查看您的系統通知列！' : permText();
   });
 
@@ -269,7 +296,7 @@ setInterval(() => {
   const hhmm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
   if (hhmm === state.time && state.lastDate !== today) {
     saveReminder({...state, lastDate: today});
-    sendNotification('家庭時光365｜親子共讀時間到了！', '今天想讀哪一個品格故事呢？一起留點時間給彼此吧！');
+    sendNotification(_t('家庭時光365｜親子共讀時間到了！'), _t('今天想讀哪一個品格故事呢？一起留點時間給彼此吧！'));
   }
 }, 30000);
 

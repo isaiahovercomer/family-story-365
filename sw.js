@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v20';
+const CACHE_NAME = 'family-story-365-shell-v21';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 const SHELL_ASSETS = [
   './',
@@ -8,6 +8,8 @@ const SHELL_ASSETS = [
   './manifest.webmanifest',
   './assets/site.css',
   './assets/book-experience.css',
+  './assets/i18n.js',
+  './assets/i18n-en.json',
   './assets/catalog.js',
   './assets/book-experience.js',
   './assets/viewing-display.js',
@@ -65,9 +67,13 @@ self.addEventListener('fetch', event => {
               if (page) return page;
             }
           }
-          return new Response('此內容尚未離線保存，請連線後再試。', {
-            status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'}
-          });
+          const isEnReq = url.searchParams.get('lang') === 'en';
+          return new Response(
+            isEnReq
+              ? 'This content has not been saved for offline reading yet. Please reconnect and try again.'
+              : '此內容尚未離線保存，請連線後再試。',
+            { status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'} }
+          );
         })
     );
     return;

@@ -309,7 +309,7 @@ function domNode() {
 }
 async function loadCatalog(hash = '', entries = catalog, ok = true) {
   const node = domNode(), redirects = [], requests = [];
-  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8');
+  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8').replace(/^(?:import[^\n]*\n|await ready;\n)+/, '');
   await vm.runInNewContext(`(async () => {${source}})()`, {
     location: {hash, replace: url => redirects.push(url)},
     window: {addEventListener() {}}, encodeURIComponent,
@@ -484,7 +484,7 @@ test('首頁書架支援卡片閱讀進度標記與單元搜尋篩選', async ()
     return el;
   };
   const nodes = {catalog: makeEl(), 'catalog-controls': makeEl(), 'catalog-units': makeEl(), 'catalog-search': makeEl()};
-  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8');
+  const source = readFileSync(new URL('./assets/catalog.js', import.meta.url), 'utf8').replace(/^(?:import[^\n]*\n|await ready;\n)+/, '');
   await vm.runInNewContext(`(async () => {${source}})()`, {
     location: {hash: '', replace() {}},
     window: {addEventListener() {}}, encodeURIComponent,

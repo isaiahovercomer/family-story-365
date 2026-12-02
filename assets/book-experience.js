@@ -1,5 +1,7 @@
+import {ready, isEn, t, applyStoryEn, pickEnglishVoice, fetchOptionalJson, enSourceId, enCategory} from './i18n.js';
 import {faithLines, FaithVoice} from './faith-reading.js';
 import {viewingToolbarHtml, installViewingDisplay, afterViewingRender} from './viewing-display.js';
+await ready;
 const root = document.querySelector('#exp-root') || document.querySelector('#main');
 const slug = new URLSearchParams(location.search).get('s') || 'ice-cream-money';
 if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
@@ -79,6 +81,7 @@ savePrefs(prefs);
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 function annotate(text, zhuyin) {
+  if (typeof isEn === 'function' && isEn()) return esc(text);
   const sounds = zhuyin.trim().split(/\s+/);
   let i = 0;
   return [...text].map(ch => {
@@ -101,7 +104,7 @@ const comicLayouts = [
   {span: 'span-7', zoom: 'wide'}
 ];
 
-let data, manifest, catalogList = [], activeMode = 'toddler', pageIdx = 0, showRuby = prefs.showRuby;
+let data, manifest, catalogList = [], activeMode = 'toddler', pageIdx = 0, showRuby = (typeof isEn === 'function' && isEn()) ? false : prefs.showRuby;
 let theatreAutoPause = true, activeClip = 0, currentAudio = null, pausedPromptText = '', stagePlaying = false;
 let autoReading = false;
 let comicView = 'auto';
@@ -111,6 +114,7 @@ function comicSingleView() {
 let unitChar = '真', unitEn = 'Genuine';
 let sleepEndAt = 0, sleepMinutes = 0, sleepTickId = null;
 let offlineSaved = false, offlineBusy = false, offlineStatus = '', shareStatus = '';
+let hasStoryEn = false, storyAudioEn = false, hasManifestEn = false;
 
 function loadNote() {
   try {
@@ -121,7 +125,7 @@ function loadNote() {
 function saveNote(text) {
   try {
     const all = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}');
-    if (text.trim()) all[slug] = {text, updatedAt: new Date().toLocaleDateString('zh-TW')};
+    if (text.trim()) all[slug] = {text, updatedAt: new Date().toLocaleDateString(typeof isEn === 'function' && isEn() ? 'en-US' : 'zh-TW')};
     else delete all[slug];
     localStorage.setItem(NOTES_KEY, JSON.stringify(all));
   } catch { /* ignore */ }
@@ -132,14 +136,18 @@ function updateMediaSession(subtitle = '') {
   try {
     const entry = catalogList.find(c => c.slug === slug);
     const coverSrc = entry?.cover ? new URL(`./stories/${slug}/${entry.cover}`, location.href).href : new URL('./assets/icon-512.png', location.href).href;
+    const en = typeof isEn === 'function' && isEn();
     navigator.mediaSession.metadata = new MediaMetadata({
-      title: subtitle ? `${data.story.title}（${subtitle}）` : data.story.title,
-      artist: `家庭時光365 · ${unitChar} ${unitEn}`,
-      album: data.story.sourceId || '品格故事',
+      title: subtitle ? (en ? `${data.story.title} (${subtitle})` : `${data.story.title}（${subtitle}）`) : data.story.title,
+      artist: en ? `Family Time 365 · ${unitEn}` : `家庭時光365 · ${unitChar} ${unitEn}`,
+      album: en ? (enSourceId(data.story.sourceId) || 'Character Stories') : (data.story.sourceId || '品格故事'),
       artwork: [{src: coverSrc, sizes: '512x512', type: coverSrc.endsWith('.jpg') ? 'image/jpeg' : 'image/png'}]
     });
-    navigator.mediaSession.setActionHandler('play', () => { currentAudio?.play().catch(() => {}); });
-    navigator.mediaSession.setActionHandler('pause', () => { currentAudio?.pause(); });
+    navigator.mediaSession.setActionHandler('play', () => { currentAudio?.play?.().catch?.(() => {}); });
+    navigator.mediaSession.setActionHandler('pause', () => {
+      if (currentAudio?.isSpeech) { stopAudio(); render(); }
+      else currentAudio?.pause?.();
+    });
     navigator.mediaSession.setActionHandler('stop', () => { stopAudio(); render(); });
     navigator.mediaSession.setActionHandler('previoustrack', () => {
       if ((activeMode === 'toddler' || activeMode === 'reader') && pageIdx > 0) { pageIdx--; render('prev'); }
@@ -189,7 +197,21 @@ function setSleepTimer(mins) {
 }
 
 function collectStoryOfflineUrls() {
+  const en = typeof isEn === 'function' && isEn();
   const urls = new Set([`${basePath}story.json`, `${basePath}narration-assets.json`]);
+  if (en) {
+    if (hasStoryEn) urls.add(`${basePath}story.en.json`);
+    if (hasManifestEn) urls.add(`${basePath}narration-assets.en.json`);
+    if (storyAudioEn && data?.audio) {
+      for (const list of Object.values(data.audio)) {
+        if (Array.isArray(list)) list.forEach(f => { if (f) urls.add(basePath + String(f).replace(/\.mp3$/i, '.en.mp3')); });
+      }
+    }
+    for (const scene of data?.scenes || []) {
+      for (const match of String(scene).matchAll(/src=["']([^"']+)["']/g)) urls.add(match[1]);
+    }
+    return [...urls];
+  }
   if (data?.audio) {
     for (const list of Object.values(data.audio)) {
       if (Array.isArray(list)) list.forEach(f => { if (f) urls.add(basePath + f); });
@@ -242,8 +264,11 @@ async function saveStoryOffline() {
 async function shareCurrentStory() {
   const page = activeMode === 'theatre' ? activeClip : pageIdx;
   const shareUrl = `${location.origin}${location.pathname}?s=${encodeURIComponent(slug)}#story/${activeMode}/${page}`;
-  const shareTitle = `${data.story.title}｜家庭時光365`;
-  const shareText = `一起來讀《${data.story.title}》（${unitChar} ${unitEn}）：${data.story.description}`;
+  const en = typeof isEn === 'function' && isEn();
+  const shareTitle = en ? `${data.story.title} | Family Time 365` : `${data.story.title}｜家庭時光365`;
+  const shareText = en
+    ? `Read "${data.story.title}" (${unitEn}) together: ${data.story.description}`
+    : `一起來讀《${data.story.title}》（${unitChar} ${unitEn}）：${data.story.description}`;
   try {
     if (navigator.share) {
       await navigator.share({title: shareTitle, text: shareText, url: shareUrl});
@@ -323,7 +348,161 @@ function stopAudio(keepAuto = false) {
   audioError = ''; retryNarration = null;
   syncNarrationUI();
 }
+function toEnAudioFile(file) {
+  return String(file || '').replace(/\.mp3$/i, '.en.mp3');
+}
+function getTextForAudioFile(file) {
+  if (typeof data !== 'undefined' && data?.audio && data?.versions && data?.passages) {
+    for (const [m, list] of Object.entries(data.audio)) {
+      const idx = Array.isArray(list) ? list.indexOf(file) : -1;
+      if (idx !== -1) {
+        const p = data.versions[m]?.pages?.[idx];
+        if (p?.passages) {
+          return p.passages.map(id => data.passages[id]?.text || '').filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+        }
+      }
+    }
+    const curIdx = activeMode === 'theatre' ? activeClip : pageIdx;
+    const fallbackPage = data.versions[activeMode]?.pages?.[curIdx];
+    if (fallbackPage?.passages) {
+      return fallbackPage.passages.map(id => data.passages[id]?.text || '').filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+    }
+  }
+  return '';
+}
+function createSpeechAudio(text, rate = 1) {
+  const synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
+  let cancelled = false;
+  let timer = null;
+  let utterance = null;
+  const words = String(text || '').trim().split(/\s+/).filter(Boolean).length;
+  const estDuration = Math.max(2, words / (2.4 * (rate || 1)));
+  return {
+    isSpeech: true,
+    playbackRate: rate || 1,
+    paused: false,
+    currentTime: 0,
+    duration: estDuration,
+    onended: null,
+    onerror: null,
+    ontimeupdate: null,
+    pause() {
+      cancelled = true;
+      this.paused = true;
+      if (timer) { clearInterval(timer); timer = null; }
+      if (utterance) { utterance.onend = null; utterance.onerror = null; utterance = null; }
+      try { synth?.cancel?.(); } catch { /* ignore */ }
+    },
+    play() {
+      const trimmed = String(text || '').trim();
+      if (!synth || typeof synth.speak !== 'function' || typeof SpeechSynthesisUtterance === 'undefined' || !trimmed) {
+        return Promise.reject(new Error('SpeechSynthesis unavailable'));
+      }
+      cancelled = false;
+      this.paused = false;
+      this.currentTime = 0;
+      const voices = synth.getVoices?.() || [];
+      const voice = typeof pickEnglishVoice === 'function' ? pickEnglishVoice(voices) : null;
+      try { synth.cancel?.(); } catch { /* ignore */ }
+      if (synth.paused) { try { synth.resume?.(); } catch { /* ignore */ } }
+      const u = new SpeechSynthesisUtterance(trimmed);
+      if (voice) u.voice = voice;
+      u.lang = voice?.lang || 'en-US';
+      u.rate = this.playbackRate || 1;
+      utterance = u;
+      const startedAt = Date.now();
+      timer = setInterval(() => {
+        if (cancelled) { clearInterval(timer); timer = null; return; }
+        this.currentTime = Math.min(this.duration * 0.95, (Date.now() - startedAt) / 1000);
+        this.ontimeupdate?.();
+      }, 200);
+      u.onend = () => {
+        if (cancelled) return;
+        if (timer) { clearInterval(timer); timer = null; }
+        this.currentTime = this.duration;
+        this.ontimeupdate?.();
+        this.onended?.();
+      };
+      u.onerror = ev => {
+        if (cancelled) return;
+        if (ev?.error === 'canceled' || ev?.error === 'interrupted') return;
+        if (timer) { clearInterval(timer); timer = null; }
+        this.onerror?.(ev);
+      };
+      Promise.resolve().then(() => {
+        if (cancelled || utterance !== u) return;
+        try { synth.speak(u); }
+        catch (err) { u.onerror?.(err); }
+      });
+      return Promise.resolve();
+    }
+  };
+}
 function playAudio(file, onEnd, subtitle = '', keepAuto = false) {
+  if (typeof isEn === 'function' && isEn()) {
+    stopAudio(keepAuto);
+    const speechText = getTextForAudioFile(file);
+    const startSpeechFallback = (inheritedTimeUpdate = null) => {
+      const speech = createSpeechAudio(speechText, prefs.rate);
+      if (inheritedTimeUpdate) speech.ontimeupdate = inheritedTimeUpdate;
+      currentAudio = speech;
+      updateMediaSession(subtitle);
+      const failSpeech = () => {
+        if (currentAudio !== speech) return;
+        stopAudio();
+        audioError = '朗讀暫時無法播放，請確認網路或離線保存是否完整，再點重試。';
+        retryNarration = () => playAudio(file, null, subtitle);
+        syncNarrationUI();
+      };
+      speech.onerror = failSpeech;
+      speech.onended = () => {
+        if (currentAudio !== speech) return;
+        currentAudio = null;
+        speech.onended = null; speech.onerror = null; speech.ontimeupdate = null;
+        syncNarrationUI();
+        onEnd?.();
+      };
+      syncNarrationUI();
+      speech.play().catch(failSpeech);
+    };
+
+    if (typeof storyAudioEn !== 'undefined' && storyAudioEn) {
+      const audio = new Audio(basePath + toEnAudioFile(file));
+      currentAudio = audio;
+      audio.playbackRate = prefs.rate;
+      updateMediaSession(subtitle);
+      const failOrFallback = () => {
+        if (currentAudio !== audio) return;
+        const savedTimeUpdate = audio.ontimeupdate;
+        currentAudio = null;
+        audio.onended = null; audio.onerror = null; audio.ontimeupdate = null;
+        audio.pause();
+        if (speechText) {
+          startSpeechFallback(savedTimeUpdate);
+          return;
+        }
+        stopAudio();
+        audioError = '朗讀暫時無法播放，請確認網路或離線保存是否完整，再點重試。';
+        retryNarration = () => playAudio(file, null, subtitle);
+        syncNarrationUI();
+      };
+      audio.onerror = failOrFallback;
+      audio.onended = () => {
+        if (currentAudio !== audio) return;
+        currentAudio = null;
+        audio.onended = null; audio.onerror = null; audio.ontimeupdate = null;
+        syncNarrationUI();
+        onEnd?.();
+      };
+      syncNarrationUI();
+      audio.play().catch(failOrFallback);
+      return;
+    }
+
+    startSpeechFallback();
+    return;
+  }
+
   stopAudio(keepAuto);
   const audio = new Audio(basePath + file);
   currentAudio = audio;
@@ -484,10 +663,11 @@ function renderFlipbook(mode, turnDir = '') {
   const page = isReflection ? null : version.pages[safeIdx];
   const audioFile = isReflection ? null : data.audio[mode][safeIdx];
 
+  const en = typeof isEn === 'function' && isEn();
   const leftContent = isReflection
-    ? `<div class="unit-medallion" style="margin-bottom:16px"><span class="unit-char">${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
+    ? `<div class="unit-medallion" style="margin-bottom:16px"><span class="unit-char"${en ? ' data-no-i18n' : ''}>${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
        <h3 style="margin:0 0 8px;color:var(--green);font-family:var(--font-display)">讀完故事，一起聊聊</h3>
-       <p style="margin:0;text-align:center;color:#4f635b;max-width:300px;font-size:14px">${esc(data.story.sourceId)} · ${esc(data.story.verseRef || '親子品格時光')}</p>`
+       <p style="margin:0;text-align:center;color:#4f635b;max-width:300px;font-size:14px">${esc(en ? enSourceId(data.story.sourceId) : data.story.sourceId)} · ${esc(data.story.verseRef || (en ? 'Family Character Time' : '親子品格時光'))}</p>`
     : `${data.scenes[page.scene]}<span class="spread-page-num">第 ${safeIdx + 1} / ${totalPages} 頁（點擊、方向鍵或左右滑動翻頁）</span>`;
 
   const rightBody = isReflection
@@ -518,7 +698,7 @@ function renderFlipbook(mode, turnDir = '') {
               ${audioFile ? `<button id="btn-read" class="btn-main" type="button">🔊 朗讀這頁</button>` : ''}
               ${!isReflection ? `<button id="btn-autoread" class="btn-soft" type="button">${autoReading ? '⏹ 停止連讀' : '▶ 自動連讀整篇'}</button>` : ''}
               ${isReader ? `<button id="reader-art-toggle" class="btn-soft" type="button" aria-pressed="${!readerTextOnly}">${readerTextOnly ? '顯示情境插畫' : '專心讀文字'}</button>` : ''}
-              ${isReader && !isReflection ? `<button id="btn-ruby" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>` : ''}
+              ${isReader && !isReflection ? `<button id="btn-ruby" class="btn-soft" type="button" ${en ? 'hidden' : ''}>${showRuby ? '隱藏注音' : '顯示注音'}</button>` : ''}
             </div>
             <button id="btn-next" class="btn-soft" type="button" ${safeIdx === totalPages - 1 ? 'disabled' : ''}>下一頁 →</button>
           </div>
@@ -536,7 +716,7 @@ function renderTheatre() {
   const segs = getTheatreSegments();
   activeClip = Math.max(0, Math.min(activeClip, segs.length - 1));
   const cur = segs[activeClip] || segs[0];
-  const hasVideo = Boolean(data.media?.video && data.videoStatus !== 'pending');
+  const hasVideo = !(typeof isEn === 'function' && isEn()) && Boolean(data.media?.video && data.videoStatus !== 'pending');
 
   const stageMarkup = hasVideo
     ? `<div class="video-stage">
@@ -602,7 +782,7 @@ function renderComic() {
         <div style="display:flex;gap:8px;flex-wrap:wrap">
           <button id="comic-view-btn" class="btn-soft" type="button" aria-pressed="${single}">${single ? '切換整頁看' : '切換單格讀'}</button>
           <button id="comic-autoread-btn" class="btn-main" type="button">${autoReading ? '⏹ 停止連讀' : '▶ 自動連讀全篇'}</button>
-          <button id="comic-ruby-btn" class="btn-soft" type="button">${showRuby ? '隱藏注音' : '顯示注音'}</button>
+          <button id="comic-ruby-btn" class="btn-soft" type="button" ${typeof isEn === 'function' && isEn() ? 'hidden' : ''}>${showRuby ? '隱藏注音' : '顯示注音'}</button>
         </div>
       </div>
       <nav class="comic-navigation" aria-label="漫畫翻格">
@@ -664,7 +844,7 @@ function render(turnDir = '', keepAuto = false) {
         ${[['day', '☀️ 日間'], ['warm', '🕯️ 護眼'], ['night', '🌙 夜間']].map(([v, lbl]) =>
           `<button type="button" class="pref-chip ${prefs.theme === v ? 'active' : ''}" data-theme="${v}">${lbl}</button>`).join('')}
       </div>
-      <div class="prefs-group">
+      <div class="prefs-group" ${typeof isEn === 'function' && isEn() ? 'hidden' : ''}>
         <span>ㄅ 注音：</span>
         <button type="button" id="pref-ruby-btn" class="pref-chip ${showRuby ? 'active' : ''}">${showRuby ? '顯示中' : '已隱藏'}</button>
       </div>
@@ -677,14 +857,15 @@ function render(turnDir = '', keepAuto = false) {
       <button id="star-checkin-btn" type="button" class="${done ? 'btn-soft star-done-btn' : 'btn-main'}">${done ? '🌟 已完成共讀（已集星）' : '⭐ 讀完打卡集星星'}</button>
     </div>`;
 
+  const en = typeof isEn === 'function' && isEn();
   const offlineLabel = offlineBusy ? '⏳ 保存中…' : offlineStatus || (offlineSaved ? '✅ 已離線保存' : '📥 離線保存本篇');
 
   root.innerHTML = `
     <div class="exp-hero">
       <div class="exp-hero-left">
-        <div class="unit-medallion"><span class="unit-char">${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
+        <div class="unit-medallion"><span class="unit-char"${en ? ' data-no-i18n' : ''}>${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
         <div>
-          <p class="eyebrow" style="margin:0">${esc(data.story.sourceId)} · ${esc(data.story.category)}</p>
+          <p class="eyebrow" style="margin:0">${esc(en ? enSourceId(data.story.sourceId) : data.story.sourceId)} · ${esc(en ? enCategory(data.story.category) : data.story.category)}</p>
           <h1>${esc(data.story.title)}</h1>
           <p>${esc(data.story.description)}</p>
         </div>
@@ -696,6 +877,7 @@ function render(turnDir = '', keepAuto = false) {
         ${typeof caches !== 'undefined' ? `<button id="offline-story-btn" type="button" class="btn-soft ${offlineSaved ? 'offline-done' : ''}" ${offlineBusy ? 'disabled' : ''}>${offlineLabel}</button>` : ''}
       </div>
     </div>
+    ${en && !hasStoryEn ? `<p class="i18n-coming-soon-banner" role="status">${esc(typeof t === 'function' ? t('本篇故事英文版即將推出。') : 'English for this story is coming soon.')}</p>` : ''}
     <div class="mode-switcher" role="tablist" aria-label="選擇分齡體驗方式">
       ${modeCards.map(([id, age, label, desc]) => `
         <button class="mode-pill ${activeMode === id ? 'active' : ''}" data-mode="${id}" type="button" role="tab" aria-selected="${activeMode === id}">
@@ -747,7 +929,7 @@ function render(turnDir = '', keepAuto = false) {
   root.querySelector('#story-note-input')?.addEventListener('input', e => {
     saveNote(e.target.value);
     const hint = root.querySelector('#note-saved-hint');
-    if (hint) hint.textContent = e.target.value.trim() ? `已自動儲存（${new Date().toLocaleTimeString('zh-TW', {hour: '2-digit', minute: '2-digit'})}）` : '自動存於本機，並隨備份檔匯出';
+    if (hint) hint.textContent = e.target.value.trim() ? `已自動儲存（${new Date().toLocaleTimeString(typeof isEn === 'function' && isEn() ? 'en-US' : 'zh-TW', {hour: '2-digit', minute: '2-digit'})}）` : '自動存於本機，並隨備份檔匯出';
   });
   root.querySelectorAll('[data-font]').forEach(b => b.addEventListener('click', () => {
     prefs.fontScale = Number(b.dataset.font); savePrefs(prefs); render();
@@ -835,7 +1017,7 @@ function render(turnDir = '', keepAuto = false) {
 
   if (activeMode === 'theatre') {
     const segs = getTheatreSegments();
-    const hasVideo = Boolean(data.media?.video && data.videoStatus !== 'pending');
+    const hasVideo = !(typeof isEn === 'function' && isEn()) && Boolean(data.media?.video && data.videoStatus !== 'pending');
     const playClip = idx => {
       activeClip = idx;
       pausedPromptText = '';
@@ -1025,7 +1207,38 @@ try {
   const info = unitMap[unitChar] || {en: data.story.source?.english || 'Genuine', group: 1};
   unitEn = data.story.source?.english || info.en;
   if (document.documentElement?.dataset) document.documentElement.dataset.themeGroup = String(info.group);
-  document.title = `${data.story.title}｜家庭時光365`;
+
+  if (typeof isEn === 'function' && isEn()) {
+    const [storyEn, indexEn] = await Promise.all([
+      fetchOptionalJson(`${basePath}story.en.json`),
+      fetchOptionalJson('./stories/index.en.json')
+    ]);
+    if (storyEn && typeof storyEn === 'object' && !Array.isArray(storyEn) && Object.keys(storyEn).some(k => !k.startsWith('_'))) {
+      hasStoryEn = true;
+      storyAudioEn = Boolean(storyEn._meta?.audioEn);
+      applyStoryEn(data, storyEn);
+      if (storyAudioEn) {
+        const mEn = await fetchOptionalJson(`${basePath}narration-assets.en.json`);
+        if (mEn && Array.isArray(mEn.pages)) {
+          manifest = mEn;
+          hasManifestEn = true;
+        }
+      }
+    }
+    if (indexEn && typeof indexEn === 'object' && !Array.isArray(indexEn)) {
+      for (const item of catalogList) {
+        const tr = indexEn[item.slug];
+        if (tr && typeof tr === 'object') {
+          if (typeof tr.title === 'string' && tr.title.trim()) item.title = tr.title;
+          if (typeof tr.description === 'string' && tr.description.trim()) item.description = tr.description;
+        }
+      }
+    }
+  }
+
+  document.title = (typeof isEn === 'function' && isEn())
+    ? `${data.story.title} | Family Time 365`
+    : `${data.story.title}｜家庭時光365`;
 
   loadInitialRoute();
   await checkOfflineStatus();

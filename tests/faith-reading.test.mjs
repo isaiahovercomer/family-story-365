@@ -41,7 +41,7 @@ function reader(mode, withVideo = false) {
  }
  const data = JSON.parse(readFileSync(new URL('../stories/clear-07/story.json',import.meta.url)));
  if (withVideo) {data.videoStatus='ready';data.media.video='story.mp4';}
- const source = readFileSync(new URL('../assets/book-experience.js',import.meta.url),'utf8').replace(/^(?:import[^\n]*\n)+/,'').split('try {\n  const [sRes, mRes, cRes]')[0];
+ const source = readFileSync(new URL('../assets/book-experience.js',import.meta.url),'utf8').replace(/^(?:import[^\n]*\n|await ready;\n)+/,'').split('try {\n  const [sRes, mRes, cRes]')[0];
  const store = new Map();
  const ctx = vm.createContext({FaithVoice,faithLines,viewingToolbarHtml,installViewingDisplay,afterViewingRender,storyData:data,URLSearchParams,location:{search:'?s=clear-07',hash:''},
   document:{querySelector:node,getElementById:node,documentElement:{style:{setProperty(){}},dataset:{}},addEventListener(){}},

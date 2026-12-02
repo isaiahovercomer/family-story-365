@@ -12,6 +12,7 @@ and scripts/i18n/shared-en.json (zh -> en for repeated strings).
 import json, glob, os, sys, re
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 W = sys.argv[1]
+PARTIAL = '--partial' in sys.argv
 sys.path.insert(0, os.path.dirname(__file__))
 CJK = re.compile(r'[\u4e00-\u9fff]')
 shared_zh = list(json.load(open(f'{W}/shared.json')))
@@ -19,7 +20,7 @@ shared_en = {}
 for f in sorted(glob.glob(f'{W}/final/__shared__*.json')):
     for k, v in json.load(open(f)).items(): shared_en[shared_zh[int(k)]] = v
 missing = [z for z in shared_zh if z not in shared_en]
-assert not missing, f'{len(missing)} shared strings untranslated'
+assert PARTIAL or not missing, f'{len(missing)} shared strings untranslated'
 json.dump(shared_en, open(f'{ROOT}/scripts/i18n/shared-en.json', 'w'), ensure_ascii=False, indent=1)
 import importlib.util
 spec = importlib.util.spec_from_file_location('extract', f'{os.path.dirname(__file__)}/extract.py')
@@ -33,12 +34,14 @@ for f in sorted(glob.glob(f'{ROOT}/stories/*/story.json')):
     if slug.startswith('_'): continue
     full = ns['story_units'](json.load(open(f)))
     own = json.load(open(f'{W}/final/{slug}.json')) if os.path.exists(f'{W}/final/{slug}.json') else {}
-    out = {}
+    out = {}; ok = True
     for k, zh in full.items():
         en = own.get(k) or shared_en.get(zh)
-        assert en, f'{slug}.{k} not translated'
+        if not en:
+            assert PARTIAL, f'{slug}.{k} not translated'; ok = False; break
         assert not CJK.search(en), f'{slug}.{k} has CJK: {en[:40]}'
         out[k] = en
+    if not ok: continue
     json.dump(out, open(f.replace('story.json', 'story.en.json'), 'w'), ensure_ascii=False, indent=1)
     n += 1
 idx = {}

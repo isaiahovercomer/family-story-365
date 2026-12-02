@@ -565,3 +565,58 @@ button:disabled{cursor:not-allowed}
   .pwa-actions button{width:100%}
   .pwa-modal{max-height:calc(100dvh - 24px)}
 }
+
+/* === Language Toggle (中 / EN) & English Typography Adjustments === */
+.header > nav{margin-left:auto}
+.lang-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;min-width:44px;padding:4px 0;margin:0;
+  border:0;background:transparent;cursor:pointer;flex-shrink:0;
+}
+.lang-toggle-pill{
+  display:inline-flex;align-items:center;gap:2px;
+  height:36px;padding:0 10px;border-radius:999px;
+  background:#ffffff;border:2px solid var(--green);
+  color:var(--muted);font-family:var(--font-round);font-size:13px;font-weight:600;
+  line-height:1;white-space:nowrap;box-shadow:2px 2px 0 var(--wash-1);
+  transition:transform .14s ease,border-color .14s ease,background .14s ease;
+}
+.lang-toggle:hover .lang-toggle-pill{transform:translateY(-1px);background:var(--wash-1)}
+.lang-opt{padding:4px 6px;border-radius:999px;transition:background .14s ease,color .14s ease}
+.lang-opt.is-active{font-weight:800;color:#ffffff;background:var(--green)}
+.lang-sep{opacity:.55;font-weight:500;white-space:pre}
+.lang-toggle-floating{position:fixed;top:10px;right:14px;z-index:50}
+@media(max-width:700px){
+  .header .brand{order:1;min-width:0}
+  .header .lang-toggle{order:2;margin-left:auto}
+  .header > nav{order:3;margin-left:0}
+}
+@media(max-width:420px){
+  html[lang="en"] .brand{font-size:18px;gap:8px}
+}
+html[lang="en"] h1{letter-spacing:-.01em}
+html[lang="en"] .brand small{letter-spacing:.4px;font-size:11px}
+html[lang="en"] .watercolor-backdrop .blob-tr{
+  font-size:14px;line-height:1.15;letter-spacing:.3px;text-align:center;padding:14px 12px 0 0;
+}
+@media(max-width:640px){
+  html[lang="en"] .watercolor-backdrop .blob-tr{font-size:11px;padding:10px 8px 0 0}
+}
+.i18n-coming-soon-banner{
+  margin:0 0 16px;padding:10px 16px;border-radius:14px;
+  background:var(--wash-1);border:1.5px solid var(--line);
+  color:var(--green);font-size:14px;font-weight:700;line-height:1.5;
+}
+html[data-read-theme="warm"] .lang-toggle-pill,
+html[data-read-theme="warm"] .i18n-coming-soon-banner{
+  background:#fbf2dd !important;color:#382a1e !important;border-color:#d8c29d !important;
+}
+html[data-read-theme="warm"] .lang-opt.is-active{background:var(--green) !important;color:#ffffff !important}
+html[data-read-theme="night"] .lang-toggle-pill,
+html[data-read-theme="night"] .i18n-coming-soon-banner{
+  background:#24312d !important;color:#dff0e8 !important;border-color:#3d554d !important;box-shadow:none !important;
+}
+html[data-read-theme="night"] .lang-opt.is-active{background:#2d7a67 !important;color:#ffffff !important}
+@media print{
+  .lang-toggle,.lang-toggle-floating,.i18n-coming-soon-banner{display:none !important}
+}

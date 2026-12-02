@@ -1,3 +1,7 @@
+import {ready, isEn, enDayLabel, fetchOptionalJson} from './i18n.js';
+await ready;
+
+const _en = () => typeof isEn === 'function' && isEn();
 const catalog = document.querySelector('#catalog');
 const controls = document.getElementById?.('catalog-controls');
 const unitBar = document.getElementById?.('catalog-units');
@@ -116,9 +120,25 @@ function readProgress(slug) {
 
 if (!redirectLegacy()) {
   try {
-    const response = await fetch('./stories/index.json', {cache: 'no-cache'});
+    const [response, indexEn] = _en()
+      ? await Promise.all([
+          fetch('./stories/index.json', {cache: 'no-cache'}),
+          fetchOptionalJson('./stories/index.en.json')
+        ])
+      : [await fetch('./stories/index.json', {cache: 'no-cache'}), null];
     if (!response.ok) throw new Error('目錄載入失敗');
     const allStories = (await response.json()).sort((a, b) => a.order - b.order || b.published.localeCompare(a.published));
+    if (_en() && indexEn && typeof indexEn === 'object' && !Array.isArray(indexEn)) {
+      for (const s of allStories) {
+        const tr = indexEn[s.slug];
+        if (tr && typeof tr === 'object') {
+          s.zhTitle = s.title;
+          s.zhDescription = s.description;
+          if (typeof tr.title === 'string' && tr.title.trim()) s.title = tr.title;
+          if (typeof tr.description === 'string' && tr.description.trim()) s.description = tr.description;
+        }
+      }
+    }
     let activeUnit = 'all';
     let activeStatus = 'all';
     let query = '';
@@ -146,7 +166,7 @@ if (!redirectLegacy()) {
         k.className = 'spot-kicker';
         k.textContent = kicker;
         const h = document.createElement('strong');
-        h.textContent = `${info.unit} · ${story.title}`;
+        h.textContent = _en() ? `${info.en} · ${story.title}` : `${info.unit} · ${story.title}`;
         const p = document.createElement('small');
         p.textContent = note;
         body.append(k, h, p);
@@ -155,10 +175,12 @@ if (!redirectLegacy()) {
       };
 
       spotlightBox.append(makeSpotCard(
-        `☀️ 今日推薦（第 ${dayNum} 天）`,
+        _en() ? `☀️ Today's Pick (Day ${dayNum})` : `☀️ 今日推薦（第 ${dayNum} 天）`,
         todayStory,
         todayInfo,
-        `${todayInfo.unit} ${todayInfo.en} · ${todayStory.source?.dayLabel || ''} — 點擊開始今日親子共讀 →`,
+        _en()
+          ? `${todayInfo.en}${todayStory.source?.dayLabel ? ' · ' + enDayLabel(todayStory.source.dayLabel) : ''} — Tap to start today's family story →`
+          : `${todayInfo.unit} ${todayInfo.en} · ${todayStory.source?.dayLabel || ''} — 點擊開始今日親子共讀 →`,
         true
       ));
 
@@ -171,11 +193,14 @@ if (!redirectLegacy()) {
       }
       if (resumeStory && resumeProg) {
         const rInfo = getUnitInfo(resumeStory);
+        const enModes = {toddler: 'Picture Book', theatre: 'Story Theater', comic: 'Comic', reader: 'Reader'};
         spotlightBox.append(makeSpotCard(
-          '📖 繼續上次共讀',
+          _en() ? '📖 Continue Reading' : '📖 繼續上次共讀',
           resumeStory,
           rInfo,
-          `上次讀到：${modeLabels[resumeProg.mode]} 第 ${resumeProg.page + 1} 頁 — 一鍵接續 →`,
+          _en()
+            ? `Last read: ${enModes[resumeProg.mode]} · Page ${resumeProg.page + 1} — Continue →`
+            : `上次讀到：${modeLabels[resumeProg.mode]} 第 ${resumeProg.page + 1} 頁 — 一鍵接續 →`,
           false
         ));
       }
@@ -226,8 +251,10 @@ if (!redirectLegacy()) {
         if (activeStatus === 'done' && !doneSet.has(story.slug)) return false;
         if (activeStatus === 'fav' && !favSet.has(story.slug)) return false;
         if (!normalized) return true;
-        const haystack = [story.title, story.description, info.unit, info.en, story.source?.dayLabel, story.slug]
-          .filter(Boolean).join(' ').toLowerCase();
+        const haystack = (_en()
+          ? [story.title, story.description, story.zhTitle, story.zhDescription, info.unit, info.en, story.source?.dayLabel, enDayLabel(story.source?.dayLabel), story.slug]
+          : [story.title, story.description, info.unit, info.en, story.source?.dayLabel, story.slug]
+        ).filter(Boolean).join(' ').toLowerCase();
         return haystack.includes(normalized);
       });
 
@@ -250,13 +277,14 @@ if (!redirectLegacy()) {
         unitTag.className = 'card-unit-tag';
         const seal = document.createElement('span');
         seal.className = 'unit-seal-sm';
+        if (_en()) seal.setAttribute?.('data-no-i18n', '');
         seal.textContent = info.unit;
         const enWord = document.createElement('span');
         enWord.className = 'unit-en-sm';
         enWord.textContent = info.en;
         const dayText = document.createElement('span');
         dayText.className = 'unit-day-sm';
-        dayText.textContent = story.source?.dayLabel || '';
+        dayText.textContent = _en() ? enDayLabel(story.source?.dayLabel || '') : (story.source?.dayLabel || '');
         const isFav = favSet.has(story.slug);
         const favBtn = document.createElement('button');
         favBtn.type = 'button';
@@ -273,7 +301,10 @@ if (!redirectLegacy()) {
         unitTag.append(seal, enWord, dayText, favBtn);
         copy.append(unitTag);
 
-        const meta = [`適合 ${story.ages}`, story.published].filter(Boolean).join(' · ');
+        const ageNum = String(story.ages || '').replace(/[^0-9–-]/g, '');
+        const meta = _en()
+          ? [ageNum ? `Ages ${ageNum}` : '', story.published].filter(Boolean).join(' · ')
+          : [`適合 ${story.ages}`, story.published].filter(Boolean).join(' · ');
         for (const [tag, text] of [['h2', story.title], ['p', story.description], ['small', meta]]) {
           const child = document.createElement(tag);
           child.textContent = text;
@@ -331,6 +362,7 @@ if (!redirectLegacy()) {
         btn.type = 'button';
         btn.className = value === activeUnit ? 'chip' : 'chip chip-quiet';
         btn.setAttribute?.('data-theme-group', String(group));
+        if (_en()) btn.setAttribute?.('data-unit', value);
         btn.textContent = label;
         btn.setAttribute?.('aria-pressed', String(value === activeUnit));
         btn.addEventListener?.('click', () => {
@@ -401,7 +433,7 @@ if (!redirectLegacy()) {
         const badge = doneCount === list.length && list.length > 0 ? '🏅' : doneCount > 0 ? '⭐' : '▫️';
         return `<button type="button" class="passport-unit" data-jump-unit="${u}" data-theme-group="${info.group}">
           <div class="passport-unit-top">
-            <span class="passport-seal">${u}</span>
+            <span class="passport-seal"${_en() ? ' data-no-i18n' : ''}>${u}</span>
             <strong>${info.en}</strong>
             <span>${badge} ${doneCount}/${list.length}</span>
           </div>
@@ -414,7 +446,9 @@ if (!redirectLegacy()) {
           <h2>🏅 30 品格集點護照</h2>
           <button type="button" class="pwa-close" id="passport-close" aria-label="關閉">✕</button>
         </div>
-        <p class="pwa-desc">已累積 <strong>${doneSet.size} / ${allStories.length}</strong> 顆星星 · 連續共讀 <strong>${streak}</strong> 天。點擊任一單元可立即跳到該單元書架。</p>
+        ${_en()
+          ? `<p class="pwa-desc" data-no-i18n>Collected <strong>${doneSet.size} / ${allStories.length}</strong> stars · <strong>${streak}</strong>-day streak. Tap any unit below to jump straight to its stories.</p>`
+          : `<p class="pwa-desc">已累積 <strong>${doneSet.size} / ${allStories.length}</strong> 顆星星 · 連續共讀 <strong>${streak}</strong> 天。點擊任一單元可立即跳到該單元書架。</p>`}
         <div class="passport-grid">${unitRows}</div>
         <div class="pwa-section">
           <h3>💾 共讀紀錄備份與還原</h3>
@@ -437,7 +471,7 @@ if (!redirectLegacy()) {
           passportModal.close();
           if (unitBar) {
             unitBar.querySelectorAll('button').forEach(b => {
-              const pressed = b.textContent.startsWith(`${u} `);
+              const pressed = _en() ? b.getAttribute('data-unit') === u : b.textContent.startsWith(`${u} `);
               b.className = pressed ? 'chip' : 'chip chip-quiet';
               b.setAttribute('aria-pressed', String(pressed));
             });

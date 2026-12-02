@@ -1,3 +1,5 @@
+import {isEn, t} from './i18n.js';
+
 const PSEUDO_CLASS = 'is-viewing-fullscreen';
 const PAGE_CLASS = 'viewing-display-active';
 const MIRROR_TIP = '目前這個瀏覽器沒有直接投影功能，已先幫你進入全螢幕。請再用系統的螢幕鏡像接到電視：iPhone 或 iPad 從控制中心點「螢幕鏡像」；Android 可用螢幕投放；Windows 按 Windows 鍵加 K；Mac 從控制中心點「螢幕鏡像」。';
@@ -19,6 +21,16 @@ function esc(value) {
 }
 
 export function viewingToolbarHtml(label = '觀看畫面') {
+  if (typeof isEn === 'function' && isEn()) {
+    const enLabel = label === '觀看畫面' ? 'Story View' : t(label);
+    const safeEn = esc(enLabel);
+    return `<div class="viewing-display-toolbar">
+    <button type="button" class="viewing-display-btn" data-viewing-fullscreen aria-label="Show ${safeEn} in full screen">Full Screen</button>
+    <button type="button" class="viewing-display-btn" data-viewing-cast aria-label="Cast ${safeEn} to a TV or external screen">Cast to TV</button>
+  </div>
+  <button type="button" class="viewing-display-exit" data-viewing-exit hidden aria-label="Exit Full Screen">Exit Full Screen</button>
+  <p class="viewing-display-tip" data-viewing-tip hidden role="status" aria-live="polite"></p>`;
+  }
   const safe = esc(label);
   return `<div class="viewing-display-toolbar">
     <button type="button" class="viewing-display-btn" data-viewing-fullscreen aria-label="將${safe}以全螢幕顯示">全螢幕</button>
@@ -84,8 +96,15 @@ function syncHostChrome(host, doc = docOf(host)) {
   const fsBtn = host.querySelector?.('[data-viewing-fullscreen]');
   if (exitBtn) exitBtn.hidden = !on;
   if (fsBtn) {
-    fsBtn.textContent = on ? '退出全螢幕' : '全螢幕';
-    fsBtn.setAttribute('aria-label', on ? '退出全螢幕' : `將${host.getAttribute('data-viewing-label') || '觀看畫面'}以全螢幕顯示`);
+    if (typeof isEn === 'function' && isEn()) {
+      const rawLabel = host.getAttribute('data-viewing-label');
+      const enLabel = rawLabel ? t(rawLabel) : 'Story View';
+      fsBtn.textContent = on ? 'Exit Full Screen' : 'Full Screen';
+      fsBtn.setAttribute('aria-label', on ? 'Exit Full Screen' : `Show ${enLabel} in full screen`);
+    } else {
+      fsBtn.textContent = on ? '退出全螢幕' : '全螢幕';
+      fsBtn.setAttribute('aria-label', on ? '退出全螢幕' : `將${host.getAttribute('data-viewing-label') || '觀看畫面'}以全螢幕顯示`);
+    }
   }
   host.setAttribute('data-viewing-active', on ? 'true' : 'false');
 }
@@ -191,7 +210,12 @@ function hideTip(host) {
 export function showMirrorTip(host, message = MIRROR_TIP) {
   const tip = host?.querySelector?.('[data-viewing-tip]');
   if (!tip) return;
-  tip.innerHTML = `${esc(message)} <button type="button" class="viewing-display-tip-close" data-viewing-tip-close aria-label="關閉投影提示">關閉</button>`;
+  if (typeof isEn === 'function' && isEn()) {
+    const msg = message === MIRROR_TIP ? t(MIRROR_TIP) : message;
+    tip.innerHTML = `${esc(msg)} <button type="button" class="viewing-display-tip-close" data-viewing-tip-close aria-label="Close casting tip">Close</button>`;
+  } else {
+    tip.innerHTML = `${esc(message)} <button type="button" class="viewing-display-tip-close" data-viewing-tip-close aria-label="關閉投影提示">關閉</button>`;
+  }
   tip.hidden = false;
   if (tipTimer) clearTimeout(tipTimer);
   tipTimer = setTimeout(() => hideTip(host), 12000);

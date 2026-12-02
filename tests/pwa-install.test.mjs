@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import {readFileSync,existsSync} from 'node:fs';
-const source=readFileSync(new URL('../assets/pwa-features.js',import.meta.url),'utf8');
+const source=readFileSync(new URL('../assets/pwa-features.js',import.meta.url),'utf8').replace(/^(?:import[^\n]*\n|await ready;\n)+/,'');
 function setup(navigator={userAgent:'',platform:'',maxTouchPoints:0},standalone=false){
  const handlers={},nodes={};
  const dialog={querySelector(s){return nodes[s]??={textContent:'',hidden:false,disabled:false,addEventListener(e,f){this[e]=f;}};},setAttribute(){},addEventListener(){},showModal(){},close(){}};
@@ -28,4 +28,8 @@ test('manifest icons exist with separate maskable purpose and HTML preview links
  assert.equal(m.display,'standalone');assert.ok(m.icons.some(i=>i.purpose==='maskable'));assert.ok(m.icons.some(i=>i.sizes==='192x192'&&i.purpose==='any'));
  for(const i of m.icons)assert.ok(existsSync(new URL(i.src,root)));
  for(const p of ['index.html','story.html','book.html']){const html=readFileSync(new URL(p,root),'utf8');assert.match(html,/share-familytime-v2.jpg/);assert.match(html,/id="install-open"/);assert.equal((html.match(/id="install-open"/g)||[]).length,1);}
+ const sw=readFileSync(new URL('sw.js',root),'utf8');
+ assert.match(sw,/family-story-365-shell-v21/);
+ assert.match(sw,/\.\/assets\/i18n\.js/);
+ assert.match(sw,/\.\/assets\/i18n-en\.json/);
 });

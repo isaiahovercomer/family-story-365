@@ -245,7 +245,7 @@
   },
   "scenes": [
     "<img class=\"scene\" src=\"./stories/poor-07/crayon-d-01.jpg\" alt=\"關懷窮人的方濟 第 1 幕插畫\" loading=\"eager\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/poor-07/crayon-d-02.jpg\" alt=\"關懷窮人的方濟 第 2 幕插畫\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/poor-07/crayon-d-02-reviewed.jpg\" alt=\"關懷窮人的方濟 第 2 幕插畫\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/poor-07/crayon-d-03.jpg\" alt=\"關懷窮人的方濟 第 3 幕插畫\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/poor-07/crayon-d-04.jpg\" alt=\"關懷窮人的方濟 第 4 幕插畫\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/poor-07/crayon-d-05.jpg\" alt=\"關懷窮人的方濟：第 5 幕\" loading=\"lazy\" decoding=\"async\">",

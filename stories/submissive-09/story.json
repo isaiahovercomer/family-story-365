@@ -244,11 +244,11 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-01.jpg\" alt=\"順從主的真理：第 1 幕\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-01-reviewed.jpg\" alt=\"順從主的真理：第 1 幕\" loading=\"eager\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-02.jpg\" alt=\"順從主的真理：第 2 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-03.jpg\" alt=\"順從主的真理：第 3 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-04.jpg\" alt=\"順從主的真理：第 4 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-05.jpg\" alt=\"順從主的真理：第 5 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-03-reviewed.jpg\" alt=\"順從主的真理：第 3 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-04-reviewed.jpg\" alt=\"順從主的真理：第 4 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-05-reviewed.jpg\" alt=\"順從主的真理：第 5 幕\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/submissive-09/crayon-d-06.jpg\" alt=\"順從主的真理：第 6 幕\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
@@ -285,7 +285,7 @@
   "videoStatus": "pending",
   "media": {
     "subtitles": "narrated.zh-TW.vtt",
-    "poster": "crayon-d-01.jpg",
+    "poster": "crayon-d-01-reviewed.jpg",
     "productionKit": "story-production-kit.zip",
     "narrationKit": "local-narration-kit.zip",
     "manifest": "narration-assets.json"

@@ -245,11 +245,11 @@
   },
   "scenes": [
     "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-01.jpg\" alt=\"神在裡面說話：第 1 幕\" loading=\"eager\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-02.jpg\" alt=\"神在裡面說話：第 2 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-02-reviewed.jpg\" alt=\"神在裡面說話：第 2 幕\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-03.jpg\" alt=\"神在裡面說話：第 3 幕\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-04.jpg\" alt=\"神在裡面說話：第 4 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-05.jpg\" alt=\"神在裡面說話：第 5 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-06.jpg\" alt=\"神在裡面說話：第 6 幕\" loading=\"lazy\" decoding=\"async\">"
+    "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-05-reviewed.jpg\" alt=\"神在裡面說話：第 5 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/fine-11/crayon-d-06-reviewed.jpg\" alt=\"神在裡面說話：第 6 幕\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [

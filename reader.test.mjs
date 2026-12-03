@@ -541,7 +541,7 @@ test('新漫畫介面依裝置選擇單格或整頁，保留頁碼並限制越�
   const modeFn = source.slice(source.indexOf('function comicSingleView()'), source.indexOf('let unitChar'));
   const renderFn = source.slice(source.indexOf('function renderComic()'), source.indexOf("function render(turnDir"));
   const ctx = vm.createContext({window: {matchMedia: () => ({matches: true})}, comicView: 'auto',
-    data, pageIdx: 2, showRuby: true, autoReading: false, esc: String, annotate: text => text,
+    data, pageIdx: 2, showRuby: true, autoReading: false, esc: String, titleSuffix: title => `・${title}`, annotate: text => text,
     comicLayouts: [{span: 'span-6', zoom: 'wide'}]});
   vm.runInContext(modeFn + renderFn, ctx);
   let html = ctx.renderComic();

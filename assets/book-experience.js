@@ -80,6 +80,18 @@ let prefs = loadPrefs();
 savePrefs(prefs);
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+// English mode: story data titles such as "Scene 3" / "Panel 3" repeat the numbered label, so show it once.
+const genericTitleEn = title => typeof isEn === 'function' && isEn() && /^(?:Scene|Panel)\s+\d+$/i.test(String(title || '').trim());
+const titleSuffix = title => genericTitleEn(title) ? '' : `・${esc(title)}`;
+function enEyebrow() {
+  const sid = enSourceId(data.story.sourceId);
+  const first = sid.replace(/\s+\d+$/, '').toLowerCase();
+  let cat = enCategory(data.story.category);
+  const low = cat.toLowerCase();
+  if (low === first) cat = '';
+  else if (low.startsWith(first + ': ') || low.startsWith(first + ' · ')) cat = cat.slice(first.length + 2).replace(/^[·\s]+/, '');
+  return cat ? `${sid} · ${cat}` : sid;
+}
 function annotate(text, zhuyin) {
   if (typeof isEn === 'function' && isEn()) return esc(text);
   const sounds = zhuyin.trim().split(/\s+/);
@@ -756,11 +768,11 @@ function renderTheatre() {
         <div><strong>💬 本幕停頓小提問（第 ${activeClip + 1} 幕結束）</strong><p>${esc(pausedPromptText)}</p></div>
         ${activeClip < segs.length - 1 ? `<button id="play-next-clip" class="btn-main" type="button">繼續播放第 ${activeClip + 2} 幕 →</button>` : `<span class="progress-badge" style="margin:0">🎉 故事播放完畢！</span>`}
       </div>` : ''}
-      <div class="theatre-caption-bar"><strong>第 ${cur.idx + 1} 幕・${esc(cur.title)}：</strong>${esc(cur.lines.join(' '))}</div>
+      <div class="theatre-caption-bar"><strong>第 ${cur.idx + 1} 幕${titleSuffix(cur.title)}：</strong>${esc(cur.lines.join(' '))}</div>
       <div class="filmstrip" role="list" aria-label="故事分幕膠捲">
         ${segs.map(s => `<button class="clip-card ${s.idx === activeClip ? 'active' : ''}" data-clip="${s.idx}" type="button">
           <span class="clip-num">第 ${s.idx + 1} 幕</span>
-          <span class="clip-title">${esc(s.title)}</span>
+          <span class="clip-title">${genericTitleEn(s.title) ? '' : esc(s.title)}</span>
           <span class="clip-time">${hasVideo ? `${s.start.toFixed(1)}s – ${s.end.toFixed(1)}s` : `約 ${Math.round(s.seconds)} 秒`}</span>
         </button>`).join('')}
       </div>
@@ -796,7 +808,7 @@ function renderComic() {
           return `<article class="c-panel ${m.span}" data-zoom="${m.zoom}" data-comic-play="${idx}" ${single && idx !== pageIdx ? 'hidden' : ''} tabindex="0" role="button" aria-label="朗讀第 ${idx + 1} 格：${esc(p.title)}">
             <div class="c-art">
               ${data.scenes[p.scene]}
-              <span class="c-caption">第 ${idx + 1} 格・${esc(p.title)}</span>
+              <span class="c-caption">第 ${idx + 1} 格${titleSuffix(p.title)}</span>
             </div>
             <div class="c-bubble-wrap">
               <span class="c-speaker">🔊 點擊朗讀這一格</span>
@@ -865,7 +877,7 @@ function render(turnDir = '', keepAuto = false) {
       <div class="exp-hero-left">
         <div class="unit-medallion"><span class="unit-char"${en ? ' data-no-i18n' : ''}>${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
         <div>
-          <p class="eyebrow" style="margin:0">${esc(en ? enSourceId(data.story.sourceId) : data.story.sourceId)} · ${esc(en ? enCategory(data.story.category) : data.story.category)}</p>
+          <p class="eyebrow" style="margin:0">${en ? esc(enEyebrow()) : `${esc(data.story.sourceId)} · ${esc(data.story.category)}`}</p>
           <h1>${esc(data.story.title)}</h1>
           <p>${esc(data.story.description)}</p>
         </div>
@@ -1099,7 +1111,7 @@ function render(turnDir = '', keepAuto = false) {
             activeClip = found;
             root.querySelectorAll('.clip-card').forEach((el, i) => el.classList.toggle('active', i === activeClip));
             const bar = root.querySelector('.theatre-caption-bar');
-            if (bar) bar.innerHTML = `<strong>第 ${segs[activeClip].idx + 1} 幕・${esc(segs[activeClip].title)}：</strong>${esc(segs[activeClip].lines.join(' '))}`;
+            if (bar) bar.innerHTML = `<strong>第 ${segs[activeClip].idx + 1} 幕${titleSuffix(segs[activeClip].title)}：</strong>${esc(segs[activeClip].lines.join(' '))}`;
           }
         }
       });

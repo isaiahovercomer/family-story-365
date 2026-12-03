@@ -1,6 +1,6 @@
 import {ready, isEn, t, applyStoryEn, pickEnglishVoice, fetchOptionalJson, enSourceId, enCategory} from './i18n.js';
 import {faithLines, FaithVoice} from './faith-reading.js';
-import {viewingToolbarHtml, installViewingDisplay, afterViewingRender} from './viewing-display.js';
+import {viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel} from './viewing-display.js';
 await ready;
 const root = document.querySelector('#exp-root') || document.querySelector('#main');
 const slug = new URLSearchParams(location.search).get('s') || 'ice-cream-money';
@@ -37,7 +37,7 @@ function loadPrefs() {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY) || '{}');
     return {
       fontScale: [0.9, 1, 1.15, 1.3].includes(Number(p.fontScale)) ? Number(p.fontScale) : 1,
-      rate: [0.8, 1, 1.15].includes(Number(p.rate)) ? Number(p.rate) : 1,
+      rate: SPEED_RATES.includes(Number(p.rate)) ? Number(p.rate) : 1,
       theme: ['day', 'warm', 'night'].includes(p.theme) ? p.theme : 'day',
       showRuby: typeof p.showRuby === 'boolean' ? p.showRuby : true
     };
@@ -103,8 +103,8 @@ function annotate(text, zhuyin) {
 }
 
 
-function viewingToolbar(label) {
-  return typeof viewingToolbarHtml === 'function' ? viewingToolbarHtml(label) : '';
+function viewingToolbar(label, withSpeed = false) {
+  return typeof viewingToolbarHtml === 'function' ? viewingToolbarHtml(label, withSpeed ? prefs.rate : null) : '';
 }
 
 const comicLayouts = [
@@ -450,6 +450,25 @@ function createSpeechAudio(text, rate = 1) {
     }
   };
 }
+// Narration speed for recorded audio: keep the voice pitch (no "slow and deep" effect) and survive reloads of the element.
+function applyAudioRate(audio, rate = prefs.rate) {
+  audio.defaultPlaybackRate = rate;
+  audio.playbackRate = rate;
+  audio.preservesPitch = true;
+  audio.mozPreservesPitch = true;
+  audio.webkitPreservesPitch = true;
+}
+function applyLiveRate() {
+  if (currentAudio) { if (currentAudio.isSpeech) currentAudio.playbackRate = prefs.rate; else applyAudioRate(currentAudio); }
+  const v = root.querySelector('#chapter-video');
+  if (v) v.playbackRate = prefs.rate;
+  const en = typeof isEn === 'function' && isEn();
+  root.querySelectorAll('[data-rate],[data-speed]').forEach(b => {
+    const on = Number(b.dataset.rate ?? b.dataset.speed) === prefs.rate;
+    b.classList.toggle('active', on);
+    if (b.dataset.speed !== undefined) b.setAttribute('aria-pressed', String(on));
+  });
+}
 function playAudio(file, onEnd, subtitle = '', keepAuto = false) {
   if (typeof isEn === 'function' && isEn()) {
     stopAudio(keepAuto);
@@ -481,7 +500,7 @@ function playAudio(file, onEnd, subtitle = '', keepAuto = false) {
     if (typeof storyAudioEn !== 'undefined' && storyAudioEn) {
       const audio = new Audio(basePath + toEnAudioFile(file));
       currentAudio = audio;
-      audio.playbackRate = prefs.rate;
+      applyAudioRate(audio);
       updateMediaSession(subtitle);
       const failOrFallback = () => {
         if (currentAudio !== audio) return;
@@ -518,7 +537,7 @@ function playAudio(file, onEnd, subtitle = '', keepAuto = false) {
   stopAudio(keepAuto);
   const audio = new Audio(basePath + file);
   currentAudio = audio;
-  audio.playbackRate = prefs.rate;
+  applyAudioRate(audio);
   updateMediaSession(subtitle);
   const fail = () => {
     if (currentAudio !== audio) return;
@@ -576,7 +595,7 @@ const faithVoice = new FaithVoice(window.speechSynthesis,
 function playFaith(part = 'all') {
   stopAudio();
   root.querySelector('#chapter-video')?.pause();
-  faithVoice.play(faithLines(data.story, part), prefs.rate);
+  faithVoice.play(faithLines(data.story, part), () => prefs.rate);
 }
 function finishStory() {
   const card = root.querySelector('#faith-ending');
@@ -592,7 +611,7 @@ function renderFaithEnding() {
     reader: '用故事中的線索想想經文的意思，再把一個真實的需要帶進禱告。'
   };
   return `<section id="faith-ending" class="faith-ending" data-viewing-host data-viewing-label="讀經與禱告" tabindex="-1" aria-labelledby="faith-heading">
-    ${(typeof viewingToolbar === 'function' ? viewingToolbar('讀經與禱告') : '')}
+    ${(typeof viewingToolbar === 'function' ? viewingToolbar('讀經與禱告', true) : '')}
     <p class="eyebrow">每個故事的最後一站</p><h2 id="faith-heading">讀經，讓故事進到生活；禱告，把心向主敞開</h2>
     <p>${hints[activeMode]}</p>
     <div class="faith-actions"><button type="button" class="btn-main" data-faith="all">🔊 連讀經文與禱告</button>
@@ -693,7 +712,7 @@ function renderFlipbook(mode, turnDir = '') {
 
   return `
     <section class="flipbook-stage" data-viewing-host data-viewing-primary data-viewing-label="${esc(version.label)}翻書" aria-label="${esc(version.label)}單頁翻書">
-      ${(typeof viewingToolbar === 'function' ? viewingToolbar(version.label + '翻書') : '')}
+      ${(typeof viewingToolbar === 'function' ? viewingToolbar(version.label + '翻書', true) : '')}
       <div id="book-spread" class="book-spread mode-${mode} ${isReader && readerTextOnly ? 'text-first' : ''} ${turnDir ? 'turning-' + turnDir : ''}">
         <div class="spread-left">${leftContent}</div>
         <div class="spread-right">
@@ -752,7 +771,7 @@ function renderTheatre() {
 
   return `
     <section class="theatre-box" data-viewing-host data-viewing-primary data-viewing-label="分段故事劇場" aria-label="分段互動故事劇場">
-      ${(typeof viewingToolbar === 'function' ? viewingToolbar('分段故事劇場') : '')}
+      ${(typeof viewingToolbar === 'function' ? viewingToolbar('分段故事劇場', true) : '')}
       <div class="theatre-topbar">
         <div>
           <strong style="font-size:18px;color:var(--green);font-family:var(--font-display)">🎬 分段故事劇場（共 ${segs.length} 幕）</strong>
@@ -785,7 +804,7 @@ function renderComic() {
   const single = comicSingleView();
   return `
     <section class="comic-sheet ${single ? 'comic-single' : ''}" data-viewing-host data-viewing-primary data-viewing-label="彩色分格漫畫" aria-label="7-9 歲多格彩色漫畫">
-      ${(typeof viewingToolbar === 'function' ? viewingToolbar('彩色分格漫畫') : '')}
+      ${(typeof viewingToolbar === 'function' ? viewingToolbar('彩色分格漫畫', true) : '')}
       <div class="comic-sheet-head">
         <div>
           <strong style="font-size:22px;color:var(--green);font-family:var(--font-display)">💬 彩色分格漫畫</strong>
@@ -848,7 +867,7 @@ function render(turnDir = '', keepAuto = false) {
       </div>
       <div class="prefs-group">
         <span>🔊 語速：</span>
-        ${[[0.8, '0.8×'], [1, '1.0×'], [1.15, '1.15×']].map(([v, lbl]) =>
+        ${SPEED_RATES.map(v => [v, speedLabel(v)]).map(([v, lbl]) =>
           `<button type="button" class="pref-chip ${prefs.rate === v ? 'active' : ''}" data-rate="${v}">${lbl}</button>`).join('')}
       </div>
       <div class="prefs-group">
@@ -946,10 +965,10 @@ function render(turnDir = '', keepAuto = false) {
   root.querySelectorAll('[data-font]').forEach(b => b.addEventListener('click', () => {
     prefs.fontScale = Number(b.dataset.font); savePrefs(prefs); render();
   }));
+  { const vid0 = root.querySelector('#chapter-video'); if (vid0) vid0.playbackRate = prefs.rate; }
   root.querySelectorAll('[data-rate]').forEach(b => b.addEventListener('click', () => {
     prefs.rate = Number(b.dataset.rate); savePrefs(prefs);
-    const v = root.querySelector('#chapter-video');
-    if (v) v.playbackRate = prefs.rate;
+    applyLiveRate();
     render();
   }));
   root.querySelectorAll('[data-theme]').forEach(b => b.addEventListener('click', () => {
@@ -1192,6 +1211,15 @@ function render(turnDir = '', keepAuto = false) {
 
 window.addEventListener('pagehide', () => stopAudio());
 document.addEventListener('visibilitychange', () => { if (document.hidden) stopAudio(); });
+
+// Speed chips inside each viewing host (they stay reachable in full screen / cast, where the settings bar is hidden).
+document.addEventListener('click', e => {
+  const b = e.target?.closest?.('[data-speed]');
+  if (!b || !root.contains(b)) return;
+  const v = Number(b.dataset.speed);
+  if (!SPEED_RATES.includes(v)) return;
+  prefs.rate = v; savePrefs(prefs); applyLiveRate();
+});
 
 window.addEventListener('keydown', e => {
   if (!data || (activeMode !== 'toddler' && activeMode !== 'reader')) return;

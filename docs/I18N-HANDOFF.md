@@ -24,3 +24,10 @@ Isaiah's decision: wait for Gemini TTS; recordings go to R2 familytime365-media 
 
 ## Stage 5: deploy
 See PR for feat/i18n-en. Pages auto-deploys main.
+
+## Narration speed 0.5x (added 2026-12-03 evening)
+- `SPEED_RATES = [0.5, 0.8, 1, 1.15]` in assets/viewing-display.js; labels zh "0.5 倍", en "0.5×" (other chips unchanged).
+- Stored in `localStorage['family-story-365-prefs-v1'].rate`, shared by zh and en.
+- Chips: prefs bar plus a "Speed / 語速" group inside each audio host's viewing toolbar (flipbook, theatre, comic, faith), so it is usable in fullscreen and cast.
+- zh MP3: `applyAudioRate()` sets `playbackRate`, `defaultPlaybackRate`, `preservesPitch=true`. English TTS: `utterance.rate`; FaithVoice reads the rate per line.
+- Test: /workspace/fs365-i18n-work/speed_test.py style Playwright check (stub SpeechSynthesisUtterance, record media play); unit test in tests/viewing-display.test.mjs.

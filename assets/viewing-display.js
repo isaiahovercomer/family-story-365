@@ -20,13 +20,27 @@ function esc(value) {
   })[char]);
 }
 
-export function viewingToolbarHtml(label = '觀看畫面') {
+export const SPEED_RATES = [0.5, 0.8, 1, 1.15];
+export function speedLabel(rate, en = false) {
+  if (rate === 0.5) return en ? '0.5×' : '0.5 倍';
+  return `${rate === 1 ? '1.0' : rate}×`;
+}
+// Optional narration-speed chips for hosts that play audio (usable in full screen, where the page settings bar is hidden).
+export function speedControlHtml(rate, en = false) {
+  const chips = SPEED_RATES.map(v => `<button type="button" class="viewing-speed-btn${v === rate ? ' active' : ''}" data-speed="${v}" aria-pressed="${v === rate}">${speedLabel(v, en)}</button>`).join('');
+  const name = en ? 'Narration speed' : '朗讀速度';
+  return `<div class="viewing-speed" role="group" aria-label="${name}"><span class="viewing-speed-label">${en ? 'Speed' : '語速'}</span>${chips}</div>`;
+}
+
+export function viewingToolbarHtml(label = '觀看畫面', rate = null) {
+  const speed = SPEED_RATES.includes(rate) ? speedControlHtml(rate, typeof isEn === 'function' && isEn()) : '';
   if (typeof isEn === 'function' && isEn()) {
     const enLabel = label === '觀看畫面' ? 'Story View' : t(label);
     const safeEn = esc(enLabel);
     return `<div class="viewing-display-toolbar">
     <button type="button" class="viewing-display-btn" data-viewing-fullscreen aria-label="Show ${safeEn} in full screen">Full Screen</button>
     <button type="button" class="viewing-display-btn" data-viewing-cast aria-label="Cast ${safeEn} to a TV or external screen">Cast to TV</button>
+    ${speed}
   </div>
   <button type="button" class="viewing-display-exit" data-viewing-exit hidden aria-label="Exit Full Screen">Exit Full Screen</button>
   <p class="viewing-display-tip" data-viewing-tip hidden role="status" aria-live="polite"></p>`;
@@ -35,6 +49,7 @@ export function viewingToolbarHtml(label = '觀看畫面') {
   return `<div class="viewing-display-toolbar">
     <button type="button" class="viewing-display-btn" data-viewing-fullscreen aria-label="將${safe}以全螢幕顯示">全螢幕</button>
     <button type="button" class="viewing-display-btn" data-viewing-cast aria-label="將${safe}一鍵投影到電視或其他螢幕">一鍵投影</button>
+    ${speed}
   </div>
   <button type="button" class="viewing-display-exit" data-viewing-exit hidden aria-label="退出全螢幕">退出全螢幕</button>
   <p class="viewing-display-tip" data-viewing-tip hidden role="status" aria-live="polite"></p>`;

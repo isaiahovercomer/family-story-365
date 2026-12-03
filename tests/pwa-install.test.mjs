@@ -29,7 +29,7 @@ test('manifest icons exist with separate maskable purpose and HTML preview links
  for(const i of m.icons)assert.ok(existsSync(new URL(i.src,root)));
  for(const p of ['index.html','story.html','book.html']){const html=readFileSync(new URL(p,root),'utf8');assert.match(html,/share-familytime-v2.jpg/);assert.match(html,/id="install-open"/);assert.equal((html.match(/id="install-open"/g)||[]).length,1);}
  const sw=readFileSync(new URL('sw.js',root),'utf8');
- assert.match(sw,/family-story-365-shell-v21/);
+ assert.match(sw,/family-story-365-shell-v22/);
  assert.match(sw,/\.\/assets\/i18n\.js/);
  assert.match(sw,/\.\/assets\/i18n-en\.json/);
 });

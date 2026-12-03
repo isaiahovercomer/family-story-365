@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {faithLines, FaithVoice} from '../assets/faith-reading.js';
-import {viewingToolbarHtml, installViewingDisplay, afterViewingRender} from '../assets/viewing-display.js';
+import {viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel} from '../assets/viewing-display.js';
 const story = {verse:'你們是世上的光。', verseRef:'馬太福音五章十四節', prayer:'主耶穌，使我活在光中。'};
 test('scripture and prayer remain verbatim and in the right order', () => {
  assert.deepEqual(faithLines(story), ['一起讀經。',story.verse,story.verseRef,'一起禱告。',story.prayer]);
@@ -43,7 +43,7 @@ function reader(mode, withVideo = false) {
  if (withVideo) {data.videoStatus='ready';data.media.video='story.mp4';}
  const source = readFileSync(new URL('../assets/book-experience.js',import.meta.url),'utf8').replace(/^(?:import[^\n]*\n|await ready;\n)+/,'').split('try {\n  const [sRes, mRes, cRes]')[0];
  const store = new Map();
- const ctx = vm.createContext({FaithVoice,faithLines,viewingToolbarHtml,installViewingDisplay,afterViewingRender,storyData:data,URLSearchParams,location:{search:'?s=clear-07',hash:''},
+ const ctx = vm.createContext({FaithVoice,faithLines,viewingToolbarHtml,installViewingDisplay,afterViewingRender,SPEED_RATES,speedLabel,storyData:data,URLSearchParams,location:{search:'?s=clear-07',hash:''},
   document:{querySelector:node,getElementById:node,documentElement:{style:{setProperty(){}},dataset:{}},addEventListener(){}},
   window:{speechSynthesis:{getVoices:()=>[{lang:'zh-TW',localService:true}],speak:u=>spoken.push(u),cancel(){}},addEventListener(){}},
   SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},

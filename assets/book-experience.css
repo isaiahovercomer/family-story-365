@@ -506,3 +506,17 @@ html[data-read-theme="night"] .viewing-display-btn{
   .viewing-display-exit,
   .viewing-display-tip{display:none!important}
 }
+
+/* === 朗讀速度（觀看區塊內，全螢幕時也能用）=== */
+.viewing-speed{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin-left:4px}
+.viewing-speed-label{font-size:14px;font-weight:700;color:var(--green)}
+.viewing-speed-btn{
+  min-height:44px;min-width:44px;box-sizing:border-box;padding:8px 12px;border-radius:999px;
+  border:2px solid color-mix(in srgb,var(--green) 28%,transparent);background:#fff;color:var(--green);
+  font-size:14px;font-weight:700;cursor:pointer;line-height:1.2;
+}
+.viewing-speed-btn.active,.viewing-speed-btn[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.viewing-speed-btn:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+html[data-read-theme="night"] .viewing-speed-btn{background:#24312d;color:#dff0e8;border-color:#3d554d}
+html[data-read-theme="night"] .viewing-speed-btn.active{background:#2f7a64;color:#fff}
+@media print{.viewing-speed{display:none!important}}

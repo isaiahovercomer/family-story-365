@@ -30,7 +30,7 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: python scripts/migrate-r2.py upload --media-prefix crayon-d- --report /tmp/r2-artwork-report.json
+        run: python scripts/migrate-r2.py upload --allow-overwrite --media-prefix crayon-d- --report /tmp/r2-artwork-report.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

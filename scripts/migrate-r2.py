@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Copy published story media to R2; never deletes or changes source files."""
 import argparse
+from datetime import datetime, timezone
 import hashlib
 import json
 import mimetypes
@@ -37,7 +38,7 @@ def inventory(root=ROOT):
     return result
 
 
-def upload(s3, bucket, item):
+def upload(s3, bucket, item, allow_overwrite=False):
     from botocore.exceptions import ClientError
     try:
         head = s3.head_object(Bucket=bucket, Key=item['key'])
@@ -45,14 +46,25 @@ def upload(s3, bucket, item):
         if str(error.response['Error']['Code']) not in {'404', 'NoSuchKey', 'NotFound'}:
             raise
         head = None
+    condition = {'IfNoneMatch': '*'}
     if head:
         if head.get('Metadata', {}).get('sha256') == item['sha256'] and head['ContentLength'] == item['bytes']:
             return 'unchanged'
-        raise ValueError(f"Existing object differs; refusing overwrite: {item['key']}")
+        if not allow_overwrite:
+            raise ValueError(f"Existing object differs; refusing overwrite: {item['key']}")
+        stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+        s3.copy_object(Bucket=bucket, Key=f"_backup/{stamp}/{item['key']}",
+                       CopySource={'Bucket': bucket, 'Key': item['key']})
+        condition = {'IfMatch': head['ETag']} if head.get('ETag') else {}
     with (ROOT / item['key']).open('rb') as stream:
         s3.put_object(Bucket=bucket, Key=item['key'], Body=stream,
                       ContentType=item['type'], CacheControl='public, max-age=3600',
-                      Metadata={'sha256': item['sha256']}, IfNoneMatch='*')
+                      Metadata={'sha256': item['sha256']}, **condition)
+    verify_stored(s3, bucket, item)
+    return 'overwritten-and-verified' if head else 'uploaded-and-verified'
+
+
+def verify_stored(s3, bucket, item):
     response = s3.get_object(Bucket=bucket, Key=item['key'])
     h = hashlib.sha256()
     try:
@@ -62,7 +74,6 @@ def upload(s3, bucket, item):
         response['Body'].close()
     if h.hexdigest() != item['sha256']:
         raise ValueError(f"Uploaded hash mismatch: {item['key']}")
-    return 'uploaded-and-verified'
 
 
 def verify_public(base, item):
@@ -82,6 +93,8 @@ def main():
     parser.add_argument('action', choices=['inventory', 'upload', 'verify-public'])
     parser.add_argument('--media-prefix', default='', help='Only basenames starting with this prefix')
     parser.add_argument('--report', type=Path, default=Path('/tmp/family365-r2-report.json'))
+    parser.add_argument('--allow-overwrite', action='store_true',
+                        help='Back up differing objects to _backup/<UTC timestamp>/ and replace them')
     args = parser.parse_args()
     items = [item for item in inventory() if Path(item['key']).name.startswith(args.media_prefix)]
     if not items:
@@ -106,7 +119,7 @@ def main():
         bucket = os.environ['R2_BUCKET']
         s3.head_bucket(Bucket=bucket)
         for index, item in enumerate(items, 1):
-            print(index, len(items), upload(s3, bucket, item), item['key'], flush=True)
+            print(index, len(items), upload(s3, bucket, item, allow_overwrite=args.allow_overwrite), item['key'], flush=True)
     elif args.action == 'verify-public':
         base = os.environ.get('R2_PUBLIC_BASE_URL', '')
         parsed = urlsplit(base)

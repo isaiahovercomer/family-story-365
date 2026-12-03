@@ -476,3 +476,21 @@ test('book-experience in EN mode hides video & zhuyin, preserves showRuby pref, 
   }
 });
 
+
+import {readFileSync as _rf} from 'node:fs';
+import _vm from 'node:vm';
+test('英文模式：重複的「Scene N／Panel N」標題與單元標題只顯示一次，中文維持原樣', () => {
+  const src = _rf(new URL('../assets/book-experience.js', import.meta.url), 'utf8');
+  const part = src.slice(src.indexOf('// English mode: story data titles'), src.indexOf('function annotate('));
+  const mk = en => {
+    const ctx = _vm.createContext({isEn: () => en, esc: String, data: {story: {sourceId: '真-11', category: en ? 'Genuine: Honest' : '真・誠實'}},
+      enSourceId: () => 'Genuine 11', enCategory: c => c});
+    const fns = _vm.runInContext(part + '\n({titleSuffix, enEyebrow})', ctx); return {data: ctx.data, ...fns};
+  };
+  const e = mk(true), z = mk(false);
+  assert.equal(e.titleSuffix('Panel 3'), '');
+  assert.equal(e.titleSuffix('The Sign by the River'), '・The Sign by the River');
+  assert.equal(z.titleSuffix('第 3 格'), '・第 3 格');
+  assert.equal(e.enEyebrow(), 'Genuine 11 · Honest');
+  e.data.story.category = 'Genuine'; assert.equal(e.enEyebrow(), 'Genuine 11');
+});

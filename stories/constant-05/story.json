@@ -245,7 +245,7 @@
   },
   "scenes": [
     "<img class=\"scene\" src=\"./stories/constant-05/crayon-d-01.jpg\" alt=\"花一百二十年建成方舟：第 1 幕\" loading=\"eager\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/constant-05/crayon-d-02.jpg\" alt=\"花一百二十年建成方舟：第 2 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/constant-05/crayon-d-02-reviewed.jpg\" alt=\"花一百二十年建成方舟：第 2 幕\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/constant-05/crayon-d-03.jpg\" alt=\"花一百二十年建成方舟：第 3 幕\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/constant-05/crayon-d-04.jpg\" alt=\"花一百二十年建成方舟：第 4 幕\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/constant-05/crayon-d-05.jpg\" alt=\"花一百二十年建成方舟：第 5 幕\" loading=\"lazy\" decoding=\"async\">",

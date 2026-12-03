@@ -381,3 +381,16 @@ test('installViewingDisplay 只安裝一次，並把點擊交給共用處理', a
   assert.equal(toggleFullscreen.length >= 1, true);
   assert.equal(isFullscreenHost(host, doc), true);
 });
+
+import { SPEED_RATES, speedLabel } from '../assets/viewing-display.js';
+test('朗讀速度：含 0.5 與 1.0；標籤中文「0.5 倍」、英文「0.5×」；只有傳入速度才顯示', () => {
+  assert.ok(SPEED_RATES.includes(0.5) && SPEED_RATES.includes(1));
+  assert.equal(speedLabel(0.5), '0.5 倍');
+  assert.equal(speedLabel(0.5, true), '0.5×');
+  assert.equal(speedLabel(1), '1.0×');
+  assert.doesNotMatch(viewingToolbarHtml('彩色漫畫'), /data-speed/);
+  const html = viewingToolbarHtml('彩色漫畫', 0.5);
+  assert.match(html, /data-speed="0\.5"[^>]*>0\.5 倍</);
+  assert.match(html, /viewing-speed-btn active" data-speed="0\.5" aria-pressed="true"/);
+  assert.match(html, /aria-label="朗讀速度"/);
+});

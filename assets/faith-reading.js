@@ -25,6 +25,7 @@ export class FaithVoice {
   }
   play(lines, rate = 1) {
     this.stop();
+    const getRate = typeof rate === 'function' ? rate : () => rate;
     const en = typeof isEn === 'function' && isEn();
     if (en) {
       if (!lines.length) {
@@ -55,7 +56,7 @@ export class FaithVoice {
         const u = this.create(text);
         if (voice) u.voice = voice;
         u.lang = voice?.lang || 'en-US';
-        u.rate = rate;
+        u.rate = getRate();
         u.onend = next;
         u.onerror = ev => {
           if (generation !== this.generation) return;
@@ -86,7 +87,7 @@ export class FaithVoice {
       const text = lines.shift();
       if (!text) { this.active = false; this.current = null; this.status('朗讀完成。留一點安靜的時間，也可以用自己的話禱告。'); return; }
       const u = this.create(text);
-      u.voice = voice; u.lang = voice.lang; u.rate = rate;
+      u.voice = voice; u.lang = voice.lang; u.rate = getRate();
       u.onend = next;
       u.onerror = () => {
         if (generation !== this.generation) return;

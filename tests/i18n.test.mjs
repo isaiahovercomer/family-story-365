@@ -20,7 +20,7 @@ import {
   fetchOptionalJson
 } from '../assets/i18n.js';
 import { faithLines, FaithVoice } from '../assets/faith-reading.js';
-import { viewingToolbarHtml, installViewingDisplay, afterViewingRender } from '../assets/viewing-display.js';
+import { viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel } from '../assets/viewing-display.js';
 import vm from 'node:vm';
 
 const realDict = JSON.parse(readFileSync(new URL('../assets/i18n-en.json', import.meta.url), 'utf8'));
@@ -365,6 +365,8 @@ function createBookEnHarness({ hasEn = true, audioEn = false, failMp3 = false } 
     viewingToolbarHtml,
     installViewingDisplay,
     afterViewingRender,
+    SPEED_RATES,
+    speedLabel,
     storyData,
     URLSearchParams,
     location: { search: '?s=george-and-father', hash: '' },

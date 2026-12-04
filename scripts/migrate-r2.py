@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import quote, urlsplit
+from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
 EXTENSIONS = {'.mp3', '.wav', '.ogg', '.m4a', '.mp4', '.webm', '.mov',
@@ -52,10 +53,15 @@ def upload(s3, bucket, item, allow_overwrite=False):
             return 'unchanged'
         if not allow_overwrite:
             raise ValueError(f"Existing object differs; refusing overwrite: {item['key']}")
+        etag = head.get('ETag')
+        if not etag:
+            raise ValueError(f"Existing object has no ETag; refusing overwrite: {item['key']}")
         stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-        s3.copy_object(Bucket=bucket, Key=f"_backup/{stamp}/{item['key']}",
-                       CopySource={'Bucket': bucket, 'Key': item['key']})
-        condition = {'IfMatch': head['ETag']} if head.get('ETag') else {}
+        backup_key = f"_backup/{stamp}-{uuid4().hex}/{item['key']}"
+        s3.copy_object(Bucket=bucket, Key=backup_key,
+                       CopySource={'Bucket': bucket, 'Key': item['key']},
+                       CopySourceIfMatch=etag)
+        condition = {'IfMatch': etag}
     with (ROOT / item['key']).open('rb') as stream:
         s3.put_object(Bucket=bucket, Key=item['key'], Body=stream,
                       ContentType=item['type'], CacheControl='public, max-age=3600',
@@ -94,7 +100,7 @@ def main():
     parser.add_argument('--media-prefix', default='', help='Only basenames starting with this prefix')
     parser.add_argument('--report', type=Path, default=Path('/tmp/family365-r2-report.json'))
     parser.add_argument('--allow-overwrite', action='store_true',
-                        help='Back up differing objects to _backup/<UTC timestamp>/ and replace them')
+                        help='Back up differing objects to _backup/<UTC timestamp>-<unique id>/ and replace them')
     args = parser.parse_args()
     items = [item for item in inventory() if Path(item['key']).name.startswith(args.media_prefix)]
     if not items:
@@ -135,3 +141,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

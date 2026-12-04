@@ -68,7 +68,8 @@ class MigrationTests(unittest.TestCase):
         self.assertEqual(copy['CopySource'], {'Bucket': 'test', 'Key': self.item['key']})
         prefix, stamp, key = copy['Key'].split('/', 2)
         self.assertEqual((prefix, key), ('_backup', self.item['key']))
-        self.assertRegex(stamp, r'^\d{8}T\d{6}Z$')
+        self.assertRegex(stamp, r'^\d{8}T\d{6}Z-[0-9a-f]{32}$')
+        self.assertEqual(copy['CopySourceIfMatch'], '"old-etag"')
         self.assertEqual(s3.backups[copy['Key']], b'old')
         put = s3.puts[0]
         self.assertNotIn('IfNoneMatch', put)
@@ -76,6 +77,28 @@ class MigrationTests(unittest.TestCase):
         self.assertEqual(put['CacheControl'], 'public, max-age=3600')
         self.assertEqual(put['Metadata'], {'sha256': self.item['sha256']})
         self.assertEqual(m.hashlib.sha256(s3.data).hexdigest(), self.item['sha256'])
+    def test_overwrite_without_etag_does_not_copy_or_write(self):
+        s3 = FakeS3({'Metadata': {}, 'ContentLength': 3}, data=b'old')
+        with self.assertRaisesRegex(ValueError, 'no ETag'):
+            m.upload(s3, 'test', self.item, allow_overwrite=True)
+        self.assertEqual((s3.puts, s3.copies), ([], []))
+
+    def test_source_change_during_backup_prevents_overwrite(self):
+        s3 = self.stale()
+        def changed_source(**kwargs):
+            self.assertEqual(kwargs['CopySourceIfMatch'], '"old-etag"')
+            raise ClientError('PreconditionFailed')
+        s3.copy_object = changed_source
+        with self.assertRaises(ClientError):
+            m.upload(s3, 'test', self.item, allow_overwrite=True)
+        self.assertEqual(s3.puts, [])
+
+    def test_backup_keys_are_distinct_across_retries(self):
+        a, b = self.stale(), self.stale()
+        for s3 in (a, b):
+            m.upload(s3, 'test', self.item, allow_overwrite=True)
+        self.assertNotEqual(a.copies[0]['Key'], b.copies[0]['Key'])
+
     def test_overwrite_flag_keeps_matching_object(self):
         s3 = FakeS3({'Metadata': {'sha256': self.item['sha256']}, 'ContentLength': self.item['bytes']})
         self.assertEqual(m.upload(s3, 'test', self.item, allow_overwrite=True), 'unchanged')
@@ -95,3 +118,4 @@ class MigrationTests(unittest.TestCase):
         with self.assertRaises(ValueError): m.upload(s3, 'test', self.item)
 
 if __name__ == '__main__': unittest.main()
+

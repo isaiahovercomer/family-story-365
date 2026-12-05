@@ -13,11 +13,15 @@ spec.loader.exec_module(m)
 class ClientError(Exception):
     def __init__(self, code): self.response = {'Error': {'Code': code}}
 class FakeS3:
-    def __init__(self, head=None, code='404'):
-        self.head, self.code, self.puts = head, code, []
+    def __init__(self, head=None, code='404', data=b''):
+        self.head, self.code, self.puts, self.copies, self.data = head, code, [], [], data
+        self.backups = {}
     def head_object(self, **kwargs):
         if self.head is None: raise ClientError(self.code)
         return self.head
+    def copy_object(self, **kwargs):
+        self.copies.append(kwargs)
+        self.backups[kwargs['Key']] = self.data
     def put_object(self, **kwargs):
         self.puts.append(kwargs)
         self.data = kwargs['Body'].read()
@@ -52,6 +56,35 @@ class MigrationTests(unittest.TestCase):
         s3 = FakeS3({'Metadata': {}, 'ContentLength': 1})
         with self.assertRaises(ValueError): m.upload(s3, 'test', self.item)
         self.assertEqual(s3.puts, [])
+        self.assertEqual(s3.copies, [])
+    def stale(self):
+        return FakeS3({'Metadata': {'sha256': 'old'}, 'ContentLength': 3, 'ETag': '"old-etag"'}, data=b'old')
+    def test_overwrite_backs_up_then_replaces(self):
+        s3 = self.stale()
+        self.assertEqual(m.upload(s3, 'test', self.item, allow_overwrite=True), 'overwritten-and-verified')
+        self.assertEqual(len(s3.copies), 1)
+        copy = s3.copies[0]
+        self.assertEqual(copy['Bucket'], 'test')
+        self.assertEqual(copy['CopySource'], {'Bucket': 'test', 'Key': self.item['key']})
+        prefix, stamp, key = copy['Key'].split('/', 2)
+        self.assertEqual((prefix, key), ('_backup', self.item['key']))
+        self.assertRegex(stamp, r'^\d{8}T\d{6}Z$')
+        self.assertEqual(s3.backups[copy['Key']], b'old')
+        put = s3.puts[0]
+        self.assertNotIn('IfNoneMatch', put)
+        self.assertEqual(put['IfMatch'], '"old-etag"')
+        self.assertEqual(put['CacheControl'], 'public, max-age=3600')
+        self.assertEqual(put['Metadata'], {'sha256': self.item['sha256']})
+        self.assertEqual(m.hashlib.sha256(s3.data).hexdigest(), self.item['sha256'])
+    def test_overwrite_flag_keeps_matching_object(self):
+        s3 = FakeS3({'Metadata': {'sha256': self.item['sha256']}, 'ContentLength': self.item['bytes']})
+        self.assertEqual(m.upload(s3, 'test', self.item, allow_overwrite=True), 'unchanged')
+        self.assertEqual((s3.puts, s3.copies), ([], []))
+    def test_overwrite_corruption_fails_verification(self):
+        s3 = self.stale()
+        s3.get_object = lambda **kwargs: {'Body': io.BytesIO(b'corrupted')}
+        with self.assertRaises(ValueError): m.upload(s3, 'test', self.item, allow_overwrite=True)
+        self.assertEqual(len(s3.copies), 1)
     def test_access_denied_not_treated_as_missing(self):
         s3 = FakeS3(code='403')
         with self.assertRaises(ClientError): m.upload(s3, 'test', self.item)

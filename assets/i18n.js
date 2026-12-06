@@ -33,7 +33,7 @@ const TRANSLATABLE_META_PROPS = new Set([
   'og:image:alt'
 ]);
 
-export function resolveLang(search = '', storage = null) {
+export function resolveLang(search = '', storage = null, browser = typeof document !== 'undefined' && typeof navigator !== 'undefined' ? navigator : {language: 'zh'}) {
   try {
     const params = new URLSearchParams(search || '');
     const q = params.get('lang');
@@ -46,7 +46,8 @@ export function resolveLang(search = '', storage = null) {
     const saved = storage?.getItem?.(LANG_KEY);
     if (saved === 'en' || saved === 'zh') return saved;
   } catch { /* ignore storage access errors */ }
-  return 'zh';
+  const languages = browser?.languages?.length ? browser.languages : [browser?.language];
+  return languages.some(lang => typeof lang === 'string' && /^zh(?:-|$)/i.test(lang)) ? 'zh' : 'en';
 }
 
 export function cleanLangFromUrl(href) {
@@ -488,11 +489,8 @@ async function initBrowserI18n() {
     onDomReady();
   }
 
+  if (document.documentElement) document.documentElement.lang = isEn() ? 'en' : 'zh-Hant';
   if (!isEn()) return;
-
-  if (document.documentElement) {
-    document.documentElement.lang = 'en';
-  }
 
   const dictData = await fetchOptionalJson('./assets/i18n-en.json', { cache: 'no-cache' });
   if (dictData) loadDict(dictData);

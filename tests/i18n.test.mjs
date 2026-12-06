@@ -34,9 +34,13 @@ function makeStorage(initial = {}) {
   };
 }
 
-test('language resolution follows ?lang=en|zh > localStorage > zh without browser auto-detect', () => {
+test('language resolution uses saved preference and browser languages', () => {
   const empty = makeStorage();
-  assert.equal(resolveLang('', empty), 'zh');
+  assert.equal(resolveLang('', empty, {languages: ['zh-TW']}), 'zh');
+  assert.equal(resolveLang('', empty, {languages: ['en-US']}), 'en');
+  assert.equal(resolveLang('', empty, {languages: ['ja-JP']}), 'en');
+  assert.equal(resolveLang('', empty, {languages: ['en-US', 'zh-Hans']}), 'zh');
+  assert.equal(resolveLang('', empty, {language: 'zh'}), 'zh');
   assert.deepEqual(empty.dump(), {});
 
   const s1 = makeStorage({ [LANG_KEY]: 'zh' });
@@ -51,14 +55,14 @@ test('language resolution follows ?lang=en|zh > localStorage > zh without browse
   assert.equal(resolveLang('?lang=fr', s3), 'en');
 
   const s4 = makeStorage();
-  assert.equal(resolveLang('?lang=jp', s4), 'zh');
+  assert.equal(resolveLang('?lang=jp', s4, {languages: ['ja-JP']}), 'en');
 
   const brokenStorage = {
     getItem() { throw new Error('blocked'); },
     setItem() { throw new Error('blocked'); }
   };
   assert.equal(resolveLang('?lang=en', brokenStorage), 'en');
-  assert.equal(resolveLang('', brokenStorage), 'zh');
+  assert.equal(resolveLang('', brokenStorage, {languages: ['zh-HK']}), 'zh');
 });
 
 test('cleanLangFromUrl strips ?lang while keeping ?s= and hash intact', () => {

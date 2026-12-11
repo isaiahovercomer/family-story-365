@@ -452,7 +452,13 @@
     "這個聲音暫時無法播放，請在朗讀設定換一個聲音。": "This voice is temporarily unavailable — please choose another voice in settings.",
     "音檔暫時無法播放，請再按一次或切換裝置聲音。": "Audio unavailable right now — please tap again or switch to device voice.",
     "音檔暫時無法播放，請再按一次；也可以在朗讀設定切換裝置聲音。": "Audio unavailable right now — please tap again or switch to device voice in settings.",
-    "找不到本機中文聲音": "No local voice found"
+    "找不到本機中文聲音": "No local voice found",
+    "🎬 定格動畫": "🎬 Stop-Motion",
+    "故事短片": "Story Short Film",
+    "用一段定格動畫再看一次這個故事，影片已內嵌中文字幕。": "Watch this story again as a stop-motion short. Chinese subtitles are built into the video.",
+    "⬇️ 下載影片": "⬇️ Download Video",
+    "下載影片": "Download Video",
+    "動畫製作：lemo-animi by Lemomo（CC BY-NC）": "Animation: lemo-animi by Lemomo (CC BY-NC)"
   },
   "patterns": [
     { "re": "^第\\s*(\\d+)\\s*篇$", "en": "Story $1" },

@@ -1,8 +1,13 @@
 import {ready, isEn, t, applyStoryEn, pickEnglishVoice, fetchOptionalJson, enSourceId, enCategory} from './i18n.js';
 import {faithLines, FaithVoice} from './faith-reading.js';
 import {viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel} from './viewing-display.js';
+import {detectStopMotion, stopMotionSectionHtml, stopMotionHeroButtonHtml, createStopMotionPlayer, scrollToStopMotion} from './stop-motion.js';
 await ready;
 const root = document.querySelector('#exp-root') || document.querySelector('#main');
+// Set once detection finds stop-motion.mp4 (or the story.json override) for this story.
+let stopMotion = null;
+const stopMotionPlayer = typeof createStopMotionPlayer === 'function' ? createStopMotionPlayer(root, {onPlay: () => stopAudio()}) : null;
+const pauseStopMotion = () => stopMotionPlayer?.pause();
 const slug = new URLSearchParams(location.search).get('s') || 'ice-cream-money';
 if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
   root.innerHTML = '<section class="library-header"><h1>故事網址無效</h1><p><a href="./index.html">回故事書架</a></p></section>';
@@ -157,6 +162,7 @@ function updateMediaSession(subtitle = '') {
     });
     navigator.mediaSession.setActionHandler('play', () => { currentAudio?.play?.().catch?.(() => {}); });
     navigator.mediaSession.setActionHandler('pause', () => {
+      pauseStopMotion();
       if (currentAudio?.isSpeech) { stopAudio(); render(); }
       else currentAudio?.pause?.();
     });
@@ -184,6 +190,7 @@ function updateSleepBadge() {
   if (leftMs <= 0) {
     clearSleepTimer();
     stopAudio();
+    pauseStopMotion();
     const v = root.querySelector('#chapter-video');
     if (v && !v.paused) v.pause();
     const ann = document.getElementById('announcement');
@@ -470,6 +477,7 @@ function applyLiveRate() {
   });
 }
 function playAudio(file, onEnd, subtitle = '', keepAuto = false) {
+  if (typeof stopMotionPlayer !== 'undefined') stopMotionPlayer?.pause();
   if (typeof isEn === 'function' && isEn()) {
     stopAudio(keepAuto);
     const speechText = getTextForAudioFile(file);
@@ -595,6 +603,7 @@ const faithVoice = new FaithVoice(window.speechSynthesis,
 function playFaith(part = 'all') {
   stopAudio();
   root.querySelector('#chapter-video')?.pause();
+  if (typeof stopMotionPlayer !== 'undefined') stopMotionPlayer?.pause();
   faithVoice.play(faithLines(data.story, part), () => prefs.rate);
 }
 function finishStory() {
@@ -843,6 +852,7 @@ function renderComic() {
 }
 
 function render(turnDir = '', keepAuto = false) {
+  stopMotionPlayer?.capture();
   stopAudio(keepAuto);
   saveProgress();
   const modeCards = [
@@ -906,6 +916,7 @@ function render(turnDir = '', keepAuto = false) {
         <button id="share-story-btn" type="button" class="btn-soft">${shareStatus || '🔗 分享這篇'}</button>
         <button id="print-story-btn" type="button" class="btn-soft">🖨️ 列印學習單</button>
         ${typeof caches !== 'undefined' ? `<button id="offline-story-btn" type="button" class="btn-soft ${offlineSaved ? 'offline-done' : ''}" ${offlineBusy ? 'disabled' : ''}>${offlineLabel}</button>` : ''}
+        ${stopMotion ? stopMotionHeroButtonHtml() : ''}
       </div>
     </div>
     ${en && !hasStoryEn ? `<p class="i18n-coming-soon-banner" role="status">${esc(typeof t === 'function' ? t('本篇故事英文版即將推出。') : 'English for this story is coming soon.')}</p>` : ''}
@@ -926,12 +937,14 @@ function render(turnDir = '', keepAuto = false) {
       <label><input id="auto-faith" type="checkbox" ${autoFaith ? 'checked' : ''}>故事播放結束後，接續朗讀經文與禱告</label></div>
     ${body}
     ${activeMode === 'reader' ? renderReaderChallenge() : ''}
+    ${stopMotion && typeof stopMotionSectionHtml === 'function' ? stopMotionSectionHtml(stopMotion) : ''}
     ${renderFaithEnding()}
     ${renderLearningCard(activeMode)}
     ${renderNotesCard()}
     ${renderStoryNav()}`;
 
   if (typeof afterViewingRender === 'function') afterViewingRender(root);
+  stopMotionPlayer?.restore();
   updateSleepBadge();
   root.querySelector('#auto-faith')?.addEventListener('change', e => { autoFaith = e.target.checked; });
   root.querySelectorAll('[data-faith]').forEach(b => b.addEventListener('click', () => playFaith(b.dataset.faith)));
@@ -1210,6 +1223,19 @@ function render(turnDir = '', keepAuto = false) {
 }
 
 window.addEventListener('pagehide', () => stopAudio());
+// Delegated so the hero button also works when the section is inserted after first render.
+document.addEventListener('click', e => {
+  if (e.target?.closest?.('[data-jump-stopmo]') && root.contains(e.target)) scrollToStopMotion(root);
+});
+// Insert the section without a full render() so narration that is already playing keeps going.
+function showStopMotion(info) {
+  if (!info || stopMotion) return;
+  stopMotion = info;
+  if (root.querySelector('#stop-motion')) return;
+  root.querySelector('.exp-hero-actions')?.insertAdjacentHTML('beforeend', stopMotionHeroButtonHtml());
+  const faith = root.querySelector('#faith-ending');
+  if (faith) faith.insertAdjacentHTML('beforebegin', stopMotionSectionHtml(info));
+}
 document.addEventListener('visibilitychange', () => { if (document.hidden) stopAudio(); });
 
 // Speed chips inside each viewing host (they stay reachable in full screen / cast, where the settings bar is hidden).
@@ -1240,6 +1266,8 @@ try {
   ]);
   if (!sRes.ok) throw new Error('找不到故事');
   data = await sRes.json();
+  // Probe in parallel with the rest of loading; applied only after first render.
+  const stopMotionProbe = detectStopMotion(basePath, data.stopMotion).catch(() => null);
   manifest = mRes.ok ? await mRes.json() : null;
   catalogList = cRes.ok ? await cRes.json() : [];
 
@@ -1283,6 +1311,7 @@ try {
   loadInitialRoute();
   await checkOfflineStatus();
   render();
+  stopMotionProbe.then(showStopMotion);
 } catch {
   root.innerHTML = '<section class="library-header"><h1>暫時無法載入故事</h1><p>請確認網址，或重新整理再試一次。</p><a href="./index.html">回故事書架</a></section>';
 }

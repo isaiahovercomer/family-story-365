@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v23';
+const CACHE_NAME = 'family-story-365-shell-v24';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 const SHELL_ASSETS = [
   './',
@@ -12,6 +12,7 @@ const SHELL_ASSETS = [
   './assets/i18n-en.json',
   './assets/catalog.js',
   './assets/book-experience.js',
+  './assets/stop-motion.js',
   './assets/viewing-display.js',
   './assets/faith-reading.js',
   './assets/pwa-features.js',

@@ -29,7 +29,16 @@ test('manifest icons exist with separate maskable purpose and HTML preview links
  for(const i of m.icons)assert.ok(existsSync(new URL(i.src,root)));
  for(const p of ['index.html','story.html','book.html']){const html=readFileSync(new URL(p,root),'utf8');assert.match(html,/share-familytime-v2.jpg/);assert.match(html,/id="install-open"/);assert.equal((html.match(/id="install-open"/g)||[]).length,1);}
  const sw=readFileSync(new URL('sw.js',root),'utf8');
- assert.match(sw,/family-story-365-shell-v25/);
+ assert.match(sw,/^const CACHE_NAME = 'family-story-365-shell-v[1-9]\d*';$/m);
+ const shellAssets=sw.match(/^const SHELL_ASSETS = \[([\s\S]*?)^\];/m);
+ assert.ok(shellAssets,'Service worker declares the offline shell assets');
+ const cached=new Set([...shellAssets[1].matchAll(/^\s*'([^']+)'[,]?$/gm)].map(item=>item[1]));
+ for(const page of ['index.html','story.html','book.html']){
+  const html=readFileSync(new URL(page,root),'utf8');
+  const styles=[...html.matchAll(/<link\s+rel="stylesheet"\s+href="(\.\/assets\/(?:site|book-experience)\.css(?:\?[^"]*)?)"/g)].map(link=>link[1]);
+  assert.equal(styles.length,page==='index.html'?1:2,page+' must link to its expected shell styles');
+  for(const href of styles)assert.ok(cached.has(href),page+' stylesheet is not pre-cached: '+href);
+ }
  assert.match(sw,/\.\/assets\/stop-motion\.js/);
  assert.match(sw,/\.\/assets\/i18n\.js/);
  assert.match(sw,/\.\/assets\/i18n-en\.json/);

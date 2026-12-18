@@ -458,7 +458,8 @@
     "用一段定格動畫再看一次這個故事，影片已內嵌中文字幕。": "Watch this story again as a stop-motion short. Chinese subtitles are built into the video.",
     "⬇️ 下載影片": "⬇️ Download Video",
     "下載影片": "Download Video",
-    "動畫製作：lemo-animi by Lemomo（CC BY-NC）": "Animation: lemo-animi by Lemomo (CC BY-NC)"
+    "動畫製作：lemo-animi by Lemomo（CC BY-NC）": "Animation: lemo-animi by Lemomo (CC BY-NC)",
+    "完整影片請看下方「🎬 定格動畫」。": " For the full film, see \"🎬 Stop-Motion\" below."
   },
   "patterns": [
     { "re": "^第\\s*(\\d+)\\s*篇$", "en": "Story $1" },

@@ -63,6 +63,20 @@ export async function detectStopMotion(basePath, rawConfig, fetchImpl = globalTh
   return {videoUrl, posterUrl: hasPoster ? posterUrl : '', credit: cfg.credit, downloadName: cfg.video};
 }
 
+// The stop-motion film replaces the story's earlier static video, so a page never shows both.
+// Mirrors renderTheatre(): the static video is Chinese-only and skipped while still pending.
+export function hasStaticStoryVideo(data, {en = false, stopMotion = null} = {}) {
+  if (stopMotion || en) return false;
+  return Boolean(data?.media?.video && data.videoStatus !== 'pending');
+}
+
+// Resolves to the probe's result, or `fallback` once `ms` passes, so the first render never waits long.
+export function settleWithin(promise, ms, fallback = null) {
+  let timer;
+  const timeout = new Promise(resolve => { timer = setTimeout(() => resolve(fallback), ms); });
+  return Promise.race([Promise.resolve(promise).catch(() => fallback), timeout]).finally(() => clearTimeout(timer));
+}
+
 export function stopMotionHeroButtonHtml() {
   return '<button type="button" class="btn-soft stopmo-jump" data-jump-stopmo>🎬 定格動畫</button>';
 }

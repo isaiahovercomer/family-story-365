@@ -1,13 +1,17 @@
 import {ready, isEn, t, applyStoryEn, pickEnglishVoice, fetchOptionalJson, enSourceId, enCategory} from './i18n.js';
 import {faithLines, FaithVoice} from './faith-reading.js';
 import {viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel} from './viewing-display.js';
-import {detectStopMotion, stopMotionSectionHtml, stopMotionHeroButtonHtml, createStopMotionPlayer, scrollToStopMotion} from './stop-motion.js';
+import {detectStopMotion, stopMotionSectionHtml, stopMotionHeroButtonHtml, createStopMotionPlayer, scrollToStopMotion, hasStaticStoryVideo, settleWithin} from './stop-motion.js';
 await ready;
 const root = document.querySelector('#exp-root') || document.querySelector('#main');
 // Set once detection finds stop-motion.mp4 (or the story.json override) for this story.
 let stopMotion = null;
 const stopMotionPlayer = typeof createStopMotionPlayer === 'function' ? createStopMotionPlayer(root, {onPlay: () => stopAudio()}) : null;
 const pauseStopMotion = () => stopMotionPlayer?.pause();
+// The theatre's static #chapter-video; off when a stop-motion film replaces it (one video per page).
+const showsStaticVideo = () => hasStaticStoryVideo(data, {en: typeof isEn === 'function' && isEn(), stopMotion});
+// How long the first render waits for the stop-motion probe before falling back to the original layout.
+const STOP_MOTION_WAIT_MS = 2500;
 const slug = new URLSearchParams(location.search).get('s') || 'ice-cream-money';
 if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
   root.innerHTML = '<section class="library-header"><h1>故事網址無效</h1><p><a href="./index.html">回故事書架</a></p></section>';
@@ -239,10 +243,14 @@ function collectStoryOfflineUrls() {
   for (const scene of data?.scenes || []) {
     for (const match of String(scene).matchAll(/src=["']([^"']+)["']/g)) urls.add(match[1]);
   }
-  if (data?.media?.video && data.videoStatus !== 'pending') {
+  if (showsStaticVideo()) {
     for (const key of ['video', 'poster', 'subtitles']) {
       if (data.media[key]) urls.add(basePath + data.media[key]);
     }
+  }
+  if (stopMotion) {
+    urls.add(stopMotion.videoUrl);
+    if (stopMotion.posterUrl) urls.add(stopMotion.posterUrl);
   }
   return [...urls];
 }
@@ -756,7 +764,7 @@ function renderTheatre() {
   const segs = getTheatreSegments();
   activeClip = Math.max(0, Math.min(activeClip, segs.length - 1));
   const cur = segs[activeClip] || segs[0];
-  const hasVideo = !(typeof isEn === 'function' && isEn()) && Boolean(data.media?.video && data.videoStatus !== 'pending');
+  const hasVideo = showsStaticVideo();
 
   const stageMarkup = hasVideo
     ? `<div class="video-stage">
@@ -784,7 +792,7 @@ function renderTheatre() {
       <div class="theatre-topbar">
         <div>
           <strong style="font-size:18px;color:var(--green);font-family:var(--font-display)">🎬 分段故事劇場（共 ${segs.length} 幕）</strong>
-          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">${hasVideo ? '點擊下方任一幕精準跳轉播放影片；開啟「逐幕停頓」方便每幕播完與孩子討論。' : '本篇為有聲繪本劇場，點擊下方任一幕即可播放台灣中文朗讀並同步展示分鏡畫面。'}</p>
+          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">${hasVideo ? '點擊下方任一幕精準跳轉播放影片；開啟「逐幕停頓」方便每幕播完與孩子討論。' : `本篇為有聲繪本劇場，點擊下方任一幕即可播放台灣中文朗讀並同步展示分鏡畫面。${stopMotion ? '<span>完整影片請看下方「🎬 定格動畫」。</span>' : ''}`}</p>
         </div>
         <div class="theatre-mode-toggle" role="group" aria-label="播放模式">
           <button id="seg-pause-on" class="${theatreAutoPause ? 'active' : ''}" type="button">逐幕停頓共讀</button>
@@ -1061,7 +1069,7 @@ function render(turnDir = '', keepAuto = false) {
 
   if (activeMode === 'theatre') {
     const segs = getTheatreSegments();
-    const hasVideo = !(typeof isEn === 'function' && isEn()) && Boolean(data.media?.video && data.videoStatus !== 'pending');
+    const hasVideo = showsStaticVideo();
     const playClip = idx => {
       activeClip = idx;
       pausedPromptText = '';
@@ -1266,7 +1274,7 @@ try {
   ]);
   if (!sRes.ok) throw new Error('找不到故事');
   data = await sRes.json();
-  // Probe in parallel with the rest of loading; applied only after first render.
+  // Probe in parallel with the rest of loading; the first render waits for it (bounded) so a static video never flashes first.
   const stopMotionProbe = detectStopMotion(basePath, data.stopMotion).catch(() => null);
   manifest = mRes.ok ? await mRes.json() : null;
   catalogList = cRes.ok ? await cRes.json() : [];
@@ -1309,9 +1317,13 @@ try {
     : `${data.story.title}｜家庭時光365`;
 
   loadInitialRoute();
+  const PROBE_PENDING = Symbol('pending');
+  const early = await settleWithin(stopMotionProbe, STOP_MOTION_WAIT_MS, PROBE_PENDING);
+  if (early !== PROBE_PENDING) stopMotion = early;
   await checkOfflineStatus();
   render();
-  stopMotionProbe.then(showStopMotion);
+  // Too slow to decide before first render: keep the original layout if it has a static video; otherwise add the film late.
+  if (early === PROBE_PENDING && !hasStaticStoryVideo(data)) stopMotionProbe.then(showStopMotion);
 } catch {
   root.innerHTML = '<section class="library-header"><h1>暫時無法載入故事</h1><p>請確認網址，或重新整理再試一次。</p><a href="./index.html">回故事書架</a></section>';
 }

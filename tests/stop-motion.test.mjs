@@ -9,8 +9,11 @@ import {
   probeMedia,
   detectStopMotion,
   stopMotionSectionHtml,
-  stopMotionHeroButtonHtml
+  stopMotionHeroButtonHtml,
+  hasStaticStoryVideo,
+  settleWithin
 } from '../assets/stop-motion.js';
+import {readFileSync} from 'node:fs';
 
 const response = (status, type) => ({ok: status >= 200 && status < 300, status, headers: new Headers(type ? {'content-type': type} : {}), body: null});
 
@@ -110,4 +113,102 @@ test('section markup escapes dynamic values and is labelled 定格動畫', () =>
   assert.match(stopMotionSectionHtml({videoUrl: 'v.mp4', posterUrl: 'p.jpg', credit: 'c', downloadName: 'v.mp4'}), /poster="p\.jpg"/);
   assert.equal(stopMotionSectionHtml(null), '');
   assert.match(stopMotionHeroButtonHtml(), /data-jump-stopmo/);
+});
+
+test('hasStaticStoryVideo: stop-motion replaces the static video; otherwise unchanged', () => {
+  const ready = {media: {video: 'narrated-preview.mp4', poster: 'p.png'}, videoStatus: 'ready'};
+  const film = {videoUrl: './stories/demo/stop-motion.mp4', posterUrl: '', credit: 'c', downloadName: 'stop-motion.mp4'};
+  assert.equal(hasStaticStoryVideo(ready), true);
+  assert.equal(hasStaticStoryVideo(ready, {stopMotion: null}), true);
+  assert.equal(hasStaticStoryVideo(ready, {stopMotion: film}), false);
+  assert.equal(hasStaticStoryVideo(ready, {en: true}), false);
+  assert.equal(hasStaticStoryVideo({...ready, videoStatus: 'pending'}), false);
+  assert.equal(hasStaticStoryVideo({media: {poster: 'p.png'}, videoStatus: 'pending'}, {stopMotion: film}), false);
+  assert.equal(hasStaticStoryVideo(null), false);
+});
+
+test('settleWithin returns the result, or the fallback on timeout / rejection', async () => {
+  const PENDING = Symbol('pending');
+  assert.equal(await settleWithin(Promise.resolve('film'), 50, PENDING), 'film');
+  assert.equal(await settleWithin(Promise.resolve(null), 50, PENDING), null);
+  assert.equal(await settleWithin(new Promise(() => {}), 10, PENDING), PENDING);
+  assert.equal(await settleWithin(Promise.reject(new Error('x')), 50, PENDING), PENDING);
+});
+
+test('story page: one video only — the theatre video follows the replacement rule, probe settles before first render', () => {
+  const src = readFileSync(new URL('../assets/book-experience.js', import.meta.url), 'utf8');
+  // Every place that decides on #chapter-video goes through the single rule.
+  assert.doesNotMatch(src, /hasVideo = [^;]*data\.media\?\.video/);
+  assert.equal((src.match(/const hasVideo = showsStaticVideo\(\);/g) || []).length, 2);
+  assert.match(src, /hasStaticStoryVideo\(data, \{en: [^}]*stopMotion\}\)/);
+  // The bounded wait happens before the first render(); a late result never adds a second video.
+  const boot = src.slice(src.lastIndexOf('loadInitialRoute();'));
+  assert.ok(boot.indexOf('await settleWithin(stopMotionProbe') < boot.indexOf('render();'));
+  assert.match(boot, /!hasStaticStoryVideo\(data\)\) stopMotionProbe\.then\(showStopMotion\)/);
+});
+
+// Renders book-experience.js in a vm sandbox (same approach as faith-reading.test.mjs) and returns the page HTML.
+import vm from 'node:vm';
+import {faithLines, FaithVoice} from '../assets/faith-reading.js';
+import {viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel} from '../assets/viewing-display.js';
+import {createStopMotionPlayer, scrollToStopMotion} from '../assets/stop-motion.js';
+function renderStory(mode, {staticVideo = true, film = null} = {}) {
+  const nodes = new Map();
+  function node(selector) {
+    if (!nodes.has(selector)) nodes.set(selector, {innerHTML: '', textContent: '', handlers: {}, dataset: {}, style: {}, classList: {remove() {}, add() {}, toggle() {}},
+      addEventListener(type, cb) { this.handlers[type] = cb; }, insertAdjacentHTML() {}, focus() {}, scrollIntoView() {}, pause() {}, querySelector: node, querySelectorAll() { return []; }});
+    return nodes.get(selector);
+  }
+  const data = JSON.parse(readFileSync(new URL('../stories/george-and-father/story.json', import.meta.url)));
+  if (!staticVideo) { data.videoStatus = 'pending'; delete data.media.video; }
+  const source = readFileSync(new URL('../assets/book-experience.js', import.meta.url), 'utf8')
+    .replace(/^(?:import[^\n]*\n|await ready;\n)+/, '').split('try {\n  const [sRes, mRes, cRes]')[0];
+  const store = new Map();
+  const ctx = vm.createContext({FaithVoice, faithLines, viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel,
+    hasStaticStoryVideo, stopMotionSectionHtml, stopMotionHeroButtonHtml, createStopMotionPlayer, scrollToStopMotion,
+    storyData: data, film, URLSearchParams, location: {search: '?s=george-and-father', hash: ''},
+    document: {querySelector: node, getElementById: node, documentElement: {style: {setProperty() {}}, dataset: {}}, addEventListener() {}},
+    window: {speechSynthesis: {getVoices: () => [], speak() {}, cancel() {}}, addEventListener() {}},
+    SpeechSynthesisUtterance: class {}, Audio: class { play() { return Promise.resolve(); } pause() {} },
+    HTMLMediaElement: class {}, localStorage: {getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v)}, navigator: {}, console,
+    setTimeout, clearTimeout, setInterval, clearInterval});
+  vm.runInContext(source, ctx);
+  vm.runInContext(`data = storyData; stopMotion = film; activeMode = '${mode}'; render();`, ctx);
+  return node('#exp-root').innerHTML;
+}
+const countVideos = html => (html.match(/<video\b/g) || []).length;
+const FILM = {videoUrl: './stories/george-and-father/stop-motion.mp4', posterUrl: './stories/george-and-father/stop-motion-poster.jpg',
+  credit: STOP_MOTION_DEFAULTS.credit, downloadName: 'stop-motion.mp4'};
+
+test('with a stop-motion film: no #chapter-video, exactly one video, theatre falls back to the narrated stage', () => {
+  for (const mode of ['toddler', 'theatre', 'comic', 'reader']) {
+    const html = renderStory(mode, {film: FILM});
+    assert.doesNotMatch(html, /id="chapter-video"/, mode);
+    assert.equal(countVideos(html), 1, mode);
+    assert.match(html, /id="stop-motion-video" controls playsinline/, mode);
+    assert.match(html, /lemo-animi by Lemomo（CC BY-NC）/, mode);
+    assert.match(html, /data-jump-stopmo/, mode);
+  }
+  const theatre = renderStory('theatre', {film: FILM});
+  assert.match(theatre, /id="stage-play-btn"/);
+  assert.match(theatre, /完整影片請看下方「🎬 定格動畫」/);
+  assert.doesNotMatch(theatre, /精準跳轉播放影片/);
+  assert.doesNotMatch(theatre, /narrated-preview\.mp4/);
+});
+
+test('without a stop-motion film: the static theatre video stays exactly as before', () => {
+  const theatre = renderStory('theatre');
+  assert.match(theatre, /<video id="chapter-video" controls playsinline preload="metadata"/);
+  assert.match(theatre, /narrated-preview\.mp4/);
+  assert.match(theatre, /精準跳轉播放影片/);
+  assert.equal(countVideos(theatre), 1);
+  assert.doesNotMatch(theatre, /stop-motion|data-jump-stopmo|定格動畫/);
+  assert.equal(countVideos(renderStory('toddler')), 0);
+});
+
+test('pending static video plus stop-motion film (generous-11 style): only the film', () => {
+  const html = renderStory('theatre', {staticVideo: false, film: FILM});
+  assert.equal(countVideos(html), 1);
+  assert.doesNotMatch(html, /id="chapter-video"/);
+  assert.match(html, /id="stop-motion-video"/);
 });

@@ -554,4 +554,9 @@ html[data-read-theme="night"] .stopmo-head .eyebrow{color:#a8e4d3}
 html[data-read-theme="night"] .stopmo-lead,
 html[data-read-theme="night"] .stopmo-credit{color:#cfe0d8}
 html[data-read-theme="night"] .stopmo-frame{box-shadow:none}
-@media print{.stopmo-section,.stopmo-jump{display:none!important}}
+/* 劇場模式：定格動畫就是劇場舞台，外框由 .theatre-box 提供 */
+.stopmo-theatre .stopmo-stage,
+html[data-read-theme] .stopmo-theatre .stopmo-stage{margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+.stopmo-stage .stopmo-lead + .stopmo-lead{margin-top:2px;font-size:14px;color:var(--muted)}
+html[data-read-theme="night"] .stopmo-stage .stopmo-lead + .stopmo-lead{color:#cfe0d8}
+@media print{.stopmo-section,.stopmo-jump,.stopmo-theatre{display:none!important}}

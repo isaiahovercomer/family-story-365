@@ -63,20 +63,41 @@ export async function detectStopMotion(basePath, rawConfig, fetchImpl = globalTh
   return {videoUrl, posterUrl: hasPoster ? posterUrl : '', credit: cfg.credit, downloadName: cfg.video};
 }
 
+// The stop-motion film replaces the story's earlier static video, so a page never shows both.
+// Mirrors renderTheatre(): the static video is Chinese-only and skipped while still pending.
+export function hasStaticStoryVideo(data, {en = false, stopMotion = null} = {}) {
+  if (stopMotion || en) return false;
+  return Boolean(data?.media?.video && data.videoStatus !== 'pending');
+}
+
+// Resolves to the probe's result, or `fallback` once `ms` passes, so the first render never waits long.
+export function settleWithin(promise, ms, fallback = null) {
+  let timer;
+  const timeout = new Promise(resolve => { timer = setTimeout(() => resolve(fallback), ms); });
+  return Promise.race([Promise.resolve(promise).catch(() => fallback), timeout]).finally(() => clearTimeout(timer));
+}
+
 export function stopMotionHeroButtonHtml() {
   return '<button type="button" class="btn-soft stopmo-jump" data-jump-stopmo>🎬 定格動畫</button>';
 }
 
-export function stopMotionSectionHtml(info) {
+// `theatre: true` renders it as the theatre's stage (it replaces the static video / narrated stage there).
+export function stopMotionSectionHtml(info, {theatre = false} = {}) {
   if (!info) return '';
   const src = escHtml(info.videoUrl);
   const poster = info.posterUrl ? ` poster="${escHtml(info.posterUrl)}"` : '';
-  return `
-    <section id="stop-motion" class="stopmo-section" tabindex="-1" aria-labelledby="stopmo-heading">
-      <div class="stopmo-head">
-        <p class="eyebrow">故事短片</p>
+  const head = theatre
+    ? `<p class="eyebrow">分段故事劇場</p>
         <h2 id="stopmo-heading">🎬 定格動畫</h2>
-        <p class="stopmo-lead">用一段定格動畫再看一次這個故事，影片已內嵌中文字幕。</p>
+        <p class="stopmo-lead">本篇劇場改用定格動畫播放完整故事，影片已內嵌中文字幕。</p>
+        <p class="stopmo-lead">播完會接續經文與禱告（可在上方勾選開關）。</p>`
+    : `<p class="eyebrow">故事短片</p>
+        <h2 id="stopmo-heading">🎬 定格動畫</h2>
+        <p class="stopmo-lead">用一段定格動畫再看一次這個故事，影片已內嵌中文字幕。</p>`;
+  return `
+    <section id="stop-motion" class="stopmo-section${theatre ? ' stopmo-stage' : ''}" tabindex="-1" aria-labelledby="stopmo-heading">
+      <div class="stopmo-head">
+        ${head}
       </div>
       <div class="stopmo-frame">
         <video id="stop-motion-video" controls playsinline preload="metadata"${poster}>

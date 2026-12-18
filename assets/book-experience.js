@@ -663,12 +663,17 @@ function renderReaderChallenge() {
     <p id="challenge-status" role="status">筆記只保存在這台裝置；不評分，也不公開。這些問題是延伸活動，不是故事原文。</p></section>`;
 }
 
+// The theatre's stop-motion film has no per-scene pause, so an intro that points at that toggle is reworded.
+function learningIntro(mode, intro) {
+  return mode === 'theatre' && stopMotion && /逐幕停頓/.test(intro || '')
+    ? '看完定格動畫後，每次挑一個問題，讓孩子用自己的話說；不必急著給答案。' : intro;
+}
 function renderLearningCard(mode) {
   const guide = data.learning?.[mode];
   if (!guide) return '';
   return `<section class="learning-card" data-viewing-host data-viewing-label="${esc(guide.title)}" aria-label="${esc(guide.title)}">
     ${(typeof viewingToolbar === 'function' ? viewingToolbar(guide.title) : '')}
-    <h3>${esc(guide.title)}</h3><p>${esc(guide.intro)}</p>
+    <h3>${esc(guide.title)}</h3><p>${esc(learningIntro(mode, guide.intro))}</p>
     <p><strong>${mode === 'toddler' ? '一起看看' : '想一想'}：</strong>${esc(guide.question)}</p>
     <details><summary>需要時，看看提示</summary><p>${esc(guide.hint)}</p></details>
     <p><strong>試一試：</strong>${esc(guide.activity)}</p>
@@ -764,6 +769,7 @@ function renderTheatre() {
   const segs = getTheatreSegments();
   activeClip = Math.max(0, Math.min(activeClip, segs.length - 1));
   const cur = segs[activeClip] || segs[0];
+  if (stopMotion) return renderStopMotionTheatre();
   const hasVideo = showsStaticVideo();
 
   const stageMarkup = hasVideo
@@ -792,7 +798,7 @@ function renderTheatre() {
       <div class="theatre-topbar">
         <div>
           <strong style="font-size:18px;color:var(--green);font-family:var(--font-display)">🎬 分段故事劇場（共 ${segs.length} 幕）</strong>
-          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">${hasVideo ? '點擊下方任一幕精準跳轉播放影片；開啟「逐幕停頓」方便每幕播完與孩子討論。' : `本篇為有聲繪本劇場，點擊下方任一幕即可播放台灣中文朗讀並同步展示分鏡畫面。${stopMotion ? '<span>完整影片請看下方「🎬 定格動畫」。</span>' : ''}`}</p>
+          <p style="margin:2px 0 0;font-size:13px;color:#5a6b64">${hasVideo ? '點擊下方任一幕精準跳轉播放影片；開啟「逐幕停頓」方便每幕播完與孩子討論。' : '本篇為有聲繪本劇場，點擊下方任一幕即可播放台灣中文朗讀並同步展示分鏡畫面。'}</p>
         </div>
         <div class="theatre-mode-toggle" role="group" aria-label="播放模式">
           <button id="seg-pause-on" class="${theatreAutoPause ? 'active' : ''}" type="button">逐幕停頓共讀</button>
@@ -812,6 +818,15 @@ function renderTheatre() {
           <span class="clip-time">${hasVideo ? `${s.start.toFixed(1)}s – ${s.end.toFixed(1)}s` : `約 ${Math.round(s.seconds)} 秒`}</span>
         </button>`).join('')}
       </div>
+    </section>`;
+}
+
+// With a stop-motion film the theatre is just that film: no static stage, filmstrip, pause prompts or caption bar.
+function renderStopMotionTheatre() {
+  return `
+    <section class="theatre-box stopmo-theatre" data-viewing-host data-viewing-primary data-viewing-label="定格動畫" aria-label="分段故事劇場：定格動畫">
+      ${(typeof viewingToolbar === 'function' ? viewingToolbar('定格動畫') : '')}
+      ${stopMotionSectionHtml(stopMotion, {theatre: true})}
     </section>`;
 }
 
@@ -865,7 +880,7 @@ function render(turnDir = '', keepAuto = false) {
   saveProgress();
   const modeCards = [
     ['toddler', '0–3 歲', '翻翻繪本', '單頁立體雙頁翻書'],
-    ['theatre', '4–6 歲', '分段故事劇場', '6 幕膠捲・逐幕停頓提問'],
+    ['theatre', '4–6 歲', '分段故事劇場', stopMotion ? '定格動畫・完整故事短片' : '6 幕膠捲・逐幕停頓提問'],
     ['comic', '7–9 歲', '分格彩色漫畫', '單格／整頁切換・注音漫畫'],
     ['reader', '10–12 歲', '閱讀探索讀本', '情境插畫・找線索・思考挑戰']
   ];
@@ -945,7 +960,7 @@ function render(turnDir = '', keepAuto = false) {
       <label><input id="auto-faith" type="checkbox" ${autoFaith ? 'checked' : ''}>故事播放結束後，接續朗讀經文與禱告</label></div>
     ${body}
     ${activeMode === 'reader' ? renderReaderChallenge() : ''}
-    ${stopMotion && typeof stopMotionSectionHtml === 'function' ? stopMotionSectionHtml(stopMotion) : ''}
+    ${stopMotion && activeMode !== 'theatre' && typeof stopMotionSectionHtml === 'function' ? stopMotionSectionHtml(stopMotion) : ''}
     ${renderFaithEnding()}
     ${renderLearningCard(activeMode)}
     ${renderNotesCard()}
@@ -1067,7 +1082,9 @@ function render(turnDir = '', keepAuto = false) {
     }, {passive: true});
   }
 
-  if (activeMode === 'theatre') {
+  if (activeMode === 'theatre' && stopMotion) {
+    root.querySelector('#stop-motion-video')?.addEventListener('ended', finishStory);
+  } else if (activeMode === 'theatre') {
     const segs = getTheatreSegments();
     const hasVideo = showsStaticVideo();
     const playClip = idx => {
@@ -1236,10 +1253,12 @@ document.addEventListener('click', e => {
   if (e.target?.closest?.('[data-jump-stopmo]') && root.contains(e.target)) scrollToStopMotion(root);
 });
 // Insert the section without a full render() so narration that is already playing keeps going.
+// The theatre swaps its narrated stage for the film right away when nothing is playing; otherwise on the next render().
 function showStopMotion(info) {
   if (!info || stopMotion) return;
   stopMotion = info;
   if (root.querySelector('#stop-motion')) return;
+  if (activeMode === 'theatre' && !currentAudio && !stagePlaying) { render(); return; }
   root.querySelector('.exp-hero-actions')?.insertAdjacentHTML('beforeend', stopMotionHeroButtonHtml());
   const faith = root.querySelector('#faith-ending');
   if (faith) faith.insertAdjacentHTML('beforebegin', stopMotionSectionHtml(info));
@@ -1322,8 +1341,8 @@ try {
   if (early !== PROBE_PENDING) stopMotion = early;
   await checkOfflineStatus();
   render();
-  // Too slow to decide before first render: keep the original layout if it has a static video; otherwise add the film late.
-  if (early === PROBE_PENDING && !hasStaticStoryVideo(data)) stopMotionProbe.then(showStopMotion);
+  // Too slow to decide before first render: keep the original layout if it shows a static video; otherwise add the film late.
+  if (early === PROBE_PENDING && !showsStaticVideo()) stopMotionProbe.then(showStopMotion);
 } catch {
   root.innerHTML = '<section class="library-header"><h1>暫時無法載入故事</h1><p>請確認網址，或重新整理再試一次。</p><a href="./index.html">回故事書架</a></section>';
 }

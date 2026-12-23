@@ -1,4 +1,4 @@
-import {ready, isEn, enDayLabel, fetchOptionalJson} from './i18n.js';
+import {ready, isEn, isHans, toHans, hansDeep, enDayLabel, fetchOptionalJson} from './i18n.js';
 await ready;
 
 const _en = () => typeof isEn === 'function' && isEn();
@@ -29,6 +29,10 @@ const unitMeta = {
   恆: {en: 'Steadfast', group: 9, index: 25}, 難: {en: 'Enduring', group: 9, index: 26}, 壓: {en: 'Bearing', group: 9, index: 27},
   明: {en: 'Clear', group: 10, index: 28}, 厚: {en: 'Magnanimous', group: 10, index: 29}, 重: {en: 'Grave', group: 10, index: 30}
 };
+
+if (typeof isHans === 'function' && isHans()) {
+  for (const [key, value] of Object.entries(unitMeta)) unitMeta[toHans(key)] = value;
+}
 
 function readStars() {
   if (typeof localStorage === 'undefined') return {completed: [], dates: []};
@@ -127,7 +131,8 @@ if (!redirectLegacy()) {
         ])
       : [await fetch('./stories/index.json', {cache: 'no-cache'}), null];
     if (!response.ok) throw new Error('目錄載入失敗');
-    const allStories = (await response.json()).sort((a, b) => a.order - b.order || b.published.localeCompare(a.published));
+    const fetchedStories = await response.json();
+    const allStories = (typeof isHans === 'function' && isHans() ? hansDeep(fetchedStories) : fetchedStories).sort((a, b) => a.order - b.order || b.published.localeCompare(a.published));
     if (_en() && indexEn && typeof indexEn === 'object' && !Array.isArray(indexEn)) {
       for (const s of allStories) {
         const tr = indexEn[s.slug];
@@ -238,7 +243,7 @@ if (!redirectLegacy()) {
     };
 
     const renderStories = () => {
-      const normalized = query.trim().toLowerCase();
+      const normalized = (typeof isHans === 'function' && isHans() ? toHans(query.trim()) : query.trim()).toLowerCase();
       const stars = readStars();
       const favs = readFavs();
       const doneSet = new Set(stars.completed);

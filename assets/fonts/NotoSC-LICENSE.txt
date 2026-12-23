@@ -1,0 +1,3 @@
+Noto Sans SC / Noto Serif SC — Google Noto fonts, SIL Open Font License 1.1.
+Subset (woff2) to the Simplified Chinese characters used by this site, for web delivery only.
+License: https://openfontlicense.org

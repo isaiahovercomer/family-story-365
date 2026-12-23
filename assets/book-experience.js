@@ -1,4 +1,4 @@
-import {ready, isEn, t, applyStoryEn, pickEnglishVoice, fetchOptionalJson, enSourceId, enCategory} from './i18n.js';
+import {ready, isEn, isHans, toHans, hansDeep, t, applyStoryEn, pickEnglishVoice, fetchOptionalJson, enSourceId, enCategory} from './i18n.js';
 import {faithLines, FaithVoice} from './faith-reading.js';
 import {viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel} from './viewing-display.js';
 import {detectStopMotion, stopMotionSectionHtml, stopMotionHeroButtonHtml, createStopMotionPlayer, scrollToStopMotion, hasStaticStoryVideo, settleWithin} from './stop-motion.js';
@@ -33,6 +33,10 @@ const unitMap = {
   恆: {en: 'Steadfast', group: 9}, 難: {en: 'Enduring', group: 9}, 壓: {en: 'Bearing', group: 9},
   明: {en: 'Clear', group: 10}, 厚: {en: 'Magnanimous', group: 10}, 重: {en: 'Grave', group: 10}
 };
+
+if (typeof isHans === 'function' && isHans()) {
+  for (const [key, value] of Object.entries(unitMap)) unitMap[toHans(key)] = value;
+}
 
 const STARS_KEY = 'family-story-365-stars-v1';
 const PREFS_KEY = 'family-story-365-prefs-v1';
@@ -1293,10 +1297,12 @@ try {
   ]);
   if (!sRes.ok) throw new Error('找不到故事');
   data = await sRes.json();
+  if (isHans()) data = hansDeep(data);
   // Probe in parallel with the rest of loading; the first render waits for it (bounded) so a static video never flashes first.
   const stopMotionProbe = detectStopMotion(basePath, data.stopMotion).catch(() => null);
   manifest = mRes.ok ? await mRes.json() : null;
   catalogList = cRes.ok ? await cRes.json() : [];
+  if (isHans()) catalogList = hansDeep(catalogList);
 
   unitChar = data.story.source?.unit || String(data.story.sourceId || '真').slice(0, 1);
   const info = unitMap[unitChar] || {en: data.story.source?.english || 'Genuine', group: 1};

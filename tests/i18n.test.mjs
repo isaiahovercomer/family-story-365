@@ -40,9 +40,13 @@ test('language resolution uses saved preference and browser languages', () => {
   assert.equal(resolveLang('', empty, {languages: ['zh-TW']}), 'zh');
   assert.equal(resolveLang('', empty, {languages: ['en-US']}), 'en');
   assert.equal(resolveLang('', empty, {languages: ['ja-JP']}), 'en');
-  assert.equal(resolveLang('', empty, {languages: ['en-US', 'zh-Hans']}), 'zh');
+  assert.equal(resolveLang('', empty, {languages: ['en-US', 'zh-Hans']}), 'zh-Hans');
   assert.equal(resolveLang('', empty, {language: 'zh'}), 'zh');
+  assert.equal(resolveLang('', empty, {languages: ['zh-CN']}), 'zh-Hans');
+  assert.equal(resolveLang('', makeStorage({[LANG_KEY]: 'zh'}), {language: 'zh-CN'}), 'zh');
   assert.deepEqual(empty.dump(), {});
+  for (const alias of ['zh-Hans', 'zh-CN', 'zh-SG', 'hans', 'CN']) assert.equal(resolveLang('?lang=' + alias, empty), 'zh-Hans');
+  for (const alias of ['zh-Hant', 'zh-TW']) assert.equal(resolveLang('?lang=' + alias, empty), 'zh');
 
   const s1 = makeStorage({ [LANG_KEY]: 'zh' });
   assert.equal(resolveLang('?s=ice-cream-money&lang=en', s1), 'en');
@@ -501,4 +505,28 @@ test('英文模式：重複的「Scene N／Panel N」標題與單元標題只顯
   assert.equal(z.titleSuffix('第 3 格'), '・第 3 格');
   assert.equal(e.enEyebrow(), 'Genuine 11 · Honest');
   e.data.story.category = 'Genuine'; assert.equal(e.enEyebrow(), 'Genuine 11');
+});
+
+test('簡中初始化載入轉換器，深層轉換不改寫原資料', async () => {
+  const previous = {document: globalThis.document, location: globalThis.location};
+  const element = () => ({nodeType: 1, children: [], setAttribute() {}, append(child) { this.children.push(child); }, addEventListener() {}});
+  try {
+    globalThis.location = {search: '?lang=zh-Hans'};
+    globalThis.document = {
+      readyState: 'complete', documentElement: {}, title: '',
+      body: {nodeType: 1, prepend() {}}, getElementById: () => null,
+      querySelector: () => null, querySelectorAll: () => [], createElement: element
+    };
+    const module = await import('../assets/i18n.js?hans-test');
+    await module.ready;
+    assert.equal(module.isHans(), true);
+    assert.equal(globalThis.document.documentElement.lang, 'zh-Hans');
+    assert.equal(module.toHans('著名的餧養故事'), '著名的喂养故事');
+    const source = {title: '家庭時光', nested: ['故事書', 3]};
+    assert.deepEqual(module.hansDeep(source), {title: '家庭时光', nested: ['故事书', 3]});
+    assert.equal(source.title, '家庭時光');
+  } finally {
+    if (previous.document === undefined) delete globalThis.document; else globalThis.document = previous.document;
+    if (previous.location === undefined) delete globalThis.location; else globalThis.location = previous.location;
+  }
 });

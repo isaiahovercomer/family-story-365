@@ -33,21 +33,30 @@ const TRANSLATABLE_META_PROPS = new Set([
   'og:image:alt'
 ]);
 
+function normalizeLang(value) {
+  const lang = typeof value === 'string' ? value.toLowerCase() : '';
+  if (lang === 'en') return 'en';
+  if (['zh', 'zh-hant', 'zh-tw'].includes(lang)) return 'zh';
+  if (['zh-hans', 'zh-cn', 'zh-sg', 'hans', 'cn'].includes(lang)) return 'zh-Hans';
+  return null;
+}
+
 export function resolveLang(search = '', storage = null, browser = typeof document !== 'undefined' && typeof navigator !== 'undefined' ? navigator : {language: 'zh'}) {
   try {
-    const params = new URLSearchParams(search || '');
-    const q = params.get('lang');
-    if (q === 'en' || q === 'zh') {
-      try { storage?.setItem?.(LANG_KEY, q); } catch { /* ignore storage quota/privacy errors */ }
+    const q = normalizeLang(new URLSearchParams(search || '').get('lang'));
+    if (q) {
+      try { storage?.setItem?.(LANG_KEY, q); } catch { /* storage unavailable */ }
       return q;
     }
-  } catch { /* ignore malformed query */ }
+  } catch { /* malformed query */ }
   try {
     const saved = storage?.getItem?.(LANG_KEY);
-    if (saved === 'en' || saved === 'zh') return saved;
-  } catch { /* ignore storage access errors */ }
+    if (['zh', 'zh-Hans', 'en'].includes(saved)) return saved;
+  } catch { /* storage unavailable */ }
   const languages = browser?.languages?.length ? browser.languages : [browser?.language];
-  return languages.some(lang => typeof lang === 'string' && /^zh(?:-|$)/i.test(lang)) ? 'zh' : 'en';
+  const chinese = languages.find(lang => typeof lang === 'string' && /^zh(?:-|$)/i.test(lang));
+  if (!chinese) return 'en';
+  return /^zh-(?:hans|cn|sg)(?:-|$)/i.test(chinese) ? 'zh-Hans' : 'zh';
 }
 
 export function cleanLangFromUrl(href) {
@@ -82,6 +91,19 @@ export function isEn() {
   return currentLang === 'en';
 }
 
+export function isHans() { return currentLang === 'zh-Hans'; }
+
+let hansConverter = null;
+export function toHans(value) {
+  return isHans() && hansConverter && typeof value === 'string' ? hansConverter(value).replace(/餧/g, '喂') : value;
+}
+export function hansDeep(value) {
+  if (typeof value === 'string') return toHans(value);
+  if (Array.isArray(value)) return value.map(hansDeep);
+  if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, hansDeep(v)]));
+  return value;
+}
+
 export function loadDict(raw) {
   const exact = raw && typeof raw.exact === 'object' && !Array.isArray(raw.exact) ? raw.exact : {};
   const patterns = Array.isArray(raw?.patterns) ? raw.patterns : [];
@@ -92,12 +114,13 @@ export function loadDict(raw) {
 }
 
 export function _setLangForTest(lang, customDict = null) {
-  currentLang = lang === 'en' ? 'en' : 'zh';
+  currentLang = normalizeLang(lang) || 'zh';
   if (customDict) loadDict(customDict);
 }
 
 export function setLang(l) {
-  const next = l === 'en' ? 'en' : 'zh';
+  const next = normalizeLang(l) || 'zh';
+  if (next === currentLang) return;
   currentLang = next;
   try {
     if (typeof localStorage !== 'undefined') localStorage.setItem(LANG_KEY, next);
@@ -149,7 +172,7 @@ export function translateRaw(str) {
 export function t(zh, vars) {
   if (typeof zh !== 'string') return '';
   if (currentLang !== 'en') {
-    return vars ? interpolate(zh, vars) : zh;
+    return toHans(vars ? interpolate(zh, vars) : zh);
   }
   const match = /^(\s*)([\s\S]*?)(\s*)$/.exec(zh);
   const core = match ? match[2] : zh;
@@ -344,9 +367,27 @@ function translateTextNode(node) {
   if (!parent) return;
   if (SKIP_TEXT_PARENTS.has(parent.tagName)) return;
   if (isNoI18n(parent)) return;
+  if (isHans() && (parent.tagName === 'RT' || parent.tagName === 'RP')) return;
+  if (isHans() && parent.tagName === 'RUBY') {
+    const siblings = Array.from(parent.parentNode?.childNodes || []);
+    const index = siblings.indexOf(parent);
+    let first = index, last = index;
+    while (first > 0 && siblings[first - 1].nodeName === 'RUBY') first--;
+    while (last + 1 < siblings.length && siblings[last + 1].nodeName === 'RUBY') last++;
+    const bases = siblings.slice(first, last + 1).flatMap(r => Array.from(r.childNodes).filter(n => n.nodeType === 3));
+    const converted = Array.from(toHans(bases.map(n => n.nodeValue).join('')));
+    let offset = 0;
+    for (const base of bases) {
+      const length = Array.from(base.nodeValue).length;
+      const next = converted.slice(offset, offset + length).join('');
+      if (next !== base.nodeValue) base.nodeValue = next;
+      offset += length;
+    }
+    return;
+  }
   const cur = node.nodeValue;
   if (!cur || !CJK_RE.test(cur)) return;
-  const next = translateRaw(cur);
+  const next = isHans() ? toHans(cur) : translateRaw(cur);
   if (next !== cur) node.nodeValue = next;
 }
 
@@ -358,33 +399,51 @@ function isTranslatableMeta(el) {
   return TRANSLATABLE_META_PROPS.has(prop);
 }
 
+const preparedTracks = new WeakSet();
+function setupHansTrack(element) {
+  if (element.label === '繁體中文') element.label = '简体中文';
+  if (preparedTracks.has(element)) return;
+  preparedTracks.add(element);
+  const convertCues = () => {
+    try {
+      for (const cue of element.track?.cues || []) {
+        const next = toHans(cue.text);
+        if (next !== cue.text) cue.text = next;
+      }
+    } catch { /* inaccessible or unavailable captions */ }
+  };
+  element.addEventListener('load', convertCues);
+  convertCues();
+}
+
 function translateElementAttrs(el) {
   if (!el || el.nodeType !== 1 || isNoI18n(el)) return;
+  if (isHans() && el.tagName === 'TRACK') setupHansTrack(el);
   for (const attr of TRANSLATABLE_ATTRS) {
     if (!el.hasAttribute?.(attr)) continue;
     const val = el.getAttribute(attr);
     if (val && CJK_RE.test(val)) {
-      const next = translateRaw(val);
+      const next = isHans() ? toHans(val) : translateRaw(val);
       if (next !== val) el.setAttribute(attr, next);
     }
   }
   if (el.tagName === 'INPUT' && BUTTON_INPUT_TYPES.has((el.getAttribute('type') || '').toLowerCase())) {
     const val = el.getAttribute('value');
     if (val && CJK_RE.test(val)) {
-      const next = translateRaw(val);
+      const next = isHans() ? toHans(val) : translateRaw(val);
       if (next !== val) el.setAttribute('value', next);
     }
   } else if (isTranslatableMeta(el)) {
     const val = el.getAttribute('content');
     if (val && CJK_RE.test(val)) {
-      const next = translateRaw(val);
+      const next = isHans() ? toHans(val) : translateRaw(val);
       if (next !== val) el.setAttribute('content', next);
     }
   }
 }
 
 export function translateSubtree(root) {
-  if (!root || currentLang !== 'en') return;
+  if (!root || currentLang !== 'en' && !isHans()) return;
   if (root.nodeType === 3) {
     translateTextNode(root);
     return;
@@ -407,9 +466,9 @@ export function translateSubtree(root) {
 }
 
 function translateDocumentMeta(doc) {
-  if (!doc || currentLang !== 'en') return;
+  if (!doc || currentLang !== 'en' && !isHans()) return;
   if (doc.title && CJK_RE.test(doc.title)) {
-    const nextTitle = translateRaw(doc.title);
+    const nextTitle = isHans() ? toHans(doc.title) : translateRaw(doc.title);
     if (nextTitle !== doc.title) doc.title = nextTitle;
   }
   doc.querySelectorAll?.('meta').forEach(meta => {
@@ -419,18 +478,21 @@ function translateDocumentMeta(doc) {
 
 export function injectLangToggle(doc = typeof document !== 'undefined' ? document : null) {
   if (!doc?.body || doc.getElementById?.('lang-toggle')) return;
-  const en = isEn();
-  const btn = doc.createElement('button');
+  const btn = doc.createElement('div');
   btn.id = 'lang-toggle';
-  btn.type = 'button';
-  btn.className = 'lang-toggle';
+  btn.className = 'lang-toggle lang-toggle-pill';
   btn.setAttribute('data-no-i18n', '');
-  btn.setAttribute('aria-label', '切換語言 Switch language');
-  btn.setAttribute('title', en ? 'Switch to Chinese (切換至中文)' : '切換至英文 (Switch to English)');
-  btn.innerHTML = `<span class="lang-toggle-pill"><span class="lang-opt ${!en ? 'is-active' : ''}">中</span><span class="lang-sep" aria-hidden="true"> / </span><span class="lang-opt ${en ? 'is-active' : ''}">EN</span></span>`;
-  btn.addEventListener('click', () => {
-    setLang(isEn() ? 'zh' : 'en');
-  });
+  btn.setAttribute('role', 'group');
+  btn.setAttribute('aria-label', '選擇語言 / Language');
+  for (const [lang, label] of [['zh', '繁中'], ['zh-Hans', '簡中'], ['en', 'EN']]) {
+    const option = doc.createElement('button');
+    option.type = 'button';
+    option.className = `lang-opt${getLang() === lang ? ' is-active' : ''}`;
+    option.setAttribute('aria-pressed', String(getLang() === lang));
+    option.textContent = label;
+    option.addEventListener('click', () => setLang(lang));
+    btn.append(option);
+  }
 
   const header = doc.querySelector?.('.header');
   if (header) {
@@ -482,18 +544,22 @@ function startObserver(doc) {
 
 async function initBrowserI18n() {
   if (typeof document === 'undefined') return;
-  const onDomReady = () => injectLangToggle(document);
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', onDomReady, { once: true });
-  } else {
-    onDomReady();
+  if (isHans()) {
+    try {
+      const mod = await import('./vendor/opencc-t2cn.js');
+      hansConverter = mod.Converter({ from: 'tw', to: 'cn' });
+    } catch { currentLang = 'zh'; }
   }
-
-  if (document.documentElement) document.documentElement.lang = isEn() ? 'en' : 'zh-Hant';
-  if (!isEn()) return;
-
-  const dictData = await fetchOptionalJson('./assets/i18n-en.json', { cache: 'no-cache' });
-  if (dictData) loadDict(dictData);
+  if (document.documentElement) document.documentElement.lang = isEn() ? 'en' : isHans() ? 'zh-Hans' : 'zh-Hant';
+  if (!isEn() && !isHans()) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => injectLangToggle(document), {once: true});
+    else injectLangToggle(document);
+    return;
+  }
+  if (isEn()) {
+    const dictData = await fetchOptionalJson('./assets/i18n-en.json', { cache: 'no-cache' });
+    if (dictData) loadDict(dictData);
+  }
 
   const applyInitial = () => {
     injectLangToggle(document);

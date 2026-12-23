@@ -622,3 +622,16 @@ html[data-read-theme="night"] .lang-opt.is-active{background:#2d7a67 !important;
 @media print{
   .lang-toggle,.lang-toggle-floating,.i18n-coming-soon-banner{display:none !important}
 }
+
+/* === 簡中模式字型：Bakudai、Zen Maru Gothic、Noto Serif TC 缺少大量簡體字形，
+   簡中改用風格相近且完整覆蓋全站簡中字元的 LXGW WenKai（標題）與 Noto Sans/Serif SC（介面／內文）。
+   只作用於 html[lang="zh-Hans"]，繁中與英文維持原字型。 === */
+@font-face{font-family:'LXGW WenKai Hans';src:url('./fonts/LXGWWenKai-Hans-subset.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Noto Sans SC Hans';src:url('./fonts/NotoSansSC-Hans-subset.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Noto Serif SC Hans';src:url('./fonts/NotoSerifSC-Hans-subset.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+html:root[lang="zh-Hans"],html:root[lang="zh-Hans"].display-font-ready,html[lang="zh-Hans"] [data-theme-group]{
+  --font-art:'LXGW WenKai Hans','Noto Serif SC Hans',serif;
+  --font-round:'Noto Sans SC Hans','LXGW WenKai Hans',system-ui,sans-serif;
+  --font-body:'Noto Serif SC Hans','LXGW WenKai Hans',serif;
+}
+html[lang="zh-Hans"] rt{font-family:'Bopomofo','Noto Sans SC Hans',sans-serif}

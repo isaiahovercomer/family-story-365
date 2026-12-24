@@ -13,6 +13,7 @@ const SHELL_ASSETS = [
   './assets/i18n.js',
   './assets/i18n-en.json',
   './assets/catalog.js',
+  './assets/backup.js',
   './assets/book-experience.js',
   './assets/stop-motion.js',
   './assets/viewing-display.js',

@@ -213,11 +213,12 @@ function ensureModal() {
         <label for="rem-time">每天提醒時間：</label>
         <select id="rem-time">${timeOptionsHTML(state.time)}</select>
       </div>
+      <p class="pwa-desc">網頁提醒需要頁面持續運作，背景暫停或錯過時間可能無法發送。關閉網頁後需要提醒，請加入手機行事曆並開啟通知。</p>
       <p id="rem-status" class="pwa-status">${permText()}</p>
       <div class="pwa-actions">
         <button id="rem-save" type="button" class="btn-main">開啟並儲存提醒</button>
         <button id="rem-test" type="button" class="btn-soft">發送測試通知</button>
-        <button id="rem-ics" type="button" class="btn-soft">📅 匯入手機行事曆（離線必響）</button>
+        <button id="rem-ics" type="button" class="btn-soft">📅 加入手機行事曆</button>
       </div>
       <details class="pwa-guide" open>
         <summary>📖 如何開啟通知權限？（手機／電腦教學）</summary>
@@ -225,12 +226,12 @@ function ensureModal() {
           <li><strong>iPhone / iPad (iOS 16.4+)</strong>: In Safari, tap <strong>Share ⬆️</strong> → <strong>Add to Home Screen</strong>, then <strong>open the app from your Home Screen</strong>, tap "Enable &amp; Save Reminder", and tap "Allow".</li>
           <li><strong>Android (Chrome / Edge)</strong>: Tap the <strong>lock / site settings icon</strong> in the address bar → <strong>Permissions</strong> → set <strong>Notifications</strong> to "Allow".</li>
           <li><strong>Computer (Chrome / Edge / Safari)</strong>: Click the icon beside the address bar, set "Notifications" to "Allow", and check that Do Not Disturb is off.</li>
-          <li><strong>Helpful Tip</strong>: Want a guaranteed daily alarm even when the browser is closed? Tap <strong>📅 Add to Calendar</strong> above!</li>
+          <li><strong>Helpful Tip</strong>: Want reminders even after the page is closed? Tap <strong>📅 Add to Calendar</strong> above and make sure calendar notifications are on.</li>
         </ul>` : `<ul>
           <li><strong>iPhone / iPad（iOS 16.4 以上）</strong>：請先在 Safari 點底部「<strong>分享 ⬆️</strong>」→「<strong>加入主畫面</strong>」，再<strong>從桌面圖示打開 App</strong>，點「開啟並儲存提醒」並按「允許」。</li>
           <li><strong>Android（Chrome / Edge）</strong>：點網址列左側的「<strong>鎖頭／設定圖示</strong>」→「<strong>權限</strong>」→「<strong>通知</strong>」切換為「允許」。</li>
           <li><strong>電腦（Chrome / Edge / Safari）</strong>：點網址列左側圖示將「通知」改為「允許」，並確認系統未開啟勿擾模式。</li>
-          <li><strong>貼心提示</strong>：若希望手機完全關閉網頁時也 100% 準時提醒，建議點上方「📅 匯入手機行事曆」，一次加入每日重複鬧鐘！</li>
+          <li><strong>貼心提示</strong>：若希望關閉網頁後也能收到提醒，建議點上方「📅 加入手機行事曆」，並確認行事曆通知已開啟。</li>
         </ul>`}
       </details>
     </div>
@@ -260,7 +261,7 @@ function ensureModal() {
     const cur = loadReminder();
     saveReminder({enabled, time, lastDate: cur.lastDate});
     if (enabled && 'Notification' in window && Notification.permission === 'granted') {
-      statusEl.textContent = `✅ 已儲存！每天 ${time} 將提醒您一起享受家庭時光。`;
+      statusEl.textContent = `✅ 已儲存！已設定 ${time} 的網頁提醒；頁面須持續運作，關閉網頁請使用行事曆。`;
     } else if (!enabled) {
       statusEl.textContent = '已關閉每日網頁提醒。';
     } else {
@@ -272,8 +273,8 @@ function ensureModal() {
     if ('Notification' in window && Notification.permission === 'default') {
       await Notification.requestPermission();
     }
-    const ok = await sendNotification(_t('家庭時光365｜測試通知成功！'), _t('太棒了！每天到了設定時間，我們就會這樣提醒您陪孩子共讀故事。'));
-    statusEl.textContent = ok ? '✅ 已發送測試通知，請查看您的系統通知列！' : permText();
+    const ok = await sendNotification(_t('家庭時光365｜測試通知成功！'), _t('網頁運作時會嘗試在設定時間提醒您陪孩子共讀故事。'));
+    statusEl.textContent = ok ? '✅ 已發送測試通知，請查看您的系統通知列！' : '⚠️ 測試通知未能發送，請檢查通知權限與系統設定。';
   });
 
   modal.querySelector('#rem-ics').addEventListener('click', () => {
@@ -288,15 +289,15 @@ function ensureModal() {
 }
 
 // 每 30 秒檢查是否到達設定的每日提醒時間
-setInterval(() => {
+setInterval(async () => {
   const state = loadReminder();
   if (!state.enabled) return;
   const now = new Date();
   const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
   const hhmm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
   if (hhmm === state.time && state.lastDate !== today) {
-    saveReminder({...state, lastDate: today});
-    sendNotification(_t('家庭時光365｜親子共讀時間到了！'), _t('今天想讀哪一個品格故事呢？一起留點時間給彼此吧！'));
+    const sent = await sendNotification(_t('家庭時光365｜親子共讀時間到了！'), _t('今天想讀哪一個品格故事呢？一起留點時間給彼此吧！'));
+    if (sent) saveReminder({...loadReminder(), lastDate: today});
   }
 }, 30000);
 

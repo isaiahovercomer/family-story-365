@@ -1,3 +1,4 @@
+@font-face{font-family:'Berkshire Swash';src:url('./fonts/BerkshireSwash.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 :root{--ink:#294c40;--muted:#63766b;--paper:#fbf8f0;--green:#365e51;--mint:#e5ecdf;
   --line:#dce2d5;--peach:#f1dfcf;--gold:#eacb83;--reading-size:23px;color-scheme:light}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);

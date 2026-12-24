@@ -1,12 +1,14 @@
-const CACHE_NAME = 'family-story-365-shell-v31';
+const CACHE_NAME = 'family-story-365-shell-v32';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
+// Lightweight core shell only. Never precache the 6.5 MB display font (load-display-font.js keeps it
+// in its own cache after first paint) or story media; those are fetched on demand.
 const SHELL_ASSETS = [
   './',
   './index.html',
   './story.html',
   './book.html',
   './manifest.webmanifest',
-  './assets/site.css?v=3',
+  './assets/site.css?v=4',
   './assets/book-experience.css?v=2',
   './assets/i18n.js',
   './assets/i18n-en.json',
@@ -17,17 +19,21 @@ const SHELL_ASSETS = [
   './assets/faith-reading.js',
   './assets/pwa-features.js',
   './assets/load-display-font.js',
+  './assets/load-webfonts.js',
+  './assets/swr-cache.js',
+  './assets/nav-prefetch.js',
   './assets/app-icon-v2-192.png',
   './assets/apple-touch-icon-v2.png',
   './assets/favicon-v2.png',
-  './assets/app-icon-v2-512.png',
-  './assets/app-maskable-v2-512.png',
   './stories/index.json'
 ];
 
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL_ASSETS)).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME)
+      // cache: 'reload' bypasses the HTTP cache so a new shell version never re-caches stale files.
+      .then(cache => cache.addAll(SHELL_ASSETS.map(url => new Request(url, {cache: 'reload'}))))
+      .then(() => self.skipWaiting())
   );
 });
 

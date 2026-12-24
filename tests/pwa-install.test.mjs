@@ -34,3 +34,21 @@ test('manifest icons exist with separate maskable purpose and HTML preview links
  assert.match(sw,/\.\/assets\/i18n\.js/);
  assert.match(sw,/\.\/assets\/i18n-en\.json/);
 });
+function reminderSetup(permission, show){
+ const store=new Map([['family-story-365-reminder-v1',JSON.stringify({enabled:true,time:'20:30',lastDate:''})],['family-story-365-tour-v2-reader','done']]);let tick;
+ class FixedDate extends Date{constructor(...a){super(...(a.length?a:[2026,11,24,20,30]));}}
+ const reg={async showNotification(){if(!show)throw Error('blocked');}};
+ const context=vm.createContext({Date:FixedDate,navigator:{userAgent:'',platform:'',maxTouchPoints:0,serviceWorker:{async getRegistration(){return reg;}}},location:{pathname:'/story'},window:{Notification:{permission},addEventListener(){},matchMedia(){return {matches:false};}},Notification:{permission},document:{readyState:'loading',addEventListener(){},querySelectorAll(){return []},getElementById(){return null},createElement(){return {}},body:{append(){}}},setInterval(f){tick=f;},setTimeout(){},clearTimeout(){},localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},console});
+ vm.runInContext(source,context);return {tick:()=>tick(),last:()=>JSON.parse(store.get('family-story-365-reminder-v1')).lastDate};
+}
+test('daily reminder only records lastDate after the notification is actually sent',async()=>{
+ const denied=reminderSetup('denied',true);await denied.tick();assert.equal(denied.last(),'');
+ const failed=reminderSetup('granted',false);await failed.tick();assert.equal(failed.last(),'');
+ const ok=reminderSetup('granted',true);await ok.tick();assert.equal(ok.last(),'2026-12-24');
+});
+test('reminder copy no longer promises offline-guaranteed alarms and has English text',()=>{
+ assert.doesNotMatch(source,/離線必響|100% 準時/);
+ const en=JSON.parse(readFileSync(new URL('../assets/i18n-en.json',import.meta.url),'utf8')).exact;
+ for(const zh of ['📅 加入手機行事曆','網頁提醒需要頁面持續運作，背景暫停或錯過時間可能無法發送。關閉網頁後需要提醒，請加入手機行事曆並開啟通知。','網頁運作時會嘗試在設定時間提醒您陪孩子共讀故事。','⚠️ 測試通知未能發送，請檢查通知權限與系統設定。'])assert.ok(en[zh],zh);
+ assert.doesNotMatch(JSON.stringify(en),/Works Offline|guaranteed daily alarm/);
+});

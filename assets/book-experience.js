@@ -153,7 +153,8 @@ function saveNote(text) {
     if (text.trim()) all[slug] = {text, updatedAt: new Date().toLocaleDateString(typeof isEn === 'function' && isEn() ? 'en-US' : 'zh-TW')};
     else delete all[slug];
     localStorage.setItem(NOTES_KEY, JSON.stringify(all));
-  } catch { /* ignore */ }
+    return true;
+  } catch { return false; }
 }
 
 function updateMediaSession(subtitle = '') {
@@ -998,9 +999,9 @@ function render(turnDir = '', keepAuto = false) {
   root.querySelector('#print-story-btn')?.addEventListener('click', () => { window.print(); });
   root.querySelector('#offline-story-btn')?.addEventListener('click', () => { saveStoryOffline(); });
   root.querySelector('#story-note-input')?.addEventListener('input', e => {
-    saveNote(e.target.value);
+    const saved = saveNote(e.target.value);
     const hint = root.querySelector('#note-saved-hint');
-    if (hint) hint.textContent = e.target.value.trim() ? `已自動儲存（${new Date().toLocaleTimeString(typeof isEn === 'function' && isEn() ? 'en-US' : 'zh-TW', {hour: '2-digit', minute: '2-digit'})}）` : '自動存於本機，並隨備份檔匯出';
+    if (hint) hint.textContent = !saved ? '無法保存親子小記，離開前請先複製內容。' : e.target.value.trim() ? `已自動儲存（${new Date().toLocaleTimeString(typeof isEn === 'function' && isEn() ? 'en-US' : 'zh-TW', {hour: '2-digit', minute: '2-digit'})}）` : '自動存於本機，並隨備份檔匯出';
   });
   root.querySelectorAll('[data-font]').forEach(b => b.addEventListener('click', () => {
     prefs.fontScale = Number(b.dataset.font); savePrefs(prefs); render();

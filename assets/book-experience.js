@@ -1,6 +1,7 @@
 import {ready, isEn, isHans, toHans, hansDeep, t, applyStoryEn, pickEnglishVoice, fetchOptionalJson, enSourceId, enCategory} from './i18n.js';
 import {faithLines, FaithVoice} from './faith-reading.js';
 import {viewingToolbarHtml, installViewingDisplay, afterViewingRender, SPEED_RATES, speedLabel} from './viewing-display.js';
+import {swrFetch} from './swr-cache.js';
 import {detectStopMotion, stopMotionSectionHtml, stopMotionHeroButtonHtml, createStopMotionPlayer, scrollToStopMotion, hasStaticStoryVideo, settleWithin} from './stop-motion.js';
 await ready;
 const root = document.querySelector('#exp-root') || document.querySelector('#main');
@@ -726,7 +727,7 @@ function renderFlipbook(mode, turnDir = '') {
     ? `<div class="unit-medallion" style="margin-bottom:16px"><span class="unit-char"${en ? ' data-no-i18n' : ''}>${esc(unitChar)}</span><span class="unit-en">${esc(unitEn)}</span></div>
        <h3 style="margin:0 0 8px;color:var(--green);font-family:var(--font-display)">讀完故事，一起聊聊</h3>
        <p style="margin:0;text-align:center;color:#4f635b;max-width:300px;font-size:14px">${esc(en ? enSourceId(data.story.sourceId) : data.story.sourceId)} · ${esc(data.story.verseRef || (en ? 'Family Character Time' : '親子品格時光'))}</p>`
-    : `${data.scenes[page.scene]}<span class="spread-page-num">第 ${safeIdx + 1} / ${totalPages} 頁（點擊、方向鍵或左右滑動翻頁）</span>`;
+    : `${heroScene(data.scenes[page.scene])}<span class="spread-page-num">第 ${safeIdx + 1} / ${totalPages} 頁（點擊、方向鍵或左右滑動翻頁）</span>`;
 
   const rightBody = isReflection
     ? `<div class="ref-card"><h3>故事讀完了，接著讀經與禱告</h3><p>${esc(data.discussion.question)}</p><button class="btn-main" type="button" data-jump-faith>前往讀經與禱告 ↓</button></div>`
@@ -786,7 +787,7 @@ function renderTheatre() {
        </div>`
     : `<div class="audio-stage ${stagePlaying ? 'playing' : ''}" data-motion="${cur.idx % 2 === 0 ? 'in' : 'out'}">
          <div class="stage-viewport">
-           ${data.scenes[cur.scene]}
+           ${heroScene(data.scenes[cur.scene])}
            <div class="stage-glow" aria-hidden="true"></div>
            <div class="stage-subtitle-overlay">${esc(cur.lines.join(' '))}</div>
          </div>
@@ -1290,11 +1291,22 @@ window.addEventListener('keydown', e => {
 
 if (typeof installViewingDisplay === 'function') installViewingDisplay(document);
 
+// The scene on screen is the page's main image: never lazy, fetched ahead of other images.
+function heroScene(html) {
+  if (typeof html !== 'string' || !/^\s*<img\b/i.test(html) || /\bfetchpriority=/i.test(html)) return html;
+  return html.replace(/\sloading="lazy"/i, ' loading="eager"').replace(/<img\b/i, '<img fetchpriority="high"');
+}
+
+function storyJson(url) {
+  return typeof swrFetch === 'function' ? swrFetch(url) : fetch(url, {cache: 'no-cache'});
+}
+
 try {
   const [sRes, mRes, cRes] = await Promise.all([
-    fetch(`${basePath}story.json`, {cache: 'no-cache'}),
-    fetch(`${basePath}narration-assets.json`, {cache: 'no-cache'}),
-    fetch('./stories/index.json', {cache: 'no-cache'})
+    // SWR: cached (or prefetched from the shelf) JSON renders instantly; the network refresh is used next time.
+    storyJson(`${basePath}story.json`),
+    storyJson(`${basePath}narration-assets.json`),
+    storyJson('./stories/index.json')
   ]);
   if (!sRes.ok) throw new Error('找不到故事');
   data = await sRes.json();

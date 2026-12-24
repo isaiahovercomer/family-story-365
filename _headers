@@ -2,9 +2,19 @@
   Cache-Control: no-cache
 /
   Cache-Control: no-cache
+/story
+  Cache-Control: no-cache
+/book
+  Cache-Control: no-cache
+/index
+  Cache-Control: no-cache
 /sw.js
   Cache-Control: no-cache
 /assets/*
   Cache-Control: public, max-age=86400
 /assets/fonts/Bakudai-Regular-05385cf0.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/Bakudai-Regular-edb1329d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/BerkshireSwash.woff2
   Cache-Control: public, max-age=31536000, immutable

@@ -1,4 +1,5 @@
 import {ready, isEn, isHans, toHans, hansDeep, enDayLabel, fetchOptionalJson, t} from './i18n.js';
+import {swrFetch} from './swr-cache.js';
 import {backupKey, collectBackup, mergeBackup} from './backup.js';
 await ready;
 
@@ -125,12 +126,14 @@ function readProgress(slug) {
 
 if (!redirectLegacy()) {
   try {
+    // SWR: a cached catalog renders instantly while the network copy refreshes in the background.
+    const fetchIndex = () => typeof swrFetch === 'function' ? swrFetch('./stories/index.json') : fetch('./stories/index.json', {cache: 'no-cache'});
     const [response, indexEn] = _en()
       ? await Promise.all([
-          fetch('./stories/index.json', {cache: 'no-cache'}),
+          fetchIndex(),
           fetchOptionalJson('./stories/index.en.json')
         ])
-      : [await fetch('./stories/index.json', {cache: 'no-cache'}), null];
+      : [await fetchIndex(), null];
     if (!response.ok) throw new Error('目錄載入失敗');
     const fetchedStories = await response.json();
     const allStories = (typeof isHans === 'function' && isHans() ? hansDeep(fetchedStories) : fetchedStories).sort((a, b) => a.order - b.order || b.published.localeCompare(a.published));
@@ -165,7 +168,9 @@ if (!redirectLegacy()) {
         const img = document.createElement('img');
         img.className = 'spot-thumb';
         img.src = `./stories/${story.slug}/${story.cover}`;
-        img.alt = '';
+        img.alt = ''; img.decoding = 'async';
+        // Today's pick is the first image above the fold on phones.
+        if (primary) img.setAttribute?.('fetchpriority', 'high');
         const body = document.createElement('div');
         body.className = 'spot-body';
         const k = document.createElement('span');
@@ -275,7 +280,7 @@ if (!redirectLegacy()) {
         const cover = document.createElement('img');
         cover.className = 'catalog-cover';
         cover.src = `./stories/${story.slug}/${story.cover}`;
-        cover.alt = ''; cover.loading = 'lazy';
+        cover.alt = ''; cover.loading = 'lazy'; cover.decoding = 'async';
         const copy = document.createElement('div');
         copy.className = 'story-card-copy';
 

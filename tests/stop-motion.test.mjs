@@ -13,6 +13,7 @@ import {
   hasStaticStoryVideo,
   settleWithin
 } from '../assets/stop-motion.js';
+import {stopMotionSubtitleLang, stopMotionSubtitleUrl, parseVttTime, parseVtt, findSubtitleCue, loadStopMotionSubtitles} from '../assets/stop-motion.js';
 import {readFileSync} from 'node:fs';
 
 const response = (status, type) => ({ok: status >= 200 && status < 300, status, headers: new Headers(type ? {'content-type': type} : {}), body: null});
@@ -257,4 +258,124 @@ test('theatre film: ended continues to verse and prayer; late detection never yi
   assert.match(src, /stopMotion && activeMode !== 'theatre' && typeof stopMotionSectionHtml/);
   const show = src.slice(src.indexOf('function showStopMotion'));
   assert.ok(show.indexOf("if (root.querySelector('#stop-motion')) return;") < show.indexOf('render(); return;'));
+});
+
+
+test('soft subtitles: language mapping, VTT URL derivation, parsing, and cue lookup', () => {
+  assert.equal(stopMotionSubtitleLang('zh'), 'zh-TW');
+  assert.equal(stopMotionSubtitleLang('zh-TW'), 'zh-TW');
+  assert.equal(stopMotionSubtitleLang('zh-Hans'), 'zh-Hans');
+  assert.equal(stopMotionSubtitleLang('en'), 'en');
+  assert.equal(stopMotionSubtitleUrl('./stories/demo/stop-motion.mp4', 'zh'), './stories/demo/stop-motion.zh-TW.vtt');
+  assert.equal(stopMotionSubtitleUrl('./stories/demo/stop-motion.mp4', 'zh-Hans'), './stories/demo/stop-motion.zh-Hans.vtt');
+  assert.equal(stopMotionSubtitleUrl('./stories/demo/stop-motion.mp4', 'en'), './stories/demo/stop-motion.en.vtt');
+
+  assert.equal(parseVttTime('00:01:02.500'), 62.5);
+  assert.equal(parseVttTime('00:05.250'), 5.25);
+  assert.ok(Number.isNaN(parseVttTime('bad')));
+
+  const cues = parseVtt(`WEBVTT
+
+NOTE ignore me
+
+1
+00:00:01.000 --> 00:00:03.500 align:center
+第一句字幕
+
+00:00:04.000 --> 00:00:06.000
+<i>第二句</i>
+換行
+`);
+  assert.equal(cues.length, 2);
+  assert.equal(findSubtitleCue(cues, 0.5), '');
+  assert.equal(findSubtitleCue(cues, 1.0), '第一句字幕');
+  assert.equal(findSubtitleCue(cues, 3.5), '');
+  assert.equal(findSubtitleCue(cues, 4.5), '第二句\n換行');
+  assert.deepEqual(parseVtt('<html>not vtt</html>'), []);
+});
+
+test('loadStopMotionSubtitles: rejects SPA text/html and falls back from en to zh-TW', async () => {
+  const vttBody = 'WEBVTT\n\n00:00:00.500 --> 00:00:02.000\n測試字幕\n';
+  const f = async url => {
+    if (url.endsWith('.en.vtt')) return {ok: true, status: 200, headers: new Headers({'content-type': 'text/html; charset=utf-8'}), text: async () => '<html>SPA</html>'};
+    if (url.endsWith('.zh-TW.vtt')) return {ok: true, status: 200, headers: new Headers({'content-type': 'text/vtt; charset=utf-8'}), text: async () => vttBody};
+    return {ok: false, status: 404, headers: new Headers(), text: async () => ''};
+  };
+  const res = await loadStopMotionSubtitles('./stories/demo/stop-motion.mp4', 'en', f);
+  assert.equal(res.lang, 'zh-TW');
+  assert.equal(res.url, './stories/demo/stop-motion.zh-TW.vtt');
+  assert.equal(res.cues.length, 1);
+  assert.equal(res.cues[0].text, '測試字幕');
+});
+
+test('stopMotionSectionHtml emits <track>, custom subtitle bar, and toggle for each language', () => {
+  const htmlZh = stopMotionSectionHtml(FILM, {lang: 'zh'});
+  assert.match(htmlZh, /<track kind="subtitles" src="\.\/stories\/george-and-father\/stop-motion\.zh-TW\.vtt" srclang="zh-TW" label="繁體中文">/);
+  assert.match(htmlZh, /class="stopmo-sub-bar" data-stopmo-sub/);
+  assert.match(htmlZh, /data-stopmo-sub-toggle/);
+  assert.match(htmlZh, /支援依頁面語言顯示外掛字幕/);
+
+  const htmlHans = stopMotionSectionHtml(FILM, {lang: 'zh-Hans'});
+  assert.match(htmlHans, /stop-motion\.zh-Hans\.vtt" srclang="zh-Hans" label="简体中文"/);
+
+  const htmlEn = stopMotionSectionHtml(FILM, {lang: 'en'});
+  assert.match(htmlEn, /stop-motion\.en\.vtt" srclang="en" label="English"/);
+});
+
+test('createStopMotionPlayer drives custom subtitle bar on timeupdate, toggles, and handles iOS fullscreen <track>', async () => {
+  const vttBody = 'WEBVTT\n\n00:00:01.000 --> 00:00:04.000\n哈囉字幕\n';
+  const listeners = new Map();
+  const vListeners = new Map();
+  const track = {mode: 'showing'};
+  const trackEl = {
+    attrs: {src: './stories/demo/stop-motion.zh-TW.vtt'},
+    getAttribute(k) { return this.attrs[k] || ''; },
+    setAttribute(k, v) { this.attrs[k] = v; }
+  };
+  const sourceEl = {getAttribute: k => k === 'src' ? './stories/demo/stop-motion.mp4' : ''};
+  const subBar = {textContent: '', hidden: true};
+  const toggleBtn = {textContent: '💬 字幕：開', attrs: {}, setAttribute(k, v) { this.attrs[k] = v; }, closest: s => s === '[data-stopmo-sub-toggle]' ? toggleBtn : null};
+  const videoEl = {
+    currentTime: 2.0,
+    paused: true,
+    ended: false,
+    readyState: 1,
+    isConnected: true,
+    textTracks: [track],
+    matches: s => s === '#stop-motion-video',
+    getAttribute: () => '',
+    querySelector: s => s === 'source' ? sourceEl : (s === 'track' ? trackEl : null),
+    addEventListener(type, cb) { vListeners.set(type, cb); }
+  };
+  const root = {
+    addEventListener(type, cb) { listeners.set(type, cb); },
+    querySelector: s => s === '#stop-motion-video' ? videoEl : (s === '[data-stopmo-sub]' ? subBar : (s === '[data-stopmo-sub-toggle]' ? toggleBtn : null)),
+    querySelectorAll: () => []
+  };
+  const fetchImpl = async () => ({ok: true, status: 200, headers: new Headers({'content-type': 'text/vtt'}), text: async () => vttBody});
+  const player = createStopMotionPlayer(root, {getLang: () => 'zh', fetchImpl});
+  player.ensureSubtitles(videoEl);
+  await new Promise(r => setTimeout(r, 10));
+
+  assert.equal(track.mode, 'hidden');
+  assert.equal(subBar.textContent, '哈囉字幕');
+  assert.equal(subBar.hidden, false);
+
+  videoEl.currentTime = 5.0;
+  listeners.get('timeupdate')({target: videoEl});
+  assert.equal(subBar.textContent, '');
+  assert.equal(subBar.hidden, true);
+
+  videoEl.currentTime = 2.0;
+  listeners.get('timeupdate')({target: videoEl});
+  assert.equal(subBar.textContent, '哈囉字幕');
+  vListeners.get('webkitbeginfullscreen')();
+  assert.equal(track.mode, 'showing');
+  vListeners.get('webkitendfullscreen')();
+  assert.equal(track.mode, 'hidden');
+
+  listeners.get('click')({target: toggleBtn});
+  assert.equal(subBar.hidden, true);
+  assert.equal(toggleBtn.textContent, '💬 字幕：關');
+  assert.equal(toggleBtn.attrs['aria-pressed'], 'false');
 });

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v32';
+const CACHE_NAME = 'family-story-365-shell-v33';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 // Lightweight core shell only. Never precache the 6.5 MB display font (load-display-font.js keeps it
 // in its own cache after first paint) or story media; those are fetched on demand.

@@ -1,6 +1,7 @@
 {
   "version": 1,
   "include": [
+    "/api/*",
     "/stories/*.mp3",
     "/stories/*.wav",
     "/stories/*.ogg",

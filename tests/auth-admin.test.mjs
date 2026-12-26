@@ -615,7 +615,7 @@ test('6. Admin API: access control, linked Google admin via LINE login, >500 pag
 test('7. sw.js bypasses /api/, _routes.json includes /api/*, HTML pages & frontend safety rules', () => {
   const root = new URL('../', import.meta.url);
   const sw = readFileSync(new URL('sw.js', root), 'utf8');
-  assert.match(sw, /family-story-365-shell-v38/);
+  assert.match(sw, /family-story-365-shell-v39/);
   assert.match(sw, /\.\/assets\/auth-admin\.css\?v=1/);
   assert.match(sw, /\.\/assets\/auth-admin\.js/);
   assert.match(sw, /if\s*\(\s*url\.pathname\.startsWith\(['"]\/api\/['"]\)\s*\)\s*return;/);

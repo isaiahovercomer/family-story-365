@@ -1,4 +1,4 @@
-import {ready, isEn, isHans, toHans, hansDeep, enDayLabel, fetchOptionalJson, t} from './i18n.js';
+import {ready, isEn, isHans, toHans, hansDeep, enDayLabel, fetchOptionalJson, t, escHtml} from './i18n.js';
 import {swrFetch} from './swr-cache.js';
 import {backupKey, collectBackup, mergeBackup} from './backup.js';
 await ready;
@@ -442,9 +442,9 @@ if (!redirectLegacy()) {
         const pct = list.length ? Math.round((doneCount / list.length) * 100) : 0;
         const info = unitMeta[u] || {en: '', group: 1};
         const badge = doneCount === list.length && list.length > 0 ? '🏅' : doneCount > 0 ? '⭐' : '▫️';
-        return `<button type="button" class="passport-unit" data-jump-unit="${u}" data-theme-group="${info.group}">
+        return `<button type="button" class="passport-unit" data-jump-unit="${escHtml(u)}" data-theme-group="${info.group}">
           <div class="passport-unit-top">
-            <span class="passport-seal"${_en() ? ' data-no-i18n' : ''}>${u}</span>
+            <span class="passport-seal"${_en() ? ' data-no-i18n' : ''}>${escHtml(u)}</span>
             <strong>${info.en}</strong>
             <span>${badge} ${doneCount}/${list.length}</span>
           </div>

@@ -1,0 +1,665 @@
+/* Family Time 365 — Account, Google/LINE Linking & Admin Console Styles */
+
+.ft-auth-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line, #dce2d5);
+  background: #fffdf7;
+  color: var(--ink, #294c40);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.ft-auth-btn:hover {
+  background: var(--mint, #e5ecdf);
+  border-color: var(--green, #365e51);
+}
+
+.ft-auth-btn-admin {
+  border-color: #c89b54;
+  background: #fdf6e4;
+  color: #6b4917;
+}
+
+.ft-auth-btn-admin:hover {
+  background: #f8e8c3;
+  border-color: #a67833;
+}
+
+.ft-auth-avatar-sm {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: none;
+  background: var(--mint, #e5ecdf);
+  color: var(--green, #365e51);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ft-auth-label {
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Toast / Banner */
+.ft-toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1200;
+  max-width: min(520px, calc(100vw - 24px));
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: #294c40;
+  color: #fffdf7;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 12px 32px rgba(41, 76, 64, 0.28);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.5;
+}
+
+.ft-toast.is-error {
+  background: #8f2d2a;
+}
+
+.ft-toast-close {
+  margin-left: auto;
+  min-height: 32px;
+  min-width: 32px;
+  border-radius: 8px;
+  color: inherit;
+  font-size: 16px;
+  padding: 0 6px;
+}
+
+/* Shared Dialog Styles */
+dialog.ft-dialog {
+  width: min(520px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - 28px);
+  padding: 0;
+  border: 1.5px solid var(--line, #dce2d5);
+  border-radius: 20px;
+  background: var(--paper, #fbf8f0);
+  color: var(--ink, #294c40);
+  box-shadow: 0 24px 70px rgba(39, 61, 49, 0.25);
+  overflow: hidden;
+}
+
+dialog.ft-dialog-admin {
+  width: min(1040px, calc(100vw - 24px));
+}
+
+dialog.ft-dialog::backdrop {
+  background: rgba(38, 59, 49, 0.45);
+  backdrop-filter: blur(3px);
+}
+
+.ft-dialog-wrap {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 28px);
+}
+
+.ft-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 22px 14px;
+  border-bottom: 1px solid var(--line, #dce2d5);
+  background: #fffdf7;
+}
+
+.ft-dialog-title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--ink, #294c40);
+}
+
+.ft-dialog-close {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line, #dce2d5);
+  background: #fffdf7;
+  color: var(--ink, #294c40);
+  font-size: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ft-dialog-close:hover {
+  background: var(--mint, #e5ecdf);
+}
+
+.ft-dialog-body {
+  padding: 20px 22px 24px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Account Modal Content */
+.ft-note {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted, #63766b);
+}
+
+.ft-warn-box {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fdf2dc;
+  border: 1px solid #e3c184;
+  color: #6b4917;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.ft-oauth-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ft-oauth-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: transform 0.12s ease, opacity 0.15s ease, background 0.15s ease;
+}
+
+.ft-oauth-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ft-oauth-google {
+  background: #ffffff;
+  color: #294c40;
+  border-color: #c8d2c3;
+  box-shadow: 0 2px 6px rgba(41, 76, 64, 0.08);
+}
+
+.ft-oauth-line {
+  background: #06c755;
+  color: #ffffff;
+  border-color: #05b34c;
+}
+
+.ft-profile-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #fffdf7;
+  border: 1px solid var(--line, #dce2d5);
+  margin-bottom: 18px;
+}
+
+.ft-avatar-lg {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: none;
+  background: var(--mint, #e5ecdf);
+  color: var(--green, #365e51);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ft-profile-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.ft-profile-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink, #294c40);
+  overflow-wrap: anywhere;
+}
+
+.ft-profile-email {
+  font-size: 13px;
+  color: var(--muted, #63766b);
+  overflow-wrap: anywhere;
+}
+
+.ft-section-title {
+  margin: 18px 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--green, #365e51);
+  letter-spacing: 0.04em;
+}
+
+.ft-link-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ft-link-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fffdf7;
+  border: 1px solid var(--line, #dce2d5);
+  flex-wrap: wrap;
+}
+
+.ft-link-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.ft-link-provider {
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ft-link-sub {
+  font-size: 12px;
+  color: var(--muted, #63766b);
+  overflow-wrap: anywhere;
+}
+
+.ft-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ft-badge-google {
+  background: #edf3f9;
+  color: #29527a;
+  border: 1px solid #c9dcef;
+}
+
+.ft-badge-line {
+  background: #e3f8ec;
+  color: #0b7a38;
+  border: 1px solid #b8e8cc;
+}
+
+.ft-badge-active {
+  background: #e5f3e8;
+  color: #246338;
+}
+
+.ft-badge-revoked {
+  background: #fbe6e5;
+  color: #9e2d2a;
+}
+
+.ft-badge-admin {
+  background: #fdf1d4;
+  color: #7d5212;
+}
+
+.ft-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1.5px solid var(--line, #dce2d5);
+  background: #fffdf7;
+  color: var(--ink, #294c40);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ft-btn:hover:not(:disabled) {
+  background: var(--mint, #e5ecdf);
+}
+
+.ft-btn-primary {
+  background: var(--green, #365e51);
+  color: #fffdf7;
+  border-color: var(--green, #365e51);
+}
+
+.ft-btn-primary:hover:not(:disabled) {
+  background: #27483d;
+}
+
+.ft-btn-danger {
+  background: #fff6f5;
+  color: #a43431;
+  border-color: #e6b8b6;
+}
+
+.ft-btn-danger:hover:not(:disabled) {
+  background: #fbe3e2;
+}
+
+.ft-account-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line, #dce2d5);
+  flex-wrap: wrap;
+}
+
+/* Admin Console */
+.ft-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.ft-kpi-card {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fffdf7;
+  border: 1px solid var(--line, #dce2d5);
+}
+
+.ft-kpi-label {
+  font-size: 12px;
+  color: var(--muted, #63766b);
+  margin-bottom: 4px;
+}
+
+.ft-kpi-value {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--ink, #294c40);
+  line-height: 1.2;
+}
+
+.ft-admin-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+  align-items: center;
+}
+
+.ft-admin-toolbar input[type="search"],
+.ft-admin-toolbar select {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #c5cfc0;
+  background: #fffdf7;
+  color: var(--ink, #294c40);
+  font-size: 14px;
+}
+
+.ft-admin-toolbar input[type="search"] {
+  flex: 1 1 200px;
+  width: auto;
+  min-width: 0;
+}
+
+.ft-admin-toolbar select {
+  flex: 0 1 150px;
+  width: auto;
+}
+
+.ft-admin-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--muted, #63766b);
+  flex-wrap: wrap;
+}
+
+.ft-user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ft-user-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fffdf7;
+  border: 1px solid var(--line, #dce2d5);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+  flex-wrap: wrap;
+}
+
+.ft-user-row:hover {
+  border-color: var(--green, #365e51);
+  background: #f5f8f0;
+}
+
+.ft-user-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.ft-user-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.ft-user-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink, #294c40);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ft-user-sub {
+  font-size: 12px;
+  color: var(--muted, #63766b);
+  overflow-wrap: anywhere;
+}
+
+.ft-user-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ft-user-stats {
+  font-size: 12px;
+  color: var(--muted, #63766b);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ft-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.ft-pager-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* User Detail Drawer inside Admin Modal */
+.ft-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.ft-detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ft-summary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 14px;
+}
+
+.ft-summary-chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--mint, #e5ecdf);
+  color: var(--ink, #294c40);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ft-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ft-event-item {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fffdf7;
+  border: 1px solid var(--line, #dce2d5);
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ft-event-left {
+  min-width: 0;
+  flex: 1 1 200px;
+  overflow-wrap: anywhere;
+}
+
+.ft-event-time {
+  font-size: 12px;
+  color: var(--muted, #63766b);
+  white-space: nowrap;
+}
+
+.ft-empty {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--muted, #63766b);
+  font-size: 14px;
+  border: 1px dashed var(--line, #dce2d5);
+  border-radius: 14px;
+}
+
+/* Night / Warm theme compatibility */
+html[data-read-theme="night"] .ft-auth-btn {
+  background: #24312d;
+  color: #dff0e8;
+  border-color: #3d554d;
+}
+
+html[data-read-theme="night"] .ft-auth-btn-admin {
+  background: #3d311a;
+  color: #f6d89c;
+  border-color: #7c602c;
+}
+
+@media (max-width: 640px) {
+  .ft-dialog-header {
+    padding: 14px 16px 12px;
+  }
+  .ft-dialog-body {
+    padding: 16px;
+  }
+  .ft-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ft-user-stats {
+    text-align: left;
+  }
+  .ft-auth-label {
+    max-width: 82px;
+  }
+}
+
+@media print {
+  .ft-auth-btn,
+  .ft-toast,
+  dialog.ft-dialog {
+    display: none !important;
+  }
+}

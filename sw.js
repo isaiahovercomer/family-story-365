@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v37';
+const CACHE_NAME = 'family-story-365-shell-v38';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 // Lightweight core shell only. Never precache the 6.5 MB display font (load-display-font.js keeps it
 // in its own cache after first paint) or story media; those are fetched on demand.
@@ -10,6 +10,8 @@ const SHELL_ASSETS = [
   './manifest.webmanifest',
   './assets/site.css?v=4',
   './assets/book-experience.css?v=2',
+  './assets/auth-admin.css?v=1',
+  './assets/auth-admin.js',
   './assets/i18n.js',
   './assets/i18n-en.json',
   './assets/catalog.js',
@@ -50,6 +52,7 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.startsWith('/api/')) return;
   // Network-first for HTML & JSON so updates appear immediately; fallback to cache offline
   if (event.request.mode === 'navigate' || url.pathname.endsWith('.json')) {
     event.respondWith(

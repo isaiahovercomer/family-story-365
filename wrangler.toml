@@ -5,3 +5,8 @@ compatibility_date = "2026-11-25"
 [[r2_buckets]]
 binding = "STORY_MEDIA"
 bucket_name = "familytime365-media"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "familytime365-db"
+database_id = "f9123bff-8dd1-4722-ab08-80411877d426"

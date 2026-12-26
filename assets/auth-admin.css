@@ -663,3 +663,8 @@ html[data-read-theme="night"] .ft-auth-btn-admin {
     display: none !important;
   }
 }
+
+/* 手機觸控熱區補到至少 44px */
+@media (pointer: coarse), (max-width: 700px) {
+  .header .header-btn, .header a.header-btn, .header .brand { min-height: 44px; }
+}

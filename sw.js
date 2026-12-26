@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-story-365-shell-v38';
+const CACHE_NAME = 'family-story-365-shell-v39';
 const OFFLINE_STORIES_CACHE = 'family-story-365-offline-stories-v1';
 // Lightweight core shell only. Never precache the 6.5 MB display font (load-display-font.js keeps it
 // in its own cache after first paint) or story media; those are fetched on demand.
@@ -8,9 +8,9 @@ const SHELL_ASSETS = [
   './story.html',
   './book.html',
   './manifest.webmanifest',
-  './assets/site.css?v=4',
-  './assets/book-experience.css?v=2',
-  './assets/auth-admin.css?v=1',
+  './assets/site.css?v=5',
+  './assets/book-experience.css?v=3',
+  './assets/auth-admin.css?v=2',
   './assets/auth-admin.js',
   './assets/i18n.js',
   './assets/i18n-en.json',

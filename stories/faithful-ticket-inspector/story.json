@@ -4,7 +4,7 @@
     "title": "認真的查票員",
     "category": "真・誠實",
     "sourceId": "真-02",
-    "description": "寒冷冬夜裡，查票員面對旅客的抱怨仍認真驗票，只求天橋上站長的喜悅。",
+    "description": "寒冷冬夜裏，查票員面對旅客的抱怨仍認真驗票，只求天橋上站長的喜悅。",
     "sourceURL": "https://drive.google.com/file/d/1AgdllHfBx6vIKaFUgUmcIgfowgufh-3D/view",
     "source": {
       "publisher": "台中市召會",
@@ -65,7 +65,7 @@
       "zhuyin": "ㄉㄢˋ ㄕˋ ㄨㄛˇ ˙ㄇㄣ ㄅㄨˋ ㄑㄧㄡˊ ㄖㄣˊ ˙ㄉㄜ ㄔㄥ ㄗㄢˋ ㄓˇ ㄧㄠˋ ㄊㄠˇ ㄓㄨˇ ˙ㄉㄜ ㄒㄧˇ ㄩㄝˋ ㄐㄧㄡˋ ㄍㄡˋ ˙ㄌㄜ"
     },
     "l": {
-      "text": "寒冷冬夜裡，火車站的查票員要求每位旅客拿出車票檢查；穿著大衣手套的旅客覺得不便，有人抱怨他太過認真、不受歡迎。",
+      "text": "寒冷冬夜裏，火車站的查票員要求每位旅客拿出車票檢查；穿著大衣手套的旅客覺得不便，有人抱怨他太過認真、不受歡迎。",
       "zhuyin": "ㄏㄢˊ ㄌㄥˇ ㄉㄨㄥ ㄧㄝˋ ㄌㄧˇ ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ ˙ㄉㄜ ㄔㄚˊ ㄆㄧㄠˋ ㄩㄢˊ ㄧㄠ ㄑㄧㄡˊ ㄇㄟˇ ㄨㄟˋ ㄌㄩˇ ㄎㄜˋ ㄋㄚˊ ㄔㄨ ㄔㄜ ㄆㄧㄠˋ ㄐㄧㄢˇ ㄔㄚˊ ㄔㄨㄢ ˙ㄓㄜ ㄉㄚˋ ㄧ ㄕㄡˇ ㄊㄠˋ ˙ㄉㄜ ㄌㄩˇ ㄎㄜˋ ㄐㄩㄝˊ ˙ㄉㄜ ㄅㄨˋ ㄅㄧㄢˋ ㄧㄡˇ ㄖㄣˊ ㄅㄠˋ ㄩㄢˋ ㄊㄚ ㄊㄞˋ ㄍㄨㄛˋ ㄖㄣˋ ㄓㄣ ㄅㄨˋ ㄕㄡˋ ㄏㄨㄢ ㄧㄥˊ"
     },
     "m": {
@@ -278,7 +278,7 @@
   "scenes": [
     "<img class=\"scene\" src=\"./stories/faithful-ticket-inspector/crayon-d-01.jpg\" alt=\"冬夜車站前，查票員提著燈站在月台入口\" width=\"883\" height=\"291\" loading=\"eager\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/faithful-ticket-inspector/crayon-d-02.jpg\" alt=\"查票員低頭仔細查看旅客遞來的車票\" width=\"883\" height=\"291\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/faithful-ticket-inspector/crayon-d-03.jpg\" alt=\"旅客解開厚大衣，在口袋裡尋找車票\" width=\"883\" height=\"291\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/faithful-ticket-inspector/crayon-d-03.jpg\" alt=\"旅客解開厚大衣，在口袋裏尋找車票\" width=\"883\" height=\"291\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/faithful-ticket-inspector/crayon-d-04.jpg\" alt=\"旅客指著等候的人群抱怨，查票員平靜地聽\" width=\"883\" height=\"291\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/faithful-ticket-inspector/crayon-d-05.jpg\" alt=\"查票員抬頭，看見天橋上的站長微笑肯定他\" width=\"883\" height=\"291\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/faithful-ticket-inspector/crayon-d-06.jpg\" alt=\"暖燈下，查票員微笑著繼續為下一位旅客查票\" width=\"883\" height=\"291\" loading=\"lazy\" decoding=\"async\">"
@@ -324,8 +324,8 @@
   },
   "discussion": {
     "title": "只求主的喜悅",
-    "question": "天氣很冷又有人抱怨，查票員為什麼沒有偷懶，還是認真檢查每一張車票？",
-    "activity": "和孩子討論：在學校或家裡做對的事時，如果別人嫌麻煩，我們可以怎麼勇敢堅持？"
+    "question": "天氣很冷又有人抱怨，查票員為甚麼沒有偷懶，還是認真檢查每一張車票？",
+    "activity": "和孩子討論：在學校或家裏做對的事時，如果別人嫌麻煩，我們可以怎麼勇敢堅持？"
   },
   "productionNote": "依台中市召會《家庭時光365》真-02分齡改寫；已完成六幅原創插畫、21 頁台灣中文 AI 朗讀與字幕，正式動畫影片待製作。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀，發音與注音仍建議人工複核。",

@@ -411,10 +411,10 @@ test('第二篇依真-11原書製作四版本21頁與正式影片', () => {
   assert.equal(d.story.source.day, 11);
   assert.deepEqual(catalog.find(e => e.slug === 'george-and-father').source, d.story.source);
   assert.equal(d.story.verse, '不可使慈愛、真實離棄你：要繫在你頸項上，寫在你心版上。');
-  assert.equal(d.story.prayer, '主耶穌！你知道我做了什麼，說了什麼，我要活在你的面前。');
+  assert.equal(d.story.prayer, '主耶穌！你知道我做了甚麼，說了甚麼，我要活在你的面前。');
   assert.match(d.story.original, /四點十二分/);
   assert.match(d.story.original, /喬治．漢彌爾頓/);
-  assert.match(d.story.original, /放回河裡去/);
+  assert.match(d.story.original, /放回河裏去/);
   for (const [mode, count] of [['toddler',6],['theatre',6],['comic',6],['reader',3]]) {
     assert.equal(d.versions[mode].pages.length, count);
     assert.equal(d.audio[mode].length, count);

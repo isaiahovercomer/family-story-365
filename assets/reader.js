@@ -183,7 +183,7 @@ function homeMarkup() {
   return `<section class="library-header story-hero-banner">${unitMedallionMarkup()}<div><p class="eyebrow">${esc(story.category)} · ${esc(story.sourceId)}</p><h1>${esc(story.title)}</h1>
     <p>${esc(story.description)}</p></div></section>
   <section aria-labelledby="versions-title"><div class="section-head">
-    <div><h2 id="versions-title">一個故事，四種陪伴</h2><p>選一種適合孩子的方式，從這裡開始。</p></div>
+    <div><h2 id="versions-title">一個故事，四種陪伴</h2><p>選一種適合孩子的方式，從這裏開始。</p></div>
     <span class="section-number">陪伴 0–12 歲的每一步</span></div>
     <div class="version-grid">${Object.entries(versions).map(([mode, version]) => `
       <a class="version-card" href="${path(mode)}"><span class="mode-icon">${icon(version.icon)}</span>

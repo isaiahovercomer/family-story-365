@@ -1,7 +1,7 @@
 {
   "story": {
     "id": "exact-04",
-    "title": "餓死裡面的靈",
+    "title": "餓死裏面的靈",
     "category": "準・Exact",
     "sourceId": "準-04",
     "description": "弟兄用定時餵寶寶喝奶作比喻，提醒年輕媽媽每天按時讀聖經、享受主，讓裏面的靈火熱剛強。",
@@ -18,7 +18,7 @@
     "verse": "人活著不是單靠食物，乃是靠神口裏所出的一切話。",
     "verseRef": "太四4",
     "prayer": "主耶穌！我要好好對待裏面的靈，每天吃你的話，使我的靈火熱、剛強！",
-    "original": "有位弟兄第一次到一個地方傳福音，他問一位年輕媽媽說，『你作為基督徒的生活如何呢？』她說，『很平常，我沒有為召會作什麼，也沒有為基督作什麼，不知道為什麼不冷不熱？』弟兄就問她：『你每天讀聖經嗎？』她回答說，『有工夫就看一點。』那時她旁邊放著一個小孩子，坐在車內。弟兄問說，『假使你餵這個小孩子喝奶，今天餵五遍，明天餵三遍，以後連著三天不餵他，再重新一天餵五遍，可以嗎？』她就說，『那不把孩子餓死了嗎？』弟兄告訴她：『那你不也是這樣對待你裡面的靈嗎？』我們需要每天按時、規律的享受主，使我們的靈火熱且剛強。"
+    "original": "有位弟兄第一次到一個地方傳福音，他問一位年輕媽媽說，『你作為基督徒的生活如何呢？』她說，『很平常，我沒有為召會作甚麼，也沒有為基督作甚麼，不知道為甚麼不冷不熱？』弟兄就問她：『你每天讀聖經嗎？』她回答說，『有工夫就看一點。』那時她旁邊放著一個小孩子，坐在車內。弟兄問說，『假使你餵這個小孩子喝奶，今天餵五遍，明天餵三遍，以後連著三天不餵他，再重新一天餵五遍，可以嗎？』她就說，『那不把孩子餓死了嗎？』弟兄告訴她：『那你不也是這樣對待你裏面的靈嗎？』我們需要每天按時、規律的享受主，使我們的靈火熱且剛強。"
   },
   "passages": {
     "a": {
@@ -244,12 +244,12 @@
     }
   },
   "scenes": [
-    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-01-reviewed.jpg\" alt=\"餓死裡面的靈：第 1 幕\" loading=\"eager\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-02-reviewed.jpg\" alt=\"餓死裡面的靈：第 2 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-03-reviewed.jpg\" alt=\"餓死裡面的靈：第 3 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-04.jpg\" alt=\"餓死裡面的靈：第 4 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-05.jpg\" alt=\"餓死裡面的靈：第 5 幕\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-06-reviewed.jpg\" alt=\"餓死裡面的靈：第 6 幕\" loading=\"lazy\" decoding=\"async\">"
+    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-01-reviewed.jpg\" alt=\"餓死裏面的靈：第 1 幕\" loading=\"eager\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-02-reviewed.jpg\" alt=\"餓死裏面的靈：第 2 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-03-reviewed.jpg\" alt=\"餓死裏面的靈：第 3 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-04.jpg\" alt=\"餓死裏面的靈：第 4 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-05.jpg\" alt=\"餓死裏面的靈：第 5 幕\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/feeding-the-spirit/crayon-d-06-reviewed.jpg\" alt=\"餓死裏面的靈：第 6 幕\" loading=\"lazy\" decoding=\"async\">"
   ],
   "audio": {
     "toddler": [
@@ -292,7 +292,7 @@
   },
   "discussion": {
     "title": "每天按時吃主的話",
-    "question": "為什麼不能三天不餵寶寶喝奶？這和我們每天讀聖經有什麼關係？",
+    "question": "為甚麼不能三天不餵寶寶喝奶？這和我們每天讀聖經有甚麼關係？",
     "activity": "和家人約定每天固定的「家庭時光」，一起讀一句經文、向主禱告。"
   },
   "productionNote": "依台中市召會《家庭時光365》準-04分齡改寫；已完成六幅原創插畫、21 頁台灣中文 AI 朗讀與字幕，正式動畫影片待製作。",

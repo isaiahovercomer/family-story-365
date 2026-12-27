@@ -82,7 +82,7 @@
         },
         {
           "scene": 2,
-          "title": "夜裡往來的船隻",
+          "title": "夜裏往來的船隻",
           "passages": [
             "c"
           ]
@@ -133,7 +133,7 @@
         },
         {
           "scene": 2,
-          "title": "夜裡往來的船隻",
+          "title": "夜裏往來的船隻",
           "passages": [
             "c"
           ]
@@ -184,7 +184,7 @@
         },
         {
           "scene": 2,
-          "title": "夜裡往來的船隻",
+          "title": "夜裏往來的船隻",
           "passages": [
             "c"
           ]
@@ -246,7 +246,7 @@
   "scenes": [
     "<img class=\"scene\" src=\"./stories/clear-07/crayon-d-01.jpg\" alt=\"不熄滅的燈塔：遊客的提問\" width=\"959\" height=\"540\" loading=\"eager\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/clear-07/crayon-d-02.jpg\" alt=\"不熄滅的燈塔：認真守護燈塔\" width=\"959\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
-    "<img class=\"scene\" src=\"./stories/clear-07/crayon-d-03.jpg\" alt=\"不熄滅的燈塔：夜裡往來的船隻\" width=\"959\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
+    "<img class=\"scene\" src=\"./stories/clear-07/crayon-d-03.jpg\" alt=\"不熄滅的燈塔：夜裏往來的船隻\" width=\"959\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/clear-07/crayon-d-04.jpg\" alt=\"不熄滅的燈塔：假如燈光熄滅了\" width=\"959\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/clear-07/crayon-d-05.jpg\" alt=\"不熄滅的燈塔：假如收到責備的信\" width=\"959\" height=\"540\" loading=\"lazy\" decoding=\"async\">",
     "<img class=\"scene\" src=\"./stories/clear-07/crayon-d-06.jpg\" alt=\"不熄滅的燈塔：讓人看見盡責的生活\" width=\"959\" height=\"540\" loading=\"lazy\" decoding=\"async\">"
@@ -292,8 +292,8 @@
   },
   "discussion": {
     "title": "在生活中操練「明」",
-    "question": "在〈不熄滅的燈塔〉這個故事裡，你看見什麼是「明（Clear）」的表現？",
-    "activity": "今天和家人一起為「明」的品格禱告，並約定一個可以在家裡實行的小行動。"
+    "question": "在〈不熄滅的燈塔〉這個故事裏，你看見甚麼是「明（Clear）」的表現？",
+    "activity": "今天和家人一起為「明」的品格禱告，並約定一個可以在家裏實行的小行動。"
   },
   "productionNote": "六幅 D 蠟筆插畫、台灣中文 AI 朗讀與字幕；正式動畫影片待製作。",
   "narrationNote": "使用台灣中文女聲（zh-TW-HsiaoChenNeural）合成朗讀，發音與注音仍建議人工複核。",

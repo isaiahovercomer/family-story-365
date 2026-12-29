@@ -615,7 +615,7 @@ test('6. Admin API: access control, linked Google admin via LINE login, >500 pag
 test('7. sw.js bypasses /api/, _routes.json includes /api/*, HTML pages & frontend safety rules', () => {
   const root = new URL('../', import.meta.url);
   const sw = readFileSync(new URL('sw.js', root), 'utf8');
-  assert.match(sw, /family-story-365-shell-v41/);
+  assert.match(sw, /family-story-365-shell-v42/);
   assert.match(sw, /\.\/assets\/auth-admin\.css\?v=2/);
   assert.match(sw, /\.\/assets\/auth-admin\.js/);
   assert.match(sw, /if\s*\(\s*url\.pathname\.startsWith\(['"]\/api\/['"]\)\s*\)\s*return;/);
@@ -629,7 +629,7 @@ test('7. sw.js bypasses /api/, _routes.json includes /api/*, HTML pages & fronte
     assert.match(html, /assets\/auth-admin\.js/);
   }
   const indexHtml = readFileSync(new URL('index.html', root), 'utf8');
-  assert.match(indexHtml, /v1\.1\.1（2026\/12\/29）/);
+  assert.match(indexHtml, /v1\.1\.2（2026\/12\/29）/);
 
   // Security & copy rules on frontend auth-admin.js
   const frontendJs = readFileSync(new URL('assets/auth-admin.js', root), 'utf8');

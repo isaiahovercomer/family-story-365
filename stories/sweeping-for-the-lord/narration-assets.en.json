@@ -1,0 +1,138 @@
+{
+ "slug": "sweeping-for-the-lord",
+ "_meta": {
+  "audioEn": true
+ },
+ "engine": "edge-tts",
+ "voice": "en-US-AvaNeural",
+ "rate": "-6%",
+ "language": "en-US",
+ "pages": [
+  {
+   "id": "toddler-01",
+   "mode": "toddler",
+   "file": "toddler-01.en.mp3",
+   "seconds": 5.592
+  },
+  {
+   "id": "toddler-02",
+   "mode": "toddler",
+   "file": "toddler-02.en.mp3",
+   "seconds": 8.904
+  },
+  {
+   "id": "toddler-03",
+   "mode": "toddler",
+   "file": "toddler-03.en.mp3",
+   "seconds": 5.832
+  },
+  {
+   "id": "toddler-04",
+   "mode": "toddler",
+   "file": "toddler-04.en.mp3",
+   "seconds": 7.968
+  },
+  {
+   "id": "toddler-05",
+   "mode": "toddler",
+   "file": "toddler-05.en.mp3",
+   "seconds": 10.536
+  },
+  {
+   "id": "toddler-06",
+   "mode": "toddler",
+   "file": "toddler-06.en.mp3",
+   "seconds": 9.528
+  },
+  {
+   "id": "theatre-01",
+   "mode": "theatre",
+   "file": "theatre-01.en.mp3",
+   "seconds": 10.2
+  },
+  {
+   "id": "theatre-02",
+   "mode": "theatre",
+   "file": "theatre-02.en.mp3",
+   "seconds": 10.008
+  },
+  {
+   "id": "theatre-03",
+   "mode": "theatre",
+   "file": "theatre-03.en.mp3",
+   "seconds": 11.616
+  },
+  {
+   "id": "theatre-04",
+   "mode": "theatre",
+   "file": "theatre-04.en.mp3",
+   "seconds": 4.704
+  },
+  {
+   "id": "theatre-05",
+   "mode": "theatre",
+   "file": "theatre-05.en.mp3",
+   "seconds": 5.928
+  },
+  {
+   "id": "theatre-06",
+   "mode": "theatre",
+   "file": "theatre-06.en.mp3",
+   "seconds": 9.528
+  },
+  {
+   "id": "comic-01",
+   "mode": "comic",
+   "file": "comic-01.en.mp3",
+   "seconds": 10.2
+  },
+  {
+   "id": "comic-02",
+   "mode": "comic",
+   "file": "comic-02.en.mp3",
+   "seconds": 10.008
+  },
+  {
+   "id": "comic-03",
+   "mode": "comic",
+   "file": "comic-03.en.mp3",
+   "seconds": 11.616
+  },
+  {
+   "id": "comic-04",
+   "mode": "comic",
+   "file": "comic-04.en.mp3",
+   "seconds": 4.704
+  },
+  {
+   "id": "comic-05",
+   "mode": "comic",
+   "file": "comic-05.en.mp3",
+   "seconds": 5.928
+  },
+  {
+   "id": "comic-06",
+   "mode": "comic",
+   "file": "comic-06.en.mp3",
+   "seconds": 9.528
+  },
+  {
+   "id": "reader-01",
+   "mode": "reader",
+   "file": "reader-01.en.mp3",
+   "seconds": 15.936
+  },
+  {
+   "id": "reader-02",
+   "mode": "reader",
+   "file": "reader-02.en.mp3",
+   "seconds": 14.184
+  },
+  {
+   "id": "reader-03",
+   "mode": "reader",
+   "file": "reader-03.en.mp3",
+   "seconds": 9.072
+  }
+ ]
+}

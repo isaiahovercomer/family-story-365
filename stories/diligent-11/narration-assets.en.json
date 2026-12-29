@@ -1,0 +1,138 @@
+{
+ "slug": "diligent-11",
+ "_meta": {
+  "audioEn": true
+ },
+ "engine": "edge-tts",
+ "voice": "en-US-AvaNeural",
+ "rate": "-6%",
+ "language": "en-US",
+ "pages": [
+  {
+   "id": "toddler-01",
+   "mode": "toddler",
+   "file": "p01.en.mp3",
+   "seconds": 3.96
+  },
+  {
+   "id": "toddler-02",
+   "mode": "toddler",
+   "file": "p02.en.mp3",
+   "seconds": 3.336
+  },
+  {
+   "id": "toddler-03",
+   "mode": "toddler",
+   "file": "p03.en.mp3",
+   "seconds": 9.264
+  },
+  {
+   "id": "toddler-04",
+   "mode": "toddler",
+   "file": "p04.en.mp3",
+   "seconds": 7.488
+  },
+  {
+   "id": "toddler-05",
+   "mode": "toddler",
+   "file": "p05.en.mp3",
+   "seconds": 13.104
+  },
+  {
+   "id": "toddler-06",
+   "mode": "toddler",
+   "file": "p06.en.mp3",
+   "seconds": 6.936
+  },
+  {
+   "id": "theatre-01",
+   "mode": "theatre",
+   "file": "p01.en.mp3",
+   "seconds": 3.96
+  },
+  {
+   "id": "theatre-02",
+   "mode": "theatre",
+   "file": "p02.en.mp3",
+   "seconds": 3.336
+  },
+  {
+   "id": "theatre-03",
+   "mode": "theatre",
+   "file": "p03.en.mp3",
+   "seconds": 9.264
+  },
+  {
+   "id": "theatre-04",
+   "mode": "theatre",
+   "file": "p04.en.mp3",
+   "seconds": 7.488
+  },
+  {
+   "id": "theatre-05",
+   "mode": "theatre",
+   "file": "p05.en.mp3",
+   "seconds": 13.104
+  },
+  {
+   "id": "theatre-06",
+   "mode": "theatre",
+   "file": "p06.en.mp3",
+   "seconds": 6.936
+  },
+  {
+   "id": "comic-01",
+   "mode": "comic",
+   "file": "p01.en.mp3",
+   "seconds": 3.96
+  },
+  {
+   "id": "comic-02",
+   "mode": "comic",
+   "file": "p02.en.mp3",
+   "seconds": 3.336
+  },
+  {
+   "id": "comic-03",
+   "mode": "comic",
+   "file": "p03.en.mp3",
+   "seconds": 9.264
+  },
+  {
+   "id": "comic-04",
+   "mode": "comic",
+   "file": "p04.en.mp3",
+   "seconds": 7.488
+  },
+  {
+   "id": "comic-05",
+   "mode": "comic",
+   "file": "p05.en.mp3",
+   "seconds": 13.104
+  },
+  {
+   "id": "comic-06",
+   "mode": "comic",
+   "file": "p06.en.mp3",
+   "seconds": 6.936
+  },
+  {
+   "id": "reader-01",
+   "mode": "reader",
+   "file": "r01.en.mp3",
+   "seconds": 7.2
+  },
+  {
+   "id": "reader-02",
+   "mode": "reader",
+   "file": "r02.en.mp3",
+   "seconds": 16.632
+  },
+  {
+   "id": "reader-03",
+   "mode": "reader",
+   "file": "r03.en.mp3",
+   "seconds": 19.92
+  }
+ ]
+}

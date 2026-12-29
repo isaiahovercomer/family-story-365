@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://familytime365.pages.dev/sitemap.xml

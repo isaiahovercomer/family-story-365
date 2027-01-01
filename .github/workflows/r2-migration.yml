@@ -1,9 +1,6 @@
 name: R2 media migration
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/r2-migration.yml']
 permissions:
   contents: read
 concurrency:
